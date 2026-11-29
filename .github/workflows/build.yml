@@ -35,6 +35,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 
+
+      - name: Mirror repository to GitLab
+        if: github.event_name == 'push'
+        env:
+          GITLAB_REPO_URL: ${{ secrets.GITLAB_REPO_URL }}
+          GITLAB_USERNAME: ${{ secrets.GITLAB_USERNAME }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git remote add gitlab "$GITLAB_REPO_URL"
+          BASIC_AUTH="$(printf '%s:%s' "$GITLAB_USERNAME" "$GITLAB_TOKEN" | base64 | tr -d '\n')"
+          git -c "http.extraHeader=AUTHORIZATION: Basic ${BASIC_AUTH}" push --force gitlab "HEAD:refs/heads/main"
+          git -c "http.extraHeader=AUTHORIZATION: Basic ${BASIC_AUTH}" push --force --tags gitlab
 
       - name: Check the committed build is there
         run: |

@@ -1,0 +1,18 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={blk, minimum width=30mm, minimum height=14mm, text width=29mm}]
+  \node[s, blkLoad] (a) at (15.0,0) {مرجع نخستین\\آزمایشگاه ملی};
+  \node[s] (b) at (11.2,0) {سلول مرجع\\آزمایشگاه};
+  \node[s] (d) at (7.4,0) {ماژول مرجع\\کارخانه};
+  \node[s] (e) at (3.6,0) {دستگاه فلش};
+  \node[s, blkPV] (f) at (0,0) {برچسب\\$550\ \mathrm{W}$};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+  \foreach \n/\v/\h in {a/0.4/0.53, b/0.6/0.8, d/0.8/1.07, e/0.9/1.2}{
+    \fill[cPV!60] ($(\n.south)+(-0.45,-0.3)$) rectangle ++(0.9,-\h);
+    \node[text=cInk, anchor=north] at ($(\n.south)+(0,-0.35-\h)$) {$\v\,\%$};}
+  \fill[cLoss!55] ($(f.south)+(-0.45,-0.3)$) rectangle ++(0.9,-1.87);
+  \node[text=cInk, anchor=north] at ($(f.south)+(0,-2.2)$) {$1.40\,\%$};
+\end{tikzpicture}}
+\end{document}

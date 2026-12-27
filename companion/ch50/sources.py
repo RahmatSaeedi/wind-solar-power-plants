@@ -44,7 +44,7 @@ PREREQ = {   # prerequisite of energising =PVF1-3.MV: done?
     "mechanical completion certificate": True,
     "B check sheets complete": True,
     "protection settings applied and read back": False,
-    "temporary earths removed and logged": True,
+    "temporary earths removed and logged": False,   # only after every crew is told and out
     "energisation notice issued to all crews": False,
     "area barriers and signs in place": True,
     "no open fire impairment in the area": True,
@@ -70,20 +70,24 @@ IR = {f"S{k:02d}": v for k, v in enumerate([   # insulation resistance, megohm (
     130, 155, 140], 1)}
 IR_LIMIT = 40.0                   # teaching: from the project's test specification
 RELAYS = [   # feeder relay, test current A (secondary), pickup A, TMS, measured s
-    ("WS1 51", 5.0, 1.0, 0.20, 0.86), ("WS2 51", 5.0, 1.0, 0.20, 0.84),
-    ("WS3 51", 5.0, 1.0, 0.25, 1.30), ("PVF1 51", 4.0, 0.8, 0.15, 0.66),
-    ("PVF2 51", 4.0, 0.8, 0.15, 0.63), ("PVF3 51", 4.0, 0.8, 0.15, None),
-    ("BESS-A 51", 3.0, 0.6, 0.10, 0.44),
+    # approved sheet of ch 26: 500 A primary and TMS 0.10 on every feeder;
+    # WS1 still carried 0.25 when it was tested
+    ("WS1 51", 5.0, 1.0, 0.10, 1.07), ("WS2 51", 5.0, 1.0, 0.10, 0.44),
+    ("WS3 51", 5.0, 1.0, 0.10, 0.42), ("PVF1 51", 5.0, 1.0, 0.10, 0.44),
+    ("PVF2 51", 5.0, 1.0, 0.10, 0.43), ("PVF3 51", 5.0, 1.0, 0.10, None),
 ]
 STEP = dict(p0=40.0, p1=70.0, delay=0.8, tau=2.2, rise_req=6.0, settle_req=15.0,
             band=0.05)        # teaching requirement of the plant-controller step test
 CAPABILITY = [   # P MW, Q required +/- Mvar, Q reached lagging, leading (POC)
-    (20, 33, 34.1, -33.6), (50, 33, 33.8, -34.0), (80, 33, 33.2, -33.4),
-    (100, 33, 30.6, -33.1),
+    # required: power factor 0.95 at the POC, 0.3287 x P (ch 28);
+    # the test day of ch 28's model, without a capacitor bank
+    (20, 6.6, 37.1, -42.3), (50, 16.4, 34.0, -45.8), (80, 26.3, 28.1, -52.1),
+    (100, 32.9, 22.6, -57.9),
 ]
-FREQ_TEST = dict(deadband=0.2, droop_req=4.0, tol=0.5,
-                 df=[0.3, 0.4, 0.5, 0.6, -0.3, -0.4, -0.5, -0.6],
-                 dp=[-0.047, -0.092, -0.141, -0.185, 0.046, 0.094, 0.139, 0.187])
+FREQ_TEST = dict(deadband=0.02, droop_req=4.0, tol=0.5,   # base 110 MW (ch 20)
+                 df=[.06, .10, .14, .18, .22, .26, .30, .34],
+                 dp=[round(x / 110, 4) for x in
+                     (-2.3, -3.9, -6.8, -8.3, -11.1, -12.6, -15.2, -16.8)])
 PR_DAYS = [   # day: (POA kWh/m2, AC energy MWh, data availability)
     (1, 7.1, 353.0, 1.00), (2, 6.8, 338.0, 1.00), (3, 3.2, 158.0, 0.99), (4, 7.3, 361.0, 1.00),
     (5, 7.2, 356.0, 0.97), (6, 6.9, 331.0, 0.82), (7, 7.0, 347.0, 1.00), (8, 7.4, 366.0, 1.00),
@@ -100,19 +104,19 @@ PUNCH50 = {   # week: (opened, closed)
 PUNCH_OPEN_START = 120
 DEVIATIONS = [   # id, item, accepted by owner?, conditions
     ("DEV-07", "PV station heater rated 2 kW, ordered 3 kW", True, "monitor winter RH"),
-    ("DEV-11", "Q at 100 MW: 30.6 Mvar lagging vs 33", None, "network operator to decide"),
-    ("DEV-14", "UPS-1 autonomy 26 min vs 30", False, "battery string to be replaced"),
+    ("DEV-11", "Q at 100 MW: 22.6 Mvar lagging vs 32.9", None, "network operator to decide"),
+    ("DEV-14", "UPS-1 about 52 min at 25 kW vs 60", False, "battery string to be replaced"),
 ]
 TRAINING = {   # role: (people needed, trained, assessed)
     "control-room operator": (8, 8, 6), "authorised person (HV)": (4, 3, 3),
     "PV technician": (6, 6, 6), "wind technician": (10, 7, 5), "fire warden": (6, 6, 6),
 }
-SPARES = {"inverter power stack": (2, 2), "string fuses": (200, 200), "RMU spares kit": (1, 0),
+SPARES = {"inverter power module": (2, 2), "string fuses": (200, 200), "RMU spares kit": (1, 0),
           "SCADA switch RS-8": (2, 2), "anemometer": (3, 1), "UPS battery string": (1, 0)}
 
 # ------------------------------------------------ E. auxiliary chains
 TRANSFER = dict(measured_s=[4.2, 3.9, 9.6, 4.1], limit_s=6.0)
-UPS_TEST = dict(load_kw=6.4, measured_min=26.0, required_min=30.0)
+UPS_TEST = dict(load_kw=25.0, measured_min=52.0, required_min=60.0)   # 3.2 h at 8 kW, carried
 BATT_TEST = dict(load_a=42.0, measured_h=4.6, required_h=4.0, end_v=95.0, min_v=96.0)
 SHED = [("HVAC 2", 1, 1), ("lighting non-essential", 2, 2), ("workshop", 3, 4),
         ("HVAC 1", 4, 3)]                       # (load, planned step, observed step)
@@ -120,6 +124,8 @@ INTERLOCKS = {"HVAC stops on smoke in control room": "pass",
               "pump stops on low tank level": "pass",
               "battery-room fan runs on charge": "fail",
               "UPS bypass on overload": "pass", "diesel starts on loss of both feeds": None}
+AUX_MORE = {"selectivity of the 400 V board": "pass", "loss-of-supply alarm received": "pass",
+            "one supply only: vital load held, other load shed": "pass"}   # A-518
 
 # ------------------------------------------------ F. fire acceptance
 CANDE = {   # cause: effects it must produce (approved cause-and-effect matrix)
@@ -155,17 +161,20 @@ GRID_TESTS = {   # requirement: (procedure, result: pass / fail / None = not don
     "REQ-G05": ("type test + model", "pass"), "REQ-G06": ("type test", "pass"),
     "REQ-G07": ("type test", "pass"), "REQ-G08": ("maker's declaration", "pass"),
     "REQ-G09": ("CP-G09 frequency", "pass"), "REQ-G10": ("CP-G10 frequency", None),
-    "REQ-G12": ("CP-G12 intertrip", "pass"), "REQ-G13": ("CP-G13 reconnection", "pass"),
-    "REQ-G14": ("CP-G14 ramp", "pass"), "REQ-G15": ("CP-G15 set-point", "pass"),
-    "REQ-G16": ("CP-G16 export limit", "pass"), "REQ-G17": ("CP-G17 telemetry", "pass"),
-    "REQ-G19": ("protection report", "pass"), "REQ-G20": ("PQ campaign 7 days", None),
+    "REQ-G12": ("CP-G12 intertrip, repeat", "pass"), "REQ-G13": ("CP-G13 reconnection", "pass"),
+    "REQ-G14": ("CP-G14 ramp, invalid: cloud", None), "REQ-G15": ("CP-G15 set-point", "pass"),
+    "REQ-G16": ("CP-G16 export limit", "pass"), "REQ-G17": ("CP-G17 telemetry", "fail"),
+    "REQ-G19": ("protection report", "pass"), "REQ-G20": ("PQ campaign 7 days", "pass"),
     "REQ-G21": ("model validation", None), "REQ-G23": ("test programme", "pass"),
 }
 PHASING = {"E1-L1": ("A", "A"), "E1-L2": ("B", "B"), "E1-L3": ("C", "C"),
            "T1 HV": ("ABC", "ABC"), "T2 HV": ("ABC", "ACB")}
 SHEATH = {"WS1 S1": "pass", "WS1 S2": "pass", "WS1 S3": "pass", "WS1 S4a": "fail",
           "WS1 S4b": "pass", "WS2 S1": None}
+# first test, nine days before stage 1; the repeat after the repair two days later
 INTERTRIP = dict(measured_ms=[38, 41, 36, 120, 39], limit_ms=60)
+INTERTRIP_REPEAT_MS = [37, 40, 38, 41, 36, 39, 38, 40, 37, 39]
+CONDITIONAL = ("REQ-G04", "REQ-G05")   # type test plus a model that is not validated yet (REQ-G21)
 
 # ------------------------------------------------ I, J. information and readiness
 DOCS = {"PLP-ELE-DWG-0008": "C03", "PLP-ELE-DWG-0022": "C02", "PLP-CTL-DWG-0001": "C04",

@@ -1,0 +1,24 @@
+% Studio of Part VI: three places for T07. Coordinates: chapter 14; road tree: data/ch14r-roads.csv
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=130mm, height=92mm, xmin=2.9, xmax=6.9, ymin=0.45, ymax=3.75, axis equal image, xlabel={شرق، $\text{km}$}, ylabel={شمال، $\text{km}$},
+      xtick={3,4,5,6}, ytick={1,2,3}, ymajorgrids=false, clip=true]
+    \draw[draw=cBESS, fill=cBESS!10] (axis cs:4.9,1.7) rectangle (axis cs:6.3,2.9);
+    \addplot[cInkB, line width=1.4pt, unbounded coords=jump] table[x=x, y=y, col sep=comma] {data/ch14r-roads.csv};
+    \draw[cInk, line width=1.6pt] (axis cs:2.9,0.6) -- (axis cs:6.9,0.6);
+    \draw[cBESS, line width=1.2pt, dashed] (axis cs:3.733,3.6) -- (axis cs:4.2,2.2);
+    \pgfplotsinvokeforeach{1.5,2.1,2.7,3.3}{\fill[cWind] (axis cs:3.6,#1) circle[radius=2.6pt];}
+    \fill[cWind] (axis cs:4.8,3.3) circle[radius=2.6pt];
+    \fill[cLoss] (axis cs:4.8,2.7) circle[radius=3.6pt];
+    \draw[cLoss, line width=1.4pt, fill=white] (axis cs:4.5,2.7) circle[radius=3.6pt] (axis cs:4.8,2.4) circle[radius=3.6pt];
+    \fill[cInk] (axis cs:5.6,2.2) circle[radius=3.2pt] (axis cs:6.8,1.5) circle[radius=3.2pt];
+    \node[note, text=cInk, anchor=west, fill=white, inner sep=1.5pt] at (axis cs:4.92,2.76) {الف: جای امروز};
+    \node[note, text=cInk, anchor=west, fill=white, inner sep=1.5pt] at (axis cs:4.92,2.42) {ب: $300\,\text{m}$ جنوب};
+    \node[note, text=cInk, anchor=south, fill=white, inner sep=1.5pt] at (axis cs:4.38,2.82) {پ: $300\,\text{m}$ غرب};
+    \node[note, text=cInk, anchor=north] at (axis cs:5.6,2.12) {خانه الف}; \node[note, text=cInk, anchor=north east] at (axis cs:6.8,1.42) {خانه ج};
+    \node[note, text=cInk, anchor=north] at (axis cs:4.2,2.16) {راه گله}; \node[note, text=cInk, anchor=south] at (axis cs:4.6,0.64) {ورودی و راه اصلی};
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.88,3.32) {$\text{T08}$}; \node[note, text=cInk, anchor=east] at (axis cs:3.54,2.7) {$\text{T03}$}; \node[note, text=cInk, anchor=north] at (axis cs:5.95,1.68) {زمین خانه الف};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

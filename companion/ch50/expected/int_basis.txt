@@ -1,19 +1,37 @@
 D-054 commissioning, acceptance and handover basis
-  1 every energisation by a named authorised person, with a
-    permit and its prerequisites closed; instruments in date
-  2 progressive verification: each result against an expected
-    value and a written criterion (strings by the model, relays
-    by the settings file, controller by the requirement)
-  3 failed tests follow the disposition written in the pack
-    before the test; deviations decided by their owner
-  4 auxiliary systems accepted as chains; fire acceptance by
-    the full cause-and-effect matrix, never a live discharge
-  5 every grid requirement traced to a test, a type test or
-    an accepted declaration; a forecast score proves nothing
-  6 export energised in order, each step with its permission;
-    phasing proven before any parallel
-  7 handover data validated (fields, keys, references,
-    revisions), trial-imported and restored before acceptance
-  8 handover only with emergency roles, contacts and drills done
-  open: approved commissioning procedures and the network
-    operator's acceptance tests and witness plan (U-131)
+  1 the authorised person of each boundary allows energising, by
+    permit, when every prerequisite is done; the person in charge
+    of the test writes the condition for stepping back first
+  2 the owner's engineer approves expected value and band before
+    the test, from the approved document; instruments in date
+  3 the protection engineer compares settings read from the relay
+    with the approved sheet, and reads differential current at a
+    load that would show a reversed current transformer
+  4 the protection engineer signs phasing; only then may the
+    authorised person close the coupler; nobody parallels the two
+    main transformers
+  5 the quality lead surveys joints at two thirds load or more; a
+    joint may fail below that load but may not pass
+  6 the grid-study engineer signs the reactive prediction for the
+    day before the test, and after the two 6 Mvar banks reads the
+    1.045 pu target back from the tap changer
+  7 the control engineer tests the POC power scale at three points
+    end to end, and a wrong value together with a lost link
+  8 the owner's contract manager writes the temperature rule, the
+    left-out days and the uncertainty rule before signing
+  9 the qualified fire firm tests each pair, detector to receiver,
+    without discharge; the authority having jurisdiction accepts
+  10 the operations manager confirms night drill, roles, numbers,
+     an authorised person per boundary and shift, and a restore
+  11 98 % means ready for review; the owner's representative signs
+     acceptance with name, date and the list of exceptions
+  12 if the battery is built, the owner's battery engineer signs
+     each cell's voltage change since the factory before the first
+     charge; until approval its two feeders have no cable
+  13 the owner's engineer confirms the class of each finding; no
+     class A finding is accepted as an exception
+  14 the operations manager reports telemetry availability each
+     month and checks warranty start dates on acceptance day
+  open: approved procedures, the grid operator's acceptance tests
+  and witness plan, the tap changer's manuals (U-131), and the
+  grid operator's answer to DEV-11

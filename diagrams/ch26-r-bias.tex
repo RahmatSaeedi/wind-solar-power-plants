@@ -1,0 +1,12 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=66mm, xmin=0, xmax=7, ymin=0, ymax=3, xlabel={جریان مهار، میانگین دو سو (pu)}, ylabel={جریان تفاضل (pu)}]
+    \addplot[sLoss, domain=0:7] {0.2+0.3*x}; \addplot[sLimit, domain=0:7] {0.2};
+    \addplot[only marks, mark=*, cInk, mark size=2pt] coordinates {(0.94,0.127) (1.87,0.254) (3.75,0.508) (5.44,0.737)};
+    \addplot[only marks, mark=triangle*, cLoss, mark size=3pt] coordinates {(2.0,2.6)};
+    \node[note, text=cInk, anchor=south] at (axis cs:3.0,1.85) {قطع}; \node[note, text=cInk] at (axis cs:6.2,1.45) {مهار}; \node[note, text=cInk, anchor=north west] at (axis cs:3.9,0.5) {خطای بیرونی، تپ آخر}; \node[note, text=cInk, anchor=west] at (axis cs:2.15,2.6) {خطای درونی}; \node[note, text=cInk, anchor=west] at (axis cs:5.0,2.25) {خط با شیب $0.3$}; \node[note, anchor=south east] at (axis cs:6.95,0.2) {حد ثابت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

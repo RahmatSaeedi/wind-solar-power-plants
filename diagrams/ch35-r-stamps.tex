@@ -1,0 +1,14 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[flow] (0,2.6) -- (11,2.6); \node[note, text=cInk, anchor=east] at (-0.1,2.6) {در محل};
+  \draw[flow] (0,0) -- (11,0); \node[note, text=cInk, anchor=east] at (-0.1,0) {در دروازه};
+  \fill[cWind] (2,2.6) circle (2.4pt); \node[note, text=cInk, anchor=south] at (2,2.75) {رله قطع داد\\$0\,\text{ms}$};
+  \fill[cLoss] (4,2.6) circle (2.4pt); \node[note, text=cInk, anchor=south] at (4.1,2.75) {کلید باز شد\\$40\,\text{ms}$};
+  \draw[-{Stealth}, sWind] (2,2.5) -- (9.5,0.08); \draw[-{Stealth}, sLoss] (4,2.5) -- (6,0.08);
+  \fill[cLoss] (6,0) circle (2.4pt); \node[note, text=cInk, anchor=north] at (6,-0.12) {کلید\\$80\,\text{ms}$};
+  \fill[cWind] (9.5,0) circle (2.4pt); \node[note, text=cInk, anchor=north] at (9.5,-0.12) {رله\\$150\,\text{ms}$};
+  \node[note, text=cInk, anchor=west] at (8.1,1.35) {تأخیر $150$}; \node[note, text=cInk, anchor=east] at (4.6,1.2) {تأخیر $40$};
+\end{tikzpicture}}
+\end{document}

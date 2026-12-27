@@ -1,0 +1,15 @@
+% Chapter 38 (rewrite 2026-12) - the four states of the common data environment and the statuses in each
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    st/.style={blk, minimum width=30mm, minimum height=17mm, text width=28mm}]
+  \node[st] (w) at (13.2,0) {\textbf{در دست کار}\\WIP\\فقط تیم تهیه‌کننده};
+  \node[st, blkLoad] (s) at (8.8,0) {\textbf{مشترک}\\\babelsublr{IFR, IFI, IFA}\\هماهنگی و بازبینی};
+  \node[st, blkWind] (p) at (4.4,0) {\textbf{منتشرشده}\\\babelsublr{APP, IFC, ASB}\\ساخت فقط با \babelsublr{IFC}};
+  \node[st, blkBESS] (a) at (0,0) {\textbf{بایگانی}\\SUP\\سابقه؛ پاک نمی‌شود};
+  \draw[flow] (w) -- node[note, above] {وارسی} (s);
+  \draw[flow] (s) -- node[note, above] {تأیید} (p);
+  \draw[flow] (p) -- (a);
+  \draw[flowinfo] (s.south) -- ++(0,-0.6) -| node[note, pos=0.25, below] {نظرهای بازبین} (w.south);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,187 @@
+-- group_a
+chain MW rotor, shaft, gen, net: 5.319, 5.213, 5.076, 5
+surface speed, emf, force, power e i, F v: 48.38, 47.9, 990, 4.79e+04, 4.79e+04
+gap 4 mm: air, iron A, share: 5730, 429.7, 93.02
+gap 3 mm: air, iron A, share: 4297, 429.7, 90.91
+gap 5 mm: air, iron A, share: 7162, 429.7, 94.34
+iron at mu 500, 100: 1719, 8594
+f, pole area, flux, E, N kw: 57.75, 0.4608, 0.264, 398.4, 5.885
+poles for 50 Hz at 11.5: 521.7
+T rotor MNm, gen kNm: 4.417, 43.1
+sigma force per m2 over the rotor of 0.8 x 1.1: 38.97
+geared: T kNm, Vr, D, L, f, Cu t, mag t, Fe t, active t, Pcu kW, Pfe kW: 43.1, 0.5387, 0.7941, 1.088, 57.75, 0.7143, 0.2052, 4.854, 5.774, 60.86, 39.17
+medium: T kNm, Vr, D, L, f, Cu t, mag t, Fe t, active t, Pcu kW, Pfe kW: 118.5, 1.481, 1.236, 1.236, 84, 1.331, 0.3626, 4.495, 6.188, 106.3, 63.62
+direct: T kNm, Vr, D, L, f, Cu t, mag t, Fe t, active t, Pcu kW, Pfe kW: 4417, 55.21, 7.057, 1.411, 11.5, 13.04, 2.366, 28.54, 43.95, 230.6, 20.46
+conductors in series x rms V x kw: 398.8
+Q left at 5.08 of 5.4 MVA, Mvar: 1.842
+gearbox ratio for 1000 rpm: 86.96
+I at 5.4 MVA 690, 3300; pf: 4518, 944.8, 0.94
+tower cable 690 V: I, loss kW, Cu t: 4519, 50.8, 8.516
+tower cable 3300 V: I, loss kW, Cu t: 944.8, 14.61, 1.331
+-- group_b
+motor slip, n, I, pf, T, Pin, Pag, Pcu2, eff: 0.016513, 1475.2, 53.834, 0.85321, 196.78, 31693, 30910, 510.42, 0.94658
+start I, ratio, T, pf: 334.5, 6.214, 149.6, 0.2327
+pull-out T, slip: 623, 0.111
+pull-out at 0.9 V: 504.6
+dip % transformer DOL: 5.782
+dip % transformer star-delta: 2.005
+dip % transformer soft 3x: 2.878
+dip % transformer soft 4x: 3.8
+dip % transformer converter 1x pf~1: 0.2504
+dip % backup xd' DOL: 18.68
+dip % backup xd' star-delta: 7.101
+dip % backup xd' soft 3x: 9.972
+dip % backup xd' soft 4x: 12.87
+dip % backup xd' converter 1x pf~1: 0.1872
+|z_lr|, |z tx|, |z g|, simple ratio: 0.6875, 0.0422, 0.1602, 0.05783
+start on 160 kVA DOL: line A, T full V, dip %, T with dip, ok: 334.5, 149.6, 22.32, 90.28, False
+start on 160 kVA star-delta: line A, T full V, dip %, T with dip, ok: 111.5, 49.88, 8.724, 41.55, True
+start on 160 kVA soft 3x: line A, T full V, dip %, T with dip, ok: 161.5, 34.87, 12.17, 26.91, False
+start on 160 kVA soft 4x: line A, T full V, dip %, T with dip, ok: 215.3, 62, 15.6, 44.17, False
+start on 200 kVA DOL: line A, T full V, dip %, T with dip, ok: 334.5, 149.6, 18.68, 98.94, False
+start on 200 kVA star-delta: line A, T full V, dip %, T with dip, ok: 111.5, 49.88, 7.101, 43.04, True
+start on 200 kVA soft 3x: line A, T full V, dip %, T with dip, ok: 161.5, 34.87, 9.972, 28.27, False
+start on 200 kVA soft 4x: line A, T full V, dip %, T with dip, ok: 215.3, 62, 12.87, 47.06, True
+half m v2 load 1, 15 kg m2 kJ: 12.34, 185.1
+run-up comp 100: t95, rotor kJ: 0.712, 15.54
+run-up comp 81: t95, rotor kJ: 1.243, 17.98
+run-up fan 100: t95, rotor kJ: 9.695, 207.7
+run-up fan 81: t95, rotor kJ: 15.99, 224.2
+unbalance 1 %: load that keeps the worst phase at rated current, %: 92.67
+unbalance 1 %: I2 %, worst phase heat: 6.213, 1.128
+unbalance 2 %: load that keeps the worst phase at rated current, %: 85.33
+unbalance 2 %: I2 %, worst phase heat: 12.43, 1.264
+unbalance 3 %: load that keeps the worst phase at rated current, %: 77.67
+unbalance 3 %: I2 %, worst phase heat: 18.64, 1.407
+unbalance 5 %: load that keeps the worst phase at rated current, %: 61.33
+unbalance 5 %: I2 %, worst phase heat: 31.06, 1.718
+sync pf 0.8: E pu, delta: 3.202, 38.66
+sync pf 1.0: E pu, delta: 2.693, 68.2
+half load at E 2: delta, Q; Pmax kW: 30, 0.2928, 160
+rated I: 288.7
+10 deg pu: 0.1743
+beat s at 0.1 Hz; current pu 10 deg over xd''+xg .18: 10, 0.9683
+fault pu at 0, .02, .1, .5, 1: 8.333, 6.487, 4.101, 1.718, 0.7776
+backup P, Q, S, S+25 %: 112, 64.04, 129, 161.3
+DOL dip on 125 kVA: 26.91
+DOL dip on 200 kVA: 18.68
+DOL dip on 275 kVA: 14.31
+swing d0, Ks, Hz: 38.68, 0.6245, 1.576
+swing new angle, peak: 48.59, 54.64
+-- group_c
+lambda opt, cp: 8.5, 0.4847
+free-speed year MWh; mean wind: 1.725e+04, 7.103
+best fixed speed rpm, MWh, loss %: 10.25, 1.588e+04, 7.953
+two speeds 1:1.5: high rpm, MWh, loss %: 10.75, 1.684e+04, 2.388
+fixed speed against free, MWh a year: 1372
+fixed 8.0: loss %: 30.46
+fixed 10.0: loss %: 8.072
+fixed 11.5: loss %: 10.77
+limited range 6.7-11.5: loss %: 0.7065
+wind 5.0: best rpm, MW, MW at best fixed: 5.4, 0.5653, 0.2174
+wind 7.0: best rpm, MW, MW at best fixed: 7.6, 1.551, 1.328
+wind 9.0: best rpm, MW, MW at best fixed: 9.7, 3.297, 3.276
+rpm at lambda opt for 7, 10 m/s: 7.576, 10.82
+DFIG 1800: s, shaft, stator, rotor MW: -0.2, 5.213, 4.344, 0.8688
+DFIG 1950: s, shaft, stator, rotor MW: -0.3, 5.213, 4.01, 1.203
+DFIG 1050: s, shaft, stator, rotor MW: 0.3, 1.035, 1.478, -0.4434
+EMF 600 rpm, 15 % over, its line peak: 358.4, 793.5, 1122
+phase peak rated, limit, rpm at limit: 563.4, 630.8, 1293
+psi, iq pk, rms, share of 4518: 1.553, 6168, 4362, 0.9654
+id for 1400 rpm A pk, no torque: 1185
+X pu; drop of iq, phase peak at rated torque, rpm at limit: 0.4116, 223.8, 606.2, 1202
+magnet -10 C: flux, control rpm, diode rpm, A for rated torque: 1.036, 1248, 1314, 4210
+magnet 20 C: flux, control rpm, diode rpm, A for rated torque: 1, 1293, 1361, 4362
+magnet 100 C: flux, control rpm, diode rpm, A for rated torque: 0.904, 1430, 1506, 4825
+fault coupler closed: wind 66, PV 55 MVA A, share % of 8.96 kA: 1270, 1058, 25.99
+fault one section: 60.5 MVA A, share % of 6.0 kA: 1164, 19.41
+synchronous 121 MVA x'' .2 kA: 10.58
+inertia energy at H 5.86e7: 42.49
+dip 0.15 s: MJ, speed +%: 0.7979, 0.9345
+dip 0.5 s: MJ, speed +%: 2.66, 3.082
+dip 1.0 s: MJ, speed +%: 5.319, 6.074
+-- group_d
+rated loss kW, copper, core, friction, rest: 130.2, 54.67, 36.44, 9.111, 29.94
+eff fixed 0.2 at 10,25,50,100 %: 0.9494, 0.975, 0.9799, 0.975
+eff fixed 0.35 at 10,25,50,100 %: 0.9162, 0.9615, 0.9744, 0.975
+eff fixed 0.5 at 10,25,50,100 %: 0.8854, 0.9483, 0.9689, 0.975
+best load for 35 %: 0.7338
+  exponent 1, 1.5, 2: loss MWh: 493.4, 473.6, 458.7
+year share 0.2: out MWh, loss MWh, mean eff: 18510, 473.57, 97.505
+  exponent 1, 1.5, 2: loss MWh: 537.3, 502.6, 476.7
+year share 0.35: out MWh, loss MWh, mean eff: 18510, 502.63, 97.356
+  exponent 1, 1.5, 2: loss MWh: 581.2, 531.7, 494.6
+year share 0.5: out MWh, loss MWh, mean eff: 18510, 531.69, 97.208
+run share, low half share hours: 0.916, 0.5956
+at rated eff loss MWh, ratio: 474.6, 1.059
+hours running, speed part, torque part, sum x^2: 8024, 4829.3, 3340.7, 2699.5
+exponent 1: speed part, torque part MWh; bid B MWh: 254.6, 282.6, 533.9
+exponent 1.5: speed part, torque part MWh; bid B MWh: 220, 282.6, 512.5
+exponent 2: speed part, torque part MWh; bid B MWh: 194, 282.6, 496.4
+constant-speed law MWh: 593.9
+annuity; value 1 kW speed part, 1 kW torque part (u): 11.65, 3940, 2725
+12 machines: loss 35, 20, diff MWh, u/yr, PV: 6031.5, 5682.8, 348.76, 24413, 2.845e+05
+20 yr GWh, turbine-years, farm-years: 120.6, 6.517, 0.5431
+chain at 1: 0.98, 0.975, 0.985, 0.9412
+chain at 0.5: 0.981, 0.9744, 0.988, 0.9444
+chain at 0.25: 0.9727, 0.9615, 0.985, 0.9212
+chain at 0.1: 0.941, 0.9162, 0.9693, 0.8358
+rise K, mean, hot spot; at 110, 120 %: 43.73, 83.73, 93.73, 52.92, 62.98
+air m3/s 20 K, water kg/s 8 K: 5.396, 3.892
+life at 94+.. rel to rated, 110, 120 %: 0.4491, 0.1952
+life rel 130: 110 120 140 150: 4.746, 2.136, 0.4857, 0.2441
+tau winding, core min; steady winding, core: 3.07, 13.89, 83.96, 55.19
+peak 1 min, 15 min, steady at 130 %: 89.49, 106.4, 110.1
+impulse: 2 x 1150 against 976: 2300, 975.8, 2.357
+-- group_e
+eddy 0.35 mm 57.75 Hz W/kg: 0.3953
+eddy 0.5 mm 57.75 Hz W/kg: 0.8068
+eddy 1.0 mm 57.75 Hz W/kg: 3.227
+eddy 20 mm 57.75 Hz W/kg: 1291
+kw span 9/9 orders 1 5 7: 0.9598, 0.2176, 0.1774
+kw span 8/9 orders 1 5 7: 0.9452, 0.1398, 0.06066
+kw span 7/9 orders 1 5 7: 0.9019, 0.03778, 0.1359
+kw 5/6 pitch q 2 48/8: 0.933, 0.06699, 0.06699
+balance e um, U, F: 20.67, 62.01, 907.1
+shaft MPa gen 0.18, rotor 0.75, 6x: 37.64, 53.32, 225.8
+pressure kPa, half surface, pull 0.4 mm: gap 4, gap 16.6: 322.3, 1.382, 44.55, 10.73
+bearing: Peq, Mrev/yr, L10 h rated, years at rated load & speed, years: 0.8348, 387.3, 2.494e+04, 2.846, 7.668
+bearing bin 0-0.6: share of turns, cube-mean load: 0.2142, 0.5045
+bearing bin 0.6-0.85: share of turns, cube-mean load: 0.2991, 0.7273
+bearing bin 0.85-1.1: share of turns, cube-mean load: 0.4867, 0.9664
+C/P for 25 years: 17.79
+aluminium winding: area, mass against copper: 1.64, 0.4942
+bearing freqs: 19.25, 110.2, 159.2, 5.727
+-- group_f
+energy MWh: DFIG 18075 (-0.20 %), HS 18112 (+0.00 %), MS 18215 (+0.57 %), DD 18239 (+0.70 %)
+min-max weights [30, 20, 20, 15, 15]: DFIG 3.00, HS 3.37, MS 4.17, DD 3.90
+min-max weights [20, 30, 20, 15, 15]: DFIG 3.20, HS 3.68, MS 4.23, DD 3.90
+min-max weights [20, 20, 20, 15, 25]: DFIG 3.40, HS 3.48, MS 4.03, DD 3.60
+1 point per % weights [30, 20, 20, 15, 15]: DFIG 3.54, HS 3.70, MS 3.92, DD 3.51
+1 point per % weights [20, 30, 20, 15, 15]: DFIG 3.56, HS 3.90, MS 4.06, DD 3.64
+1 point per % weights [20, 20, 20, 15, 25]: DFIG 3.76, HS 3.70, MS 3.86, DD 3.34
+energy scores min-max, per %: DFIG 1.0 2.8, HS 1.9 3.0, MS 4.4 3.6, DD 5.0 3.7
+equal 97.5 %, speed law False: DFIG 18075.19 (-0.20 %), HS 18112.13 (+0.00 %), MS 18215.07 (+0.57 %), DD 18239.06 (+0.70 %)
+   totals: DFIG 3.54, HS 3.70, MS 3.92, DD 3.51
+equal 97.5 %, speed law True: DFIG 18192.31 (-0.15 %), HS 18219.16 (+0.00 %), MS 18315.09 (+0.53 %), DD 18317.07 (+0.54 %)
+   totals: DFIG 3.56, HS 3.70, MS 3.91, DD 3.46
+MS on its sizing loss 170, speed law False: DFIG 18075.19 (-0.20 %), HS 18112.13 (+0.00 %), MS 18054.32 (-0.32 %), DD 18239.06 (+0.70 %)
+   totals: DFIG 3.54, HS 3.70, MS 3.65, DD 3.51
+MS on its sizing loss 170, speed law True: DFIG 18192.31 (-0.15 %), HS 18219.16 (+0.00 %), MS 18169.19 (-0.27 %), DD 18317.07 (+0.54 %)
+   totals: DFIG 3.56, HS 3.70, MS 3.67, DD 3.46
+both on sizing losses, speed law False: DFIG 18075.19 (-0.88 %), HS 18235.50 (+0.00 %), MS 18054.32 (-0.99 %), DD 18239.06 (+0.02 %)
+   totals: DFIG 3.34, HS 3.70, MS 3.45, DD 3.31
+both on sizing losses, speed law True: DFIG 18192.31 (-0.75 %), HS 18330.63 (+0.00 %), MS 18169.19 (-0.88 %), DD 18317.07 (-0.07 %)
+   totals: DFIG 3.37, HS 3.70, MS 3.49, DD 3.28
+both scaled by 130/100, speed law False: DFIG 18075.19 (-0.21 %), HS 18112.76 (+0.00 %), MS 17853.99 (-1.43 %), DD 18239.06 (+0.70 %)
+   totals: DFIG 3.54, HS 3.70, MS 3.32, DD 3.51
+both scaled by 130/100, speed law True: DFIG 18192.31 (-0.15 %), HS 18219.73 (+0.00 %), MS 17985.96 (-1.28 %), DD 18317.07 (+0.53 %)
+   totals: DFIG 3.55, HS 3.70, MS 3.37, DD 3.46
+weights 20 20 20 15 25: DFIG 3.76, HS 3.70, MS 3.86, DD 3.34, | MS reliability 3:, DFIG 3.76, HS 3.70, MS 3.66, DD 3.34
+weights as printed, MS reliability 3: DFIG 3.54, HS 3.70, MS 3.72, DD 3.51
+cost table one fixed speed: MWh/yr, u in 25 years: 1372.4, 1.1195e+06
+cost table converter losses: MWh/yr, u in 25 years: 277.04, 2.2599e+05
+cost table DD against HS: MWh/yr, u in 25 years: 126.93, 1.0354e+05
+cost table generator failures of one turbine: MWh/yr, u in 25 years: 49.917, 40720
+cost table 1 % of energy: MWh/yr, u in 25 years: 181.12, 1.4775e+05
+failures 25 yr, unavail %, MWh per yr: 15, 0.274, 599

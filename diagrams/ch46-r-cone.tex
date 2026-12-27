@@ -1,0 +1,22 @@
+% Chapter 46 (rewrite 2026-12) - field at the end of the insulation screen, bare and with a stress cone
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s/\k in {7.6/0,0/1} { \begin{scope}[xshift=\s cm]
+    \fill[cInkB!60] (0,0) rectangle (6.2,0.55); \fill[cFill] (0,0.55) rectangle (6.2,1.75);
+    \ifnum\k=0
+      \fill[cInk] (0,1.75) rectangle (2.6,1.9);
+      \foreach \e/\h in {2.6/0.9,2.95/1.3,3.4/1.75,4.0/2.1} \draw[draw=cLoss, line width=0.7pt] (2.6,1.82) .. controls (\e,1.75) and (\e+0.15,1.2) .. (\e+0.3,0.55);
+      \node[note, text=cInk, anchor=west] (n) at (3.4,2.7) {لبه پرده عایق}; \draw[flowinfo] (n.south west) -- (2.75,1.95);
+      \node[font=\small\bfseries, text=cInk] at (3.1,3.5) {بدون مخروط تنش};
+    \else
+      \fill[cPV!25] (2.0,1.75) -- (5.4,1.75) .. controls (5.0,2.6) .. (3.9,2.95) -- (2.6,1.9) -- (2.0,1.9) -- cycle;
+      \fill[cInk] (0,1.75) rectangle (2.6,1.9); \draw[draw=cInk, line width=2.6pt] (2.55,1.83) .. controls (3.1,1.95) and (3.5,2.4) .. (3.9,2.95);
+      \foreach \x/\y/\e in {2.7/1.86/2.75,3.05/2.0/3.2,3.4/2.33/3.75,3.75/2.75/4.4} \draw[draw=cLoss, line width=0.7pt] (\x,\y) .. controls (\x+0.15,1.5) .. (\e+0.15,0.55);
+      \node[font=\small\bfseries, text=cInk] at (3.1,3.5) {با مخروط تنش};
+    \fi
+    \foreach \x in {0.4,0.9,1.4,1.9,2.35} \draw[draw=cLoss, line width=0.7pt] (\x,1.75) -- (\x,0.55);
+    \node[note] at (3.1,-0.35) {هادی};
+  \end{scope} }
+\end{tikzpicture}}
+\end{document}

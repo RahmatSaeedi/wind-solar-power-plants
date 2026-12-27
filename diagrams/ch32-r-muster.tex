@@ -1,0 +1,17 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{pt/.style={fill=cLoss, circle, inner sep=0pt, minimum size=5pt}, wk/.style={line width=1.1pt, cInk, dash pattern=on 4pt off 2pt, -{Stealth}}}
+  % scale 1 cm = 330 m; three plans, read from the right
+  \foreach \x in {0,5.3,10.6} {\draw[draw=cPV, fill=cPV!12, line width=0.8pt] (\x,0) rectangle (\x+2.12,2.58); \draw[draw=cPV, fill=cPV!12, line width=0.8pt] (\x+2.12,0) rectangle (\x+4.24,2.58); \draw[line width=1.8pt, cInkB, dash pattern=on 5pt off 2pt] (\x+2.12,-0.35) -- (\x+2.12,2.95);}
+  \node[note, text=cInk, anchor=south] at (12.72,2.95) {راه روستا};
+  \node[pt] at (12.72,1.29) {}; \draw[wk] (10.68,2.5) -- (12.72,2.5) -- (12.72,1.42);
+  \node[pt] at (6.36,1.29) {}; \node[pt] at (8.48,1.29) {}; \draw[wk] (5.38,2.5) -- (6.36,2.5) -- (6.36,1.42);
+  \foreach \x in {1.06,3.18} \foreach \y in {0.645,1.935} \node[pt] at (\x,\y) {};
+  \draw[wk] (0.08,2.5) -- (1.06,2.5) -- (1.06,2.06);
+  \node[note, text=cInk, text width=40mm] at (12.72,-0.85) {یک محل، در وسط\\$700+425=1125\,\text{m}$};
+  \node[note, text=cInk, text width=40mm] at (7.42,-0.85) {یک محل در هر نیمه\\$350+425=775\,\text{m}$};
+  \node[note, text=cInk, text width=40mm] at (2.12,-0.85) {دو محل در هر نیمه\\$350+212.5\approx562\,\text{m}$};
+\end{tikzpicture}}
+\end{document}

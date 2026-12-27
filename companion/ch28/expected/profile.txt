@@ -1,0 +1,4 @@
+maker: units=39.9 Mvar, poc=23.0, v132=1.0087, bus=1.0395/1.0402, unit mean=1.0678, most=1.0716
+budget of Q: units=39.93, unit_tx=5.26141, cables=-1.3668, mains=10.043, line=1.35465, poc=23.0396, magnetising=1.59807
+current: units=58.9 Mvar, poc=40.2, v132=1.0115, bus=1.0559/1.0616, unit mean=1.0952, most=1.0999
+budget of Q: units=58.9037, unit_tx=5.81932, cables=-1.40236, mains=11.0846, line=1.5289, poc=40.224, magnetising=1.64914

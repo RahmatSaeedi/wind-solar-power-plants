@@ -1,0 +1,15 @@
+% Chapter 49 (rewrite 2026-12) - six systems of block 3 and what each needs (systems)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=30mm, minimum height=13mm, text width=29mm}]
+  \node[c, blkWarn, line width=1.2pt] (x) at (12.6,0) {\textbf{تغذیه کمکی}\\$52\,/\,64$};
+  \node[c, blkBESS] (k) at (8.6,0) {کنترل\\$86\,/\,86$};
+  \node[c, blkBESS] (m) at (4.6,0) {فشار متوسط\\$58\,/\,58$};
+  \node[c, blkBESS] (v) at (0.4,0) {مبدل\\$72\,/\,72$};
+  \node[c, blkWarn] (w) at (2.6,-2.4) {رشته‌های غرب\\$232\,/\,238$};
+  \node[c, blkBESS] (e) at (-1.8,-2.4) {رشته‌های شرق\\$222\,/\,222$};
+  \draw[flow] (x) -- (k); \draw[flow] (k) -- (m); \draw[flow] (m) -- (v); \draw[flow] (v) -- (w); \draw[flow] (v) -- (e);
+  \draw[flow] (x.north) -- ++(0,0.55) -| (m.north); \draw[flow] (x.north) -- ++(0,0.55) -| (v.north);
+  \node[note, text=cInk] at (9.0,-2.4) {پیکان از پیش‌نیاز به سامانه‌ای\\می‌رود که به آن نیاز دارد};
+\end{tikzpicture}}
+\end{document}

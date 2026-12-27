@@ -1,0 +1,17 @@
+% Chapter 11 - Prandtl tip-loss factor along the outer half of the blade (tsr 8, three blades).
+% Data: ch11-r-tip.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=58mm, xmin=40, xmax=76, ymin=0, ymax=1.1,
+      xlabel={فاصله از محور، $\text{m}$}, ylabel={ضریب تلفات نوک $F$},
+      xtick={40,45,...,75}, ytick={0,0.25,0.5,0.75,1}]
+    \addplot[sWind, line width=1.4pt] table[x=r, y=f, col sep=comma] {data/ch11-r-tip.csv};
+    \draw[sLimit] (axis cs:75,0) -- (axis cs:75,1.08);
+    \node[note, text=cInk, anchor=south east] at (axis cs:74.7,0.02) {نوک پره};
+    \fill[cInk] (axis cs:60,0.983) circle (2pt) (axis cs:70,0.807) circle (2pt) (axis cs:73,0.577) circle (2pt);
+    \node[note, text=cInk, anchor=north east] at (axis cs:69.6,0.79) {پنج متر مانده به نوک: ۰٫۸۱};
+    \node[note, text=cInk, anchor=north east] at (axis cs:72.6,0.55) {دو متر مانده: ۰٫۵۸};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

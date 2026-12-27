@@ -1,0 +1,17 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw (0,0) to[sV] (0,2.2); \draw (0,2.2) -- (1.0,2.2);
+  \draw (1.0,2.2) to[generic, l={$0.100$}] (3.4,2.2) to[generic, l={$0.095$}] (6.0,2.2) -- (7.0,2.2);
+  \draw[bus] (3.4,1.75) -- (3.4,2.65); \draw[bus] (7.0,1.6) -- (7.0,2.8);
+  \draw (0,0) -- (7.0,0); \node[ground] at (0,0) {};
+  \draw[cLoss, line width=1.8pt] (7.0,1.6) -- (6.75,1.0) -- (7.2,1.05) -- (7.0,0.05);
+  \draw[flow, line width=1.2pt] (4.0,1.75) -- (6.3,1.75); \node[note,text=cInk] at (5.15,1.4) {$\mathbf I_\text{k}$};
+  \node[note,text=cInk,anchor=east] at (-0.6,1.1) {$1.0\ \text{pu}$};
+  \node[note,text=cInk,anchor=south] at (2.2,2.95) {شبکه};
+  \node[note,text=cInk,anchor=south] at (4.7,2.95) {دو ترانسفورماتور موازی};
+  \node[note,text=cInk,anchor=west] at (7.35,2.2) {شینه $33\,\text{kV}$};
+  \node[note,text=cInk,anchor=west] at (7.4,0.8) {خطای سه‌فاز:\\ولتاژ صفر};
+\end{tikzpicture}}
+\end{document}

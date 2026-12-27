@@ -1,0 +1,14 @@
+% Chapter 59 (rewrite 2026-12). Numbers: companion/ch59/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=145mm, height=62mm, axis y line=none, axis x line=bottom, xmin=255, xmax=304, ymin=0, ymax=6.2, xtick={260,270,280,290,300}, xlabel={انرژی یک سال (GWh)}, ymajorgrids=false, xmajorgrids=true]
+    \foreach \x/\y/\c/\t in {301.5/5.3/cPV/{شینه $33\ \text{kV}$، سال اول: $301.5$},
+       295.14/4.3/cInk/{مدل، سال اول، میانه: $295.1$},
+       288.85/3.3/cWind/{میانگین ۲۵ سال، با پیری: $288.9$},
+       286.49/2.3/cLoss/{حالت کمیته، سال اول: $286.5$},
+       282.57/1.3/cBESS/{سال بیست‌وپنجم: $282.6$},
+       276.16/0.4/cLoad/{P90 یک‌ساله: $276.2$}} {\edef\q{\noexpand\draw[\c, line width=0.9pt, dashed] (axis cs:\x,0) -- (axis cs:\x,\y); \noexpand\fill[\c] (axis cs:\x,\y) circle (2.4pt); \noexpand\node[anchor=east, text=cInk, font=\noexpand\footnotesize] at (axis cs:\x-0.5,\y) {\t};}\q}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

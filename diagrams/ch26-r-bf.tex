@@ -1,0 +1,12 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lab/.style={note, text=cInk}}
+  \draw[-{Stealth[length=2mm]}, line width=0.6pt, cInkB] (0,-0.3) -- (13.2,-0.3); \node[note] at (12.6,-1.25) {زمان (ms)};
+  \foreach \x/\t in {0/0,1.5/30,3.0/60,4.5/90,9.0/180,12.0/240} {\draw[cInkB] (\x,-0.4) -- (\x,-0.2); \node[note] at (\x,-0.7) {$\t$};}
+  \draw[line width=7pt, cWind!45] (0,1.35) -- (1.5,1.35); \node[lab] at (0.75,1.8) {رله $30$}; \draw[line width=7pt, cPV!50] (1.5,1.35) -- (4.5,1.35); \node[lab] at (3.0,1.8) {کلید سالم $60$};
+  \draw[line width=7pt, cInkB!30] (1.5,0.3) -- (9.0,0.3); \node[lab] at (5.6,0.72) {زمان‌سنج خرابی کلید $150$}; \draw[line width=7pt, cPV!50] (9.0,0.3) -- (12.0,0.3); \node[lab] at (10.5,0.72) {کلیدهای بالادست $60$};
+  \draw[dimline] (4.5,1.35) -- (9.0,1.35); \node[lab] at (6.75,1.75) {حاشیه $90$};
+\end{tikzpicture}}
+\end{document}

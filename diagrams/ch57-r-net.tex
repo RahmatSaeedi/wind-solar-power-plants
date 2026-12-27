@@ -1,0 +1,26 @@
+% Chapter 57 (rewrite 2026-12) - approvals, teaching durations in months
+% Numbers: companion/ch57/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\normalsize,
+    n/.style={minimum width=30mm, minimum height=17mm, text width=28.5mm, align=center},
+    t/.style={font=\small, text=cInkB}]
+  \node[n, blkBESS] (a) at (12.9,0) {مناقصه\\$6$};
+  \node[n, blkBESS] (f) at (9.2,0) {کارشناسی زیست‌محیطی\\$6$};
+  \node[n, blk, draw=cPV, fill=cPV!14, line width=1.1pt] (h) at (5.5,0) {کارشناسی انرژی\\$2$};
+  \node[n, blkBESS] (i) at (1.8,0) {هماهنگی طرح\\$2$};
+  \node[n, blkBESS] (d) at (9.2,2.5) {شرایط فنی اتصال\\$1.5$};
+  \node[n, blkBESS] (e) at (5.5,2.5) {موافقت‌نامه اتصال\\$3$};
+  \node[n, blkBESS] (b) at (9.2,-2.5) {موافقت‌نامه سرمایه‌گذاری\\$3$};
+  \node[n, blkLoad] (g) at (5.5,-2.5) {زمین\\$4$};
+  \node[n, blkBESS] (k) at (1.8,-2.5) {مجوز آب\\$2$};
+  \foreach \x/\y in {a/f,f/h,h/i} \draw[flow, draw=cLoss, line width=1.4pt] (\x) -- (\y);
+  \draw[flow] (a.north) |- (d.east); \draw[flow] (d) -- (e); \draw[flow] (e) -- (h);
+  \draw[flow] (a.south) |- (b.east); \draw[flow] (b) -- (g); \draw[flow] (g) -- (k);
+  \draw[flowinfo, draw=cLoad] (f.south west) -- node[t, pos=0.45, right=1mm, text=cLoad] {ماده ۸۵؟} (g.north);
+  \node[t, anchor=south] at (1.8,1.7) {پایان همه: ماه $16$};
+  \draw[flowinfo] (i.north) -- (1.8,1.65);
+  \node[t, anchor=west] at (1.6,2.8) {شناوری $1.5$};
+  \node[t, anchor=north] at (1.8,-3.45) {شناوری $1$};
+\end{tikzpicture}}
+\end{document}

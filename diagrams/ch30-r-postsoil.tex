@@ -1,0 +1,27 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=0.9pt] (-1.4,3) -- (5.0,3);
+  \draw[cInk, line width=3pt] (1,0) -- (1,4.9);
+  \draw[flow, draw=cWind, line width=1.6pt] (-0.4,4.8) -- (0.9,4.8);
+  \node[note, text=cInk] at (0.1,5.1) {$H$};
+  \draw[cLoad, fill=cLoad!15, line width=0.9pt] (1.06,3) -- (3.6,0) -- (1.06,0) -- cycle;
+  \foreach \y in {0.3,1.0,1.7,2.4} {\draw[flow, draw=cLoad] ({1.06+(3-\y)*0.8467},\y) -- (1.12,\y);}
+  \node[note, text=cInk] at (2.3,-0.35) {$3K_\text{p}\gamma L d$};
+  \draw[flow, line width=1.5pt] (4.3,1.0) -- (3.05,1.0);
+  \node[note, text=cInk, anchor=west] at (4.35,1.0) {$P$};
+  \draw[dimline] (-0.7,0) -- node[note, left, text=cInk] {$L$} (-0.7,3);
+  \draw[dimline] (-0.7,3) -- node[note, left, text=cInk] {$e$} (-0.7,4.8);
+  \draw[dimline] (4.75,0) -- node[note, right, text=cInk] {$L/3$} (4.75,1.0);
+  \fill[cLoss] (1,0) circle (2.6pt); \node[note, text=cInk, anchor=east] at (0.85,-0.2) {نقطه چرخش};
+  \begin{axis}[plantp, xshift=72mm, yshift=-2mm, width=66mm, height=64mm, xmin=0.6, xmax=2.6, ymin=0, ymax=42, xlabel={عمق در خاک، $\text{m}$}, ylabel={مقاومت، $\text{kN}$}, xtick={1,1.5,2,2.5}]
+    \addplot[sPV, line width=1.5pt] table[col sep=comma, x=l, y=pull] {data/ch30-r-post.csv};
+    \addplot[sLoad, line width=1.5pt] table[col sep=comma, x=l, y=side] {data/ch30-r-post.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, cPV] coordinates {(1.36,18.8)};
+    \addplot[only marks, mark=*, mark size=2.4pt, cLoad] coordinates {(2.07,11.0)};
+    \node[note, text=cInk, anchor=south east] at (axis cs:1.95,27) {بیرون کشیدن};
+    \node[note, text=cInk, anchor=north west] at (axis cs:2.0,9.5) {پهلو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

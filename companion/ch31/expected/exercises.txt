@@ -1,0 +1,56 @@
+self-tests
+section 2 thicker 10 %: +12 t; axle 105
+100 t, group 12 on 20 m: 3434 kNm
+clearance at 0.22 m deck: 13 cm
+section l 12.5, w 3: 28 m; blade 10 % longer: width 1.21
+transformer on wet gravel: 5.9 %
+port, 6.5 d a set: sixth waits 32.5, paid 11.5
+hub securing: 221 kN
+nacelle 110+8 at 20.25: 0.67
+3000 kN on 5 x 8: 75 kPa
+hub 50 t at 60 deg: 283 kN
+cover 5 t, 30 m2 at 8: 2.6 %; blade 2.7 %
+three bad days: 0.051; bare 0.50 Hz: 7.5 m/s
+two joints with two tools: 9.6 h
+sample, zero allowed, 4 %: 0.13; no pump needed 0.66
+keeping two nacelles four weeks more: 15 h
+leave or stay: 12.5 d; buffer P 0.10, 0.34
+a quarter of the energy: 359 k u
+75 mm cable: barrel 2.17 m
+
+worked steps
+1 axle 105; gross 186 t; river 9808 ratio 1.09; overpass 6158 ratio 0.95;
+    canal ratio 0.37
+  limit on the river: 171 t; crane 0.72; headroom 43 cm
+2 hub: use 0.28; push 1.65 kN = 0.34 %; days 294/365 = 0.81; two days in a row
+    0.65
+3 buffer: P 0.125; 6.6 d
+
+exercises
+9 axle 112
+10 payload 162 t
+11 moment, load over the whole span 6828; gross 221 t
+12 R 142 m against 114; at 60 m inside 7.5, tip 13.2
+13 inside 3.8, tip 8.6; held at both ends 8.0
+14 slope 8.4 %
+15 convoys 2.8; weeks 12.9, days 90
+16 closure 11.2 h
+17 radius 19.75; chart 180; use 0.93
+18 chart 212, use 0.79; load 11164 kN, mean 310 kPa
+19 edge 416, other edge 138
+20 mat width 11.4 m
+21 sling 265, 490 kN
+22 push 5.5 kN, 0.93 %, 0.14 m
+23 longest run 6 h below 10, 3 h below 9; hours below 10: 10
+24 critical 11.2 m/s, band 9.5-12.9
+25 two turbines 4530 m2; on 5,000 m2: 2.2
+26 slides from 29.7 (0.4), 24.5 (0.25), 34.5 m/s (0.6)
+27 n 80, c 1, 4 %: 0.17; n 50: 0.40
+28 mean 0.21, stock (1, 0.9811710635286452)
+29 mean wait 0.59 d; 12 rotors 7.0 d; nacelle day 0.39, 4.7; both 11.7
+30 11.7 d
+31 campaign 6,654; more 1,950; a turbine 554, total 1040
+32 barrel 2.47 m, radius 1.28
+33 long part first 12.5; short part first 8.7 kN
+34 up 49, down 21 kN
+38 lorries: 203 k u; 40 month 12

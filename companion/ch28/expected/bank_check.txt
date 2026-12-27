@@ -1,0 +1,24 @@
+bank 2x5.0 kept 1.0 derate 1.0: least=33.21 at 0.9
+bank 2x5.0 kept 1.0 derate 0.9: least=33.21 at 0.9
+bank 2x5.0 kept 0.95 derate 1.0: least=32.68 at 0.9
+bank 2x5.0 kept 0.95 derate 0.9: least=32.68 at 0.9
+bank 5.0 tuned 7.0: a3=1.34, a5=3.44, a7=0.99, a11=0.76, a13=0.76, resistor=10 kW
+bank 5.0 tuned 4.7: a3=1.39, a5=1.30, a7=1.16, a11=1.58, a13=1.45, resistor=35 kW
+bank 5.0 step: poc=0.56 %, bus=1.59 %
+bank 2x5.5 kept 1.0 derate 1.0: least=34.28 at 0.9
+bank 2x5.5 kept 1.0 derate 0.9: least=34.28 at 0.9
+bank 2x5.5 kept 0.95 derate 1.0: least=33.69 at 0.9
+bank 2x5.5 kept 0.95 derate 0.9: least=33.69 at 0.9
+bank 5.5 tuned 7.0: a3=1.37, a5=3.60, a7=0.90, a11=0.69, a13=0.69, resistor=11 kW
+bank 5.5 tuned 4.7: a3=1.42, a5=1.26, a7=1.10, a11=1.44, a13=1.32, resistor=39 kW
+bank 5.5 step: poc=0.61 %, bus=1.75 %
+bank 2x6.0 kept 1.0 derate 1.0: least=35.35 at 0.9
+bank 2x6.0 kept 1.0 derate 0.9: least=35.35 at 0.9
+bank 2x6.0 kept 0.95 derate 1.0: least=34.71 at 0.9
+bank 2x6.0 kept 0.95 derate 0.9: least=34.71 at 0.9
+bank 6.0 tuned 7.0: a3=1.40, a5=3.62, a7=0.83, a11=0.63, a13=0.63, resistor=12 kW
+bank 6.0 tuned 4.7: a3=1.46, a5=1.23, a7=1.05, a11=1.33, a13=1.22, resistor=42 kW
+bank 6.0 step: poc=0.67 %, bus=1.91 %
+bank 6.0, one out: least=28.89 at 0.9
+bank 6.0, one out, power for pf 0.95: 93.8 MW
+banks 6.0 left on at night, 1.05: bus=1.065 q=13.9

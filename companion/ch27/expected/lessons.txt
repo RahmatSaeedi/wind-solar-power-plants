@@ -1,0 +1,294 @@
+# network
+cables Mvar: A=0.904133, B=0.693138, WS1=0.381805, WS2=0.356146, WS3=0.418754, PVF1=0.136674, PVF2=0.13771, PVF3=0.166181
+fault level 900 tx 1: s=314.719
+fault level 900 tx 2: s=449.112
+fault level 1000 tx 1: s=325.749
+fault level 1000 tx 2: s=472.242
+fault level 1500 tx 1: s=365.497
+fault level 1500 tx 2: s=560.573
+one unit: i=96.225, xt=11.88, xc=5445
+# summation
+sum of 22 at 5: a1=28.8675, a1.4=11.9648, a2=6.19139
+sum of 22 at 7: a1=19.245, a1.4=7.97654, a2=4.12759
+sum of 22 at 11: a1=11.7395, a1.4=4.86184, a2=2.51293
+sum of 22 at 13: a1=9.6225, a1.4=3.98827, a2=2.0638
+twelve turbines 5th: one=1.44338, a1=17.3205, a14=8.51575, a2=5
+# resonance
+hand 11th and 13th: n11=9.45868, n13=5.63609
+half A n 0: hand=20.1773, peak=20.2, a5=1.06523, a7=1.13639, a11=1.42118, a13=1.70621, u5=0, u7=0, u11=0, u13=0
+half A n 1: hand=18.0472, peak=0, a5=1.08392, a7=1.18148, a11=1.65821, a13=2.36704, u5=0.136973, u7=0.139328, u11=0.184347, u13=0.259152
+half A n 2: hand=16.4747, peak=0, a5=1.10328, a7=1.2303, a11=1.98995, a13=3.85727, u5=0.228742, u7=0.238036, u11=0.312863, u13=0.597236
+half A n 3: hand=15.2526, peak=13.48, a5=1.12335, a7=1.28333, a11=2.48715, a13=10.155, u5=0.311137, u7=0.331702, u11=0.478915, u13=1.92572
+half A n 4: hand=14.2675, peak=12.68, a5=1.14415, a7=1.34112, a11=3.31382, a13=12.9765, u5=0.389193, u7=0.425717, u11=0.736811, u13=2.84144
+half A n 5: hand=13.4516, peak=12.02, a5=1.16574, a7=1.40437, a11=4.95407, a13=4.2282, u5=0.465056, u7=0.522822, u11=1.23153, u13=1.03512
+half A n 6: hand=12.7613, peak=11.46, a5=1.18816, a7=1.47386, a11=9.66504, a13=2.50244, u5=0.539929, u7=0.625012, u11=2.63194, u13=0.671103
+half A n 7: hand=12.1674, peak=11, a5=1.21146, a7=1.55058, a11=32.5694, a13=1.77556, u5=0.614596, u7=0.734084, u11=9.57979, u13=0.514322
+half A n 8: hand=11.6494, peak=10.58, a5=1.23569, a7=1.63572, a11=9.34217, a13=1.3756, u5=0.689625, u7=0.851888, u11=2.93758, u13=0.42598
+half A n 9: hand=11.1924, peak=10.22, a5=1.26091, a7=1.73073, a11=4.865, a13=1.12262, u5=0.749093, u7=0.959516, u11=1.59478, u13=0.361276
+half A n 10: hand=10.7852, peak=9.88, a5=1.28718, a7=1.83744, a11=3.27348, a13=0.948195, u5=0.80994, u7=1.07895, u11=1.1151, u13=0.316244
+half A n 11: hand=10.4195, peak=9.58, a5=1.31457, a7=1.95815, a11=2.4643, a13=0.820669, u5=0.872366, u7=1.21265, u11=0.869948, u13=0.282992
+unit alone: h=21.4087
+worst 900 tx 1: full=9.46, h5=1.3 at 11, h7=2.0 at 11, h11=19.3 at 7, h13=13.6 at 3
+worst 900 tx 2: full=8.18, h5=1.5 at 22, h7=3.4 at 22, h11=22.2 at 8, h13=16.3 at 3
+worst 1000 tx 1: full=9.58, h5=1.3 at 11, h7=2.0 at 11, h11=32.6 at 7, h13=13.0 at 4
+worst 1000 tx 2: full=8.36, h5=1.5 at 22, h7=3.1 at 22, h11=20.9 at 9, h13=25.1 at 4
+worst 1500 tx 1: full=10.06, h5=1.3 at 11, h7=1.8 at 11, h11=27.5 at 8, h13=17.7 at 4
+worst 1500 tx 2: full=9, h5=1.4 at 22, h7=2.3 at 22, h11=25.7 at 11, h13=17.8 at 5
+with battery 13: h=9.06, a7=2.2542, a11=1.64801
+capacitor 0.2: n4=12.68, n7=11, n8=10.58, n11=9.58
+capacitor 0.275: n4=11.26, n7=9.68, n8=9.3, n11=8.4
+evening: half_a=10.58, a11=9.34217, half_b=12.68, b13=12.9765
+first draft: h0=14.3602, h3=12.8224, h8=11.0858, h26=8.02333
+# assumptions
+converter 0.0: full=9.58, a11=32.5694, n11=7, a13=12.9765, n13=4, damped=1.9325, a5=1.31457
+converter 1.0: full=10.68, a11=30.7368, n11=10, a13=19.8943, n13=5, damped=1.83153, a5=1.04656
+converter 0.6: full=11.36, a11=9.90856, n11=11, a13=23.2627, n13=6, damped=1.84532, a5=0.93196
+converter 0.3: full=12.86, a11=2.02982, n11=11, a13=34.9182, n13=10, damped=1.76397, a5=0.751369
+converter 0.15: full=15.42, a11=1.42118, n11=0, a13=1.70621, n13=0, damped=1.41132, a5=0.57746
+converter 0.067: full=20.24, a11=1.42118, n11=0, a13=1.70621, n13=0, damped=1.41132, a5=0.425637
+resistance constant: a11=107.302, n=7, tuned=54.7243
+resistance root: a11=32.5694, n=7, tuned=23.8468
+resistance linear: a11=9.83346, n=7, tuned=8.0511
+5th filter, unit capacitor 0.2: worst=23.8468, n=11, all=23.8468
+5th filter, unit capacitor 0.275: worst=18.6227, n=7, all=1.50672
+active damping 0.05: pu=0.00909091, worst=23.5379
+active damping 0.1: pu=0.0181818, worst=18.4263
+active damping 0.25: pu=0.0454545, worst=12.2192
+active damping 0.5: pu=0.0909091, worst=8.86295
+active damping 1.0: pu=0.181818, worst=5.81519
+orders 17 and 19: a17=(5.2487100026650495, 1), a19=(8.572300938205302, 0)
+half B, four units: h=12.94, a13=28.122
+closed coupler, 7th: a900=3.38608, a1000=3.06346
+# letter
+evening 900 order 5: a=0.249336, b=0.14029, both=0.324647
+evening 900 order 7: a=0.311906, b=0.154358, both=0.39127
+evening 900 order 11: a=0.780268, b=0.28524, both=0.830771
+evening 900 order 13: a=0.141392, b=0.696367, both=0.710576
+evening 1000 order 5: a=0.224219, b=0.126539, both=0.292216
+evening 1000 order 7: a=0.276938, b=0.138395, both=0.348331
+evening 1000 order 11: a=0.954852, b=0.239498, both=0.98443
+evening 1000 order 13: a=0.138459, b=0.92357, both=0.933891
+evening 1500 order 5: a=0.145415, b=0.0828713, both=0.190092
+evening 1500 order 7: a=0.172262, b=0.0887473, both=0.218518
+evening 1500 order 11: a=1.87173, b=0.127253, both=1.87605
+evening 1500 order 13: a=0.124089, b=0.839024, both=0.84815
+evening, 7 turbines: a=3.11388
+evening, 8 turbines: a=0.954852
+evening share: line=0.18387, bins=0.507871, full=0.81, bg_line=1.83117, bg_bins=1.76791, bg_full=1.65212
+fuse: i5=9.2, rms=0.422308
+fuse, factory bus x 1: i5=9.2, i11=10.45, only11=0.54453, only5=0.422308
+fuse, factory bus x 3: i5=27.6, i11=31.35, only11=4.79896, only5=3.7389
+fuse, factory bus x 10: i5=92, i11=104.5, only11=44.6383, only5=35.8823
+# filters
+filter: c=13.9532, l=32.8724, xc=228.127, xl=10.3272, net=217.8, rise=1.04742
+C -0.05: h=4.8221
+C 0.05: h=4.58673
+half A all units, none: z5=21.9277, z7=45.7216, z11=90.4076, z13=35.5807, a5=1.31457, a7=1.95815, a11=2.4643, a13=0.820669
+half A all units, bank 5: z5=44.0713, z7=96.3411, z11=16.252, z13=11.3929, a5=2.64207, a7=4.12607, a11=0.442993, a13=0.262777
+half A all units, tuned: z5=4.80173, z7=21.2566, z11=874.866, z13=51.1365, a5=0.287863, a7=0.910373, a11=23.8468, a13=1.17946
+half A all units, damped: z5=30.8274, z7=45.1227, z11=53.0425, z13=34.3561, a5=1.8481, a7=1.9325, a11=1.44582, a13=0.792424
+5th split no filter: grid=131.457, filt=0
+5th split with filter: grid=28.7863, filt=78.3102
+filter from 132: xt=2.07429, h=4.28896, hz=214.448
+signal 216.7: z=1.64541
+# remedies
+remedy none: worst=32.5694, h=11, n=7, s=1000, u=9.57979, uh=11, un=7, us=1000, a5=1.3@11, a7=2.0@11, a11=32.6@7, a13=17.7@4
+remedy bank: worst=35.0832, h=7, n=4, s=1000, u=13.8622, uh=7, un=8, us=1500, a5=2.8@11, a7=35.1@4, a11=1.1@0, a13=0.6@0
+remedy tuned: worst=23.8468, h=11, n=11, s=1000, u=8.4184, uh=11, un=11, us=1000, a5=0.3@11, a7=0.9@11, a11=23.8@11, a13=20.0@6
+remedy damped at 11: worst=7.17633, h=7, n=11, s=1000, u=4.44417, uh=7, un=11, us=1000, a5=1.8@11, a7=7.2@11, a11=0.7@3, a13=0.7@6
+remedy damped: worst=1.9325, h=7, n=11, s=1000, u=1.29799, uh=5, un=11, us=900, a5=1.9@11, a7=1.9@11, a11=1.8@9, a13=1.8@5
+remedy active: worst=12.2192, h=13, n=4, s=1500, u=3.28146, uh=11, un=7, us=1000, a5=1.3@11, a7=2.0@11, a11=11.2@7, a13=12.2@4
+# damped_loss
+damped filter: xc=555.844, xl=11.3438, r=119.109, i=34.9909, kw=3.93258
+series resistor of the first draft: r=26.1659, kw=96.1098
+# background
+background 5: none=1.31457, night=1.06523, bank=2.64207, tuned=0.287863
+background 7: none=1.95815, night=1.13639, bank=4.12607, tuned=0.910373
+background 11: none=2.4643, night=1.42118, bank=0.442993, tuned=23.8468
+background 13: none=0.820669, night=1.70621, bank=0.262777, tuned=1.17946
+7th with bank: worst=35.0832, n=4
+response 0.5 0.15: driven=3.33333, meas=3.54275
+response 1.0 0.15: driven=6.66667, meas=6.77381
+response 1.0 0.4: driven=2.5, meas=2.77308
+response 2.0 0.4: driven=5, meas=5.14198
+5th of half A: i=7.5798, to_grid=9.96415
+5th of half B: i=7.00087, to_grid=9.2031
+5th at the connection point 900: i33=15.7285, i132=3.93213, z=95.536, u=0.492926
+5th at the connection point 1000: i33=15.7285, i132=3.93213, z=86.705, u=0.447362
+5th at the connection point 1500: i33=15.7285, i132=3.93213, z=57.6495, u=0.297447
+5th, all in phase, 1000: u=1.07935
+allocation: share=0.834255
+# voltage
+cloud 900 30 to 0: lin=-0.547997, simple=-0.555556, exact=-0.491774
+cloud 900 100 to 70: lin=-0.547997, simple=-0.555556, exact=-0.23948
+dU 900 100 0: lin=1.82666, exact=1.21672
+dU 900 100 33: lin=5.44343, exact=4.70826
+dU 900 0 33: lin=3.61678, exact=3.49301
+dU 900 0 10: lin=1.09599, exact=1.08408
+trip 900: before=1.04708, step=-4.70826, noq=-1.21672
+cloud 1000 30 to 0: lin=-0.298511, simple=-0.3, exact=-0.253417
+cloud 1000 100 to 70: lin=-0.298511, simple=-0.3, exact=-0.0460392
+dU 1000 100 0: lin=0.995037, exact=0.498744
+dU 1000 100 33: lin=4.27866, exact=3.69476
+dU 1000 0 33: lin=3.28362, exact=3.18186
+dU 1000 0 10: lin=0.995037, exact=0.98528
+trip 1000: before=1.03695, step=-3.69476, noq=-0.498744
+cloud 1500 30 to 0: lin=-0.248069, simple=-0.25, exact=-0.227901
+cloud 1500 100 to 70: lin=-0.248069, simple=-0.25, exact=-0.135658
+dU 1500 100 0: lin=0.826898, exact=0.60551
+dU 1500 100 33: lin=3.00991, exact=2.73894
+dU 1500 0 33: lin=2.18301, exact=2.13698
+dU 1500 0 10: lin=0.661519, exact=0.657166
+trip 1500: before=1.02739, step=-2.73894, noq=-0.60551
+dU 33 kV half: cloud=-0.353223, q=1.53063
+filter in: bus=1.53516
+cancel: q900=5, q1000=3, q1500=3.75
+flicker 1500: one=0.0183333, twelve=0.0635085
+flicker 1000: one=0.0275, twelve=0.0952628
+flicker 900: one=0.0305556, twelve=0.105848
+flicker 300: one=0.0916667, twelve=0.317543
+plt: plt=0.438185, mean=0.3425, one=0.393111
+3p: dp=0.34641, du=0.00632772, hz_low=0.25, hz_high=0.575
+# dips
+dip one phase 132: a=0.3, b=1, c=1, pos=0.766667
+dip one phase 33: a=0.680686, b=1, c=0.680686, pos=0.766667
+dip one phase lv: a=0.906152, b=0.906152, c=0.533333, pos=0.766667
+dip two phases 132: a=1, b=0.5, c=0.5, pos=0.5
+dip two phases 33: a=0.866025, b=0, c=0.866025, pos=0.5
+dip two phases lv: a=0.5, b=0.5, c=1, pos=0.5
+vulnerable 900 0.5: zs=19.36, km=48.4, year=3.872
+vulnerable 900 0.7: zs=19.36, km=112.933, year=9.03467
+vulnerable 900 0.85: zs=19.36, km=274.267, year=21.9413
+vulnerable 1000 0.5: zs=17.424, km=43.56, year=3.4848
+vulnerable 1000 0.7: zs=17.424, km=101.64, year=8.1312
+vulnerable 1000 0.85: zs=17.424, km=246.84, year=19.7472
+support 1500 0.5: x=0.0806667, u=0.56946, iq=0.861079
+support 1500 0.8: x=0.0806667, u=0.827784, iq=0.344432
+support 900 0.5: x=0.134444, u=0.605954, iq=0.788091
+support 900 0.8: x=0.134444, u=0.842382, iq=0.315236
+support 300 0.5: x=0.403333, u=0.723247, iq=0.553506
+support 300 0.8: x=0.403333, u=0.889299, iq=0.221402
+# reactive
+units Q at 0.9: q=43.1186
+units Q at 0.95: q=56.6878
+units Q at 1.0: q=68.1249
+units Q at 1.05: q=78.369
+units Q at 1.1: q=87.8385
+chain 1.0: q_units=48.9123, current=0.864444, v_units=1.07784, poc_mva=105.273, most_current=70.1072, most_maker=24.6389
+chain 0.95: q_units=50.9914, current=0.910346, v_units=1.03321, poc_mva=110.814, most_current=58.546, most_maker=22.789
+chain 0.9: q_units=53.3919, current=0.961329, v_units=0.989357, poc_mva=116.97, most_current=44.9024, most_maker=20.6743
+chain 0.87: q_units=55.0187, current=0.994721, v_units=0.963492, poc_mva=121.003, most_current=34.6969, most_maker=19.2519
+pf 1.0: i=437.387, q=0, loss=486.111, extra=0, paid=0, cost=0, net=0
+pf 0.98: i=446.313, q=20.3059, loss=506.155, extra=20.0437, paid=12.1835, cost=1.40306, net=10.7805
+pf 0.95: i=460.407, q=32.8684, loss=538.627, extra=52.5162, paid=19.721, cost=3.67613, net=16.0449
+pf 0.9: i=485.985, q=48.4322, loss=600.137, extra=114.026, paid=29.0593, cost=7.98182, net=21.0775
+plant end against connection -33: du=-0.0487374
+plant end against connection 0: du=0.486111
+plant end against connection 33: du=1.02096
+sign 80 20: pf=0.970143
+sign 80 -20: pf=0.970143
+sign -15 5: pf=0.948683
+sign -15 -5: pf=0.948683
+Q(U) 1500: factor=0.694444
+Q(U) 900: factor=0.576923
+Q(U) 300: factor=0.3125
+angle error 0.1: q=0.174533
+angle error 0.3: q=0.523596
+angle error 0.5: q=0.872654
+angle error 1.0: q=1.74524
+# measuring
+distortion at 0.05: i1=264.619, thd=32.6803, tdd=1.63401
+distortion at 0.1: i1=529.238, thd=16.3401, tdd=1.63401
+distortion at 0.3: i1=1587.71, thd=5.44671, tdd=1.63401
+distortion at 0.6: i1=3175.43, thd=2.72336, tdd=1.63401
+distortion at 1.0: i1=5292.38, thd=1.63401, tdd=1.63401
+thd u: thd=2.1375, share5=73.2977
+window locked to 49.8: h5=1.20567, h182=0.205997, stray=0.00556042, at100=0.0159048, group=0.290046
+window locked to 50.0: h5=1.25755, h182=0.377152, stray=0.149508, at100=0.524364, group=0.714903
+week: mean=1.16973, p95=1.82736, top=2.02129, above=51, two_h=1.72962, pmean=32.1276, pmax=82.7602
+flagged: n=40, with_=1.93199, without=1.83532
+unbalance: u=0.884867
+untransposed 7.06: v2=92.5566, pct=0.121449
+untransposed 70.0: v2=917.7, pct=1.20417
+cvt 5: gain=1.33333
+cvt 7: gain=1.96078
+cvt 11: gain=4.7619
+cvt 13: gain=1.44928
+cvt 17: gain=0.529101
+clock 20 ppm: day=1.728, week=12.096
+uncertainty: u=5.91608, lo=1.72174, hi=1.93826, guard=1.88829
+dc: rated=5292.38, half=26.4619, mag=22.4537, ratio=1.17851
+energise: h=7.49368, hz=374.684, i=87.4773, peak=927.055, normal=123.712
+energise the filter: xs=3.34357, h=4.085, hz=204.25, peak=482.485
+to grid 250 Hz: share=1.06523
+to grid 1000 Hz: share=38.9686
+to grid 2500 Hz: share=0.195155
+to grid 5000 Hz: share=0.042561
+to grid 9000 Hz: share=0.0127608
+supra resonance: hz=1008.87
+# lab
+correlation: r=-0.13801
+compare all: high=1.14104, low=1.24721, p_high=51.7199, p_low=13.1903, diff=-0.106169
+compare 10-14: high=1.12702, low=1.05381, p_high=65.9818, p_low=39.9387, diff=0.0732124
+compare 0-5: high=1.03318, low=1.00203, p_high=33.07, p_low=4.92424, diff=0.0311464
+fit: bg=0.997186, at100=0.806688, lo=0.743889, hi=0.859946, n=170
+fit, whole days drawn: lo=0.658504, hi=0.857122
+fit without fixing the hour: bg=1.24004, at100=0
+evening: p=22.6567, v5=1.84268, bg=1.83038, plant=0.181253, v=1.92354
+verify: before=2.28736, after=1.90919, lo=0.340372, hi=0.411739
+neighbours in time: r=0.957855
+alarm 1.7: values=84, one=11, three=7
+alarm 1.8: values=59, one=13, three=7
+alarm 1.9: values=24, one=14, three=2
+bin 0: i=48.9544, pct=0.925065
+bin 0.5: i=66.9049, pct=1.26426
+bin 0.9: i=78.07, pct=1.47524
+# eye
+sensitivity: at025=0.0470694, at0575=0.102713, at88=1.00171, at20=0.35901
+# counting
+ramp 10: minutes=0, share=0, up=0, ten=0
+ramp 5: minutes=43, share=2.98819, up=20, ten=0
+ramp 2: minutes=58, share=4.03058, up=29, ten=46
+# weekly_voltage
+week 1500 free: lo=94.4114, hi=100.28, spread=5.86811, limited=0
+week 1500 Q(U): lo=96.119, hi=100.194, spread=4.07508, limited=0
+week 900 free: lo=94.4114, hi=100.28, spread=5.86811, limited=0
+week 900 Q(U): lo=96.7758, hi=100.161, spread=3.38545, limited=0
+# loop_gain
+loop 900: scr=9, tau=1.5, gain_delay=0.2, overshoot=-0.00325779
+loop 300: scr=3, tau=0.5, gain_delay=0.6, overshoot=11.7329
+loop 200: scr=2, tau=0.333333, gain_delay=0.9, overshoot=40.1673
+power factor with distortion: pf=0.975136
+envelope of chapter 26: at02=0.0314815, at03=0.0944444, at05=0.22037, at1=0.535185, t70=1.26176, t80=1.42059
+# services
+step: rise=0.8, settle=3, overshoot=0.112215
+droop with the dead band in the fit: droop=6.86351, slope=-29.1396
+droop line: slope=50.2161
+droop: fit=3.98279, fmax=50.5044, want=15.2218, got=15.4852, want5=15
+cloud: pct=21.4286, over10=1.4, wait10=3, wait5=6
+telemetry: expected=151200, lost=1360.8, hour=900, share=0.661376, got=99.1
+availability: strict=99.3929, upgrade_excused=99.6669, no_battery=99.496, allowed=43.65
+recovery: t90=0.559512, alt=0.559512
+ringdown: lam=0.377672, ratio=0.685456, a1=2.06, a2=1.41204, back=0.06, t10=7.63475, t10_16=2.86303
+meters: want=99.4, gap=-0.5, pct=-0.505561
+# hardware
+units failed 0: h=4.7, cap=100
+units failed 1: h=4.90899, cap=91.6667
+units failed 2: h=5.14859, cap=83.3333
+units failed 3: h=5.42709, cap=75
+capacitor duty: u1=1.04742, u5=0.0733191, u7=0.0149631, u11=0.00476098, peak=1.14046, rms=1.06536, amps=93.1952
+tuned factory: mean=4.71395, p99=4.88378, over=4.8
+tuned on site: mean=4.714, p99=4.7568, over=0
+reactor kW: h1=1.83655, h5=0.506198, h7=0.0633609, h11=0.0323691, total=2.43848
+board six pulse 250 60: thd=5.01815
+board six pulse 250 160: thd=13.3817
+board six pulse 400 60: thd=4.70451
+board six pulse 400 160: thd=12.5454
+board choke 250 60: thd=2.42963
+board choke 250 160: thd=6.47903
+board choke 400 60: thd=2.27778
+board choke 400 160: thd=6.07409
+board active 250 60: thd=0.25598
+board active 250 160: thd=0.682613
+board active 400 60: thd=0.239981
+board active 400 160: thd=0.63995

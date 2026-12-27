@@ -1,0 +1,12 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=62mm, xlabel={شماره بلوک}, ylabel={تولید ویژه (kWh/kWp)}, xmin=0.5, xmax=10.5, xtick={1,...,10}, ymin=1715, ymax=1807, yticklabel style={/pgf/number format/.cd, fixed, 1000 sep={}}]
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cPV] table[col sep=comma, x=b, y=v] {data/ch37-r-blocks.csv};
+    \addplot[sLimit] coordinates {(0.5,1786.1) (10.5,1786.1)} node[pos=0.2, below, font=\footnotesize, text=cInkB] {میانه};
+    \node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:4.15,1727) {$\text{B04}$};
+    \node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:7.15,1736) {$\text{B07}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 40 (rewrite 2026-12) - chance to accept a lot under three plans
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=72mm, ymin=0, ymax=1.08, xmin=0, xmax=10.2,
+    ylabel={احتمال پذیرش محموله}, xlabel={کابل‌شو معیوب در محموله، \babelsublr{\%}}]
+  \addplot[sPV] table[col sep=comma, x=p, y=a] {data/ch40-r-oc.csv};
+  \addplot[sLoad] table[col sep=comma, x=p, y=b] {data/ch40-r-oc.csv};
+  \addplot[sWind] table[col sep=comma, x=p, y=c] {data/ch40-r-oc.csv};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(1,0.956) (5,0.099)};
+  \node[note, anchor=west, text=cInk] at (axis cs:7.0,0.31) {$n=20,\ c=0$};
+  \node[note, anchor=east, text=cInk] at (axis cs:3.3,0.24) {$n=132,\ c=3$};
+  \node[note, anchor=west, text=cInk] at (axis cs:3.2,0.62) {$n=50,\ c=1$};
+  \node[note, anchor=west, text=cInk] at (axis cs:1.15,1.0) {محموله خوب، $0.956$};
+  \node[note, anchor=north east, text=cInk] at (axis cs:4.95,0.085) {محموله بد، $0.099$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

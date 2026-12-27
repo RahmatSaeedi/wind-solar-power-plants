@@ -1,0 +1,19 @@
+% Chapter 43 (rewrite 2026-12) - radial forces: the outer winding is pulled, the inner is pressed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cInk!12] (0,0) circle (0.95); \node at (0,0) {هسته};
+  \draw[cWind, line width=5pt, opacity=0.55] (0,0) circle (1.45);
+  \draw[cLoad, line width=7pt, opacity=0.45] (0,0) circle (2.45);
+  \foreach \a in {0,45,...,315}{
+    \draw[flow, draw=cLoss] (\a:2.62) -- (\a:3.2);
+    \draw[flow, draw=cLoss] (\a+22.5:1.85) -- (\a+22.5:1.5);}
+  \node[anchor=west, text width=52mm, align=right] at (4.0,1.4) {سیم‌پیچ بیرونی کشیده می‌شود:\\ $55\ \text{MPa}$};
+  \node[anchor=west, text width=52mm, align=right] at (4.0,-0.2) {سیم‌پیچ درونی فشرده می‌شود:\\ $39\ \text{MPa}$};
+  \begin{scope}[shift={(6.6,-2.2)}]
+    \draw[cWind, line width=2pt] plot[domain=0:360, samples=120, smooth cycle] ({(0.8+0.14*cos(4*\x))*cos(\x)},{(0.8+0.14*cos(4*\x))*sin(\x)});
+    \draw[cInkB, dash pattern=on 2pt off 2pt] (0,0) circle (0.8);
+    \node[note, anchor=west] at (1.1,0) {کمانش};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

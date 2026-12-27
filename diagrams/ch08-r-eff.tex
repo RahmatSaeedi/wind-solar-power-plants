@@ -1,0 +1,14 @@
+% Chapter 8 (rewrite) - efficiency against load for three shares of fixed loss; data: lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, xmin=0, xmax=1.1, ymin=84, ymax=100, xlabel={بار ژنراتور، پریونیت}, ylabel={بازده، درصد}]
+  \addplot[sWind, restrict y to domain=84:100] table[x=x, y=e20, col sep=comma] {data/ch08-r-eff.csv};
+  \addplot[sInk, restrict y to domain=84:100] table[x=x, y=e35, col sep=comma] {data/ch08-r-eff.csv};
+  \addplot[sLoss, restrict y to domain=84:100] table[x=x, y=e50, col sep=comma] {data/ch08-r-eff.csv};
+  \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(1,97.5)};
+  \node[note, text=cInk, anchor=south] at (axis cs:1,97.9) {نامی $97.5$};
+  \legend{تلفات ثابت ۲۰ درصد, تلفات ثابت ۳۵ درصد, تلفات ثابت ۵۰ درصد}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

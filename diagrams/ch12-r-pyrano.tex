@@ -1,0 +1,22 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill, draw=cInkB, line width=0.7pt, rounded corners=2pt] (-2.6,-1.5) rectangle (2.6,-0.15);
+  \draw[cWind, line width=1pt] (-2.0,-0.15) arc[start angle=180, end angle=0, radius=2.0];
+  \draw[cWind, line width=1pt] (-1.45,-0.15) arc[start angle=180, end angle=0, radius=1.45];
+  \fill[cInk] (-0.7,-0.15) rectangle (0.7,0.0);
+  \foreach \x in {-0.5,-0.25,0,0.25,0.5} \draw[cLoss, line width=0.8pt] (\x,-0.15) -- (\x+0.08,-0.6) -- (\x+0.16,-0.15);
+  \draw[cInkB, line width=0.6pt] (0.66,-0.4) -- (1.6,-0.4) -- (1.6,-1.9) -- (3.4,-1.9);
+  \foreach \x/\y in {-1.6/3.3,-0.4/3.5,0.8/3.3} \draw[->, cPV, line width=1pt] (\x,\y) -- (\x*0.35,0.12);
+  \node[note, text=cInk, anchor=east] (d) at (-3.0,1.35) {دو گنبد شیشه‌ای};
+  \draw[cInkB, line width=0.4pt] (d.east) -- (-1.85,0.65);
+  \node[note, text=cInk, anchor=west] (s) at (2.9,0.95) {صفحه سیاه، گرم};
+  \draw[cInkB, line width=0.4pt] (s.west) -- (0.72,-0.03);
+  \node[note, text=cInk, anchor=east] (t) at (-3.0,-0.55) {ترموپیل};
+  \draw[cInkB, line width=0.4pt] (t.east) -- (-0.45,-0.5);
+  \node[note, text=cInk, anchor=east] (b) at (-3.0,-1.25) {بدنه، دمای هوا};
+  \draw[cInkB, line width=0.4pt] (b.east) -- (-2.6,-1.2);
+  \node[note, text=cInk, anchor=west] at (3.45,-1.9) {چند میلی‌ولت به ثبت‌کننده};
+\end{tikzpicture}}
+\end{document}

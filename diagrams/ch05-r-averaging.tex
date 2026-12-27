@@ -1,0 +1,15 @@
+% Chapter 5 (rewrite) - mean of the power against power of the mean speed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, xlabel={تندی باد (m/s)}, ylabel={توان توربین (kW)},
+      xmin=0, xmax=14, ymin=0, ymax=5400, xtick={0,2,...,14}, ytick={0,1000,...,5000}]
+    \addplot[sWind] table[col sep=comma, x=wind_speed_ms, y=power_kw, restrict x to domain=0:14] {data/ch05-r-curve.csv};
+    \addplot[sInk, mark=*, mark size=1.8pt, line width=0.8pt] coordinates {(4,248) (10,4442)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cBESS] coordinates {(7,2345)};
+    \addplot[only marks, mark=square*, mark size=2.2pt, color=cLoss] coordinates {(7,1676)};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:6.8,2380) {میانگین دو توان: $2345$};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:7.3,1650) {توان در تندی میانگین: $1676$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

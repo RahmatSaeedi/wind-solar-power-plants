@@ -1,0 +1,18 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\a/\b/\c in {7.6/{دستور کار ۱}/{حس‌گر تمیز شد}/{وارسی: اختلاف با حس‌گر دوم کمتر از $0.5\,\%$}, 0/{دستور کار ۲}/{بلوک شسته شد}/{وارسی: نسبت $1.00$}} {
+    \draw[draw=cInkB, line width=0.7pt, fill=cFill] (\x,2.6) rectangle (\x+5.6,5.4);
+    \node[font=\small\bfseries, text=cInk] at (\x+2.8,4.95) {\a};
+    \draw[cRule] (\x+0.3,4.6) -- (\x+5.3,4.6);
+    \node[text=cInk] at (\x+2.8,4.15) {\b};
+    \node[text=cInk] at (\x+2.8,3.5) {\c};
+    \node[text=cBESS!70!black, font=\small\bfseries] at (\x+2.8,2.95) {انجام شد};
+  }
+  \foreach \i in {0,...,20} {\draw[draw=cPV, fill=cPV!18, line width=0.6pt] (0.63*\i,0.7) rectangle (0.63*\i+0.48,1.4);}
+  \draw[draw=cLoss, fill=cLoss!55, line width=0.9pt] (0.63*13,0.7) rectangle (0.63*13+0.48,1.4);
+  \node[note, text=cInk] at (6.6,1.9) {۲۱ جعبه تجمیع همان بلوک};
+  \node[note, text=cInk] at (0.63*13+0.24,0.3) {بدون جریان};
+\end{tikzpicture}}
+\end{document}

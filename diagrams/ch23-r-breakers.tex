@@ -1,0 +1,25 @@
+% Chapter 23 (rewrite 2026-12). Numbers: companion/ch23/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, ln/.style={draw=cInk, line width=0.8pt}, inkn/.style={note, text=cInk}]
+  \newcommand{\tr}[2]{\draw[ln, fill=white] (#1,#2+0.18) circle (0.27); \draw[ln] (#1,#2-0.18) circle (0.27);}
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13);}
+  \newcommand{\cbo}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13); \draw[cInk, line width=1.1pt] (#1-0.19,#2-0.19) -- (#1+0.19,#2+0.19);}
+  \newcommand{\ds}[2]{\draw[ln] (#1-0.14,#2+0.2) -- (#1+0.14,#2+0.2); \fill[cInk] (#1,#2-0.2) circle (0.055); \draw[ln] (#1,#2-0.2) -- (#1,#2+0.2);}
+  \newcommand{\dso}[2]{\fill[white] (#1-0.08,#2-0.18) rectangle (#1+0.08,#2+0.18); \draw[ln] (#1-0.14,#2+0.2) -- (#1+0.14,#2+0.2); \fill[cInk] (#1,#2-0.2) circle (0.055); \draw[ln] (#1,#2-0.2) -- (#1-0.27,#2+0.14);}
+  \newcommand{\es}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1+0.25,#2); \fill[cInk] (#1+0.25,#2) circle (0.045); \draw[ln] (#1+0.25,#2) -- (#1+0.62,#2+0.24); \draw[ln] (#1+0.66,#2+0.12) -- (#1+0.66,#2-0.12); \draw[ln] (#1+0.66,#2) -- (#1+0.9,#2); \draw[ln] (#1+0.9,#2+0.2) -- (#1+0.9,#2-0.2) (#1+0.98,#2+0.13) -- (#1+0.98,#2-0.13) (#1+1.06,#2+0.06) -- (#1+1.06,#2-0.06);}
+  \newcommand{\gnd}[2]{\draw[ln] (#1-0.22,#2) -- (#1+0.22,#2) (#1-0.14,#2-0.08) -- (#1+0.14,#2-0.08) (#1-0.06,#2-0.16) -- (#1+0.06,#2-0.16);}
+  \newcommand{\etr}[2]{\draw[ln, fill=white] (#1,#2) circle (0.25); \draw[ln] (#1-0.1,#2+0.1) -- (#1+0.1,#2+0.1) -- (#1-0.1,#2-0.1) -- (#1+0.1,#2-0.1); \draw[ln] (#1,#2-0.25) -- (#1,#2-0.42); \draw[ln, fill=white] (#1-0.09,#2-0.42) rectangle (#1+0.09,#2-0.9); \draw[ln] (#1,#2-0.9) -- (#1,#2-1.05); \gnd{#1}{#2-1.05}}
+  \newcommand{\ct}[2]{\draw[ln] (#1,#2) circle (0.17); \draw[ln] (#1+0.17,#2) -- (#1+0.62,#2); \draw[ln] (#1+0.3,#2-0.1) -- (#1+0.38,#2+0.1) (#1+0.42,#2-0.1) -- (#1+0.5,#2+0.1);}
+  \newcommand{\vt}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1+0.25,#2); \draw[ln] (#1+0.4,#2) circle (0.15) (#1+0.6,#2) circle (0.15);}
+  \newcommand{\sa}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1-0.45,#2) -- (#1-0.45,#2-0.12); \draw[ln, fill=white] (#1-0.57,#2-0.12) rectangle (#1-0.33,#2-0.6); \draw[cInk, line width=0.6pt, -{Stealth[length=1.3mm]}] (#1-0.45,#2-0.12) -- (#1-0.45,#2-0.47); \draw[ln] (#1-0.45,#2-0.6) -- (#1-0.45,#2-0.72); \gnd{#1-0.45}{#2-0.72}}
+  \newcommand{\mt}[3]{\node[draw=cInk, circle, fill=white, inner sep=0.6pt, font=\tiny] at (#1,#2) {$\text{#3}$};}
+  \draw[bus] (0,2.4) -- (11.6,2.4); \node[note, text=cInk, anchor=west] at (11.7,2.4) {نیمه شینه};
+  \draw[line width=1pt] (2.0,2.4) -- (2.0,3.6); \cb{2.0}{3.0} \tr{2.0}{4.05} \draw[line width=1pt] (2.0,4.5) -- (2.0,5.0); \node[note, text=cInk] at (2.0,5.25) {شبکه};
+  \foreach \x/\t in {5.0/{فیدر سالم},8.0/{فیدر سالم},10.8/{فیدر خراب}} { \draw[line width=1pt] (\x,2.4) -- (\x,0.4); \cb{\x}{1.8} \node[note, text=cInk] at (\x,-0.45) {\t}; }
+  \draw[cLoss, line width=1.6pt] (10.6,0.75) -- (10.95,0.4) -- (10.65,0.4) -- (11.0,0.0);
+  \draw[->, cLoss, line width=1.6pt] (2.35,3.5) -- (2.35,2.75); \node[note, anchor=west] at (2.5,3.15) {سهم شبکه، $6.4\,\text{kA}$};
+  \draw[->, cLoss, line width=0.8pt] (5.3,0.9) -- (5.3,1.6); \draw[->, cLoss, line width=0.8pt] (8.3,0.9) -- (8.3,1.6); \node[note] at (6.65,0.75) {سهم مبدل‌ها، $1.4\,\text{kA}$};
+  \draw[->, cLoss, line width=2.2pt] (11.15,2.1) -- (11.15,1.2); \node[note, anchor=west] at (11.3,1.5) {کلید فیدر خراب:\\ حداکثر $7.8\,\text{kA}$};
+\end{tikzpicture}}
+\end{document}

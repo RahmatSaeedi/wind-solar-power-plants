@@ -160,15 +160,15 @@ def main() -> None:
     with open(DATA / "ch01-scurve.csv", "w", encoding="utf-8", newline="\n") as fh:
         fh.write("month,cumulative_pct\n")
         for mth in range(0, 61):
-            dev_share = 0.03 * pj.s_curve(mth, 0, 30, 6)
-            build_share = 0.97 * pj.s_curve(mth, 30, 26, 8)
+            dev_share = 0.042 * pj.s_curve(mth, 0, 29, 6)
+            build_share = 0.958 * pj.s_curve(mth, 29, 26, 8)
             fh.write(f"{mth},{100 * (dev_share + build_share):.2f}\n")
     emit("scurve", [
-        "fictional spend profile: 3 % of capital over months 0-30 (development),",
-        "97 % over months 30-56 (procurement and construction)",
-        f"spent by month 24: {100 * 0.03 * pj.s_curve(24, 0, 30, 6):.1f} %; by month 30: "
-        f"{100 * 0.03:.1f} %; by month 43: "
-        f"{100 * (0.03 + 0.97 * pj.s_curve(43, 30, 26, 8)):.1f} %",
+        "fictional spend profile: 4.2 % of capital over months 0-29 (development),",
+        "95.8 % over months 29-55 (procurement and construction)",
+        f"spent by month 24: {100 * 0.042 * pj.s_curve(24, 0, 29, 6):.1f} %; by month 29: "
+        f"{100 * 0.042:.1f} %; by month 43: "
+        f"{100 * (0.042 + 0.958 * pj.s_curve(43, 29, 26, 8)):.1f} %",
     ])
 
     # ---- risk register (first look) -------------------------------------------------------------

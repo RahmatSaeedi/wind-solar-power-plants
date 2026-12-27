@@ -1,0 +1,20 @@
+% Chapter 56 (rewrite 2026-12) - groups of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={minimum width=44mm, minimum height=14mm, text width=42mm}]
+  \node[c, blkLoad] (a) at (11.2,0) {\textbf{الف. متن و عمل}\\این قانون به کار می‌رود؟};
+  \node[c, blkPV] (b) at (5.6,0) {\textbf{ب. شبکه}\\کدام بخش؟ قطع نیروگاه};
+  \node[c, blkWind] (d) at (0,0) {\textbf{پ. زمان و اجازه‌نامه}\\ضمیمه، مسیر بحرانی، اعتبار};
+  \node[c, blkWarn] (e) at (11.2,-2.4) {\textbf{ت. تجهیزات}\\گرما، ارتفاع، راه بسته};
+  \node[c, blkBESS] (f) at (5.6,-2.4) {\textbf{ث. پول}\\تأخیر خریدار، نرخ ارز};
+  \node[c, blkWind] (g) at (0,-2.4) {\textbf{ج. آب و زمین}\\کاربران و مدعیان زمین};
+  \node[c, blk] (h) at (8.4,-4.8) {\textbf{چ. نامه و پاسخ}\\نقل درست؛ اثر پاسخ};
+  \node[c, blk] (i) at (2.8,-4.8) {\textbf{پروژه و دفتر کامل}\\برگه \babelsublr{AFG-001}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.5) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \draw[flow] (g.south) -- ++(0,-0.5) -| (h.north);
+  \draw[flow] (h) -- (i);
+\end{tikzpicture}}
+\end{document}

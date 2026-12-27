@@ -1,17 +1,56 @@
-M21: PV 23 June 13:00: string 965 V; array DC 49.24 MW after 3 % DC losses
-   : inverters' AC 48.42 MW (98.3 % of DC)
-M22: wind day 142 11:00: air 7.59 MW, Cp 0.485, electric 3,459 kW
-   : generator torque 34.0 kN m at 1032 rpm; 33 kV current 60.5 A at pf 1
-M23: PV year: 606 GWh of sunlight on the modules -> AC 111.3 GWh (18.4 %)
-   : wind at the hour above: 45.6 % of the air's power
-M24: DC window, 23 June 13:00: 965 V against the 933 V floor (D-012)
-   : margin 32 V; 17 h a year below the floor (U-032 closed)
-M25: tower: 1P 0.192 Hz < f1 0.215 Hz < 3P 0.575 Hz; margins 12 % and 63 %
-M26: 33 kV: wind 184.58 GWh (wakes, availability), PV 110.23 GWh
-   : together 294.81 GWh
-M27: electrical losses 3.16 GWh; own use 2.35 GWh
-   : curtailed at 100 MW: 0.012 GWh in 21 h
-M28: delivered (export) 289.42 GWh; imported 136 MWh in 445 h
-   : capacity factor at the POC 0.330
-M29: peak at 33 kV 102.8 MW; 61 h above 100 MW at 33 kV
-   : gross before any loss: wind 218.79 GWh + PV 129.15 GWh
+Part 2: numbers of the mastery test
+Q1 expected DC: 4.25 MW
+Q1 DC ratio: 93 %
+Q1 AC ratio: 98.2 %
+Q2 MVA limit: 4.65 MVA
+Q2 Q available: 0.68 Mvar
+Q2 Q needed: 1.51 Mvar
+Q2 P allowed: 4.42 MW
+Q2 power given up: 1.8 MW
+Q3 ratio: 100.4
+Q3 torque now: 43.1 kN m
+Q3 speed: 920 rpm
+Q3 torque new: 54.1 kN m
+Q3 increase: 26 %
+Q3 frequency: 46 Hz
+Q3 voltage: 550 V
+Q3 current: 5,672 A
+Q3 power at the old current: 3.98 MW
+Q4 power 1: 10.88 kW
+Q4 power 2: 10.46 kW
+Q4 loss 2: 3.9 %
+Q4 power 3: 10.19 kW
+Q4 loss 3: 6.3 %
+Q4 power 4: 10.01 kW
+Q4 loss 4: 8.0 %
+Q5 rated: 96 A
+Q5 eleven units: 1.16 kA
+Q5 wrong: 6.4 kA
+Q6 gross: 1,255 MWh
+Q6 noon before the cap: 102.4 MW
+Q6 clipped: 12 MWh
+Q6 delivered: 1,213 MWh
+Q6 losses and own use: 30 MWh
+Q6 share: 3.3 %
+Q6 poc 22+0: 21.4 MW
+Q6 poc 35+30: 63.6 MW
+Q6 poc 57+48: 100.0 MW
+Q6 poc 40+10: 49.0 MW
+Q7 extra at 33 kV: 12.3 MWh
+Q7 extra delivered: 5.0 MWh
+Q7 share: 41 %
+Q8 sound: -3.0 dB
+Q8 torque at full power: 15 %
+Q8 power: 4.35 MW
+Q8 1P: 0.167 Hz
+Q8 3P: 0.50 Hz
+Q8 tip speed: 78.5 m/s
+Q8 speed that leaves best tip ratio: 9.2 m/s
+Q9 yaw: 1.44 GWh
+Q9 cable: 0.33 GWh
+Q9 glass: 1.11 GWh
+Q9 yaw cost: 42
+Q9 cable cost: 2,703
+Q9 glass cost: 77
+Q9 cable, 20 years: 135
+Q9 cable, 20 years at 7 %: 255

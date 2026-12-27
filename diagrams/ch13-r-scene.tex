@@ -1,0 +1,25 @@
+% Chapter 13 (rewrite 2026-12) - opening: one mast, three cups, three wind speeds, three answers for 120 m.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=0.8pt] (-3.6,0) -- (8.6,0);
+  \draw[cInk, line width=1.6pt] (0,0) -- (0,5.15);
+  \foreach \h/\v in {3/6.27, 4/6.48, 5/7.07}{
+    \draw[cInk, line width=0.9pt] (0,\h) -- (0.75,\h);
+    \fill[cInk] (0.75,\h) circle (0.09);
+    \draw[cWind, line width=1.4pt, -{Stealth[length=2.2mm]}] (-3.4,\h) -- (-0.35,\h);
+    \node[note, text=cInk, anchor=south] at (-1.9,\h) {$\v\ \text{m/s}$};}
+  \node[note, anchor=west] at (0.95,3) {$60\ \text{m}$};
+  \node[note, anchor=west] at (0.95,4) {$80\ \text{m}$};
+  \node[note, anchor=west] at (0.95,5) {$100\ \text{m}$};
+  \draw[sLimit] (-3.4,6) -- (8.4,6);
+  \node[note, anchor=south, text=cInk] at (-1.9,6.02) {توپی $120\ \text{m}$: باد؟};
+  \node[note, text=cInk, anchor=west] at (2.7,6.4) {انرژی مزرعه در $120\ \text{m}$};
+  \foreach \y/\p/\e in {3.2/{$60$ و $80$}/193.5, 4.2/{$60$ و $100$}/200.5, 5.2/{$80$ و $100$}/209.5}{
+    \node[blkWind, minimum width=20mm, minimum height=7mm] (a) at (3.7,\y) {\p};
+    \draw[flow] (4.85,\y) -- (5.75,\y);
+    \node[blk, minimum width=24mm, minimum height=7mm] at (7.05,\y) {$\e\ \text{GWh}$};}
+  \node[note, anchor=north, text=cInk] at (3.7,2.75) {جفت ارتفاع};
+\end{tikzpicture}}
+\end{document}

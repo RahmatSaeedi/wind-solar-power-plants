@@ -1,0 +1,14 @@
+% Chapter 33 (rewrite 2026-12): number of blade tips in sight, bare terrain, W2b. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=136mm, height=84mm, xmin=0, xmax=13, ymin=0, ymax=7, axis equal image, xlabel={شرق، $\text{km}$}, ylabel={شمال، $\text{km}$},
+      xtick={0,2,...,12}, ytick={0,2,4,6}, ymajorgrids=false, clip=true, colormap={v}{rgb255=(252,252,250) rgb255=(196,206,222)}, point meta min=0, point meta max=12]
+    \addplot[matrix plot*, mesh/cols=52, point meta=explicit, forget plot] table[x=x, y=y, meta=n, col sep=comma] {data/ch33r-ztv.csv};
+    \pgfplotsinvokeforeach{0,...,5}{\fill[cWind] (axis cs:3.6,{1.5+0.6*#1}) circle[radius=2pt]; \fill[cWind] (axis cs:4.8,{2.7+0.6*#1}) circle[radius=2pt];}
+    \fill[cInk] (axis cs:3.2,5.2) circle[radius=2pt] (axis cs:5.6,2.2) circle[radius=2pt] (axis cs:2.6,0.75) circle[radius=2pt] (axis cs:6.8,1.5) circle[radius=2pt] (axis cs:7.6,6.25) circle[radius=2pt];
+    \node[note, text=cInk, anchor=south] at (axis cs:2.7,5.35) {اردوگاه}; \node[note, text=cInk, anchor=west] at (axis cs:5.7,2.2) {خانه الف}; \node[note, text=cInk, anchor=west] at (axis cs:2.7,0.75) {خانه د}; \node[note, text=cInk, anchor=west] at (axis cs:6.9,1.5) {خانه ج}; \node[note, text=cInk, anchor=west] at (axis cs:7.75,6.25) {روستا};
+    \node[note, text=cInk] at (axis cs:0.8,3.0) {پشت یال}; \node[note, text=cInk] at (axis cs:9.8,3.6) {هر دوازده نوک پره دیده می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

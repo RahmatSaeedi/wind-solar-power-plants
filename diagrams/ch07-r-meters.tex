@@ -1,0 +1,15 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\t in {3.0/{\text{a}},1.5/{\text{b}},0/{\text{c}}}{ \draw[line width=1pt] (0,\y) -- (7.6,\y); \node[text=cInk,anchor=east] at (-0.1,\y) {$\t$}; }
+  \node[blkLoad, minimum width=20mm, minimum height=38mm] at (8.6,1.5) {بار سه‌سیمه};
+  \node[draw=cInk, circle, fill=white, minimum size=9mm, inner sep=0pt] (w1) at (2.4,3.0) {$W_1$};
+  \node[draw=cInk, circle, fill=white, minimum size=9mm, inner sep=0pt] (w2) at (4.6,0) {$W_2$};
+  \draw[cPV, line width=0.9pt] (w1.south) -- (2.4,1.5); \fill[cPV] (2.4,1.5) circle (1.8pt);
+  \draw[cPV, line width=0.9pt] (w2.north) -- (4.6,1.5); \fill[cPV] (4.6,1.5) circle (1.8pt);
+  \node[note,text=cInk,anchor=west] at (2.5,2.2) {$\mathbf V_\text{ab}$}; \node[note,text=cInk,anchor=west] at (4.7,0.85) {$\mathbf V_\text{cb}$};
+  \draw[flow] (0.6,3.25) -- (1.5,3.25); \node[note,text=cInk,anchor=south] at (1.05,3.3) {$\mathbf I_\text{a}$};
+  \draw[flow] (0.6,0.25) -- (1.5,0.25); \node[note,text=cInk,anchor=south] at (1.05,0.3) {$\mathbf I_\text{c}$};
+\end{tikzpicture}}
+\end{document}

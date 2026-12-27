@@ -1,0 +1,13 @@
+% Appendix X, Part V test - curves of the feeder relay and the incomer relay
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, clip=true, width=122mm, height=70mm, xlabel={جریان خطا (kA)}, ylabel={زمان قطع (s)},
+      xmin=2, xmax=8, ymin=0, ymax=1, xtick={2,3,...,8}, ytick={0,0.1,...,1}, yticklabel style={/pgf/number format/fixed}, ymajorgrids, xmajorgrids]
+    \addplot[draw=cWind, very thick] table[col sep=comma, x=i, y=feeder] {data/appx-p5-relay.csv};
+    \addplot[draw=cLoss, very thick, dashed] table[col sep=comma, x=i, y=incomer] {data/appx-p5-relay.csv};
+    \node[text=cWind, anchor=north] at (axis cs:3.0,0.36) {فیدر W1};
+    \node[text=cLoss, anchor=south west] at (axis cs:3.0,0.62) {ورودی شینه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 13 (rewrite 2026-12) - squared parts of the speed uncertainty.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xbar, width=100mm, height=52mm, xmin=0, xmax=4.8, ymin=0.4, ymax=4.6, ytick={1,2,3,4}, xmajorgrids=true, ymajorgrids=false,
+      yticklabels={دوره مرجع, ثبات رابطه, بازو و سایه دکل, بادسنج}, bar width=5mm, xlabel={مجذور هر سهم (مجذور درصد)}, y tick label style={text=cInk}]
+    \addplot[fill=cWind, draw=none] coordinates {(0.34,1) (4.0,2) (1.0,3) (1.0,4)};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.38,1) {$0.58^2$};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.05,2) {$2.0^2$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.05,3) {$1.0^2$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.05,4) {$1.0^2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+% Chapter 56 (rewrite 2026-12) - three years of the authorisation, right to left
+% x = 13.6 - 0.26 * month. Numbers: companion/ch56/lessons.py (permit)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \m in {0,6,...,48} {\pgfmathsetmacro{\x}{13.6-0.26*\m}
+     \draw[cGridline] (\x,-0.2) -- (\x,4.7); \node[note, anchor=north] at (\x,-0.2) {$\m$};}
+  \node[note, anchor=north] at (7.4,-0.65) {ماه از آغاز پرونده};
+  \fill[cBESS!30] (12.04,3.75) rectangle (2.68,4.35);
+  \node at (7.36,4.05) {سه سال اعتبار اجازه‌نامه};
+  \foreach \y/\s/\e in {2.6/15/33, 1.3/23/41, 0.0/23/44} {
+     \pgfmathsetmacro{\xs}{13.6-0.26*\s} \pgfmathsetmacro{\xe}{13.6-0.26*\e}
+     \fill[cGridline] (13.6,\y) rectangle (\xs,\y+0.55);
+     \fill[cWind!35] (\xs,\y) rectangle (\xe,\y+0.55);
+     \node at (13.6-0.13*\s,\y+0.27) {تأیید، وام};
+     \node at (13.6-0.13*\s-0.13*\e,\y+0.27) {ساخت};}
+  \draw[sLoss] (2.68,-0.2) -- (2.68,4.7);
+  \node[note, anchor=south, text=cLoss] at (2.68,4.7) {پایان اعتبار، ماه $42$};
+  \node[note, anchor=west] at (13.7,2.88) {برنامه};
+  \node[note, anchor=west, align=center] at (13.7,1.58) {وام هشت ماه\\دیرتر};
+  \node[note, anchor=west, align=center] at (13.7,0.28) {وام دیرتر و\\راه سه ماه بسته};
+  \node[note, anchor=east] at (0.9,2.88) {$9$ ماه فرصت};
+  \node[note, anchor=east] at (0.9,1.58) {$1$ ماه فرصت};
+  \node[note, anchor=east, text=cLoss] at (0.9,0.28) {$2$ ماه دیر};
+\end{tikzpicture}}
+\end{document}

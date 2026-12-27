@@ -60,3 +60,9 @@ def test_topic_year_chapters():
     assert stdreg.age_years(r, date(2026, 11, 18)) == 15
     assert stdreg.in_scope(["IEC 62109-1:2010"], "IEC 62109-1:2010")
     assert not stdreg.in_scope(["IEC 62109-1:2010"], "IEC 62109-1:2025")
+
+
+def test_open_items_confirmed_is_an_answer():
+    base = dict(id="S", edition="", adoption_or_legal_status="", note="")
+    rows = [dict(base, note="reviewed and confirmed 2022"), dict(base, id="T", note="confirm before use")]
+    assert stdreg.open_items(rows) == ["T"]

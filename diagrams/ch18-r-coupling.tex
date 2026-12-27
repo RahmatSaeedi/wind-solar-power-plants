@@ -1,0 +1,25 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{c/.style={blk, minimum width=21mm, minimum height=9mm, font=\footnotesize}}
+  \node[note, text=cInk, anchor=east] at (13.2,3.1) {\textbf{کوپل متناوب}};
+  \node[c, draw=cPV, fill=cPV!9] (p) at (12,2) {ماژول‌ها};
+  \node[c] (i) at (9,2) {اینورتر\\$0.983$};
+  \draw[bus] (6.6,2.7) -- (6.6,1.3); \node[note, anchor=south] at (6.6,2.75) {شینه متناوب};
+  \node[c] (b) at (4,2) {مبدل باتری\\$0.980$};
+  \node[c, draw=cBESS, fill=cBESS!10] (s) at (1,2) {سلول‌ها\\$0.90$};
+  \draw[flow] (p) -- (i); \draw[flow] (i) -- (6.6,2); \draw[flow, <->] (6.6,2) -- (b); \draw[flow, <->] (b) -- (s);
+  \draw[flow] (6.6,1.4) -- ++(0,-0.75) node[note, below] {به شبکه};
+  \begin{scope}[shift={(0,-3.6)}]
+  \node[note, text=cInk, anchor=east] at (13.2,3.1) {\textbf{کوپل مستقیم}};
+  \node[c, draw=cPV, fill=cPV!9] (p) at (12,2) {ماژول‌ها};
+  \draw[bus] (9.6,2.7) -- (9.6,1.3); \node[note, anchor=south] at (8.9,2.75) {شینه مستقیم};
+  \node[c] (i) at (9.6,0) {اینورتر\\$0.983$};
+  \node[c] (b) at (6.6,2) {مبدل $\text{DC/DC}$\\$0.990$};
+  \node[c, draw=cBESS, fill=cBESS!10] (s) at (3.4,2) {سلول‌ها\\$0.90$};
+  \draw[flow] (p) -- (9.6,2); \draw[flow, <->] (9.6,2) -- (b); \draw[flow, <->] (b) -- (s); \draw[flow] (9.6,1.4) -- (i);
+  \draw[flow] (i.west) -- ++(-1.4,0) node[note, left] {به شبکه};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

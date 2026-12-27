@@ -1,0 +1,23 @@
+% Chapter 58 (rewrite 2026-12) - gap analysis of the related unit's report (synthetic; companion/ch58/lessons.py, gap)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xbar stacked, width=112mm, height=50mm, xmin=0, xmax=75, ymin=0.4, ymax=2.6, bar width=9mm,
+      ytick={1,2}, yticklabels={\babelsublr{T2}، برآورد, دستگاه هم‌خانواده، گزارش}, xlabel={افزایش دما، کلوین},
+      legend style={at={(0.5,1.05)}, anchor=south, legend columns=2}]
+    \addplot[draw=cBESS, fill=cBESS!25] coordinates {(46.1,1) (42.5,2)};
+    \addplot[draw=cPV, fill=cPV!30] coordinates {(20.5,1) (17.8,2)};
+    \legend{میانگین روغن, سیم‌پیچ بالاتر از روغن}
+    \draw[sLimit] (axis cs:65,0.4) -- (axis cs:65,2.6);
+    \node[note, anchor=west] at (axis cs:65.4,1.5) {حد $65$};
+    \coordinate (p0) at (axis cs:23,1);
+    \coordinate (p1) at (axis cs:56,1);
+    \coordinate (p2) at (axis cs:21,2);
+    \coordinate (p3) at (axis cs:51.4,2);
+  \end{axis}
+  \node at (p0) {$46.1$};
+  \node at (p1) {$20.5$};
+  \node at (p2) {$42.5$};
+  \node at (p3) {$17.8$};
+\end{tikzpicture}}
+\end{document}

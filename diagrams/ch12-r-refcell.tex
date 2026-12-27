@@ -1,0 +1,15 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=1, xmax=60, ymin=0, ymax=19, clip=true, xtick={1,10,20,...,60},
+      xlabel={روز پس از آخرین باران}, ylabel={زیان غبار ماژول (درصد)}]
+    \addplot[sInk, line width=0.9pt] table[x=day, y=true, col sep=comma] {data/ch12r-refcell.csv};
+    \addplot[sLoss] table[x=day, y=seen, col sep=comma] {data/ch12r-refcell.csv};
+    \draw[sLimit] (axis cs:1,8) -- (axis cs:60,8);
+    \node[note, text=cInk, anchor=south east] at (axis cs:42,13.4) {مرجع هر روز پاک می‌شود};
+    \node[note, text=cInk, anchor=north west] at (axis cs:36,6.9) {مرجع هر هفته پاک می‌شود};
+    \node[note, text=cInk, anchor=south west] at (axis cs:2,8.1) {آستانه شست‌وشو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

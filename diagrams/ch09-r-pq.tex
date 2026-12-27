@@ -1,0 +1,19 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[scale=0.62]
+  \fill[cLoad!8] (0,-5.5) arc (-90:90:5.5) -- cycle;
+  \draw[cInkB, line width=0.8pt] (0,-5.5) arc (-90:90:5.5);
+  \draw[->, cInkB] (-0.4,0) -- (6.9,0); \draw[->, cInkB] (0,-6.2) -- (0,6.4);
+  \node[note, text=cInk, anchor=west] at (6.9,0) {توان اکتیو، $\text{MW}$};
+  \node[note, text=cInk, anchor=south] at (0,6.4) {توان راکتیو، $\text{Mvar}$};
+  \draw[sPV] (5,-2.29) -- (5,2.29);
+  \fill[cInk] (5,2.29) circle (3pt); \fill[cInk] (0,5.5) circle (3pt); \fill[cInk] (2.5,4.9) circle (3pt);
+  \draw[cInk, line width=0.7pt] (0,0) -- node[note, below, sloped, text=cInk] {$5.5\ \text{MVA}$} (5,2.29);
+  \node[note, text=cInk, anchor=west] at (5.35,2.5) {ظهر: $5$ و $2.29$};
+  \node[note, text=cInk, anchor=west] at (2.9,5.2) {نیم‌بار: $2.5$ و $4.90$};
+  \node[note, text=cInk, anchor=east] at (-0.25,5.5) {شب: $0$ و $5.5$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

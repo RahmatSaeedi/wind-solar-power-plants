@@ -1,0 +1,34 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\cs{0.30}
+  \begin{scope}
+    \foreach \c in {0,...,5} { \pgfmathtruncatemacro{\k}{div(\c,2)}
+      \ifcase\k \def\col{cPV!12}\or \def\col{cPV!32}\or \def\col{cPV!55}\fi
+      \foreach \r in {0,...,11} \fill[\col, draw=white, line width=0.4pt] (\c*\cs,\r*\cs) rectangle ++(\cs,\cs); }
+    \draw[cInkB, line width=0.7pt] (0,0) rectangle (6*\cs,12*\cs);
+    \fill[cInk, opacity=0.35] (-0.15,-0.05) rectangle (6*\cs+0.15,\cs+0.02);
+    \node[note, anchor=north, text=cInk, text width=34mm] at (3*\cs,-0.2) {سلول کامل، ایستاده: هر سه زیررشته از کار می‌افتد};
+  \end{scope}
+  \begin{scope}[xshift=4.6cm]
+    \foreach \c in {0,...,5} { \pgfmathtruncatemacro{\k}{div(\c,2)}
+      \ifcase\k \def\col{cPV!12}\or \def\col{cPV!32}\or \def\col{cPV!55}\fi
+      \foreach \r in {0,...,23} \fill[\col, draw=white, line width=0.3pt] (\c*\cs,\r*\cs/2) rectangle ++(\cs,\cs/2); }
+    \draw[cInkB, line width=0.7pt] (0,0) rectangle (6*\cs,12*\cs);
+    \draw[cInk, line width=1.6pt] (0,6*\cs) -- (6*\cs,6*\cs);
+    \fill[cInk, opacity=0.35] (-0.15,-0.05) rectangle (6*\cs+0.15,\cs+0.02);
+    \node[note, anchor=west, text=cInk] at (6*\cs+0.1,9*\cs) {کار می‌کند};
+    \node[note, anchor=west, text=cInk] at (6*\cs+0.1,3*\cs) {از کار افتاده};
+    \node[note, anchor=north, text=cInk, text width=34mm] at (3*\cs,-0.2) {نیم‌سلول، ایستاده: نیمه بالا کار می‌کند};
+  \end{scope}
+  \begin{scope}[xshift=9.8cm]
+    \foreach \r in {0,...,5} { \pgfmathtruncatemacro{\k}{div(\r,2)}
+      \ifcase\k \def\col{cPV!12}\or \def\col{cPV!32}\or \def\col{cPV!55}\fi
+      \foreach \c in {0,...,11} \fill[\col, draw=white, line width=0.4pt] (\c*\cs,\r*\cs) rectangle ++(\cs,\cs); }
+    \draw[cInkB, line width=0.7pt] (0,0) rectangle (12*\cs,6*\cs);
+    \fill[cInk, opacity=0.35] (-0.15,-0.05) rectangle (12*\cs+0.15,\cs+0.02);
+    \node[note, anchor=north, text=cInk, text width=38mm] at (6*\cs,-0.2) {خوابیده: یک زیررشته از سه تا از کار می‌افتد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

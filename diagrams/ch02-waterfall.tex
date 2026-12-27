@@ -1,0 +1,29 @@
+% Chapter 2: the consultant's page, one correction at a time (GWh).
+% Values: companion/ch02/expected/lessons.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1cm, y=0.0175cm]
+  \foreach \g in {0,100,200,300} {
+    \draw[cGridline] (-0.2,\g) -- (13.2,\g);
+    \node[text=cMuted, anchor=east] at (-0.3,\g) {$\g$};
+  }
+  \node[text=cInkB, rotate=90] at (-1.5,150) {انرژی سال (GWh)};
+  \fill[cInkB!45] (0.2,0) rectangle (2.2,75.6);
+  \fill[cWind!70] (2.9,75.6) rectangle (4.9,268.0);
+  \fill[cPV!70]   (5.6,268.0) rectangle (7.6,273.6);
+  \fill[cPV!70]   (8.3,273.6) rectangle (10.3,289.9);
+  \fill[cBESS!70] (11,0) rectangle (13,289.8);
+  \draw[cInkB, line width=0.4pt] (2.2,75.6) -- (2.9,75.6) (4.9,268.0) -- (5.6,268.0)
+    (7.6,273.6) -- (8.3,273.6) (10.3,289.8) -- (11,289.8);
+  \node[text=cInk, anchor=south] at (1.2,76) {$75.6$};
+  \node[text=cInk] at (3.9,172) {$+192.3$};
+  \node[text=cInk, anchor=south] at (6.6,276) {$+5.7$};
+  \node[text=cInk, anchor=south] at (9.3,292) {$+16.2$};
+  \node[text=cInk, anchor=south] at (12,292) {$289.8$};
+  \node[text=cInk, anchor=north, align=center] at (1.2,-8) {برگه مشاور};
+  \node[text=cInk, anchor=north, align=center] at (3.9,-8) {یکای\\انرژی باد};
+  \node[text=cInk, anchor=north, align=center] at (6.6,-8) {تلفات دما\\یک بار};
+  \node[text=cInk, anchor=north, align=center] at (9.3,-8) {توان ماژول};
+  \node[text=cInk, anchor=north, align=center] at (12,-8) {پس از\\اصلاح برگه};
+\end{tikzpicture}}
+\end{document}

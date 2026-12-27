@@ -1,0 +1,14 @@
+% Chapter 8 (rewrite) - total score of four drivetrains with two scales for energy; data: lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, ybar, bar width=8mm, width=125mm, height=66mm, ymin=0, ymax=5, enlarge x limits=0.18, xtick={0,1,2,3},
+  xticklabels={دوسوتغذیه, تندگرد, سرعت متوسط, بی‌جعبه‌دنده}, x tick label style={text=cInk, font=\small}, ylabel={امتیاز کل از ۵},
+  nodes near coords, nodes near coords style={text=cInk, font=\footnotesize, /pgf/number format/.cd, fixed, precision=2, fixed zerofill},
+  legend image code/.code={\draw[#1] (0,-1mm) rectangle (4mm,1.5mm);}]
+  \addplot[draw=cWind, fill=cWind!30] table[x=i, y=mm, col sep=comma] {data/ch08-r-matrix.csv};
+  \addplot[draw=cInkB, fill=cFill, postaction={pattern=north east lines, pattern color=cInkB!60}] table[x=i, y=pp, col sep=comma] {data/ch08-r-matrix.csv};
+  \legend{{بدترین ۱، بهترین ۵}, {هر یک درصد انرژی، یک امتیاز}}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

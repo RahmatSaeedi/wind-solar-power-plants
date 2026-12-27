@@ -1,0 +1,14 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (0,0) rectangle (1.0,4.4); \draw[cInkB, line width=0.8pt] (1.0,0) -- (1.0,4.4) (0,0) -- (0,4.4);
+  \draw[cLoad, fill=cLoad!25, line width=0.8pt] (1.9,0.4) rectangle (2.7,4.0); \draw[cWind, fill=cWind!20, line width=0.8pt] (4.2,0.4) rectangle (5.3,4.0);
+  \foreach \x in {3.0,3.45,3.9} \draw[cInkB, line width=0.8pt, densely dashed, ->] (\x,0.1) -- (\x,4.3);
+  \foreach \y in {1.0,2.2,3.4} {\draw[flow, cLoss, line width=1.6pt] (2.3,\y) -- (1.25,\y); \draw[flow, cLoss, line width=1.6pt] (4.75,\y) -- (6.1,\y);}
+  \node[note, text=cInk] at (0.5,4.8) {هسته}; \node[note, text=cInk] at (2.1,4.8) {فشار ضعیف}; \node[note, text=cInk] at (5.0,4.8) {فشار قوی}; \node[note, text=cInk] at (3.5,4.55) {};
+  \node[note, text=cInk] at (3.45,-0.25) {شار نشتی در فاصله میان دو سیم‌پیچ};
+  \node[note, text=cInk, anchor=west, text width=33mm] at (6.4,3.0) {سیم‌پیچ بیرونی به بیرون کشیده می‌شود};
+  \node[note, text=cInk, anchor=west, text width=33mm] at (6.4,1.2) {سیم‌پیچ درونی به سوی هسته فشرده می‌شود و نباید کمانش کند};
+\end{tikzpicture}}
+\end{document}

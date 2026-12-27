@@ -44,6 +44,8 @@ class Borehole:
 
 
 BOREHOLES = [   # A-349 (fictional; deliberately incomplete for lesson D)
+    # BH-09 and BH-10 stood at x = 7600, in the village track under the 20 kV
+    # line (first draft); moved 350 m on 2026-12-24, one into each PV part.
     Borehole("BH-01 (T01)", TURBINES[0], [Layer(0, 1.5, "silty sand, loose", 8),
              Layer(1.5, 7.0, "sand and gravel, dense", 34), Layer(7.0, 15.0, "weathered sandstone", 50)],
              6.5, {"grading", "moisture", "sulphate"}),
@@ -65,9 +67,9 @@ BOREHOLES = [   # A-349 (fictional; deliberately incomplete for lesson D)
              Layer(3.0, 15.0, "sand and gravel, dense", 35)], None, {"grading", "moisture"}),
     Borehole("BH-08 (substation)", SITE_SUB, [Layer(0, 1.0, "silty sand", 10),
              Layer(1.0, 10.0, "sand and gravel, dense", 32)], 7.5, {"grading", "moisture", "sulphate"}),
-    Borehole("BH-09 (PV north)", (7600.0, 3000.0), [Layer(0, 0.8, "silty sand", 7),
+    Borehole("BH-09 (PV west)", (7250.0, 3000.0), [Layer(0, 0.8, "silty sand", 7),
              Layer(0.8, 6.0, "sand and gravel, dense", 29)], 6.0, {"grading", "corrosivity"}),
-    Borehole("BH-10 (PV south)", (7600.0, 2400.0), [Layer(0, 1.2, "silty sand", 6),
+    Borehole("BH-10 (PV east)", (7950.0, 2400.0), [Layer(0, 1.2, "silty sand", 6),
              Layer(1.2, 6.0, "sand and gravel, dense", 27)], 5.5, {"grading"}),
 ]
 

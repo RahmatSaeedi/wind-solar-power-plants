@@ -1,0 +1,15 @@
+% Chapter 13 (rewrite 2026-12) - ratio of the 80 m cup to the 100 m cup by direction, before July.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=58mm, xmin=0, xmax=360, ymin=0.86, ymax=0.975, xtick={0,60,...,360},
+      ytick={0.86,0.88,0.90,0.92,0.94,0.96}, yticklabel style={/pgf/number format/.cd, fixed, precision=2, zerofill},
+      xlabel={جهت باد (درجه)}, ylabel={نسبت باد $80$ به $100$ متر}]
+    \fill[cLoss!10] (axis cs:300,0.86) rectangle (axis cs:340,0.975);
+    \addplot[only marks, mark=*, mark size=1.7pt, cWind] table[x=dir, y=ratio, col sep=comma] {data/ch13r-sector.csv};
+    \node[note, text=cInk, anchor=east] at (axis cs:292,0.881) {بادسنج پشت دکل: $0.88$};
+    \node[note, text=cInk, anchor=south] at (axis cs:212,0.963) {بقیه جهت‌ها: $0.95$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

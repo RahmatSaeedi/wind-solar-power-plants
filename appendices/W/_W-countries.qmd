@@ -1,0 +1,104 @@
+### ایران {#sec-app-w-ch55}
+
+شماره گزاره‌ها با [IR-]{.ltr} آغاز می‌شود و متنشان در @sec-ch55-register است.
+
+| ناشر | متن و شماره | نشانی | خوانده‌شده | گزاره‌ها |
+|:-------------|:--------------------------|:-------------------------------------|:------------|:----------------|
+| مجلس شورای اسلامی | قانون اصلاح الگوی مصرف انرژی، ۱۳۸۹ | [[faolex.fao.org/docs/pdf/]{.ltr}](https://faolex.fao.org/docs/pdf/ira164435.pdf) [[ira164435.pdf]{.ltr}](https://faolex.fao.org/docs/pdf/ira164435.pdf) | ۱۷ نوامبر | ۰۱، ۰۶ |
+|  | قانون مانع‌زدایی از توسعه صنعت برق، ۱۴۰۱ | [[faolex.fao.org/docs/pdf/]{.ltr}](https://faolex.fao.org/docs/pdf/ira218000.pdf) [[ira218000.pdf]{.ltr}](https://faolex.fao.org/docs/pdf/ira218000.pdf) | ۲۴ دسامبر | ۰۴، ۳۷ |
+| هیأت وزیران | آیین‌نامه ماده ۴، ۱۴۰۲/۸/۱۶؛ ۱۴۶۷۹۶/ت۶۱۲۱۸هـ | [[faolex.fao.org/docs/pdf/]{.ltr}](https://faolex.fao.org/docs/pdf/ira235382.pdf) [[ira235382.pdf]{.ltr}](https://faolex.fao.org/docs/pdf/ira235382.pdf) | ۲۴ دسامبر | ۰۵؛ ۱۶ (وابسته به پروژه) |
+|  | آیین‌نامه ماده ۱۴، ۱۴۰۲/۸/۱۰؛ ۱۴۲۴۱۹/ت۶۱۱۹۸هـ | [[faolex.fao.org/docs/pdf/]{.ltr}](https://faolex.fao.org/docs/pdf/ira235384.pdf) [[ira235384.pdf]{.ltr}](https://faolex.fao.org/docs/pdf/ira235384.pdf) | ۲۴ دسامبر | ۰۲، ۳۵ |
+|  | آیین‌نامه رفع موانع احداث نیروگاه‌های تجدیدپذیر، ۱۴۰۵/۳/۲۳؛ ۲۶۰۷۳/ت۶۵۶۵۵هـ | [[dotic.ir/news/20718]{.ltr}](https://dotic.ir/news/20718) | ۲۴ دسامبر | ۰۳، ۱۰، ۱۸، ۲۳، ۲۴، ۳۲، ۳۴، ۳۶، ۳۹، ۴۶، ۵۳، ۵۸، ۶۰، ۶۱، ۶۲، ۶۸؛ ۱۲، ۲۶ (نیازمند تأیید) |
+|  | متن پیشین همان آیین‌نامه، ۱۴۰۲/۱۲/۲۳؛ ۲۳۸۷۰۰/ت۶۲۰۵۴هـ | [[dotic.ir/news/16054]{.ltr}](https://dotic.ir/news/16054) | ۲۴ دسامبر | ۰۹، ۴۳ (بی‌اثر) |
+|  | اصلاح ماده ۵، ۱۴۰۳/۳/۱۲؛ ۴۳۳۷۱/ت۶۲۶۱۳هـ | [[dotic.ir/news/16476]{.ltr}](https://dotic.ir/news/16476) | ۲۴ دسامبر | — |
+|  | اصلاحیه بزرگ، ۱۴۰۳/۹/۴؛ ۱۳۴۱۳۷/ت۶۳۳۶۵هـ | [[dotic.ir/news/17502]{.ltr}](https://dotic.ir/news/17502) | ۲۴ دسامبر | ۱۱ (بی‌اثر) |
+|  | افزودن مواد ۱۴ و ۱۵، ۱۴۰۳/۱۰/۳؛ ۱۵۰۰۹۸/ت۶۳۴۸۹هـ | [[dotic.ir/news/17680]{.ltr}](https://dotic.ir/news/17680) | ۲۴ دسامبر | — |
+|  | حذف ماده ۱۵، ۱۴۰۳/۱۱/۲۳؛ ۱۸۰۷۶۶/ت۶۳۴۸۹هـ | [[dotic.ir/news/17940]{.ltr}](https://dotic.ir/news/17940) | ۲۴ دسامبر | — |
+|  | آیین‌نامه ارزیابی اثرات زیست‌محیطی، ۱۴۰۵/۳/۴؛ ۱۷۸۸۲/ت۶۳۷۹۴هـ | [[dotic.ir/news/20604]{.ltr}](https://dotic.ir/news/20604) | ۲۴ دسامبر | ۴۴؛ ۵۹ (نیازمند تأیید) |
+| رئیس مجلس | نامه رئیس مجلس، ۱۴۰۳/۲/۲۳؛ ۹۶۰۶ | [[dotic.ir/news/16377]{.ltr}](https://dotic.ir/news/16377) | ۲۴ دسامبر | ۵۰ |
+|  | نامه رئیس مجلس، ۱۴۰۳/۵/۶؛ ۲۴۶۸۲ | [[dotic.ir/news/16898]{.ltr}](https://dotic.ir/news/16898) | ۲۴ دسامبر | ۵۰ |
+|  | نامه رئیس مجلس، ۱۴۰۳/۱۱/۱۰؛ ۷۴۹۸۷ | [[dotic.ir/news/17888]{.ltr}](https://dotic.ir/news/17888) | ۲۴ دسامبر | ۶۶ (نیازمند تأیید) |
+| دیوان عدالت اداری | رأی دیوان عدالت اداری، ۱۴۰۴/۱۰/۹؛ ۲۶۱۴۴۰۲ | [[dotic.ir/news/20746]{.ltr}](https://dotic.ir/news/20746) | ۲۴ دسامبر | ۶۳ |
+|  | رأی دیوان درباره قاعده ۱۳۹۸، ۱۴۰۵/۲/۱۳؛ ۲۸۷۸۵۶ | [[dotic.ir/news/21893]{.ltr}](https://dotic.ir/news/21893) | ۲۴ دسامبر | ۶۴ |
+| وزارت راه و شهرسازی | بخشنامه وزارت راه و شهرسازی، ۱۴۰۴/۱/۱۸؛ ۳۶۴۶/۱۰۰/۰۲ | [[dotic.ir/news/18215]{.ltr}](https://dotic.ir/news/18215) | ۲۴ دسامبر | — |
+| وزارت نیرو | نرخ خرید تضمینی، ۱۴۰۵/۱/۱۰؛ ۱۴۰۵/۱۲۵۹/۱۰۰ | [[dotic.ir/news/20295]{.ltr}](https://dotic.ir/news/20295) | ۲۴ دسامبر | ۵۴ |
+|  | سقف قیمت بازار، ۱۴۰۴/۱۲/۲۷؛ ۱۴۰۴/۱۰۹۸۸۳/۱۰۰ | [[dotic.ir/news/20250]{.ltr}](https://dotic.ir/news/20250) | ۲۴ دسامبر | ۵۷ |
+|  | پیش‌نویس جریمه تابلوی سبز، ۱۴۰۵/۷/۱ | [[dotic.ir/news/21467]{.ltr}](https://dotic.ir/news/21467) | ۲۴ دسامبر | ۵۵ (نیازمند تأیید) |
+|  | پیش‌نویس تأخیر بهره‌برداری، ۱۴۰۵/۹/۲۳ | [[dotic.ir/news/22348]{.ltr}](https://dotic.ir/news/22348) | ۲۴ دسامبر | ۵۶ (نیازمند تأیید) |
+| شرکت مدیریت منابع آب ایران | خدمت پروانه برداشت آب | [[wrm.ir/cs/GService/543/151]{.ltr}](https://wrm.ir/cs/GService/543/151) | ۱۷ نوامبر | ۲۱؛ ۲۲ (وابسته به پروژه) |
+| سازمان ملی استاندارد | فهرست واردات، آبان ۱۴۰۵، صفحه‌های ۱۷۹، ۱۸۱، ۱۹۲ | [[qa.inso.gov.ir/portal/file/]{.ltr}](https://qa.inso.gov.ir/portal/file/?1151613) [[?1151613]{.ltr}](https://qa.inso.gov.ir/portal/file/?1151613) | ۲۴ دسامبر | ۲۸، ۲۹، ۶۷ |
+|  | فهرست استانداردهای اجباری | [[nezarat.inso.gov.ir/portal/]{.ltr}](https://nezarat.inso.gov.ir/portal/file/?1127643) [[file/?1127643]{.ltr}](https://nezarat.inso.gov.ir/portal/file/?1127643) | ۲۴ دسامبر | ۲۹، ۳۰، ۴۹، ۶۵ |
+|  | صفحه نخست سازمان | [[www.inso.gov.ir]{.ltr}](https://www.inso.gov.ir/) | ۱۷ نوامبر | ۲۷ |
+| خزانه‌داری آمریکا | مقررات تحریم آمریکا درباره ایران | [[ofac.treasury.gov/sanctions-]{.ltr}](https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions) [[programs-and-country-]{.ltr}](https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions) [[information/iran-sanctions]{.ltr}](https://ofac.treasury.gov/sanctions-programs-and-country-information/iran-sanctions) | ۲۴ دسامبر | ۴۰ |
+| اتحادیه اروپا | مقررات اتحادیه اروپا؛ [2025/1975]{.ltr} | [[eur-lex.europa.eu/eli/reg/]{.ltr}](https://eur-lex.europa.eu/eli/reg/2025/1975/oj) [[2025/1975/oj]{.ltr}](https://eur-lex.europa.eu/eli/reg/2025/1975/oj) | ۱۷ نوامبر | ۴۱ |
+
+: متن‌های ایران، به ترتیب ناشر. {#tbl-app-w-ch55}
+
+### افغانستان {#sec-app-w-ch56}
+
+شماره گزاره‌ها با [AF-]{.ltr} آغاز می‌شود و متنشان در @sec-ch56-register است.
+
+| ناشر | متن و شماره | نشانی | خوانده‌شده | گزاره‌ها |
+|:-------------|:--------------------------|:-------------------------------------|:------------|:----------------|
+| وزارت آب و انرژی | قانون تنظیم خدمات انرژی برق، ۱۳۹۵؛ ترجمه انگلیسی وزارت؛ جریده ۱۲۳۱ | [[policy.asiapacificenergy.org/]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Power%20Services%20Regulation%20Act%202016.pdf) [[sites/default/files/Power%20]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Power%20Services%20Regulation%20Act%202016.pdf) [[Services%20Regulation%20]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Power%20Services%20Regulation%20Act%202016.pdf) [[Act%202016.pdf]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Power%20Services%20Regulation%20Act%202016.pdf) | ۲۴ دسامبر | ۰۵، ۰۶، ۱۳، ۲۰، ۳۷، ۵۰، ۵۲، ۵۷، ۵۹، ۶۰ (نیازمند تأیید) |
+|  | رهنمود جواز آب، مارس ۲۰۲۶ | [[mew.gov.af]{.ltr}](https://mew.gov.af/) | ۱۷ نوامبر | ۱۷ |
+|  | مناقصه خط، نوامبر ۲۰۲۶ | [[mew.gov.af]{.ltr}](https://mew.gov.af/) | ۱۷ نوامبر | ۱۱ |
+|  | قانون تنظیم امور آب، جریده ۱۳۶۷ | [[mew.gov.af]{.ltr}](https://mew.gov.af/) | ۱۷ نوامبر | ۱۹ (نیازمند تأیید) |
+|  | خبرهای وزارت | [[mew.gov.af]{.ltr}](https://mew.gov.af/) | ۱۷ نوامبر | ۰۱ |
+| اداره ملی حفاظت محیط زیست | مقرره ارزیابی اثرات محیط زیستی و اجتماعی، ۱۳۹۶/۹/۱۸؛ جریده ۱۲۷۶ | [[faolex.fao.org/docs/pdf/]{.ltr}](https://faolex.fao.org/docs/pdf/afg217880.pdf) [[afg217880.pdf]{.ltr}](https://faolex.fao.org/docs/pdf/afg217880.pdf) | ۲۴ دسامبر | ۳۴، ۳۵، ۶۲؛ ۵۳ (بی‌اثر)؛ ۳۶، ۴۵، ۴۶، ۴۷، ۵۴، ۵۵، ۵۶، ۵۸، ۶۱، ۶۳ (نیازمند تأیید) |
+|  | فهرست قوانین و اجازه‌نامه‌های اداره محیط زیست | [[nepa.gov.af/showDariPage/25]{.ltr}](https://nepa.gov.af/showDariPage/25) [[nepa.gov.af/showDariPage/56]{.ltr}](https://nepa.gov.af/showDariPage/56) | ۲۴ دسامبر | ۰۷، ۳۴، ۶۲؛ ۴۸ (نیازمند تأیید) |
+| معاونت اقتصادی ریاست وزرا | قراردادها و راه تأیید | [[dpmea.gov.af/node/1852]{.ltr}](https://dpmea.gov.af/node/1852) [[dpmea.gov.af/node/2580]{.ltr}](https://dpmea.gov.af/node/2580) [[dpmea.gov.af/node/2613]{.ltr}](https://dpmea.gov.af/node/2613) [[dpmea.gov.af/index.php/]{.ltr}](https://dpmea.gov.af/index.php/Committee8) [[Committee8]{.ltr}](https://dpmea.gov.af/index.php/Committee8) | ۱۷ نوامبر | ۰۲، ۰۳، ۱۱، ۳۲، ۳۳؛ ۲۹ (نیازمند تأیید) |
+| اداره ملی استاندارد | اداره استاندارد | [[asqa.gov.af]{.ltr}](https://asqa.gov.af/) [[committee.iso.org/member/]{.ltr}](https://committee.iso.org/member/513271.html) [[513271.html]{.ltr}](https://committee.iso.org/member/513271.html) | ۱۷ نوامبر | ۰۸؛ ۶۴ (نیازمند تأیید) |
+| خزانه‌داری آمریکا | مجوز عمومی و پرسش [992]{.ltr}؛ [GL 20]{.ltr} | [[ofac.treasury.gov/sanctions-]{.ltr}](https://ofac.treasury.gov/sanctions-programs-and-country-information/afghanistan-related-sanctions) [[programs-and-country-]{.ltr}](https://ofac.treasury.gov/sanctions-programs-and-country-information/afghanistan-related-sanctions) [[information/afghanistan-]{.ltr}](https://ofac.treasury.gov/sanctions-programs-and-country-information/afghanistan-related-sanctions) [[related-sanctions]{.ltr}](https://ofac.treasury.gov/sanctions-programs-and-country-information/afghanistan-related-sanctions) [[ofac.treasury.gov/faqs/992]{.ltr}](https://ofac.treasury.gov/faqs/992) | ۲۴ دسامبر | ۲۵ |
+| دولت بریتانیا | مقررات بریتانیا، صفحه فهرست؛ [SI 2020/948]{.ltr} | [[www.legislation.gov.uk/uksi/]{.ltr}](https://www.legislation.gov.uk/uksi/2020/948/contents) [[2020/948/contents]{.ltr}](https://www.legislation.gov.uk/uksi/2020/948/contents) | ۲۴ دسامبر | ۲۶ (نیازمند تأیید) |
+| برنامه کارک | ده شبکه جدا، گزارش مشاوران؛ [TA 8727]{.ltr} | [[www.carecprogram.org/]{.ltr}](https://www.carecprogram.org/uploads/CAREC_TA8727_CountryReport_Afghanistan.pdf) [[uploads/CAREC_TA8727_]{.ltr}](https://www.carecprogram.org/uploads/CAREC_TA8727_CountryReport_Afghanistan.pdf) [[CountryReport_Afghanistan.pdf]{.ltr}](https://www.carecprogram.org/uploads/CAREC_TA8727_CountryReport_Afghanistan.pdf) | ۲۴ دسامبر | ۵۱ (نیازمند تأیید) |
+| سازمان امنیت و همکاری اروپا | بخش‌های شبکه، گزارش ۲۰۲۴ | [[www.osce.org/files/f/]{.ltr}](https://www.osce.org/files/f/documents/5/e/564931.pdf) [[documents/5/e/564931.pdf]{.ltr}](https://www.osce.org/files/f/documents/5/e/564931.pdf) | ۱۷ نوامبر | ۱۰ (نیازمند تأیید) |
+| آژانس پناهندگی اتحادیه اروپا | بازبینی قانون‌های پیشین، گزارش فوریه ۲۰۲۶ | [[www.euaa.europa.eu/coi-]{.ltr}](https://www.euaa.europa.eu/coi-report-afghanistan-country-focus/122-nature-issued-instructions) [[report-afghanistan-country-]{.ltr}](https://www.euaa.europa.eu/coi-report-afghanistan-country-focus/122-nature-issued-instructions) [[focus/122-nature-issued-]{.ltr}](https://www.euaa.europa.eu/coi-report-afghanistan-country-focus/122-nature-issued-instructions) [[instructions]{.ltr}](https://www.euaa.europa.eu/coi-report-afghanistan-country-focus/122-nature-issued-instructions) | ۱۷ نوامبر | — |
+
+: متن‌های افغانستان، به ترتیب ناشر. {#tbl-app-w-ch56}
+
+متن این گزاره‌ها را خوانده‌ایم، ولی نشانه کافی از کاربرد امروزشان نداریم. برای همین «نیازمند تأیید» مانده‌اند: ۰۵، ۰۶، ۱۳، ۲۰، ۳۶، ۳۷، ۴۵، ۴۶، ۴۷، ۵۰، ۵۲، ۵۴، ۵۵، ۵۶، ۵۷، ۵۸، ۵۹، ۶۰، ۶۱، ۶۳.
+
+### تاجیکستان {#sec-app-w-ch57}
+
+شماره گزاره‌ها با [TJ-]{.ltr} آغاز می‌شود و متنشان در @sec-ch57-register است.
+
+| ناشر | متن و شماره | نشانی | خوانده‌شده | گزاره‌ها |
+|:-------------|:--------------------------|:-------------------------------------|:------------|:----------------|
+| وزارت انرژی و منابع آب | قواعد ۴۴۹ و نمونه‌قرارداد، ۱ ژوئیه ۲۰۲۶؛ [449]{.ltr}؛ [Pravila postupleniya energii ... VIE; Tipovoy dogovor]{.ltr} | [[www.mewr.tj]{.ltr}](https://www.mewr.tj/) | ۲۴ دسامبر | ۰۷، ۱۲، ۲۳، ۲۴، ۲۵، ۲۶، ۳۲، ۴۰، ۴۶، ۴۹، ۵۰، ۶۲، ۶۳، ۶۴، ۷۶، ۷۷، ۷۸، ۷۹، ۸۰، ۸۱، ۸۲، ۸۹، ۹۰، ۹۲؛ ۴۱، ۷۴ (نیازمند تأیید)؛ ۱۳ (وابسته به پروژه) |
+|  | سند مناقصه سغد، ۲۱ اوت ۲۰۲۴؛ [Tajikistan Solar IPP Tender, Request for Qualification]{.ltr} | [[mewr.tj/wp-content/uploads/]{.ltr}](https://mewr.tj/wp-content/uploads/2024/08/Project-Sughd_RFQ.pdf) [[2024/08/Project-Sughd_RFQ.pdf]{.ltr}](https://mewr.tj/wp-content/uploads/2024/08/Project-Sughd_RFQ.pdf) | ۲۴ دسامبر | ۰۱، ۰۲، ۰۳، ۱۰، ۱۴، ۲۰، ۳۳، ۵۴، ۶۱ |
+| مرکز ملی قانون‌گذاری | قانون جامع محیط زیست، ۲۱ اکتبر ۲۰۲۶؛ [2299]{.ltr}؛ [Kodeksi ekologii Jumhurii Tojikiston]{.ltr} | [[mmk.tj]{.ltr}](http://mmk.tj/system/files/Legislation/%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81%D0%B8%20%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8_tj.pdf) | ۲۴ دسامبر | ۰۹، ۵۶، ۵۸، ۶۶، ۶۷، ۶۸، ۸۳، ۸۴، ۸۵؛ ۵۷ (بی‌اثر)؛ ۷۵ (نیازمند تأیید) |
+|  | قانون زمین، ۱۹۹۶، با اصلاح ۲۰۲۳؛ [326]{.ltr}؛ [Kodeksi zamini Jumhurii Tojikiston]{.ltr} | [[mmk.tj]{.ltr}](http://mmk.tj/system/files/Legislation/326%D1%82%D1%87.pdf) | ۲۴ دسامبر | ۳۶، ۶۰، ۶۹، ۷۰، ۹۱ |
+|  | قانون آب، ۲۰۲۰؛ [1688]{.ltr}؛ [Kodeksi obi Jumhurii Tojikiston]{.ltr} | [[mmk.tj]{.ltr}](http://mmk.tj/content/%D0%BA%D0%BE%D0%B4%D0%B5%D0%BA%D1%81%D0%B8-%D0%BE%D0%B1%D0%B8-%D2%B7%D1%83%D0%BC%D2%B3%D1%83%D1%80%D0%B8%D0%B8-%D1%82%D0%BE%D2%B7%D0%B8%D0%BA%D0%B8%D1%81%D1%82%D0%BE%D0%BD) | ۲۴ دسامبر | ۳۱ |
+|  | قانون نظام مجوزها، با اصلاح ۲۰۲۶؛ [1968]{.ltr}؛ [Dar borai nizomi ijozatdihi]{.ltr} | [[mmk.tj/system/files/]{.ltr}](http://mmk.tj/system/files/Legislation/1968_tj.pdf) [[Legislation/1968_tj.pdf]{.ltr}](http://mmk.tj/system/files/Legislation/1968_tj.pdf) | ۲۴ دسامبر | ۷۲؛ ۱۱ (نیازمند تأیید) |
+|  | قانون تجدیدپذیر، با اصلاح ۲۰۱۵؛ [587]{.ltr}؛ [Dar borai istifodai manbahoi barqarorshavandai energiya]{.ltr} | [[mmk.tj/system/files/]{.ltr}](http://mmk.tj/system/files/Legislation/587_tj.pdf) [[Legislation/587_tj.pdf]{.ltr}](http://mmk.tj/system/files/Legislation/587_tj.pdf) | ۲۴ دسامبر | ۴۵، ۶۵، ۸۰ |
+|  | قانون سرمایه‌گذاری؛ [1299]{.ltr}؛ [Dar borai sarmoyaguzori]{.ltr} | [[mmk.tj/system/files/]{.ltr}](http://mmk.tj/system/files/Legislation/1299_tj.pdf) [[Legislation/1299_tj.pdf]{.ltr}](http://mmk.tj/system/files/Legislation/1299_tj.pdf) | ۲۴ دسامبر | ۵۱، ۵۳ |
+|  | قانون موافقت‌نامه سرمایه‌گذاری؛ [944]{.ltr}؛ [Dar borai sozishnomai sarmoyaguzori]{.ltr} | [[mmk.tj/system/files/]{.ltr}](http://mmk.tj/system/files/Legislation/944_tj.pdf) [[Legislation/944_tj.pdf]{.ltr}](http://mmk.tj/system/files/Legislation/944_tj.pdf) | ۲۴ دسامبر | ۷۳، ۸۶ |
+|  | قانون صرفه‌جویی انرژی، ۱۰۱۸ | [[mmk.tj/system/files/]{.ltr}](http://mmk.tj/system/files/Legislation/1018_tj.pdf) [[Legislation/1018_tj.pdf]{.ltr}](http://mmk.tj/system/files/Legislation/1018_tj.pdf) | ۲۴ دسامبر | ۱۷ |
+|  | اصلاح آن، ۲۰۲۲، ۱۹۱۱ | [[faolex.fao.org]{.ltr}](https://faolex.fao.org/) | ۲۴ دسامبر | ۱۷ |
+|  | قانون میراث فرهنگی، با اصلاح ۲۰۱۷؛ [178]{.ltr}؛ [Dar borai hifz va istifodai ob'ekthoi merosi ta'rikhiyu farhangi]{.ltr} | [[mmk.tj/system/files/]{.ltr}](http://mmk.tj/system/files/Legislation/178_tj.pdf) [[Legislation/178_tj.pdf]{.ltr}](http://mmk.tj/system/files/Legislation/178_tj.pdf) | ۲۴ دسامبر | ۵۹ |
+|  | قانون انرژی، متن ۲۰۱۳، ۳۳ | [[policy.asiapacificenergy.org/]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Law%20No.%2033%20of%202000%20on%20Energy%20%282013%20Ed.%29%28RU%29.pdf) [[sites/default/files/Law%20]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Law%20No.%2033%20of%202000%20on%20Energy%20%282013%20Ed.%29%28RU%29.pdf) [[No.%2033%20of%202000%20on%20]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Law%20No.%2033%20of%202000%20on%20Energy%20%282013%20Ed.%29%28RU%29.pdf) [[Energy%20%282013%20]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Law%20No.%2033%20of%202000%20on%20Energy%20%282013%20Ed.%29%28RU%29.pdf) [[Ed.%29%28RU%29.pdf]{.ltr}](https://policy.asiapacificenergy.org/sites/default/files/Law%20No.%2033%20of%202000%20on%20Energy%20%282013%20Ed.%29%28RU%29.pdf) | ۲۴ دسامبر | ۰۶، ۸۸ |
+|  | اصلاح آن، ۲۰۲۲، ۱۹۰۹ | [[faolex.fao.org/docs/pdf/]{.ltr}](https://faolex.fao.org/docs/pdf/taj221527.pdf) [[taj221527.pdf]{.ltr}](https://faolex.fao.org/docs/pdf/taj221527.pdf) | ۱۷ نوامبر | ۰۶ |
+| مؤسسه ساختمان قزاقستان | آیین‌نامه لرزه‌ای ۲۰۱۸؛ [SNiP RT 22-07-2018]{.ltr}؛ [Seysmostoykoe stroitelstvo]{.ltr} | [[kazniisa.kz]{.ltr}](https://kazniisa.kz/) | ۲۴ دسامبر | ۳۴، ۷۱ |
+| دولت تاجیکستان | مصوبه تعرفه برق، ۲۹ دسامبر ۲۰۲۵؛ [709]{.ltr}؛ [O tarifakh na elektricheskuyu i teplovuyu energiyu]{.ltr} | [[cawater-info.net]{.ltr}](https://cawater-info.net) | ۲۴ دسامبر | ۰۴، ۴۸ |
+| شرکت برق تاجیک | صفحه نخست شرکت | [[barqitojik.tj]{.ltr}](https://barqitojik.tj/) | ۲۴ دسامبر | ۰۲ |
+| شرکت شبکه انتقال | صفحه نخست شرکت | [[shib.tj]{.ltr}](https://shib.tj/) | ۲۴ دسامبر | ۰۳ |
+| کمیته وضعیت اضطراری | هشدار سیلاب گلی؛ [Kumitai holathoi favqulodda]{.ltr} | [[khf.tj]{.ltr}](https://khf.tj/) | ۲۴ دسامبر | ۳۵ |
+| نهاد استاندارد | صفحه نخست نهاد | [[standard.tj]{.ltr}](https://standard.tj/) | ۱۷ نوامبر | ۰۸ (نیازمند تأیید) |
+| کمیته سرمایه‌گذاری | صفحه نخست کمیته | [[investcom.tj]{.ltr}](https://investcom.tj/) | ۲۴ دسامبر | ۱۰ |
+| بانک توسعه آسیایی | پیش‌نویس کد شبکه، ۲۰۱۸؛ [TA 43150]{.ltr}؛ [Grid Code, consultant's draft]{.ltr} | [[www.adb.org/sites/default/]{.ltr}](https://www.adb.org/sites/default/files/project-documents/43150/43150-022-tacr-en.pdf) [[files/project-documents/]{.ltr}](https://www.adb.org/sites/default/files/project-documents/43150/43150-022-tacr-en.pdf) [[43150/43150-022-tacr-en.pdf]{.ltr}](https://www.adb.org/sites/default/files/project-documents/43150/43150-022-tacr-en.pdf) | ۱۷ نوامبر | ۲۱ (نیازمند تأیید) |
+
+: متن‌های تاجیکستان، به ترتیب ناشر. {#tbl-app-w-ch57}
+
+### گزاره‌های بی‌نشانی {#sec-app-w-none}
+
+این گزاره‌ها بر متن رسمی تکیه ندارند. در دفتر هر فصل نوشته‌ایم از چه کسی باید پرسید.
+
+| چرا نشانی ندارد | ایران | افغانستان | تاجیکستان |
+|:---------------------|:--------------------|:--------------------|:--------------------|
+| فقط خبر | ۰۷، ۱۳، ۱۷، ۲۰ | ۱۵، ۲۲، ۲۸، ۳۹، ۴۱، ۴۲، ۴۳ | ۰۵، ۱۵، ۱۶، ۱۹، ۲۷، ۲۸، ۲۹، ۳۰، ۳۹، ۵۲، ۵۵ |
+| پایگاه یا متن باز نشد | ۲۵، ۴۸ | ۰۹، ۳۱، ۳۸، ۴۰، ۴۹ | — |
+| منبع ثانوی | ۱۵، ۵۱، ۵۲ | ۱۶، ۲۱، ۲۷، ۴۴ | ۴۲، ۴۳ |
+| متنی پیدا نشد، یا پاسخ در متن نیست | ۰۸، ۱۴، ۱۹، ۳۱، ۳۳، ۳۸، ۴۲، ۴۵، ۴۷ | ۰۴، ۱۲، ۱۴، ۱۸، ۲۳، ۲۴، ۳۰ | ۱۸، ۲۲، ۳۷، ۳۸، ۴۴، ۴۷، ۸۷ |
+
+: گزاره‌هایی که متن رسمی آن‌ها در دست نیست یا پاسخ را ندارد. {#tbl-app-w-none}

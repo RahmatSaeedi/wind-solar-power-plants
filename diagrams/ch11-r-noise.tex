@@ -1,0 +1,17 @@
+% Chapter 11 - sound pressure level of one turbine against distance, normal and quiet mode.
+% Data: ch11-noise.csv (companion/ch11/lab_f.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xmin=300, xmax=2000, ymin=25, ymax=50,
+      xlabel={فاصله از پای برج، $\text{m}$}, ylabel={تراز صدا، $\mathrm{dB}(\mathrm{A})$},
+      xtick={500,1000,1500,2000}, ytick={30,40,50}, restrict x to domain=300:2000]
+    \addplot[sWind, line width=1.4pt] table[x=d, y=full, col sep=comma] {data/ch11-noise.csv};
+    \addplot[sPV] table[x=d, y=quiet, col sep=comma] {data/ch11-noise.csv};
+    \fill[cInk] (axis cs:600,41.1) circle (2.2pt) (axis cs:1500,31.5) circle (2.2pt);
+    \node[note, text=cInk, anchor=south west] at (axis cs:620,41.3) {نزدیک‌ترین خانه، $41$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1230,35.0) {کار عادی};
+    \node[note, text=cInk, anchor=north east] at (axis cs:1000,33.0) {حالت کم‌صدا، دو دسی‌بل کمتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=0.8pt] (0,0) circle (2.2);
+  \foreach \h in {1,...,12} {\pgfmathsetmacro{\a}{90-30*\h} \node[font=\footnotesize, text=cMuted] at (\a:2.55) {\h};}
+  \draw[->, line width=1.6pt, cInk] (0,0) -- (90:2.0); \draw[->, line width=1.6pt, cLoad, densely dashed] (0,0) -- (120:1.7);
+  \draw[cInkB] (90:0.8) arc (90:120:0.8); \node[font=\footnotesize, text=cInk] at (105:1.08) {$30^\circ$};
+  \node[note, text=cInk] at (0.95,1.2) {$132\,\text{kV}$}; \node[note, text=cInk] at (-1.35,0.45) {$33\,\text{kV}$};
+  \begin{scope}[shift={(6.0,1.0)}, line width=1pt]
+    \draw[cInk] (0,0) -- (90:0.9) (0,0) -- (210:0.9) (0,0) -- (330:0.9); \draw[cInk, line width=0.7pt] (0,0) -- (1.25,0); \draw[cInk, line width=0.7pt, fill=white] (1.32,0) circle (0.07); \node[font=\footnotesize, text=cInk] at (1.62,0) {N};
+    \node[note, text=cInk, text width=34mm] at (0.1,-1.75) {فشار قوی: ستاره با نقطه ستاره بیرون‌آمده (YN)};
+  \end{scope}
+  \begin{scope}[shift={(10.2,1.0)}, line width=1pt]
+    \draw[cLoad] (90:0.9) -- (210:0.9) -- (330:0.9) -- cycle; \draw[->, cPV, line width=0.8pt] (0.28,-0.1) arc (0:300:0.28);
+    \node[note, text=cInk, text width=36mm] at (0,-1.75) {فشار ضعیف: مثلث (d)؛ جریان هارمونیک سوم درون آن می‌چرخد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

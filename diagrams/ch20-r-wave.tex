@@ -1,0 +1,16 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/planner.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \k/\n/\s/\e in {0/{۱. موج نخست}/sInk/{sin(180*\x)},
+      1/{۲. نیم دوره دیرتر: وارونه}/sLoss/{(\x<1 ? 0 : -sin(180*\x))},
+      2/{۳. پس از کم کردن: همان موج نخست}/sBESS/{(\x<1 ? 0 : sin(180*\x))}}
+    {\begin{scope}[yshift=-19mm*\k]
+      \draw[draw=cRule, line width=0.5pt] (0,0) -- (8,0);
+      \draw[\s, solid, samples=161, domain=0:4] plot ({2*\x},{0.6*\e});
+      \node[note, font=\small, anchor=west, text width=36mm, align=right] at (8.4,0) {\n};
+    \end{scope}}
+  \draw[dimline] (0,-1.05) -- (2,-1.05);
+  \node[note, font=\small, anchor=west] at (2.1,-1.05) {تأخیر: نیم دوره};
+\end{tikzpicture}}
+\end{document}

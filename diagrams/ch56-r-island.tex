@@ -1,0 +1,21 @@
+% Chapter 56 (rewrite 2026-12) - loss of 100 MW in two sections and beside a large neighbour
+% Numbers: companion/ch56/lessons.py (islands); model of chapter 28
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=74mm, xmin=0, xmax=25, ymin=46.4, ymax=50.3,
+      xlabel={زمان پس از قطع، $\text{s}$}, ylabel={بسامد، $\text{Hz}$}, ytick={47,48,49,50}]
+    \addplot[sLoss] table[x=t, y=a, col sep=comma] {data/ch56-r-freq.csv};
+    \addplot[sWind] table[x=t, y=b, col sep=comma] {data/ch56-r-freq.csv};
+    \addplot[sBESS] table[x=t, y=c, col sep=comma] {data/ch56-r-freq.csv};
+    \draw[sLimit] (axis cs:0,49) -- (axis cs:25,49);
+    \node[note, anchor=south east] at (axis cs:24.8,49.02) {حد فرضی ما};
+    \node[note, anchor=west, text=cLoss] at (axis cs:12.5,47.15) {بخش $600\,\text{MW}$};
+    \node[note, anchor=west, text=cWind] at (axis cs:12.5,48.42) {بخش $1000\,\text{MW}$};
+    \node[note, anchor=north, text=cBESS] at (axis cs:18,49.85) {همگام با همسایه $20\,\text{GVA}$};
+    \draw[->, cInk] (axis cs:3.6,49.45) node[note, anchor=west] {۱. شیب آغاز: لختی} -- (axis cs:0.75,49.4);
+    \fill[cInk] (axis cs:4.9,46.81) circle (1.8pt);
+    \node[note, anchor=north west] at (axis cs:5.2,46.9) {۲. کف بسامد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

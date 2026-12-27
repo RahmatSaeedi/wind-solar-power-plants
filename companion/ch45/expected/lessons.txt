@@ -1,0 +1,203 @@
+# address
+product: module_v=166.4, module_kwh=52.25, rack_kwh=418, box_mwh=5.016, all_mwh=40.128, cells=39936, racks=96, modules=768
+window: lo=1040, hi=1497.6, hi_sheet=1518.4, nom=1331.2
+density: cell=182.69, box=132, cells_t=27.456, share=72.253, module_cells_kg=286
+lots: needed=19.968, per_box=2.496, per_rack=4.8077
+# meeting
+halls: seats=104, guests=100, worst=-2, hall=6
+margin figure: smallest=0.17676, at=0.92
+# rest
+slope 30 %: mv_per_point=1.0484
+rest 11 mA 7 d: ah=1.848, points=0.58854, mv=0.61922, k=0.08846
+rest 11 mA 3 d: ah=0.792, points=0.25223, mv=0.26483, k=0.088276
+rest 35 mA 7 d: ah=5.88, points=1.8726, mv=1.9882, k=0.28403
+rest 35 mA 3 d: ah=2.52, points=0.80255, mv=0.84556, k=0.28185
+rest 60 mA 7 d: ah=10.08, points=3.2102, mv=3.4485, k=0.49265
+rest 60 mA 3 d: ah=4.32, points=1.3758, mv=1.4553, k=0.48509
+apart 7 d: sigmas=11.408, limit=1.5, miss_old=2.3685e-05, miss=2.3685e-05, false=2.1383e-10, z=11.408, miss_z=1.307e-15, false_z=0.46526
+apart 3 d: sigmas=4.8394, limit=0.64286, miss_old=1, miss=0.045593, false=1.6314, z=4.8394, miss_z=0.090219, false_z=0.46526
+limit rate: mv_day=0.21429, leak=26.733, leak3=62.389
+temperature: mv_per_k=0.1, two_k=0.2, share=0.7552, rejected=137.92, percent=6.8962, missed=49.102
+search limit: mean_ma=28.469, counted_ma=26.733, miss25=75.215, miss35=9.0219
+# lot_lines
+lot: median=0.26213, mad=0.082029, sd=0.12162, top=0.91, over_limit=0, over_scaled=1, over_z=1, z412=5.3272, second=2.8683, z_limit_mv=0.68778
+lot figure: shown=400, hidden_above=3
+seven: median=0.27, mad=0.04, z=10.792
+estimate factory: ma=37.849, sd=4.9911, extra=26.947
+# receiving
+receiving one: n=50, p=0.025, miss=0.975, hours=50
+receiving 1 bad: seen=0.025
+receiving 5 bad: seen=0.11902
+receiving 90 %: cells=738
+pairs: sd=0.8, se=0.11314, band=0.22627, offset=1.1, ratio=9.7227
+# matching
+weakest: of52=2.2643, of416=2.9803, rack=308.04, module=309.47
+racks of 416: arrival=308.05, sorted=312.31, gain=4.2587, percent=1.3825
+hand: arrival=310.5, sorted=313
+mixing: racks_mixed=96, cells_each=20.833, racks_kept=4.8077
+# welds
+weld heat: good=0.51842, bad=1.5812, worst_ratio=3.05
+weld neighbours: pairs=101, chance=0.019608, all=5151
+weld sample: miss10=0.81266
+weld chart: day=2040, mean=8.16, ucl=16.713, sd=2.8509
+weld gauge: a=20.8, b=25.2, between=4.4
+# sensors
+8 sensors: unseen=1.6, margin=4.6, hottest=54.6, highest=50.4
+4 sensors: unseen=2.8, margin=5.8, hottest=55.8, highest=49.2
+sensor assumption: zero_at=0.5, with_half=55
+row 8: far=4, even=3
+row 4: far=7, even=6
+wrong setting: hottest=62.6, over=7.6
+broken wire: module=171.6, pair=6.6, average=3.3
+# settings
+read ten racks: miss=0.80154
+ageing 58: factor=1.5431
+winter: kw=30, kwh=300, mwh=2.4
+fat hours: total=38, names=8, week=4.2105, weeks8=1.9
+fat leak: hours=38, points=0.29045, mv=0.29061
+# age
+store 3 months 25 C: loss=0.84
+store 6 months 25 C: loss=1.1879
+store 12 months 25 C: loss=1.68
+store 12 months 25 C 50 %: loss=2
+store 12 months 35 C 50 %: loss=3.7611
+store 12 months 35 C 30 %: loss=3.1593
+store 12 months 15 C 30 %: loss=0.85504
+root: three=0.5, k=1.68
+age C1: oldest=40, newest=38, months=9.0268, loss=1.4567
+age C5: oldest=35, newest=32, months=7.6496, loss=1.341
+age C8: oldest=30, newest=28, months=6.637, loss=1.2491
+wip: cells_day=2000, week=14000, mwh=14.067, three=6000
+# waiting
+drain healthy: ma=11, ah=78.5, days=297.35
+drain healthy + bms: ma=61, ah=78.5, days=53.62
+drain leaker: ma=35, ah=78.5, days=93.452
+drain leaker + bms: ma=85, ah=78.5, days=38.48
+drain check: left30=24.955, left30_bad=13.949, left30_bms=2.0255
+ship: mwh=1.5048
+# site
+after wait: ok=24.955, bad=13.949, behind=11.006, mv=21.028
+site 35 mA: rate=0.19232, three=0.57695, days=31.198
+site 60 mA: rate=0.39265, three=1.1779, days=15.281
+site 150 mA: rate=1.1138, three=3.3415, days=5.3868
+site 300 mA: rate=2.3158, three=6.9475, days=2.5909
+first balancing: ah=34.56, hours=345.6, days_simple=14.4, days=18.947, others=1.3083
+top of first charge: soc=78.994, v90=3.3105, v_bad=3.2803, mv=30.218, v25=3.2243, v14=3.2032
+alarm clears: hours=1.1, one_h=30.017, day=25.8
+unsupplied 10: ok=21.134, bad=10.127, mv=37.059, per_day=0.38217
+unsupplied 20: ok=17.312, bad=6.3057, mv=78.738, per_day=0.38217
+first charge: mwh=24.077, hours=2.4077
+# weak
+day 22: net=0.11975, behind=2.6344, mv=29.413, mv_top=12.534, kwh=11.012, percent=3.293
+alarm: floor_day=23, before=29.413, top_day=91, empty_day=83.511
+low capacity: floor=8.3673, behind=1.6327, mv=16.114
+high resistance: mv=12.075, r_extra=0.3
+# logs
+rack 35 and 11 mA: first=0, second=2, others=2
+rack 35 and 30 mA: first=0, second=1.2, others=2
+rack 35 and 25 mA: first=0, second=2, others=2
+rack 60 and 35 mA: first=0, second=2, others=2
+scatter 0.2 mA: hours=0.13989, minutes=8.3935, highest=0.19988, false=0, with16=1.1994, with35=2, found=2
+scatter 1 mA: hours=0.69946, minutes=41.968, highest=0.99939, false=0, with16=1.1969, with35=2, found=2
+one day: up=0.576, down=0.2, before=0.336, after=0.184, end=0.376
+# hide
+hidden: extra=8.3333, leak=19.333
+log 16 mA: need_ah=0.12, need_h=1.2, seen_h=1.2, net=0, month=0
+log 35 mA: need_ah=0.576, need_h=5.76, seen_h=2, net=0.11975, month=3.5924
+log 60 mA: need_ah=1.176, need_h=11.76, seen_h=2, net=0.31083, month=9.3248
+# trend
+trend: g8=0.98432, g22=2.7398, rate=0.12539, ah=0.39372, leak=35.738
+trend error: first=1.836, last=1.2262, bleed=0.83333, healthy=1, u=2.563, two_mv_points=0.21923
+two routes: factory=37.849, uf=4.9911, log=35.738, ul=2.563, diff=2.1107, udiff=5.6107, ratio=0.37619
+true gaps: v8=8.7323, v22=29.413
+# soc_error
+soc error 10 %: slope=8.1824, two_mv=0.24443, five_mv=0.61106
+soc error 20 %: slope=1.5896, two_mv=1.2582, five_mv=3.1455
+soc error 30 %: slope=1.0484, two_mv=1.9077, five_mv=4.7692
+soc error 50 %: slope=1.0006, two_mv=1.9989, five_mv=4.9972
+soc error 70 %: slope=1.0346, two_mv=1.9332, five_mv=4.8329
+soc error 80 %: slope=1.4211, two_mv=1.4073, five_mv=3.5183
+soc error 90 %: slope=6.1303, two_mv=0.32625, five_mv=0.81562
+late: d14=5.5947, d30=11.709
+days: rate=0.38217, start=0.24443, days=7.2104, plan=2.9196
+floor: three=1.2038, floor=10.604
+visit: cell_mwh=16.051, out=14.885, back=17.308, loss=2.4232, cost=0.16962, year=8.8203
+# trace
+racks rest: n=15, first=C5-R01, last=C6-R03, cells=6000
+racks lot: n=5, first=C5-R01, last=C5-R05, cells=2000
+racks winder: n=11, first=C3-R05, last=C5-R05, cells=4000
+union: n=21, of=96, percent=21.875, released=6, kept=15, boxes=C5+C6, kept_mwh=6.27
+mixed: cells_each=62.5, racks=96
+0412: k=20412
+# others
+others: rate=1.5, expected=9, caught=2, left=7, still=6
+others range: lo=4, hi=14, left_lo=1, left_hi=11, three_or_less=0.021226
+search: found=4, total=7, p_le7=0.3239
+cost rest test at the maker: ku=0.05, times=1
+cost receiving: ku=0.15, times=3
+cost module: ku=1, times=20
+cost factory test: ku=4, times=80
+cost site: ku=12, times=240
+cost operation: ku=25, times=500
+cost after an incident: ku=400, times=8000
+cost of the escapes: cells=5, ku=125, still=2, still_ku=50
+second factory racks: n=29, first=C6-R08, last=C8-R12
+# replace
+new module: ah=62.8, days=314, nonstop=26.167
+module energy: kwh=52.25, v=166.4, at30=15.675
+aged rack: old=282.6, new=314, wasted=31.4, percent=10
+spares: year=3.6864, lead=1.1343, two=0.89342, one=0.6865, stock=3
+# paper
+five samples: bound=0.45072
+runaway: kj=3617.3, hundred=550, half=3.2884
+# years
+counter: mwh=2.3436e+05, one=2343.6, months=2.4
+end mass: cells_t=219.65, box_cells=27.456, box_other=10.544
+left energy: mwh=4.0128, box=501.6
+data: raw_kb_s=92.16, raw_tb_year=2.9064, summary_mb_day=0.79872, summary_gb_year=0.29153
+# simulator
+sim hand: asked=10, took=2, refused=8, soc=0.9
+sim fault: soc=0.9, error=8
+sim random good: runs=200, window=0, balance=0
+sim random faulty: runs=200, window=0, balance=105
+# small_print
+pulse: at21=0.265, at29=0.235, limit=0.265, back=0.25
+swell: free=112.32
+spread: hot=9.2846, cool=6.3246
+coulombic 0.9999: cycles=2000
+coulombic 0.99995: cycles=4000
+six months: now=3.182, line=127.28, root=20.125, per_year=6.364
+wet: dry=5, one=0.54299, half=10, half_wet=0.57416
+contactor: ops=14600
+excursion: inside=T3+T4+T5+T6+T7, entered=T6+T7, cells=1250, missed=750
+# worked
+one box: nominal=5.016, window=4.0128, out=3.7213, back=4.3271, crate=0.49841, hours=1.4885, year5=3.3492
+station: ah_day=0.24, bleed=0.2, net=0.04, month=1.2, limit_ma=8.3333
+station step: ah=5.76, points=5.76, usable=74.24
+# project
+BM rest: healthy=0.44183, k=0.21, limit=1.0714, z=5.068, leak=26.201, u=2.9944, miss=0.44239
+BM lot: limit=0.21429, k_healthy=0.088367
+BM balance: extra=15.201, need_h=3.6482, net=0.052491, alarm=51, early=37, late=96, points30=2.6737
+BM wait: days=45, ok=26.217, bad=21.057, mv=6.4713, bms=9.0191, bad_bms=3.8599
+BM setting: highest=49.2, trip50=55.8
+BM racks: n=5, first=C9-R01, last=C9-R05, all=12
+# exercises
+x leak: ah=4.8, points=1.5287, mv=1.6188
+x points: ma=7.7778
+x days: sep=4.7151, k=0.20153
+x weld: w=1.1664, year=1.1664
+x rack: v=1228.8, hi=1382.4, kwh=385.84
+x sensor: high=55
+x drain: days=42.424
+x age: four=0.96995, sixteen=1.9399
+x hide: hours=0.96, limit=18.75
+x gap: rate=0.16561, days=60.385
+x soc: mid=3, floor=0.36664, days=15.845
+x others: mean=8, none=0.00033546, left=5
+x zero: n=148.28, ten=0.25887
+x spare: p1=0.80879, p2=0.95258
+x replace: days=188.4
+x energy: usable=3.7228, two=7.4457, crate=0.49801
+x seat: worst=1
+x robust: median=0.45, mad=0.02, z=8.7684, sd=0.092466, plain=2.5955
+x capacity: floor=6.6667, mv=40.71

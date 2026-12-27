@@ -1,0 +1,15 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=110mm, height=66mm, ybar, bar width=9mm, ylabel={جریان خط (A)},
+      xmin=0.4, xmax=4.6, ymin=0, ymax=300, xtick={1,2,3,4}, xticklabels={{$\text{a}$},{$\text{b}$},{$\text{c}$},{نول}}, ytick={0,100,200}]
+    \addplot[draw=cWind, fill=cWind!30, bar shift=-5mm] coordinates {(1,150.7) (2,105.0) (3,126.4) (4,43.3)};
+    \addplot[draw=cBESS, fill=cBESS!45, bar shift=5mm] coordinates {(1,252.7) (2,207.3) (3,228.2) (4,43.3)};
+    \foreach \x/\v in {1/151,2/105,3/126,4/43}{ \edef\t{\noexpand\node[text=cInk, anchor=south, font=\noexpand\footnotesize, xshift=-5mm] at (axis cs:\x,\v) {$\v$};}\t }
+    \foreach \x/\v in {1/253,2/207,3/228,4/43}{ \edef\t{\noexpand\node[text=cInk, anchor=south, font=\noexpand\footnotesize, xshift=5mm] at (axis cs:\x,\v) {$\v$};}\t }
+    \node[draw=cWind, fill=cWind!30, minimum size=3mm, inner sep=0pt] at (axis cs:3.55,275) {}; \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:3.65,275) {بدون باتری};
+    \node[draw=cBESS, fill=cBESS!45, minimum size=3mm, inner sep=0pt] at (axis cs:3.55,245) {}; \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:3.65,245) {با باتری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+% Chapter 50 (rewrite 2026-12) - groups of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={minimum width=42mm, minimum height=13mm, text width=40mm}]
+  \node[c, blkWarn] (a) at (10.8,0) {\textbf{الف. اجازه}\\مرحله، شرط، مسئول};
+  \node[c, blkPV] (b) at (5.4,0) {\textbf{ب. پیش از برق}\\انتظار، باند، رشته، رله};
+  \node[c, blkLoad] (d) at (0,0) {\textbf{پ. نخستین برق و بار}\\هم‌فازی، دیفرانسیل، گرما};
+  \node[c, blkWind] (e) at (10.8,-2.2) {\textbf{ت. کنترل و شبکه}\\پله، راکتیو، پیوند};
+  \node[c, blkPV] (f) at (5.4,-2.2) {\textbf{ث. عملکرد}\\نسبت عملکرد، چند روز؟};
+  \node[c, blkWarn] (g) at (0,-2.2) {\textbf{ج. ایمنی و کمکی}\\حریق، مانور، تغذیه};
+  \node[c, blkBESS] (h) at (10.8,-4.4) {\textbf{چ. تحویل}\\نقص، داده، آدم، امضا};
+  \node[c, blk] (i) at (5.4,-4.4) {\textbf{ح. درس‌های تکمیلی}\\ابر، باتری، زمین، دورسنجی};
+  \node[c, blk] (j) at (0,-4.4) {\textbf{پروژه}\\برگه \babelsublr{COM-001}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.45) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \draw[flow] (g.south) -- ++(0,-0.45) -| (h.north);
+  \draw[flow] (h) -- (i); \draw[flow] (i) -- (j);
+\end{tikzpicture}}
+\end{document}

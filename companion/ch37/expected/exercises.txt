@@ -1,0 +1,55 @@
+step 1: 0.76  0.93698  0.069444  0.1  1.48  103.6
+step 1 stops: 0.050444  0.60836  0.15164
+step 2: 5.856e+05  1.464e+05  64000  4.2745e+05  1.4361
+step 3 c=4: 8.3038  1.4462  11.849
+step 3 c=5: 2.2665  2  9.0132
+sheet 1: 0.98162  5.3
+sheet 2: 284.6  0.99473  1.5  105
+sheet 2 cases: 3.3635  1.505  0.3135
+sheet balance: 3.45  0.35  -0.9  0.6  0.4  3.9  1.4  98
+sheet balance cases: 3.2635  1.405  0.2135
+sheet 3: 0.98063  0.98603  0.99537
+sheet 5 c=3: 8.3038  2  11.628
+sheet 5 c=4: 1.3981  3.9605  15.503
+sheet 6: 0.82555
+sheet 7: 1.2903  0.44075  2.9527  77500
+sheet 9: 0.97414  0.94167  0.975
+self a-expected: 0.96053  63
+self a-indicators: 0.8209
+self a-avail: 0.98059  0.98566
+self tags: 4.7775  1.3046e-05
+self peers: 11.3  0.1  -8.0939
+self trend: 3.9653
+self rate: 4  2.1702  6.7849
+self censored: 61667
+self weibull: 0.31135
+self repair: 0.69184
+ex pr: 0.81257  0.87046
+ex avail: 0.98896  0.99198
+ex energy avail: 0.9  0.78621  0.98345
+ex curtail: 26  4
+ex complete: 0.85417  0.96244  0.9
+ex cusum: 0  1.5  2  4  2  3  6
+ex cusum days: 1.5  3  4.5  6  7.5
+ex threshold: 3.8355  2  15.147  1.295  2.855  13.262
+ex close: 3.5  3.2  0.3
+year on year: -0.55
+warranty: 0.55  0.95  0.62  0.88
+ex peers: 1800.5  5.5  -13.551
+ex sensor: 0.052632  0.798
+ex pr unc: 1.9849  0.016078  1.2439  0.10676
+ex trend: 0.47487  0.2207  0.10905
+ex merge: [[3, 12], [30, 34], [50, 56]]  15
+ex exposure: 8.5616  7.6104
+ex exposure chance: 0.2  0.67788
+ex censored: 1.2596e+06  2.5192e+05  1.7386  1.1981e+05  6.3934e+05
+ex weibull: 0.14362  0.37936  0.11074  0.18405
+ex growth: 1.4558
+ex repair: 0.98539  0.98813  0.98995
+ex forecast: 11.636  0.625  0.51516
+ex drift: 1.8  5
+ex service: 3.708  44.496  6.1565
+ex month: 116  0.975  0.94355  0.97581
+ex lots: 0.0042267  0.0168
+ex block: 7.2  5.6  1.6
+ex guarantee: 0.6  0.54881  0.013699  0.9763

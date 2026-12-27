@@ -1,0 +1,20 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{bx/.style={blkPV, minimum width=16mm, minimum height=7mm, text width=14mm, inner sep=1pt}}
+  \node[blk, minimum width=20mm, minimum height=44mm, text width=17mm] (inv) at (9.6,0) {شینه ورودی اینورتر};
+  \foreach \y/\t/\n in {1.8/جعبه ۱/a,0.8/جعبه ۲/b,-0.8/جعبه ۲۰/c,-1.8/جعبه ۲۱/d} \node[bx] (\n) at (0,\y) {\t};
+  \node at (0,0) {$\vdots$};
+  \draw[cInk] (a.east) -- (a.east -| inv.west) (c.east) -- (c.east -| inv.west) (d.east) -- (d.east -| inv.west);
+  \draw[cInk, line width=1.4pt] (b.east) -- (b.east -| inv.west);
+  \foreach \y in {1.8,-0.8,-1.8} \draw[->, cPV, line width=1pt] (2.0,\y+0.18) -- (3.6,\y+0.18);
+  \draw[->, cLoss, line width=1.4pt] (8.3,1.0) -- (5.7,1.0);
+  \draw[->, cPV, line width=1pt] (1.6,0.98) -- (3.0,0.98);
+  \node[cLoss, font=\Large] at (4.7,0.8) {$\times$};
+  \node[note, text=cInk, anchor=north] at (4.7,0.55) {اتصال کوتاه فیدر};
+  \node[note, text=cInk, anchor=south] at (7.0,1.95) {جریان ۲۰ جعبه دیگر: $5592\ \text{A}$};
+  \draw[cRule] (7.0,1.98) -- (7.0,1.05);
+  \node[note, text=cInk, anchor=north, text width=60mm] at (4.8,-2.1) {سهم هر جعبه سالم: $20\times13.98=279.6\ \text{A}$};
+\end{tikzpicture}}
+\end{document}

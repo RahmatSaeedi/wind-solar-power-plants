@@ -1,0 +1,21 @@
+% Chapter 1 (rewrite): one contract or several - who carries the interface.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=26mm] (o1) at (0,2.6) {مالک};
+  \node[blk, minimum width=26mm] (e)  at (0,0.9) {یک پیمانکار};
+  \node[blk, minimum width=17mm] (a1) at (-2,-1.0) {خورشیدی};
+  \node[blk, minimum width=17mm] (b1) at (0,-1.0) {بادی};
+  \node[blk, minimum width=17mm] (c1) at (2,-1.0) {پست};
+  \draw[flow] (o1) -- (e); \draw[flow] (e) -- (a1); \draw[flow] (e) -- (b1); \draw[flow] (e) -- (c1);
+  \draw[cLoss, dashed, line width=0.9pt] (a1) -- (b1) (b1) -- (c1);
+  \node[note, text=cInk, text width=52mm] at (0,-2.2) {مرزهای میان بخش‌ها با پیمانکار است};
+  \node[blk, minimum width=26mm] (o2) at (7.5,2.6) {مالک};
+  \node[blk, minimum width=17mm] (a2) at (5.5,-1.0) {خورشیدی};
+  \node[blk, minimum width=17mm] (b2) at (7.5,-1.0) {بادی};
+  \node[blk, minimum width=17mm] (c2) at (9.5,-1.0) {پست};
+  \draw[flow] (o2) -- (a2); \draw[flow] (o2) -- (b2); \draw[flow] (o2) -- (c2);
+  \draw[cLoss, dashed, line width=0.9pt] (a2) -- (b2) (b2) -- (c2);
+  \node[note, text=cInk, text width=52mm] at (7.5,-2.2) {مرزهای میان بخش‌ها با خود مالک است};
+\end{tikzpicture}}
+\end{document}

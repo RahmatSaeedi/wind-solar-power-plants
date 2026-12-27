@@ -1,0 +1,13 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=64mm, xlabel={ساعت روز}, ylabel={دمای روغن بالایی (درجه سلسیوس)}, xmin=6, xmax=24, ymin=20, ymax=102, xtick={6,11,12,18,24}, xticklabels={$6$,$11$,,$18$,$24$}, ytick={30,50,72,84,95}, restrict x to domain=6:24]
+    \addplot[sWind] table[x=h, y=model, col sep=comma] {data/ch25-r-residual.csv};
+    \addplot[sLoss] table[x=h, y=meas, col sep=comma] {data/ch25-r-residual.csv};
+    \draw[sLimit] (axis cs:6,95) -- (axis cs:24,95); \node[note, text=cInk, anchor=south west] at (axis cs:6.1,95) {هشدار ثابت $95$};
+    \draw[cInkB, densely dotted, line width=0.8pt] (axis cs:11,20) -- (axis cs:11,78); \node[note, text=cInk, anchor=south] at (axis cs:10.2,78) {فن‌ها می‌ایستند};
+    \legend{پیش‌بینی مدل, اندازه‌گیری}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

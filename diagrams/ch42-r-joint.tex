@@ -1,0 +1,20 @@
+% Chapter 42 (rewrite 2026-12) - forces in the root joint
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=74mm, xmin=0, xmax=480, ymin=0, ymax=480,
+    xlabel={کشش بیرونی سهم هر پیچ (\babelsublr{kN})}, ylabel={نیروی پیچ (\babelsublr{kN})}]
+  \addplot[sWind] coordinates {(0,320) (376,376) (480,480)};
+  \addplot[sBESS] coordinates {(0,402) (473,473) (480,480)};
+  \addplot[sLimit] coordinates {(0,0) (480,480)};
+  \addplot[sLoss] coordinates {(404,0) (404,480)};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(376,376) (202,350) (299,365)};
+  \node[note, anchor=south west, text=cInk] at (axis cs:8,424) {پیش‌بار $402$};
+  \node[note, anchor=north west, text=cInk] at (axis cs:8,316) {پیش‌بار $320$};
+  \addplot[sLimit] coordinates {(299,0) (299,480)};
+  \node[note, anchor=east, text=cInk] at (axis cs:292,60) {مشخصه: $299$};
+  \node[note, anchor=east, text=cInk] at (axis cs:396,120) {طراحی: $404$};
+  \node[note, anchor=south, text=cInk, inner sep=1.5pt] at (axis cs:347,386) {باز شدن در $376$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

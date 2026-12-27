@@ -1,0 +1,18 @@
+% Chapter 39 (rewrite 2026-12) - difference of the two evaluated prices against the price of energy (lessons.py, thresholds)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xmin=20, xmax=120, ymin=-3, ymax=3,
+      xlabel={قیمت انرژی (واحد پول در $\text{MWh}$)}, ylabel={گران‌تر بودن $\text{U-C}$ ($\%$)}]
+    \fill[cGridline, opacity=0.55] (axis cs:20,-2) rectangle (axis cs:120,2);
+    \draw[cInkB, line width=0.5pt] (axis cs:20,0) -- (axis cs:120,0);
+    \addplot[sWind] table[x=p, y expr={100*(\thisrow{c}-\thisrow{a})/min(\thisrow{a},\thisrow{c})}, col sep=comma] {data/ch39-r-flip.csv};
+    \fill[cInk] (axis cs:54.1,0) circle (1.7pt) (axis cs:70,0.61) circle (1.7pt);
+    \node[note, text=cInk, anchor=north west] at (axis cs:54.5,-0.1) {آستانه، $54$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:70,0.72) {قیمت قرارداد، $70$};
+    \node[note, anchor=south] at (axis cs:70,2.05) {بالاتر از این نوار، $\text{U-A}$ آشکارا ارزان‌تر است};
+    \node[note, anchor=north] at (axis cs:70,-2.05) {پایین‌تر از این نوار، $\text{U-C}$ آشکارا ارزان‌تر است};
+    \node[note, anchor=east] at (axis cs:119,-1.2) {نوار تساوی، $\pm 2\,\%$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

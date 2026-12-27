@@ -61,9 +61,9 @@ def relays() -> list:
         lines.append(f"  {name:10s} {i / pu:4.1f}  {te:10.2f}  "
                      f"{'none' if t is None else format(t, '.2f'):>10s}"
                      + ("  OUT" if any(b[0] == name for b in bad) else ""))
-    lines += [f"  {len(bad)} out: WS3's time points to a TMS left at another value",
-              "  (the settings file of ch 26 says 0.25; 1.30 s fits about",
-              "  0.30) and PVF3 was never tested - the read-back of the",
+    lines += [f"  {len(bad)} out: WS1's time fits a TMS of 0.25 left in the relay",
+              "  (the approved sheet of ch 26 says 0.10) - slower than the",
+              "  incomer; PVF3 was never tested - the read-back of the",
               "  settings file is the check before injection (lesson A)"]
     emit("b_relays", lines)
     return bad
@@ -94,12 +94,12 @@ def step() -> dict:
 def capability() -> list:
     csv("ch50-capability.csv", "p,qreq,qlag,qlead", src.CAPABILITY)
     bad = [(p, q, a, b) for p, q, a, b in src.CAPABILITY if a < q or -b < q]
-    lines = ["reactive capability at the POC (ch 28 REQ-G01: +/-33 Mvar, teaching)",
+    lines = ["reactive capability at the POC (ch 28 REQ-G01: power factor 0.95)",
              "  P MW  required  lagging  leading"]
-    lines += [f"  {p:4d}  {q:8.0f}  {a:7.1f}  {b:7.1f}"
+    lines += [f"  {p:4d}  {q:8.1f}  {a:7.1f}  {b:7.1f}"
               + ("  SHORT" if (p, q, a, b) in bad else "") for p, q, a, b in src.CAPABILITY]
-    lines += ["  at 100 MW the plant reaches 30.6 Mvar lagging: the converter",
-              "  current limit and the hot day of ch 28 meet; the result is",
+    lines += ["  at 100 MW the plant reaches 22.6 Mvar lagging: the converter",
+              "  limit and the losses of ch 28 meet; the result is",
               "  a deviation for the network operator to accept or a",
               "  compensator to add - not a test to repeat until it passes"]
     emit("b_capability", lines)
@@ -111,7 +111,7 @@ def droop() -> dict:
     d = pq.droop_fit(np.array(f["df"]), np.array(f["dp"]), f["deadband"])
     ok = abs(d - f["droop_req"]) <= f["tol"]
     csv("ch50-droop.csv", "df,dp", list(zip(f["df"], f["dp"])))
-    lines = [f"frequency-response test: injected deviations outside a {f['deadband']} Hz "
+    lines = [f"frequency-response test: injected deviations outside {f['deadband']} Hz "
              "deadband",
              f"  measured droop {d:.2f} %, required {f['droop_req']} +/- {f['tol']} % - "
              f"{'pass' if ok else 'FAIL'}",

@@ -1,0 +1,11 @@
+% Chapter 47 (rewrite 2026-12) - open reports over half a year
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}\begin{axis}[plantp, width=118mm, height=58mm, xmin=0, xmax=26, ymin=0, ymax=20, xlabel={هفته}, ylabel={گزارش رفع‌نشده}]
+  \addplot[sWind] table[col sep=comma, x=day, y=n] {data/ch47-r-open.csv};
+  \addplot[sLimit] coordinates {(0,13.2) (26,13.2)}; \addplot[sLoss] coordinates {(0,4) (26,4)};
+  \node[note, text=cInk, anchor=south west] at (axis cs:0.2,16.6) {میانگین شمارش: ۱۳};
+  \node[note, text=cInk, anchor=south west] at (axis cs:0.2,4.1) {اگر هر گزارش واقعاً دو هفته می‌ماند: ۴};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

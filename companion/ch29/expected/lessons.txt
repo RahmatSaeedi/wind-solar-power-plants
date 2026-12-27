@@ -1,0 +1,200 @@
+survey: sigma=2.5, two=5, without_rover=1.5
+level: limit=29.8798, share=2.93548
+drone: gsd_cm=2.73864, width=149.858, line_gap=52.4504
+pads 45 x 30 long side downhill: low=13.6788, high=97.5906, all12=527.51
+borehole BH-09 (PV west): x=7250, y=3000, to_line=350
+borehole BH-10 (PV east): x=7950, y=2400, to_line=350
+refraction SL-1: root=0.8044, depth=13.6748
+refraction SL-2: root=0.78496, depth=7.06464
+weight BH-01 (T01): d=1697.06, top=1.5, percent=14.6628, times=0.219941
+weight BH-02 (T03): d=1200, top=2, percent=29.3255, times=0.58651
+weight BH-03 (T05): d=1697.06, top=1, percent=14.6628, times=0.146628
+weight BH-05 (T09): d=1200, top=1.5, percent=29.3255, times=0.439883
+weight BH-06 (T11): d=2400, top=2, percent=7.33138, times=0.146628
+weight BH-07 (T12): d=3000, top=3, percent=4.69208, times=0.140762
+wadi line at x of T07: y=1166.15
+T07 from its neighbours: estimate=1.68035, nearest=1200, tops=1.5 2.0 1.0 1.5 2.0 3.0
+two-point weights at T02: w1=0.5
+lens 5 m: r24=0.0297265
+lens 10 m: r24=0.0865052
+lens 20 m: r24=0.206612
+lens 40 m: r24=0.390625
+lens found 5 m: one=2.9135, four=11.9215, seven=20.6535
+lens found 10 m: one=8.6595, four=31.96, seven=56.714
+lens found 15 m: one=14.894, four=43.406, seven=64.0785
+lens found 20 m: one=20.477, four=51.025, seven=68.7815
+lens found 30 m: one=31.0735, four=60.769, seven=74.9845
+lens found 40 m: one=39.156, four=67.15, seven=78.923
+spt dense: n60=24.75, n60_high=44, phi=34.1942, nq=30.1463, ng=42.3249, q_ult=9724.79, fs=54.9423
+spt T07: n60=13.5, n60_high=24, phi=31.0516, nq=20.754, ng=26.1956, q_ult=6158.21, fs=34.7921
+pressure 24 m: area=452.389, mean=106.545, dug=66.5, net=40.0454
+settlement E 60: mm=34.1286, net_mm=12.8273
+settlement E 25: mm=81.9087, net_mm=30.7856
+water at 3.5 m: uplift=0, left=48200, e=1.98133
+water at 3.0 m: uplift=2218.97, left=45981, e=2.07694
+water at 2.0 m: uplift=6656.91, left=41543.1, e=2.29882
+water at 0.5 m: uplift=13313.8, left=34886.2, e=2.73747
+water at 0.0 m: uplift=15532.8, left=32667.2, e=2.92342
+storm, water at 3.5 m: moment=140.865, e=2.92251
+storm, water at 3.0 m: moment=140.865, e=3.06355
+storm, water at 0.5 m: moment=140.865, e=4.03785
+bearing water 25.0: q=6158.21
+bearing water 0.5: q=3083.56
+characteristic: mean=32.5, s=2.44949, t=1.89458, big=30.8592, spot=27.5777
+cut 1:1.0: dry=0.726543, seep=0.370173
+cut 1:1.5: dry=1.08981, seep=0.55526
+cut 1:2.0: dry=1.45309, seep=0.740347
+cut 1:3.0: dry=2.17963, seep=1.11052
+T07 sand cut 1:1.0: dry=0.602049, seep=0.306744
+T07 sand cut 1:1.5: dry=0.903073, seep=0.460116
+T07 sand cut 1:2.0: dry=1.2041, seep=0.613488
+wet stable: h=3.51187
+crane at 0 m: kpa=160
+crane at 0.5 m: kpa=123.077
+crane at 1.0 m: kpa=97.9592
+crane at 2.5 m: kpa=56.4706
+crane on clay: cu=20, limit=51.4, depth=2.80373, area=46.6926
+foot on sand: bearing_sand=1483.42
+container: mean=25.4631, four_feet=93.195, eight_t=304
+stone CBR 3: limit=90, thick=0.516497
+stone CBR 8: limit=240, thick=0.2
+stone CBR 15: limit=450, thick=0.0651484
+road ground: km=2.95828, steepest=4.95424, low=1194.07, at=1196.48
+smoothed line: window=475, fill=3.61222, at=1196.48, x=5509.23, y=1270.77, wadi_y=1275.46
+lowered line: steepest=4.64684
+earth smoothed: cut=4072.2, fill=3967.4, end=-302.415, largest=1779.92, low=-1611.27, high=1779.92
+earth lowered: cut=4065.76, fill=1025.21, end=2633.98, largest=2697.78, low=-152.471, high=2697.78
+bend 60 m: l20=3.43146, l40=15.2786, short20=3.33333, short40=13.3333
+bend 80 m: l20=2.54033, l40=10.718, short20=2.5, short40=10
+bend 120 m: l20=1.6784, l40=6.86292, short20=1.66667, short40=6.66667
+bend 200 m: l20=1.00251, l40=4.04082, short20=1, short40=4
+blade 74 m at 60 m, half effective: w=12.7665
+profile 900: ground=1204.08, smooth=1202.98, line=1202.98, x=5756.92, y=1103.08
+profile 1050: ground=1200.25, smooth=1199.66, line=1199.66, x=5633.08, y=1186.92
+profile 1200: ground=1194.07, smooth=1197.68, line=1194.37, x=5509.23, y=1270.77
+profile 1350: ground=1197.64, smooth=1197.6, line=1197.6, x=5385.38, y=1354.62
+profile 1500: ground=1200.32, smooth=1199.25, line=1199.25, x=5261.54, y=1438.46
+profile 2700: ground=1202.21, smooth=1202.03, line=1202.03, x=4821.95, y=2453.66
+profile 2775: ground=1201.97, smooth=1201.83, line=1201.83, x=4815.37, y=2527.56
+profile 2850: ground=1201.62, smooth=1201.62, line=1201.62, x=4808.78, y=2601.46
+traffic concrete: trips=1042.5, esal=5.47681, total=5709.57
+traffic stone: trips=4800, esal=2.84575, total=13659.6
+traffic water: trips=3780, esal=4.51935, total=17083.1
+one axle: a100=2.44141, a119=4.89585, a20=0.00390625, a40=0.0625
+half the water: saved=8541.57, share=0.209789
+fence: old=4980, new=6560, more=1580, cost=63.2
+perimeter road: stone_u_m=45, cost=71.1, dust=4266
+both: ku=134.3, of=0.0262972
+concrete 24 m: extra=3276, total=11616, cost=943.488, share=0.184744, water=917.28
+takeoff stone: first=1260, corrected=1331.1
+takeoff pads: first=240, corrected=202.5
+takeoff earth: first=360, corrected=360
+takeoff ditch: first=448, corrected=448
+takeoff culvert: first=126, corrected=126
+takeoff concrete: first=1501.2, corrected=2090.88
+takeoff steel: first=900.72, corrected=1254.53
+takeoff fence: first=199.2, corrected=262.4
+takeoff platform: first=72, corrected=72
+takeoff total: first=5107.12, corrected=6147.41, more=1040.29, share_of_plant=0.912533, first_share=4.47993, steel_t=1045.44
+pit: first=18447.1, corrected=25421.5
+culvert by crossings: main=120, line=72, rest=228
+road lengths: heavy=10.2, line=6.2, rest=11.6
+gumbel rain: mu=13.7635, beta=3.46504, tc=47.4732, scale=1.15086, pipe=0.980585
+storm 10: rain=21.5611, i=24.8138, q=7.72603, pipes=7.879, life=92.821
+storm 25: rain=24.8466, i=28.5949, q=8.9033, pipes=9.07958, life=63.9603
+storm 50: rain=27.2839, i=31.3999, q=9.77667, pipes=9.97024, life=39.6535
+storm 100: rain=29.7032, i=34.1842, q=10.6436, pipes=10.8543, life=22.2179
+headwater 10 open: hw=0.784373, hw100=0.846301
+headwater 7 open: hw=1.13239, hw100=1.25878
+headwater 5 open: hw=1.78749, hw100=2.0352
+fewest open: q_pipe=1.73249, n=5.64314
+wadi 50: depth=0.719921, level=1202.37, v=1.7363, pipes=50.99
+wadi 150: depth=1.4101, level=1203.06, v=2.65939, pipes=152.97
+wadi 300: depth=2.16723, level=1203.82, v=3.46064, pipes=305.94
+ditch 0.5 %: v=0.877581, dam=60
+ditch 2 %: v=1.75516, dam=15
+ditch 6 %: v=3.04003, dam=5
+levels: sub=1203.42, bed_up=1204.53, bed_down=1197.19
+bed upstream: spots=6500:1200.8 7000:1204.5 7500:1205.1 8000:1205.2 8500:1205.4
+bank at 6500: bed=1200.79, y=1325, north=8.06246, south=7.74162
+bank at 6600: bed=1201.73, y=1328.46, north=8.13423, south=7.54926
+bank at 7000: bed=1204.53, y=1367.31, north=7.64438, south=7.49713
+bank at 8000: bed=1205.22, y=1401.92, north=6.75116, south=7.39786
+lowest north bank 5.5 to 12.9 km: m=6.02145, deepest=2.17
+true 50-year rain of the synthetic law: rain=39.4116, i=45.3572, q=14.1224, pipes=14.402
+compaction water: m3=5889.47
+construction: concrete=2335.2, dust=75600, people=9521.4, total=87456.6, wells=30326.4, short=57130.2, share=0.864429, loads=2856.51, cover=0.346759, permit=27000
+with compaction: total=93346.1, added=5889.47
+half watering 30 km/h: total=49656.6, short=19330.2, with_comp=55546.1, short_comp=25219.7
+dust per km and day: ch14=3.92157, ch22=2, ch29=9
+factor to chapter 22: length=1.12, rate=4.5, dust=5.04
+wells with summer yield: least=25142.4, most=27734.4, short_low=59722.2, short_high=62314.2, with_comp_low=65611.7, with_comp_high=68203.7, reduced_low=27811.7, reduced_high=30403.7
+days of the well: p_south=540, years4=26.6717, years8=43.0609, years4_comp=28.4678, share4=3.74929
+well W-1: month=1036.8, summer=777.6, s_well=3.75587, s_300=0.824131, s_300_18=1.43749
+well W-2: month=648, summer=388.8, s_well=5.79456, s_300=1.21372, s_300_18=2.17208
+well u: u=4.86e+07, log=17.6991, front=0.212207
+raw 4 % battery True: year=3459, peak=573, month=6, used=2803.8, brine=655.2
+raw 4 % battery False: year=3279, peak=558, month=6, used=2623.8, brine=655.2
+raw 8 % battery True: year=2211, peak=264, month=5, used=1930.2, brine=280.8
+raw 8 % battery False: year=2031, peak=249, month=5, used=1750.2, brine=280.8
+supply normal: year=11292.5, july=803.52, months=1071 968 1071 1037 804 778 804 804 778 1071 1037 1071
+tank normal 4 %: done=14 14 14 14 14 14 14 14 14 14, low=1272.4, stock=1600 1600 1600 1600 1382 1272 1382 1382 1272 1382 1600 1600
+tank normal 8 %: done=6 6 6 6 6 6 6 6 6 6, low=1490.8, stock=1600 1600 1600 1600 1491 1491 1491 1491 1491 1491 1600 1600
+supply dry: year=8973.5, july=482.112, months=964 871 964 933 482 467 482 482 467 964 933 964
+tank dry 4 %: done=14 14 14 14 14 14 14 14 14 14, low=1272.4, stock=1600 1600 1600 1600 1382 1272 1326 1380 1272 1382 1600 1600
+tank dry 8 %: done=6 6 6 6 6 6 6 6 6 6, low=1490.8, stock=1600 1600 1600 1600 1491 1491 1491 1491 1491 1491 1600 1600
+supply severe: year=7447.68, july=321.408, months=857 774 857 829 321 311 321 321 311 857 829 857
+tank severe 4 %: done=14 14 14 14 14 14 14 14 14 14, low=918.827, stock=1600 1600 1600 1600 1382 1209 1150 1092 919 1235 1600 1600
+tank severe 8 %: done=6 6 6 6 6 6 6 6 6 6, low=1490.8, stock=1600 1600 1600 1600 1491 1491 1491 1491 1491 1491 1600 1600
+permit 150 4 % battery False: supply=1800, need=3279, balance=-1479, left_for_washes=4.51923
+permit 150 4 % battery False by year: done=14 7 4 5 4 5 4 5 4 5, low=275 4 8 8 12 12 17 4 21 8
+permit 150 4 % battery True: supply=1800, need=3459, balance=-1659, left_for_washes=3.36538
+permit 150 4 % battery True by year: done=14 5 3 4 3 3 4 3 3 4, low=222 14 23 4 12 4 14 4 14 6
+permit 150 8 % battery False: supply=1800, need=2031, balance=-231, left_for_washes=4.51923
+permit 150 8 % battery False by year: done=6 6 6 6 6 6 6 6 4 5, low=1148 987 825 663 502 340 178 17 33 21
+permit 150 8 % battery True: supply=1800, need=2211, balance=-411, left_for_washes=3.36538
+permit 150 8 % battery True by year: done=6 6 6 6 5 3 4 3 3 4, low=1096 808 521 233 25 4 25 4 14 6
+permit 200 4 % battery False: supply=2400, need=3279, balance=-879, left_for_washes=8.36538
+permit 200 4 % battery False by year: done=14 12 8 9 8 8 9 8 9 8, low=450 53 18 15 21 28 26 31 5 2
+permit 200 4 % battery True: supply=2400, need=3459, balance=-1059, left_for_washes=7.21154
+permit 200 4 % battery True by year: done=14 10 8 7 7 7 7 8 7 7, low=397 28 7 8 12 12 13 13 14 18
+permit 200 8 % battery False: supply=2400, need=2031, balance=369, left_for_washes=8.36538
+permit 200 8 % battery False by year: done=6 6 6 6 6 6 6 6 6 6, low=1324 1324 1324 1324 1324 1324 1324 1324 1324 1324
+permit 200 8 % battery True: supply=2400, need=2211, balance=189, left_for_washes=7.21154
+permit 200 8 % battery True by year: done=6 6 6 6 6 6 6 6 6 6, low=1271 1271 1271 1271 1271 1271 1271 1271 1271 1271
+permit 300 4 % battery False: supply=3600, need=3279, balance=321, left_for_washes=16.0577
+permit 300 4 % battery False by year: done=14 14 14 14 14 14 14 14 14 14, low=800 800 800 800 800 800 800 800 800 800
+permit 300 4 % battery True: supply=3600, need=3459, balance=141, left_for_washes=14.9038
+permit 300 4 % battery True by year: done=14 14 14 14 14 14 14 14 14 14, low=747 747 747 747 747 747 747 747 747 747
+permit 300 8 % battery False: supply=3600, need=2031, balance=1569, left_for_washes=16.0577
+permit 300 8 % battery False by year: done=6 6 6 6 6 6 6 6 6 6, low=1491 1491 1491 1491 1491 1491 1491 1491 1491 1491
+permit 300 8 % battery True: supply=3600, need=2211, balance=1389, left_for_washes=14.9038
+permit 300 8 % battery True by year: done=6 6 6 6 6 6 6 6 6 6, low=1491 1491 1491 1491 1491 1491 1491 1491 1491 1491
+two dry years, 200 a month, keep 0: done=14 12, low=450 53
+two dry years, 200 a month, keep 400: done=14 8, low=450 415
+soiling cost of fewer washes: ku_per_year_14=80.7, ku_none=478.2, mwh_4=1614.1, mwh_8=2852.28, mwh_none=9564.94
+frost hours: below0=356, below5=46
+evaporation: depth=1.96, open_tank=3266.67, net=1.85, pond4=354.162, pond8=151.784, roof=93.5
+RO 50 %: raw=3057.6, brine=1528.8, mg=5000
+RO 60 %: raw=2548, brine=1019.2, mg=6250
+RO 70 %: raw=2184, brine=655.2, mg=8333.33
+RO 80 %: raw=1911, brine=382.2, mg=12500
+cleaning none: mwh=9564.94, at50=478.247, at70=669.546
+cleaning truck 4 %: mwh=1614.1, at50=310.025, at70=342.307
+cleaning truck 8 %: mwh=2852.28, at50=240.894, at70=297.94
+cleaning manual 10 d: mwh=1224.78, at50=532.983, at70=557.479
+cleaning robot 12 d: mwh=1330.06, at50=281.9, at70=308.501
+manual hours: persons=20966.4
+proctor: a=-0.00732143, b=0.148929, c=1.22943, w=10.1707, top=1.98678, low=6.48722, high=13.8542
+lot km 0-1: mean=97, s=0.920869, judged=96.5396
+lot km 1-2: mean=96.25, s=2.5836, judged=94.9582
+lot T05: mean=94.15, s=0.697854, judged=93.8011
+hot: first=38.7235, cold=32.4186, ice=22.4943, night=23.4574
+mass pour: rise=52.25, core=74.4125, slag=41.9583, ash=42.75
+supply 3 km: cycle=39, trucks=4.875, age=29.5
+supply 45 km: cycle=165, trucks=20.625, age=92.5
+pour hours: v620=10.3333, v893=14.8833
+haul: quarry=336000, mixed=145920, fuel_all=134.4, fuel_mixed=58.368
+sample 13/1: p10=62.1345, p5=86.4576
+spoil: dug=18447.1, topsoil=42780
+sediment: water=3750, soil=83

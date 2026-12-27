@@ -1,0 +1,17 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=0, xmax=6, ymin=0, ymax=100, xlabel={بسامد کلیدزنی، $\text{kHz}$},
+      ylabel={تلفات شش موقعیت کلید، $\text{kW}$}, xtick={0,1,...,6}, ytick={0,20,...,100}]
+    \addplot[sInk] table[x=f, y=cond, col sep=comma] {data/ch09-r-fsw.csv};
+    \addlegendentry{هدایت}
+    \addplot[sLoss] table[x=f, y=sw, col sep=comma] {data/ch09-r-fsw.csv};
+    \addlegendentry{کلیدزنی}
+    \addplot[sLimit, line width=1.1pt] table[x=f, y=tot, col sep=comma] {data/ch09-r-fsw.csv};
+    \addlegendentry{مجموع}
+    \fill[cInk] (axis cs:2.5,62.7) circle (1.7pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:2.5,63.5) {$62.7\ \text{kW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

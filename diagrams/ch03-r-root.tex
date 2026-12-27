@@ -1,0 +1,15 @@
+% Chapter 3 (rewrite) - battery string 800 V, 0.05 ohm: power against current
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=64mm, xlabel={جریان (kA)}, ylabel={توان تحویلی (MW)},
+      xmin=0, xmax=16.5, ymin=0, ymax=3.6, xtick={0,2,...,16}, ytick={0,1,2,3}]
+    \addplot[sBESS, solid, domain=0:16, samples=120] {0.8*x-0.05*x*x};
+    \addplot[sLimit, domain=0:16.5, samples=2] {1};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(1.367,1) (14.633,1)};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:1.5,0.92) {$1367\,\text{A}$، کار عادی};
+    \node[text=cInk, anchor=north east, font=\footnotesize] at (axis cs:14.4,0.92) {$14{,}633\,\text{A}$، گرمای بسیار};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:8,1.03) {توان لازم: $1\,\text{MW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

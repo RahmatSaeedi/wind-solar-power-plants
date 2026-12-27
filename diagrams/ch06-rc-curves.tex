@@ -4,13 +4,13 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=112mm, height=64mm,
-      xlabel={زمان $t$ (s)}, ylabel={ولتاژِ خازن $v$ (V)},
+      xlabel={زمان $t$ (s)}, ylabel={ولتاژ خازن $v$ (V)},
       xmin=0, xmax=50, ymin=0, ymax=10, xtick={0,10,...,50}, ytick={0,3,6,9},
       legend style={at={(0.5,-0.27)}}]
     \addplot[sWind] table[x=t, y=v_charge, col sep=comma] {data/ch06-rc-curves.csv};
     \addlegendentry{شارژ از $0$ تا $9\,\text{V}$}
     \addplot[sPV] table[x=t, y=v_discharge, col sep=comma] {data/ch06-rc-curves.csv};
-    \addlegendentry{دشارژ از $9\,\text{V}$}
+    \addlegendentry{تخلیه از $9\,\text{V}$}
     \draw[sLimit] (axis cs:10,0) -- (axis cs:10,9.5);
     \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:10,9.5) {$\tau = RC = 10\,\text{s}$};
     \fill[cWind] (axis cs:10,5.689) circle (1.6pt);

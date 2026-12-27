@@ -1,0 +1,25 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWind, minimum width=36mm, minimum height=15mm, text width=34mm] (p) at (0,0) {\textbf{شرکت پروژه}\\مالک نیروگاه P};
+  \node[blkBESS, text width=27mm] (s) at (-6.2,2.7) {سهام‌داران};
+  \node[blkLoad, text width=27mm] (l) at (0,2.7) {وام‌دهندگان};
+  \node[blk, text width=27mm] (i) at (5.4,2.7) {مهندس مستقل};
+  \node[blk, text width=27mm] (o) at (5.4,0.9) {خریدار برق};
+  \node[blk, text width=27mm] (g) at (5.4,-0.9) {شرکت شبکه};
+  \node[blk, text width=27mm] (e) at (-6.2,0.9) {پیمانکار ساخت};
+  \node[blk, text width=27mm] (m) at (-6.2,-0.9) {سازندگان};
+  \node[blk, text width=27mm] (b) at (-3.0,-2.8) {پیمانکار بهره‌برداری};
+  \node[blk, text width=27mm] (n) at (3.0,-2.8) {بیمه‌گر};
+  \draw[flow] (s) -- node[note, above, sloped, pos=0.35] {آورده سهام‌داران} (p.north west);
+  \draw[flow] (l) -- node[note, right] {وام} (p);
+  \draw[flowinfo] (i) -- node[note, above] {گزارش} (l);
+  \draw[flow] (o.west) -- node[note, above, sloped] {بهای برق} (p.10);
+  \draw[flow] (p.-10) -- node[note, below, sloped] {هزینه اتصال} (g.west);
+  \draw[flow] (p.170) -- node[note, above, sloped] {پرداخت مرحله‌ای} (e.east);
+  \draw[flow] (p.190) -- node[note, below, sloped] {بهای تجهیزات} (m.east);
+  \draw[flow] (p.south west) -- node[note, left] {دستمزد نگهداری} (b);
+  \draw[flow] (p.south east) -- node[note, right] {حق بیمه} (n);
+\end{tikzpicture}}
+\end{document}

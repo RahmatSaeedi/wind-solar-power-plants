@@ -1,0 +1,21 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{w/.style={minimum width=30mm, text width=28mm, minimum height=13mm}}
+  \draw[boundary] (-1.9,-2.9) rectangle (1.9,1.9);
+  \node[note] at (0,2.2) {مالک عددها: بهره‌بردار شبکه};
+  \draw[boundary] (2.5,-2.9) rectangle (11.9,1.9);
+  \node[note] at (7.2,2.2) {مالک عددها: نیروگاه و سازندگان};
+  \node[blk, w] (g) at (0,0.6) {\textbf{شبکه}\\منبع و یک امپدانس};
+  \node[note, text width=34mm, align=center] at (0,-1.5) {$900$ تا $1500\ \text{MVA}$\\و نسبت $X/R$};
+  \node[blk, w] (l) at (4.4,0.6) {\textbf{خط}\\$7.06\ \text{km}$};
+  \node[blk, w] (t) at (8.0,0.6) {\textbf{ترانسفورماتورها}\\دو تا، $63\ \text{MVA}$};
+  \node[blkWind, w] (w) at (4.4,-1.9) {\textbf{توربین‌ها}\\$12$ واحد};
+  \node[blkPV, w] (p) at (10.0,-1.9) {\textbf{اینورترها}\\$10$ واحد};
+  \draw[flow] (l) -- (g); \draw[flow] (t) -- (l);
+  \draw[flow] (w) -- (t); \draw[flow] (p) -- (t);
+  \draw[cLoss, line width=1.2pt] (2.2,-3.0) -- (2.2,1.5);
+  \node[note, text=cLoss] at (2.2,-3.3) {نقطه اتصال};
+\end{tikzpicture}}
+\end{document}

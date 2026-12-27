@@ -1,0 +1,18 @@
+% Chapter 38 (rewrite 2026-12) - from the requirement to the evidence: eight records of the PV inverter skid
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={blk, minimum width=33mm, minimum height=15mm, text width=31mm, font=\footnotesize}]
+  \node[c, blkLoad] (a) at (11.4,0) {\textbf{۱. مبنای طراحی}\\$5.5\ \text{MVA}$، $45\,^\circ\text{C}$، $1200\ \text{m}$};
+  \node[c] (b) at (7.6,0) {\textbf{۲. کارکردها}\\تبدیل، حفاظت، کنترل، ارتباط};
+  \node[c] (d) at (3.8,0) {\textbf{۳. اندازه نخست}\\$5292\ \text{A}$، ۹ کابل برای هر فاز};
+  \node[c] (e) at (0,0) {\textbf{۴. طراحی جزئی}\\نقشه، فهرست کابل، تنظیم‌ها};
+  \node[c, blkPV] (f) at (0,-2.6) {\textbf{۵. ماده و رواداری}\\شینه مسی، گشتاور پیچ};
+  \node[c, blkPV] (g) at (3.8,-2.6) {\textbf{۶. حد ساخت و حمل}\\پهنای $2.4\ \text{m}$};
+  \node[c, blkPV] (h) at (7.6,-2.6) {\textbf{۷. دسترسی}\\$1.5\ \text{m}$ جای کار جلو تابلو};
+  \node[c, blkBESS] (i) at (11.4,-2.6) {\textbf{۸. راستی‌آزمایی}\\آزمون کارخانه، ساختگاه، مدل};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+  \draw[flow] (f) -- (g); \draw[flow] (g) -- (h); \draw[flow] (h) -- (i);
+  \draw[flowinfo] (i.north) -- node[note, right, text width=16mm] {کدام فرض غلط بود؟} (a.south);
+\end{tikzpicture}}
+\end{document}

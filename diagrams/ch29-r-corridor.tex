@@ -1,0 +1,17 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=128mm, height=76mm, xmin=6, xmax=13.2, ymin=2.3, ymax=4.4, axis equal image, xlabel={شرق، $\text{km}$}, ylabel={شمال، $\text{km}$},
+      xtick={6,7,...,13}, ytick={3,4}, ymajorgrids=false, clip=true]
+    \addplot[sWind, line width=1.2pt] table[x=x, y=y, col sep=comma] {data/ch29-route.csv};
+    \addplot[only marks, mark=triangle*, mark size=2.4pt, color=cInk] table[x=x, y=y, col sep=comma] {data/ch29-towers.csv};
+    \draw[cLoss, line width=0.8pt, densely dashed] (axis cs:9.8,3.5) circle[radius=0.3];
+    \node[note, text=cInk] at (axis cs:9.8,3.0) {نوار محافظت کاروانسرا};
+    \fill[cInk] (axis cs:6.5,3.5) circle[radius=3pt];
+    \fill[cInk] (axis cs:12.7,3.0) circle[radius=3pt];
+    \node[note, text=cInk, anchor=north] at (axis cs:6.7,3.4) {پست نیروگاه};
+    \node[note, text=cInk, anchor=north] at (axis cs:12.4,2.9) {پست شبکه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

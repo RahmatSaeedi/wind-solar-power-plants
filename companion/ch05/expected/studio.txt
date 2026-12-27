@@ -1,0 +1,13 @@
+energy 273.52 GWh, above 80 MW 1453.5 MWh in 213 h, largest 99.8 MW, largest wind 52.8, largest solar 47.6 MW
+  80-85 MW: 97 h, mean 82.5 MW
+  85-90 MW: 53 h, mean 87.3 MW
+  90-95 MW: 51 h, mean 92.2 MW
+  95-100 MW: 12 h, mean 97.1 MW
+  hours of the day: 8 to 15
+annuity 11.654
+chapter 5 model             273.52 GWh   1454 MWh  value    6306  gain  1186  year   413  waiting  1313  80 MW better by   127 k u
+chapter 1 model             289.84 GWh   2363 MWh  value   19624  gain  1928  year  1284  waiting  2184  80 MW better by   256 k u
+mixed: energy 5, above 1    273.52 GWh   2363 MWh  value    6306  gain  1928  year   413  waiting  1313  80 MW better by  -615 k u
+wind speed x 0.97           264.13 GWh   1211 MWh  value   -1351  gain   988  year   -88  waiting   812  80 MW better by  -176 k u
+wind speed x 1.03           282.68 GWh   1699 MWh  value   13781  gain  1386  year   902  waiting  1802  80 MW better by   416 k u
+direct difference of the two values 127 k u; share for equal value 773 k u

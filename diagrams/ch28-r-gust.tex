@@ -1,0 +1,15 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=5, xmax=25, restrict x to domain=5:25, ymin=89, ymax=111, width=116mm, height=64mm, xlabel={زمان، $\text{s}$}, ylabel={توان، $\text{MW}$}]
+    \addplot[sInk, densely dashed] table[x=t, y=avail, col sep=comma] {data/ch28-r-gust.csv};
+    \addplot[sLoss] table[x=t, y=s100, col sep=comma] {data/ch28-r-gust.csv};
+    \addplot[sWind] table[x=t, y=s98, col sep=comma] {data/ch28-r-gust.csv};
+    \draw[sLimit] (axis cs:5,100) -- (axis cs:25,100);
+    \node[note, anchor=north west] at (axis cs:15.3,109.4) {توان موجود};
+    \node[note, anchor=south west, text=cLoss] at (axis cs:12.2,101.9) {نقطه تنظیم $100$};
+    \node[note, anchor=north west, text=cWind] at (axis cs:13.2,97.7) {نقطه تنظیم $98$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

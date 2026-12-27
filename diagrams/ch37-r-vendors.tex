@@ -1,0 +1,10 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, ybar, bar width=9mm, ylabel={هزینه، هزار واحد پول}, xmin=0.4, xmax=3.6, xtick={1,2,3}, xticklabels={{خام},{بی‌سوگیری},{چندک یک‌سوم}}, ymin=0, ymax=1000, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}, legend columns=2, legend style={at={(0.5,-0.2)}, anchor=north}]
+    \addplot[draw=cWind, fill=cWind!45] coordinates {(1,845) (2,681) (3,590)}; \addlegendentry{$\text{A}$}
+    \addplot[draw=cPV, fill=cPV!25] coordinates {(1,730) (2,838) (3,725)}; \addlegendentry{$\text{B}$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

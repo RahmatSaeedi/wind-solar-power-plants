@@ -1,0 +1,17 @@
+% Chapter 45 (rewrite 2026-12) - back from the cell, forward from each input (lessons.py, trace)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={minimum width=36mm, minimum height=11mm, text width=35mm}]
+  \node[s, blkWarn] (c) at (12.4,-1.9) {سلول\\\babelsublr{L4507-0412}};
+  \node[s, blk] (a) at (7.2,0) {استراحت سه‌روزه\\\babelsublr{L4507} تا \babelsublr{L4509}};
+  \node[s, blk] (b) at (7.2,-1.9) {محموله\\\babelsublr{L4507}};
+  \node[s, blk] (d) at (7.2,-3.8) {دستگاه پیچش شماره ۲\\\babelsublr{L4503}، \babelsublr{L4507}};
+  \node[s, blkBESS] (r) at (1.2,0) {\babelsublr{C5}: ۱۲ رک\\\babelsublr{C6}: ۳ رک};
+  \node[s, blkBESS] (t) at (1.2,-1.9) {\babelsublr{C5}: ۵ رک};
+  \node[s, blkBESS] (u) at (1.2,-3.8) {\babelsublr{C3}: ۶ رک\\\babelsublr{C5}: ۵ رک};
+  \foreach \n in {a,b,d} \draw[flowinfo] (c.west) -- (\n.east);
+  \draw[flow] (a) -- (r); \draw[flow] (b) -- (t); \draw[flow] (d) -- (u);
+  \node[note, text=cInk] at (9.8,1.2) {رو به عقب}; \node[note, text=cInk] at (4.2,1.2) {رو به جلو};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=62mm, ymode=log, xlabel={دمای نقطه داغ (درجه سلسیوس)}, ylabel={آهنگ پیر شدن}, xmin=80, xmax=140, ymin=0.1, ymax=150,
+      xtick={80,86,92,98,104,110,120,130,140}, ytick={0.1,1,10,100}, yticklabels={$0.1$,$1$,$10$,$100$}, yminorticks=false]
+    \addplot[sLoss] table[x=t, y=v, col sep=comma] {data/ch25-r-ageing.csv};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(98,1) (108,3.17) (118,10.08)};
+    \node[note, text=cInk, anchor=north west] at (axis cs:98,0.95) {مرجع: $98\,^\circ\text{C}$، یک روز در روز}; \node[note, text=cInk, anchor=north west] at (axis cs:108,3.0) {سه برابر}; \node[note, text=cInk, anchor=north west] at (axis cs:118,9.6) {ده برابر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

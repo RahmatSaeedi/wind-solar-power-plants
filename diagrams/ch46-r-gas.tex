@@ -1,0 +1,11 @@
+% Chapter 46 (rewrite 2026-12) - gas density of a stored breaker over seven months
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=116mm, height=62mm, xmin=-0.3, xmax=8.6, ymin=99, ymax=100.3, xtick={0,...,7}, xlabel={ماه}, ylabel={چگالی، درصد مقدار نامی}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1}]
+  \addplot[only marks, mark=*, mark size=2.2pt, cWind] table[x=m, y=y, col sep=comma] {data/ch46-r-gas.csv};
+  \addplot[sPV] table[x=m, y=fit, col sep=comma] {data/ch46-r-gas.csv};
+  \node[note, text=cInk, anchor=south west] at (axis cs:4.3,99.75) {شیب: $-1.29$ درصد در سال};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

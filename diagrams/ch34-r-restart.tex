@@ -1,0 +1,11 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=0.24cm, y=0.72cm]
+  \foreach \k/\a/\b/\t/\c in {0/0/0.35/دیزل و منبع بی‌وقفه/cWind, 1/0.35/1.33/شبکه ارتباطی و ساعت مرجع/cWind, 2/0.35/3.33/کنترل‌گر و سرورها/cWind, 3/3.33/13.33/بازدید و گفت‌وگو با مرکز کنترل شبکه/cPV, 4/13.33/43.33/برق‌دار کردن مرحله‌ای/cLoad} {
+    \fill[\c!45, draw=\c] (\a,-\k-0.3) rectangle (\b,-\k+0.3); \node[note, text=cInk, anchor=east] at (-0.8,-\k) {\t}; }
+  \draw[flow] (0,-4.9) -- (47,-4.9);
+  \foreach \m in {0,10,20,30,40} { \draw[cInkB] (\m,-4.9) -- (\m,-5.05); \node[note, anchor=north] at (\m,-5.05) {$\m$}; }
+  \node[note, text=cInk, anchor=north] at (23,-5.75) {دقیقه پس از قطع شبکه برق};
+\end{tikzpicture}}
+\end{document}

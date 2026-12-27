@@ -1,0 +1,14 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=66mm, xmin=10, xmax=60, ymin=0, ymax=30, restrict y to domain=0:70, xlabel={فاصله از مرکز آتش (m)}, ylabel={شار تابشی ($\text{kW/m}^2$)}]
+    \addplot[sLoss] table[col sep=comma, x=r, y=b, restrict expr to domain={\thisrow{r}}{19:60}] {data/ch32-r-flux.csv}; \addplot[sPV] table[col sep=comma, x=r, y=a] {data/ch32-r-flux.csv};
+    \draw[sLimit] (axis cs:10,12.5) -- (axis cs:60,12.5);
+    \node[note, text=cInk, anchor=south east] at (axis cs:60,12.6) {سطح مقایسه: $12.5$};
+    \addplot[only marks, mark=*, cInk, mark size=2pt] coordinates {(14.3,12.5) (21.9,12.5)};
+    \node[note, text=cInk, anchor=west] at (axis cs:24,22) {حوضچه $140\,\text{m}^2$}; \draw[flowinfo] (axis cs:24,21.6) -- (axis cs:18.8,17.4);
+    \node[note, text=cInk, anchor=west] at (axis cs:10.5,2.6) {حوضچه $60\,\text{m}^2$}; \draw[flowinfo] (axis cs:15.5,4) -- (axis cs:17.6,7.7);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

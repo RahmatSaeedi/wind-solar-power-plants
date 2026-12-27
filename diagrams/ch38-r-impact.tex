@@ -1,0 +1,28 @@
+% Chapter 38 (rewrite 2026-12) - change C-017 from the source of truth to the last document (sources.ARROWS)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    d/.style={blk, minimum width=28mm, minimum height=9.5mm, text width=27mm, font=\footnotesize}]
+  \node[d, blkWarn] (c) at (13.6,0) {\textbf{مشخصات فنی}\\تغییر \babelsublr{C-017}};
+  \node[d, blkPV] (eq) at (10.2,2.6) {فهرست تجهیزات};
+  \node[d, blkPV] (ds) at (10.2,1.3) {برگه داده ترانسفورماتور};
+  \node[d, blkPV] (ol) at (10.2,0) {نمودار تک‌خطی};
+  \node[d, blkPV] (ic) at (10.2,-1.3) {سند رابط};
+  \node[d, blkPV] (pr) at (10.2,-2.6) {درخواست خرید};
+  \node[d, blkLoad] (cs) at (6.8,2.6) {فهرست کابل فشار ضعیف};
+  \node[d, blkLoad] (lc) at (6.8,1.45) {محاسبه تلفات};
+  \node[d, blkLoad] (ps) at (6.8,0.3) {مطالعه حفاظت};
+  \node[d, blkLoad] (sp) at (6.8,-0.95) {فهرست نقطه‌های اسکادا};
+  \node[d, blkLoad] (fd) at (6.8,-2.6) {نقشه فونداسیون};
+  \node[d, blk] (pp) at (3.4,2.6) {برنامه کابل‌کشی};
+  \node[d, blkWind] (rs) at (3.4,0.55) {فایل تنظیم رله};
+  \node[d, blkWind] (hm) at (3.4,-1.35) {صفحه‌های بهره‌بردار};
+  \node[d, blkWind] (bq) at (3.4,-2.6) {مقدار کار عمرانی};
+  \node[d, blkBESS] (fat) at (0,-0.4) {روش آزمون کارخانه};
+  \foreach \a/\b in {c/eq, c/ds, c/ol, c/ic, c/pr, eq/cs, ds/ps, ds/lc, ol/sp, ol/ps, ic/fd,
+                     fd/bq, ps/rs, sp/hm, rs/fat, sp/fat}
+    {\draw[flow, line width=0.6pt] (\a.west) -- (\b.east);}
+  \draw[flowinfo] (cs.west) -- (pp.east);
+  \node[note, text=cInk] at (5.1,3.4) {امضای «بدون اثر»};
+\end{tikzpicture}}
+\end{document}

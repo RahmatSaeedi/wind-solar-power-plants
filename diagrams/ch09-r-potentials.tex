@@ -1,0 +1,16 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=1, xmax=26, ymin=-1400, ymax=1400, xlabel={شماره ماژول از قطب منفی},
+      ylabel={پتانسیل نسبت به زمین، $\text{V}$}, xtick={1,6,11,16,21,26}, ytick={-1300,-650,0,650,1300}]
+    \addplot[sInk] coordinates {(1,-625) (26,625)};
+    \addlegendentry{شناور و متقارن}
+    \addplot[sBESS] coordinates {(1,25) (26,1275)};
+    \addlegendentry{قطب منفی زمین‌شده}
+    \addplot[sLoss] coordinates {(1,-1275) (26,-25)};
+    \addlegendentry{قطب مثبت زمین‌شده}
+    \draw[cInkB, line width=0.5pt] (axis cs:1,0) -- (axis cs:26,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

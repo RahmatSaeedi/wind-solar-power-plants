@@ -1,0 +1,19 @@
+% Chapter 54 (rewrite 2026-12) - chance that a rule changes
+% Numbers: companion/ch54/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=3, ymin=0, ymax=100, width=112mm, height=68mm, xlabel={سال از امروز}, ylabel={احتمال دست‌کم یک تغییر، درصد}, xtick={0,.5,...,3}]
+    \addplot[draw=none, fill=cWind!14] table[x=t, y=hi, col sep=comma] {data/ch54-r-watch.csv} \closedcycle;
+    \addplot[draw=none, fill=white] table[x=t, y=lo, col sep=comma] {data/ch54-r-watch.csv} -- (axis cs:3,0) -- cycle;
+    \addplot[sWind] table[x=t, y=p, col sep=comma] {data/ch54-r-watch.csv};
+    \draw[sLimit] (axis cs:1,0) -- (axis cs:1,39.3); \draw[sLimit] (axis cs:1.5,0) -- (axis cs:1.5,52.8);
+    \fill[cWind] (axis cs:1,39.3) circle (1.8pt); \fill[cWind] (axis cs:1.5,52.8) circle (1.8pt);
+    \node[note, anchor=east] at (axis cs:0.97,8) {نخستین برق};
+    \node[note, anchor=west] at (axis cs:1.53,8) {بهره‌برداری};
+    \node[note, anchor=south east] at (axis cs:0.97,40) {$39$};
+    \node[note, anchor=south east] at (axis cs:1.47,54) {$53$};
+    \node[note, anchor=east] at (axis cs:2.95,83) {با چهار تغییر، بازه پهن است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

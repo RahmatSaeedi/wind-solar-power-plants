@@ -1,0 +1,13 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=66mm, xlabel={سال}, ylabel={درصد میانگین بیست‌ساله}, xmin=2003.5, xmax=2023.5, ymin=88, ymax=112,
+      xtick={2004,2008,...,2020,2023}, xticklabel style={/pgf/number format/1000 sep={}}, ytick={90,95,...,110}, legend style={at={(0.5,-0.24)}}]
+    \addplot[sWind] table[col sep=comma, x=year, y=wind] {data/ch15-iavrel.csv}; \addlegendentry{باد}
+    \addplot[sPV] table[col sep=comma, x=year, y=pv] {data/ch15-iavrel.csv}; \addlegendentry{خورشید}
+    \addplot[sInk, line width=1.5pt] table[col sep=comma, x=year, y=hybrid] {data/ch15-iavrel.csv}; \addlegendentry{مجموع}
+    \draw[sLimit] (axis cs:2003.5,100) -- (axis cs:2023.5,100);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

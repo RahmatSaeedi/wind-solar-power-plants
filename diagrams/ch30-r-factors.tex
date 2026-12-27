@@ -1,0 +1,17 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=58mm, xmin=0.2, xmax=2.2, ymin=0, ymax=3.1, ytick=\empty, axis y line=none, ymajorgrids=false,
+      xlabel={بار و مقاومت، نسبت به میانگین بار}, xtick={0.5,1,1.5,2}, samples=120, domain=0.2:2.2]
+    \addplot[sWind, line width=1.4pt] {1/(0.2*2.5066)*exp(-(x-1)^2/(2*0.04))};
+    \addplot[sPV, line width=1.4pt] {1/(0.15*2.5066)*exp(-(x-1.5)^2/(2*0.0225))};
+    \addplot[sLoss, line width=1.4pt] {1/(0.3*2.5066)*exp(-(x-1)^2/(2*0.09))};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.93,2.02) {بار، پراکندگی $0.2$};
+    \node[note, text=cInk, anchor=south] at (axis cs:1.5,2.68) {مقاومت};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.6,0.8) {بار، پراکندگی $0.3$};
+    \draw[flowinfo] (axis cs:1.95,1.2) -- (axis cs:1.36,0.55);
+    \node[note, text=cInk, anchor=south] at (axis cs:1.95,1.2) {جای خرابی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

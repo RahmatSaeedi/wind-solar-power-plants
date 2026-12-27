@@ -1,0 +1,25 @@
+morning: rows=197, letters=41, whole_word=26, both_words=34, changed_rows=41
+register: rows=198, twins=3, documents=195, incomplete=0, open=16, one_word=14, no_text=106
+watch: pages=117, existed=114, changed=32, p=0.2807, five=0.80745, ten=0.96292, two=0.12348, ten_in_two=0.73231, median_gap=10.583, shortest=2.8333, longest=26.417, intervals=83
+range: low=0.20641, high=0.3693, amended=7, with_amended=0.34211, ten_low=0.90092, ten_high=0.99004, forecast_two_years=35, amendments_next=5
+stage: working=50, late=20
+gap_range: low=65.624, high=68.327
+gap: sister=60.3, loss=1.1067, density=1.0938, oil=46.09, gradient=20.544, ours=66.634
+method: r0=0.66428, first=61.985, eight=66.537, four=66.831, aluminium=63.987
+simple: edge=65, verdict=reject, at_edge=50
+buyer_safe: edge=63.4, verdict=reject, at_edge=2.275
+seller_safe: edge=66.6, verdict=accept, at_edge=97.725
+T1: above=96.96, over=1.5, nearly_always=61.8
+clean_1: bound=95
+clean_3: bound=63.16
+clean_10: bound=25.887
+clean_59: bound=4.9508
+clean_299: bound=0.99691
+one_of_ten: missed=70
+STN001: ratio2=1.21, rise=62.92, edge=58.5, above=7.1233, one_of_six=69.46, other_five=62.784, too_high=4.02
+cable: rise=52.92, limit=55
+motor: rise=77.175, step=89.54
+x_rule: simple=accept, safe=reject, above=5.4799
+x_watch: eight=92.834, eight_two=65.158
+x_sample: b20=13.911, n5=59
+x_gap: rise=60.999

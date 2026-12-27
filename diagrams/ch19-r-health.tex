@@ -1,0 +1,18 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=64mm, xmin=0, xmax=20, ymin=45, ymax=101, xtick={0,5,...,20}, ytick={50,60,...,100},
+      xlabel={سال}, ylabel={سلامت، درصد}]
+    \addplot[draw=cBESS!60, forget plot] table[x=y, y=lo, col sep=comma] {data/ch19-r-health.csv};
+    \addplot[draw=cBESS!60, forget plot] table[x=y, y=hi, col sep=comma] {data/ch19-r-health.csv};
+    \addplot[sBESS, solid] table[x=y, y=mid, col sep=comma] {data/ch19-r-health.csv};
+    \addlegendentry{میانه مدل}
+    \addplot[sInk, dashed] table[x=y, y=pack, col sep=comma] {data/ch19-r-health.csv};
+    \addlegendentry{فرض ساده، $2\,\%$ در سال}
+    \draw[sLimit] (axis cs:0,80) -- (axis cs:20,80);
+    \node[note, text=cInk, anchor=west] at (axis cs:12.6,88) {بالای این خط: یک باتری از هر ده};
+    \node[note, text=cInk, anchor=east] at (axis cs:13.8,57) {زیر این خط: یک باتری از هر ده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

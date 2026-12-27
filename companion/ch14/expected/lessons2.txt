@@ -1,0 +1,119 @@
+B1 facing rows 3 D: loss 10.27 %, 184.57 GWh, deficit factor 0.592
+B1 facing rows 4 D: loss 8.61 %, 187.97 GWh, deficit factor 0.510
+B1 facing rows 5 D: loss 7.67 %, 189.91 GWh, deficit factor 0.444
+B1 facing rows 6 D: loss 7.21 %, 190.85 GWh, deficit factor 0.391
+B1 facing rows 8 D: loss 6.17 %, 193.00 GWh, deficit factor 0.309
+B1 facing rows 10 D: loss 5.27 %, 194.85 GWh, deficit factor 0.250
+B1 facing rows 12 D: loss 4.68 %, 196.05 GWh, deficit factor 0.207
+B1 W2b, west row moved west: 0 m 196.99, 300 m 198.15, 600 m 198.85, 900 m 199.46
+B1 facing 8 to 10 D: +1.85 GWh = 129 k u a year; cost 210 k u; payback 1.6 years; as wind 1.0 % of six turbines
+B1 W2b 8 to 10 D: +1.16 GWh = 81 k u a year; cost 210 k u; payback 2.6 years; as wind 0.6 % of six turbines
+B1 W2b 900 m: +2.46 GWh = 172 k u a year; cost 630 k u; payback 3.7 years; as wind 1.4 % of six turbines
+B1 west row in the simple terrain filter: -0.2 % of wind today, -2.3 % after 900 m; energy with it -1.4 GWh
+B1 direction step 10 deg, 6..10 D: 190.87 186.61 191.36 192.50 193.31
+B1 direction step 5 deg, 6..10 D: 187.73 194.95 193.17 195.74 195.63
+B1 direction step 2 deg, 6..10 D: 190.40 193.35 193.68 193.95 194.45
+B1 direction step 0.25 deg, 6..10 D: 190.85 191.94 193.00 194.23 194.85
+B2 shift, hour by hour: 0 m +0.00, 300 m +0.30, 600 m +1.73, 900 m +2.40, 1200 m +3.99, 1500 m +4.81, 1800 m +6.34
+B2 shift 0: loss 12.68 GWh, in wind from 265-275 deg 3.11; energy 193.00
+B2 shift 300: loss 12.38 GWh, in wind from 265-275 deg 0.00; energy 193.30
+B2 shift 600: loss 10.95 GWh, in wind from 265-275 deg 2.59; energy 194.73
+B2 shift 1200: loss 8.69 GWh, in wind from 265-275 deg 2.07; energy 196.99
+B2 shift 1800: loss 6.34 GWh, in wind from 265-275 deg 1.55; energy 199.34
+B2 best shift up to 1475 m: 1475 m, +0.59 GWh over 1200 m
+B2 W1 hour by hour 236.91 against 236.89 GWh
+B2 W2 hour by hour 192.42 against 193.06 GWh
+B2 W2b hour by hour 196.43 against 196.88 GWh
+A5 W1: +1 % of wind gives +1.53 % of energy; common error 3.9 %
+A5 W1: mean distance 2.84 km, height 57.2 m; added 7.64 %, root of squares 5.93 %; energy 11.7 / 9.1 %
+A5 W2b: +1 % of wind gives +1.83 % of energy; common error 4.6 %
+A5 W2b: mean distance 1.22 km, height 2.5 m; added 1.35 %, root of squares 0.85 %; energy 2.5 / 1.6 %
+A5 rule 17.0 %: 261.0 GWh (17 %: 261.0)
+A5 W1 with 17 %: +1 % of wind gives +1.37 % of energy; transfer error 10.5 %
+A5 speed-up 9 %, added, common 0.0 % of speed: P90 201.4 - 190.6 = 10.8 GWh
+A5 speed-up 9 %, added, common 2.52 % of speed: P90 199.5 - 183.7 = 15.9 GWh
+A5 speed-up 9 %, squares, common 0.0 % of speed: P90 209.3 - 193.0 = 16.4 GWh
+A5 speed-up 9 %, squares, common 2.52 % of speed: P90 207.0 - 184.6 = 22.4 GWh
+A5 speed-up 17 %, added, common 0.0 % of speed: P90 226.0 - 190.6 = 35.3 GWh
+A5 speed-up 17 %, added, common 2.52 % of speed: P90 224.1 - 183.7 = 40.4 GWh
+A5 speed-up 17 %, squares, common 0.0 % of speed: P90 233.8 - 193.0 = 40.8 GWh
+A5 speed-up 17 %, squares, common 2.52 % of speed: P90 231.4 - 184.6 = 46.8 GWh
+A5 ruggedness index at W1 0.0 %, terrain x3 11.1 %, at the mast x3 7.7 %
+A5 wind within 15 deg of the north-south line 1.2 % of hours, above 10 m/s 0.2 %
+A5 wind within 20 deg of the north-south line 1.8 % of hours, above 10 m/s 0.3 %
+A5 wind within 30 deg of the north-south line 4.9 % of hours, above 10 m/s 0.6 %
+C6 highest W1 ground 1261.9 (cell 1262.1) m, tip 1437 m
+D ridge places kept, y: [1900, 2320, 2740, 3160, 3580, 4000, 6520]
+D mixed, east row from 2700: 218.6 GWh (218.6 hour by hour); camp 37.8, A 39.1; broken {}; nest 1201 m, inside 2 km 3; closest 2.80 D, turbulence 0.232; strings 17.5 km [[7, 2, 1, 0], [8, 3, 4, 5], [9, 10, 11, 6]]; road 12.8 km, steepest 13.0 %; flicker camp 0, A 0 h; grazing 1.6 ha
+D mixed, east row from 3300: 219.3 GWh (219.3 hour by hour); camp 38.3, A 35.6; broken {}; nest 1201 m, inside 2 km 3; closest 2.80 D, turbulence 0.232; strings 17.5 km [[7, 2, 1, 0], [8, 5, 4, 3], [9, 10, 11, 6]]; road 13.3 km, steepest 13.6 %; flicker camp 0, A 0 h; grazing 4.1 ha
+D seven ridge places alone: 137.3 GWh (137.3 hour by hour); camp 34.5, A 26.2; broken {}; nest 1201 m, inside 2 km 3; closest 2.80 D, turbulence 0.232; strings 13.6 km [[3, 2, 1, 0], [4, 5, 6]]; road 9.5 km, steepest 12.4 %; flicker camp 0, A 0 h; grazing 0.0 ha
+D W1: 236.9 GWh (236.9 hour by hour); camp 39.9, A 27.5; broken {7: ['raptor nest 782<1000'], 8: ['raptor nest 363<1000'], 9: ['raptor nest 78<1000'], 10: ['raptor nest 483<1000'], 11: ['raptor nest 901<1000']}; nest 78 m, inside 2 km 8; closest 2.80 D, turbulence 0.232; strings 18.2 km [[3, 2, 1, 0], [4, 5, 6, 7], [8, 9, 10, 11]]; road 9.5 km, steepest 12.4 %; flicker camp 37, A 0 h; grazing 0.0 ha
+D W2: 193.1 GWh (192.4 hour by hour); camp 47.3, A 39.7; broken {5: ['dwelling 412<600']}; nest 1753 m, inside 2 km 3; closest 4.00 D, turbulence 0.197; strings 12.6 km [[7, 6, 0, 1], [8, 2, 3, 4], [9, 10, 11, 5]]; road 9.9 km, steepest 6.4 %; flicker camp 112, A 0 h; grazing 4.4 ha
+D W2b: 196.9 GWh (196.4 hour by hour); camp 41.4, A 40.1; broken {}; nest 1885 m, inside 2 km 1; closest 4.00 D, turbulence 0.197; strings 13.3 km [[6, 2, 1, 0], [7, 8, 4, 3], [9, 10, 11, 5]]; road 9.9 km, steepest 6.4 %; flicker camp 0, A 0 h; grazing 3.1 ha
+D mixed 2700: transfer 4.69 / 3.56 %, +1 % of wind gives +1.65 % of energy; P90 lead over W2b: added common 0.0 6.3, added common 2.52 10.3, squares common 0.0 9.2, squares common 2.52 13.8 GWh
+D mixed 3300: transfer 4.73 / 3.59 %, +1 % of wind gives +1.65 % of energy; P90 lead over W2b: added common 0.0 6.7, added common 2.52 10.8, squares common 0.0 9.7, squares common 2.52 14.3 GWh
+A3 dwelling: closes 678 ha, alone 498 ha
+A3 road: closes 582 ha, alone 81 ha
+A3 20 kV line: closes 660 ha, alone 129 ha
+A3 raptor nest: closes 316 ha, alone 171 ha
+A3 wetland: closes 28 ha, alone 17 ha
+A3 cemetery: closes 8 ha, alone 8 ha
+A3 spring: closes 28 ha, alone 24 ha
+A3 channel: closes 32 ha, alone 24 ha
+A3 wadi: closes 180 ha, alone 114 ha
+A3 slope: closes 318 ha, alone 186 ha
+C3 sets of 2: 0 of 66 work; []
+C3 sets of 3: 0 of 220 work; []
+C3 sets of 4: 1 of 495 work; [((5, 6, 10, 11), 39.994, 39.989)]
+C3 sets of 5: 27 of 792 work; [((1, 5, 6, 10, 11), 39.981, 39.903), ((1, 5, 6, 11, 12), 39.963, 39.944), ((2, 5, 6, 10, 11), 39.969, 39.887), ((2, 5, 6, 10, 12), 39.991, 39.901), ((2, 5, 6, 11, 12), 39.951, 39.929), ((3, 4, 5, 6, 11), 39.983, 39.883)]
+C3 order by distance from the camp: [6, 5, 11, 12, 10, 4, 9, 8, 3, 7, 2, 1]
+C3 winter: T07 alone quiet, farm A 39.37
+C3 winter: T08 alone quiet, farm A 39.85
+C3 share of the night energy that falls in Apr-Oct 56 %
+C3 one turbine quiet every night of the year 0.297 GWh; four in Apr-Oct 0.66; one in Nov-Mar 0.13; together 0.79 GWh = 56 k u; W2b then 196.1
+C3 W2 all twelve quiet: camp 45.3, A 37.7
+C3 W2b all twelve quiet: camp 39.4, A 38.1
+F2 grazing land above 40 dB(A), normal: 65.1 %
+F2 grazing land above 40 dB(A), four quiet: 58.5 %
+F2 grazing land above 40 dB(A), all quiet: 53.3 %
+C3 assumed spectrum, air 10 C, 70 %: camp 40.6 dB(A)
+C3 assumed spectrum, air 20 C, 70 %: camp 39.9 dB(A)
+C3 assumed spectrum, air 15 C, 20 %: camp 39.2 dB(A)
+C3 with 5 dB/km: camp 37.7
+P P1: moved camp 4020 m, alone 17.9, eleven 39.9, all 39.9, all quiet 37.9; usual camp 4319 m, alone 16.7, eleven 38.6, all 38.6, all quiet 36.6; A 2385 m, alone 25.7, eleven 40.1, all 40.2, all quiet 38.2; D 1011 m, alone 35.8, eleven 36.6, all 39.3, all quiet 37.3
+P P2: moved camp 3225 m, alone 21.4, eleven 39.9, all 39.9, all quiet 37.9; usual camp 3489 m, alone 20.2, eleven 38.6, all 38.7, all quiet 36.7; A 806 m, alone 38.2, eleven 40.1, all 42.2, all quiet 40.2; D 2581 m, alone 24.6, eleven 36.6, all 36.9, all quiet 34.9
+P P3: moved camp 2126 m, alone 27.2, eleven 39.9, all 40.1, all quiet 38.1; usual camp 1942 m, alone 28.4, eleven 38.6, all 39.0, all quiet 37.0; A 4177 m, alone 17.2, eleven 40.1, all 40.1, all quiet 38.1; D 5970 m, alone 10.6, eleven 36.6, all 36.6, all quiet 34.6
+C1 W2b road tree 9.90 km, edges [(0, 7), (7, 8), (8, 9), (9, 10), (10, 11), (11, 12), (7, 3), (3, 2), (2, 1), (3, 4), (4, 5), (5, 6)]
+C1 W1 steepest road slope: cell steps 60 %, bilinear 12.5 %
+C1 W2b steepest road slope: cell steps 37 %, bilinear 6.4 %
+E1 true straight line 6220 m, on farmland 3406 m, nearest to the ruin 265 m
+E1 sixteen directions: 6927 m, cost 6927
+E2 open 1 %: 187 ha, farmland 0 %, inside the block 0 ha, x 9-12.4 south of y 2.3 0 ha, north of 3.9 34 ha
+E2 open 3 %: 527 ha, farmland 0 %, inside the block 84 ha, x 9-12.4 south of y 2.3 17 ha, north of 3.9 100 ha
+E2 open 5 %: 784 ha, farmland 3 %, inside the block 102 ha, x 9-12.4 south of y 2.3 67 ha, north of 3.9 149 ha
+E2 open 10 %: 1397 ha, farmland 5 %, inside the block 119 ha, x 9-12.4 south of y 2.3 212 ha, north of 3.9 288 ha
+E2 open 1 %: width at x = 10.5 km 100 m
+E2 open 3 %: width at x = 10.5 km 350 m
+E2 open 5 %: width at x = 10.5 km 700 m
+E2 open 10 %: width at x = 10.5 km 1700 m
+E2 open: best 7061 m, length 7.06 km; best way south 2.9 % more
+E2 PV block closed 1 %: 187 ha, farmland 0 %, inside the block 0 ha, x 9-12.4 south of y 2.3 0 ha, north of 3.9 34 ha
+E2 PV block closed 3 %: 366 ha, farmland 0 %, inside the block 0 ha, x 9-12.4 south of y 2.3 0 ha, north of 3.9 100 ha
+E2 PV block closed 5 %: 594 ha, farmland 4 %, inside the block 0 ha, x 9-12.4 south of y 2.3 34 ha, north of 3.9 149 ha
+E2 PV block closed 10 %: 1160 ha, farmland 6 %, inside the block 0 ha, x 9-12.4 south of y 2.3 173 ha, north of 3.9 288 ha
+E2 PV block closed 1 %: width at x = 10.5 km 100 m
+E2 PV block closed 3 %: width at x = 10.5 km 300 m
+E2 PV block closed 5 %: width at x = 10.5 km 600 m
+E2 PV block closed 10 %: width at x = 10.5 km 1600 m
+E2 PV block closed: best 7061 m, length 7.06 km; best way south 4.1 % more
+E2 closed: nearest to the ruin 376 m
+E2 buffer 50 m: length 7.16 km, nearest 75 m from the edge
+E2 buffer 100 m: length 7.23 km, nearest 116 m from the edge
+E1 least-cost route by weight: {1.0: 7061}, cost 7061
+E1 bends in cells: 7
+E1 straight cells by weight: {1.0: 2893, 4.0: 3154, inf: 360}
+E1 southern route by weight: {1.0: 8893, 10.0: 321}
+E3 chosen over best outside the block 9.1 %, over best of all 12.6 %
+B5 split block, 10 stations: mean 169 m, longest 286 m
+B2 T06 leaves the 600 m circle at a shift of 947 m; wadi strip reached at: 1476 m
+B2 wadi y at 3600: 1125 m

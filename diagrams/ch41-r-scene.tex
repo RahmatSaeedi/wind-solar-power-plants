@@ -1,0 +1,28 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+% opening scene: three objects and three questions
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % ideal sheet
+  \fill[cPV!55] (0,0) rectangle (2.2,4.4);
+  \draw[cInk, line width=0.8pt] (0,0) rectangle (2.2,4.4);
+  \node[text=cInk] at (1.1,2.2) {$760\ \mathrm{W}$};
+  \node[note, text=cInk, anchor=north, text width=34mm] at (1.1,-0.2) {ورق سیلیسیم ایده‌آل، هم‌اندازه ماژول};
+  % module
+  \begin{scope}[xshift=5.0cm]
+    \draw[cInk, line width=1.6pt, fill=white] (0,0) rectangle (2.2,4.4);
+    \foreach \x in {0,...,5}{\foreach \y in {0,...,11}{
+      \fill[cPV!55] (0.12+\x*0.335,0.14+\y*0.345) rectangle ++(0.285,0.295);}}
+    \node[fill=white, draw=cInk, inner sep=2.5pt, text=cInk] at (1.1,2.2) {$550\ \mathrm{W}$};
+    \node[note, text=cInk, anchor=north, text width=34mm] at (1.1,-0.2) {ماژول با برچسب کارخانه};
+  \end{scope}
+  \draw[flow, draw=cLoss] (2.45,2.2) -- node[above, note, text=cInk] {$210\ \mathrm{W}$} node[below, note, text=cInk] {کجا رفت؟} (4.75,2.2);
+  % tester with golden module
+  \begin{scope}[xshift=10.0cm]
+    \node[blk, minimum width=44mm, minimum height=16mm, text width=42mm] (t) at (1.6,3.4) {\textbf{دستگاه فلش}\\ماژول مرجع: خوانش $553.5$};
+    \node[blkLoad, minimum width=44mm, minimum height=14mm, text width=42mm] (c) at (1.6,1.0) {گواهی ماژول مرجع: $551.0$};
+    \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.8pt, draw=cLoss] (t) -- node[right, note, text=cInk] {$2.5\ \mathrm{W}$} (c);
+    \node[note, text=cInk, anchor=north, text width=46mm] at (1.6,-0.2) {ماژول را می‌خوانیم یا دستگاه را؟};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

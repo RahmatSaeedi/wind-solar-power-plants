@@ -1,0 +1,18 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xmin=0, xmax=24, ymin=-50, ymax=190, xtick={0,4,8,12,16,20}, ytick={0,50,100,150}, xlabel={جریان حلقه (mA)}, ylabel={ولتاژ خوانده‌شده (kV)}]
+    \fill[cLoss!12] (axis cs:0,-50) rectangle (axis cs:3.6,190);
+    \fill[cLoss!12] (axis cs:21,-50) rectangle (axis cs:24,190);
+    \addplot[sInk] coordinates {(4,0) (20,150)};
+    \addplot[sLoss] coordinates {(0,-37.5) (4,0)};
+    \addplot[only marks, mark=*, mark size=2pt, color=cWind] coordinates {(18.08,132)};
+    \addplot[only marks, mark=square*, mark size=2.2pt, color=cLoss] coordinates {(0,-37.5)};
+    \node[note, text=cInk, anchor=east] at (axis cs:17.6,140) {کار عادی: $18.08\,\text{mA}$، $132\,\text{kV}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.4,-36) {سیم قطع: $0\,\text{mA}$، $-37.5\,\text{kV}$};
+    \node[note, text=cInk] at (axis cs:1.8,172) {خراب};
+    \node[note, text=cInk] at (axis cs:22.5,172) {خراب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

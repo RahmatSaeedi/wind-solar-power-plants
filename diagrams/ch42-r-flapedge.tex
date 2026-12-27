@@ -1,0 +1,17 @@
+% Chapter 42 (rewrite 2026-12) - two bending directions of a blade section
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cWind, fill=cWind!9, line width=1pt] (0,0) .. controls (0.1,1.0) and (2.0,1.15) .. (7.4,0.05) .. controls (3.2,-0.3) and (0.6,-0.75) .. (0,0);
+  \draw[cBESS, line width=3pt] (1.55,0.76) -- (3.0,0.72);
+  \draw[cBESS, line width=3pt] (1.55,-0.42) -- (3.0,-0.33);
+  \draw[flow, line width=1.4pt] (2.3,-2.2) -- (2.3,-0.65);
+  \node[anchor=west] at (2.5,-1.7) {باد: خمش رانشی};
+  \draw[flow, line width=1.4pt] (-2.4,0.1) -- (-0.3,0.1);
+  \node[anchor=south] at (-1.8,0.3) {وزن: خمش لبه‌ای};
+  \node[anchor=south] at (2.4,1.55) {کلاهک خمش رانشی را می‌برد};
+  \draw[cInkB, line width=0.4pt] (2.3,1.55) -- (2.3,0.85);
+  \node[anchor=south west] at (5.2,1.0) {لبه فرار، لایه تقویت};
+  \draw[cInkB, line width=0.4pt] (7.0,0.95) -- (7.15,0.2);
+\end{tikzpicture}}
+\end{document}

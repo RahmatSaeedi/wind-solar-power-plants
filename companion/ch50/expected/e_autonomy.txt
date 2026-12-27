@@ -1,5 +1,5 @@
 autonomy tests on the real load (results from the approved procedure)
-  UPS-1 at 6.4 kW: 26 min against 30 required - FAIL
+  UPS-1 carried to 25 kW: 52 min against 60 required - FAIL
   110 V station battery at 42 A: 4.6 h against 4.0 h required,
     but the voltage at the end was 95 V against the 96 V the loads need
     - FAIL: the hours were there, the volts were not

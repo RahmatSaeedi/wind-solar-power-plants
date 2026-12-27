@@ -51,14 +51,18 @@ def chapter_text(n: int) -> str:
 
 @lru_cache(maxsize=None)
 def records(n: int) -> dict:
-    """Documents and unknowns named in chapter n's deliverable section."""
+    """Documents and unknowns named in chapter n's deliverable section.
+
+    Rewritten chapters (2026-12) keep the ids in "sec-chNN-data"; both are read.
+    """
     text = chapter_text(n)
     m = re.search(r"\{#sec-ch%02d(?:-[a-z])?-deliverable\}" % n, text)   # ch 1: -c-
     seg = ""
-    if m:
-        seg = text[m.end():]
-        nxt = re.search(r"\n## ", seg)
-        seg = seg[:nxt.start()] if nxt else seg
+    for hit in (m, re.search(r"\{#sec-ch%02d-data\}" % n, text)):
+        if hit:
+            part = text[hit.end():]
+            nxt = re.search(r"\n## ", part)
+            seg += part[:nxt.start()] if nxt else part
     docs = sorted(set(re.findall(r"PLP-[A-Z]{3}-[A-Z]{3}-\d{4}", seg)))
     unk = sorted(set(re.findall(r"U-\d{3}", seg)))
     return dict(docs=docs, unknowns=unk, found=bool(m))

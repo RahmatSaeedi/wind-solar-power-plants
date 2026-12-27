@@ -1,0 +1,15 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{w/.style={minimum width=36mm, text width=34mm}}
+  \node[blk, w] (a) at (9.8,0) {\textbf{ولتاژ خوب}\\درصد، پنجره، هفته، سوسو، فرورفت};
+  \node[blkWind, w] (b) at (4.9,0) {\textbf{اثر نیروگاه}\\جمع واحدها، تشدید، صافی، توان راکتیو};
+  \node[blkWarn, w] (c) at (0,0) {\textbf{یک شکایت}\\شش گام، جهت توان، برنامه اندازه‌گیری};
+  \node[blkLoad, w] (d) at (0,-2.7) {\textbf{یک هفته داده}\\مقایسه درست، سهم نیروگاه، پاسخ نامه};
+  \node[blkBESS, w] (e) at (4.9,-2.7) {\textbf{خدمت به شبکه}\\پله، بسامد، شیب، خطا، مدرک};
+  \node[blk, w] (f) at (9.8,-2.7) {\textbf{برگه پروژه}\\کیفیت توان نیروگاه P};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+\end{tikzpicture}}
+\end{document}

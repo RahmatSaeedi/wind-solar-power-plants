@@ -1,0 +1,19 @@
+% Chapter 14 - the PV block 1,400 x 850 m, cut by the village track and the 20 kV line at x = 7.6 km (to scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.0085cm, y=0.0085cm]
+    \draw[cPV, line width=1pt] (0,0) rectangle (1400,850);
+    \fill[cPV!14] (0,0) rectangle (670,850); \fill[cPV!14] (730,0) rectangle (1400,850);
+    \foreach \yy in {60,130,...,830} \draw[cPV, line width=0.7pt] (30,\yy) -- (640,\yy) (760,\yy) -- (1370,\yy);
+    \fill[white] (670,-60) rectangle (730,930);
+    \draw[cInk, line width=1.1pt] (692,-70) -- (692,940); \draw[cLoss, line width=1pt, dash pattern=on 6pt off 2pt on 1pt off 2pt] (712,-70) -- (712,940);
+    \node[note, text=cInk, fill=white, inner sep=2pt] at (335,430) {$57\ \text{ha}$};
+    \node[note, text=cInk, fill=white, inner sep=2pt] at (1065,430) {$57\ \text{ha}$};
+    \node[note, text=cInk, anchor=south west] at (725,890) {راه روستا و خط $20\ \text{kV}$};
+    \draw[dimline] (0,-95) -- node[note, below, text=cInk] {$670\ \text{m}$} (670,-95);
+    \draw[dimline] (730,-95) -- node[note, below, text=cInk] {$670\ \text{m}$} (1400,-95);
+    \draw[dimline] (-45,0) -- node[note, rotate=90, above, text=cInk] {$850\ \text{m}$} (-45,850);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

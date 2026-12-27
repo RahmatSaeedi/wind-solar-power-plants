@@ -1,0 +1,99 @@
+% Chapter 40 (rewrite 2026-12) - timetable of ten skids at five stations
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=140mm, height=88mm, y dir=reverse, ymin=-1, ymax=11.1, xmin=0, xmax=232,
+    ytick={1,...,10}, xtick={0,40,80,120,160,200}, ymajorgrids=false, xmajorgrids=true,
+    ylabel={شماره اسکید}, xlabel={ساعت کاری پس از آغاز خط}]
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:0.0,0.64) rectangle (axis cs:4.08,1.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:4.08,0.64) rectangle (axis cs:14.12,1.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:14.12,0.64) rectangle (axis cs:29.72,1.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:14.12,1.64) rectangle (axis cs:18.2,2.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:18.2,1.64) rectangle (axis cs:28.24,2.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:28.24,2.64) rectangle (axis cs:32.32,3.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:29.72,0.64) rectangle (axis cs:35.84,1.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:29.72,1.64) rectangle (axis cs:45.32,2.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:32.32,2.64) rectangle (axis cs:42.36,3.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:35.84,0.64) rectangle (axis cs:48.08,1.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:42.36,3.64) rectangle (axis cs:46.44,4.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:45.32,1.64) rectangle (axis cs:51.44,2.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:45.32,2.64) rectangle (axis cs:60.92,3.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:46.44,3.64) rectangle (axis cs:56.48,4.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:51.44,0.64) rectangle (axis cs:55.46,1.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:51.44,1.64) rectangle (axis cs:63.68,2.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:55.46,0.64) rectangle (axis cs:63.94,1.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:56.48,4.64) rectangle (axis cs:60.56,5.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:60.56,4.64) rectangle (axis cs:70.6,5.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:60.92,2.64) rectangle (axis cs:67.04,3.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:60.92,3.64) rectangle (axis cs:76.52,4.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:63.94,0.64) rectangle (axis cs:68.94,1.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:67.04,1.64) rectangle (axis cs:71.06,2.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:67.04,2.64) rectangle (axis cs:79.28,3.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:70.6,5.64) rectangle (axis cs:74.68,6.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:71.06,1.64) rectangle (axis cs:79.54,2.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:74.68,5.64) rectangle (axis cs:84.72,6.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:76.52,3.64) rectangle (axis cs:82.64,4.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:76.52,4.64) rectangle (axis cs:92.12,5.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:79.54,1.64) rectangle (axis cs:84.54,2.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:82.64,2.64) rectangle (axis cs:86.66,3.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:82.64,3.64) rectangle (axis cs:94.88,4.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:84.72,6.64) rectangle (axis cs:88.8,7.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:86.66,2.64) rectangle (axis cs:95.14,3.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:88.8,6.64) rectangle (axis cs:98.84,7.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:92.12,4.64) rectangle (axis cs:98.24,5.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:92.12,5.64) rectangle (axis cs:107.72,6.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:95.14,2.64) rectangle (axis cs:100.14,3.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:98.24,3.64) rectangle (axis cs:102.26,4.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:98.24,4.64) rectangle (axis cs:110.48,5.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:98.84,7.64) rectangle (axis cs:102.92,8.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:102.26,3.64) rectangle (axis cs:110.74,4.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:102.92,7.64) rectangle (axis cs:112.96,8.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:107.72,5.64) rectangle (axis cs:113.84,6.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:107.72,6.64) rectangle (axis cs:123.32,7.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:110.74,3.64) rectangle (axis cs:115.74,4.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:112.96,8.64) rectangle (axis cs:117.04,9.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:113.84,4.64) rectangle (axis cs:117.86,5.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:113.84,5.64) rectangle (axis cs:126.08,6.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:117.04,8.64) rectangle (axis cs:127.08,9.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:117.86,4.64) rectangle (axis cs:126.34,5.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:123.32,6.64) rectangle (axis cs:129.44,7.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:123.32,7.64) rectangle (axis cs:138.92,8.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:126.34,4.64) rectangle (axis cs:131.34,5.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:127.08,9.64) rectangle (axis cs:131.16,10.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:129.44,5.64) rectangle (axis cs:133.46,6.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:129.44,6.64) rectangle (axis cs:141.68,7.36);
+  \draw[draw=white, line width=0.4pt, fill=cWind!35] (axis cs:131.16,9.64) rectangle (axis cs:141.2,10.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:133.46,5.64) rectangle (axis cs:141.94,6.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:138.92,7.64) rectangle (axis cs:145.04,8.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:138.92,8.64) rectangle (axis cs:154.52,9.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:141.94,5.64) rectangle (axis cs:146.94,6.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:145.04,6.64) rectangle (axis cs:149.06,7.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:145.04,7.64) rectangle (axis cs:157.28,8.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:149.06,6.64) rectangle (axis cs:157.54,7.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:154.52,8.64) rectangle (axis cs:160.64,9.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoss!45] (axis cs:154.52,9.64) rectangle (axis cs:170.12,10.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:157.54,6.64) rectangle (axis cs:162.54,7.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:160.64,7.64) rectangle (axis cs:164.66,8.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:160.64,8.64) rectangle (axis cs:172.88,9.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:164.66,7.64) rectangle (axis cs:173.14,8.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:170.12,9.64) rectangle (axis cs:176.24,10.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:173.14,7.64) rectangle (axis cs:178.14,8.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:176.24,8.64) rectangle (axis cs:180.26,9.36);
+  \draw[draw=white, line width=0.4pt, fill=cBESS!35] (axis cs:176.24,9.64) rectangle (axis cs:188.48,10.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:180.26,8.64) rectangle (axis cs:188.74,9.36);
+  \draw[draw=white, line width=0.4pt, fill=cPV!45] (axis cs:188.48,9.64) rectangle (axis cs:192.5,10.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:188.74,8.64) rectangle (axis cs:193.74,9.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:193.74,9.64) rectangle (axis cs:202.22,10.36);
+  \draw[draw=white, line width=0.4pt, fill=cLoad!30] (axis cs:202.22,9.64) rectangle (axis cs:207.22,10.36);
+  \fill[cWind!35] (axis cs:4,-0.72) rectangle (axis cs:11,-0.18); \node[note, anchor=west, text=cInk] at (axis cs:11.5,-0.45) {\babelsublr{S2} نشاندن};
+  \fill[cLoss!45] (axis cs:47,-0.72) rectangle (axis cs:54,-0.18); \node[note, anchor=west, text=cInk] at (axis cs:54.5,-0.45) {\babelsublr{S3} شینه};
+  \fill[cPV!45] (axis cs:90,-0.72) rectangle (axis cs:97,-0.18); \node[note, anchor=west, text=cInk] at (axis cs:97.5,-0.45) {\babelsublr{S4} سرکابل};
+  \fill[cBESS!35] (axis cs:133,-0.72) rectangle (axis cs:140,-0.18); \node[note, anchor=west, text=cInk] at (axis cs:140.5,-0.45) {\babelsublr{S5} سیم کنترل};
+  \fill[cLoad!30] (axis cs:176,-0.72) rectangle (axis cs:183,-0.18); \node[note, anchor=west, text=cInk] at (axis cs:183.5,-0.45) {\babelsublr{S6} آزمون و بسته};
+  \draw[sInk] (axis cs:160,0.3) -- (axis cs:160,10.8);
+  \node[note, anchor=west, text=cInk, fill=white, inner sep=1pt] at (axis cs:162,1.2) {چهار هفته};
+  \draw[flowinfo] (axis cs:112,1.2) -- (axis cs:50.1,1.05);
+  \node[note, anchor=west, text=cInk, fill=white, inner sep=1pt] at (axis cs:113,1.2) {انتظار $3.4\ \text{h}$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=58mm, xmin=11, xmax=12.5, ymin=0, ymax=60, xlabel={ساعت روز}, ylabel={توان خورشیدی (MW)}, xtick={11,11.5,12,12.5}]
+    \fill[cFill] (axis cs:11.5,0) rectangle (axis cs:12,60);
+    \addplot[sPV] table[x=h, y=true, col sep=comma] {data/ch35-r-gap.csv};
+    \addplot[sLoss, restrict expr to domain={x}{11.48:12.02}] table[x=h, y=line, col sep=comma] {data/ch35-r-gap.csv};
+    \node[note, text=cInk] at (axis cs:11.75,55) {داده نیست}; \node[note, text=cInk, anchor=south east] at (axis cs:11.76,29) {خط برنامه گزارش};
+    \node[note, text=cInk, anchor=north] at (axis cs:11.84,16.5) {ابر واقعی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

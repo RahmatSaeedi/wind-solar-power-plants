@@ -1,0 +1,121 @@
+pf 0.95: tan=0.32868, q100=32.868, q20=6.5737, q60=19.721
+pf 0.93: tan=0.39523, q100=39.523, q20=7.9045, q60=23.714
+pf 0.9: tan=0.48432, q100=48.432, q20=9.6864, q60=29.059
+two forms at 20 MW: pf=6.5737, share=33, ratio=5.02
+at 10 MW: pf95=3.29, pf93=3.95, hot=37.83, banks=48.95, normal=37.801
+at 20 MW: pf95=6.57, pf93=7.9, hot=37.38, banks=48.51, normal=37.341
+at 30 MW: pf95=9.86, pf93=11.86, hot=36.62, banks=47.77, normal=36.575
+at 40 MW: pf95=13.15, pf93=15.81, hot=35.55, banks=46.72, normal=35.5
+at 50 MW: pf95=16.43, pf93=19.76, hot=34.18, banks=45.35, normal=34.114
+at 60 MW: pf95=19.72, pf93=23.71, hot=32.5, banks=43.68, normal=32.412
+at 70 MW: pf95=23.01, pf93=27.67, hot=30.49, banks=41.68, normal=30.39
+at 80 MW: pf95=26.29, pf93=31.62, hot=28.17, banks=39.37, normal=28.042
+at 90 MW: pf95=29.58, pf93=35.57, hot=25.59, banks=36.86, normal=25.439
+at 100 MW: pf95=32.87, pf93=39.52, hot=21.71, banks=33.06, normal=22.432
+largest power for pf 0.93, banks True: mw=91.875
+largest power for pf 0.95, banks False: mw=82.969
+largest power for 33 Mvar, no banks: mw=56.641
+cap 82.5 MW, no banks: have=27.403, need=27.116
+cap 82.5 MW, no banks, hot day: old_target=27.403, new_target=27.538
+cap 83.0 MW, no banks: have=27.272, need=27.281
+cap 83.0 MW, no banks, hot day: old_target=27.272, new_target=27.409
+hot day, no banks, old target: mvar=20.096
+largest power, hot day, no banks, pf 0.95: mw=83.125
+largest power, hot day, no banks, 33 Mvar: mw=57.109
+taken in, hot day, banks out: mvar=36.489
+one new 5 Mvar bank, normal day: mvar=27.396
+two banks of 8, aged, hot day: mvar=36.467
+two banks of 9, aged, hot day: mvar=38.139
+two banks of 10, aged, hot day: mvar=40.728
+noise window: w=(-inf, 40)
+fault window: w=None
+fault window, corrected: w=(150, 250)
+ramp window: w=(-inf, 8)
+applies Z-001 plant: answer=yes
+applies Z-011 plant: answer=no
+applies Z-011 site supply: answer=yes
+applies battery later: answer=unknown
+authorities: n=14, verified=8, to_confirm=4, project_dependent=2
+owner of the line: O1=0, O2=4, O3=7
+text in force when filed (2026-05-10): c6.2=A1, c7.1=2024, c8.4=2024
+text in force when today (2027-03-01): c6.2=A1, c7.1=A2, c8.4=2024, c9.3=A2
+text in force when connect (2028-03-01): c6.2=A1, c7.1=A2, c8.4=2024, c9.3=A2
+days: today_to_connect=366, cq04=106, cq01=50
+rate: r=0.5, lo=0.17079, hi=1.1442
+one year by steps: m1=0.5, m12=0.39993, m365=0.39368, limit=0.39347
+change within 0.25 y: p=11.75, lo=4.1799, hi=24.877
+change within 0.5 y: p=22.12, lo=8.185, hi=43.566
+change within 1.0 y: p=39.347, lo=15.7, hi=68.152
+change within 1.5 y: p=52.763, lo=22.6, hi=82.027
+change within 2.0 y: p=63.212, lo=28.935, hi=89.857
+change within 3.0 y: p=77.687, lo=40.093, hi=96.77
+recent pace: r=1.1236, p=67.489
+in 25 years: n=12.5
+cloud, limit 10.0: mw=16, mwh=0.4
+cloud, limit 8.0: mw=18.8, mwh=0.5875
+regret battery now: yes=0, no=14452
+regret find out after building: yes=9162, no=0
+regret answer before the order: yes=0, no=0
+break-even chance, 2 months late: p=0.82554
+break-even chance, 3 months late: p=0.75931
+break-even chance, 6 months late: p=0.61201
+break-even chance, 9 months late: p=0.51257
+break-even chance, 12 months late: p=0.44093
+break-even chance, 18 months late: p=0.3446
+break-even chance, 24 months late: p=0.28282
+even chance: months=9.4642
+expected at 0.1: now=13007, later=916.2, letter=916.2
+expected at 0.3: now=10116, later=2748.6, letter=2748.6
+expected at 0.5: now=7225.9, later=4581, letter=4581
+expected at 0.7: now=4335.5, later=6413.4, letter=4335.5
+letter, answered in time with 0.25: loss=2061.4
+letter, answered in time with 0.5: loss=1374.3
+letter, answered in time with 0.75: loss=687.15
+regret order 2 x 6 today: a095=0, ashare=0, a093=200
+regret settle 0.93, then order: a095=0, ashare=0, a093=0
+network plan: months=12, critical=answer-study-review-agreement-settings-tests-energise, order=1, build=1, who_fire=5, fire_plan=5, water=5, fire_visit=5
+network answer after 5: months=15, critical=answer-study-review-agreement-settings-tests-energise, order=4, build=4, who_fire=8, fire_plan=8, water=8, fire_visit=8
+cost of three months: ku=4581
+network both answers studied: months=11, critical=study-review-agreement-settings-order-build-tests-energise, answer=1, who_fire=4, fire_plan=4, water=4, fire_visit=4
+network both studied, answer after 5: months=13, critical=answer-review-agreement-settings-tests-energise, study=2, order=2, build=2, who_fire=6, fire_plan=6, water=6, fire_visit=6
+network water 9: months=12, critical=answer-study-review-agreement-settings-tests-energise, order=1, build=1, who_fire=5, fire_plan=5, water=1, fire_visit=1
+network water 12: months=14, critical=water-fire_visit-energise, answer=2, study=2, review=2, agreement=2, settings=2, order=3, build=3, tests=2, who_fire=7, fire_plan=7
+cells: filled=51, total=60, pct=85, Z001=10, Z004=9, Z006=10, Z009=9, Z011=3, Z013=10
+statuses: verified=10, project_dependent=2, to_confirm=2
+revision: added=Z-009+Z-010, removed=Z-015, changed=2
+trace: today=2, later=5
+cap by months: m3=63.75, m6=127.5, m12=255, m24=510
+banks: ku=560, year=59.248, months=26.353
+plan base: debt=1.1353e+05, irr=12.756, cover=1.2745, binding=gearing
+plan premium counted: debt=1.1353e+05, irr=14.892, cover=1.3625, binding=gearing
+plan premium never paid: debt=1.1353e+05, irr=12.756, cover=1.2745, binding=gearing
+plan tax written off in 5 y: debt=1.1353e+05, irr=13.834, cover=1.1543, binding=gearing
+plan tax years: base1=504.33, base8=1552.2, fast1=0, fast8=0, worst=15
+plan local money loses 0.02: debt=1.1353e+05, irr=8.0175, cover=0.90092, binding=gearing
+  first years: below110=11, below100=14
+plan local money loses 0.04: debt=1.1353e+05, irr=nan, cover=0.58425, binding=gearing
+  first years: below110=7, below100=9
+plan tariff never rises, money keeps its value: cover=0.90802
+plan local money loses 0.02, costs local too: irr=9.3446, cover=0.99203, below100=15
+plan dividends held: debt=1.1353e+05, irr=12.176, cover=1.2745, binding=gearing
+plan tax on interest: debt=1.1353e+05, irr=11.887, cover=1.2076, binding=gearing
+with battery base: debt=1.2102e+05, irr=10.218, cover=1.2018, binding=DSCR_1.20_on_P90_1-yr
+with battery premium counted: debt=1.2438e+05, irr=12.363, cover=1.2574, binding=gearing
+with battery premium never paid: debt=1.2438e+05, irr=10.375, cover=1.1739, binding=DSCR_1.20_on_P90_1-yr
+with battery tax written off in 5 y: debt=1.2102e+05, irr=10.84, cover=1.0812, binding=DSCR_1.20_on_P90_1-yr
+with battery tax years: base1=175.04, base8=1084.7, fast1=0, fast8=0, worst=15
+with battery local money loses 0.02: debt=1.2102e+05, irr=5.462, cover=0.85531, binding=DSCR_1.20_on_P90_1-yr
+  first years: below110=9, below100=12
+with battery local money loses 0.04: debt=1.2102e+05, irr=nan, cover=0.55515, binding=DSCR_1.20_on_P90_1-yr
+  first years: below110=6, below100=8
+with battery tariff never rises, money keeps its value: cover=0.86204
+with battery local money loses 0.02, costs local too: irr=6.8817, cover=0.94503, below100=14
+with battery dividends held: debt=1.2102e+05, irr=9.9, cover=1.2018, binding=DSCR_1.20_on_P90_1-yr
+with battery tax on interest: debt=1.2102e+05, irr=9.488, cover=1.1373, binding=DSCR_1.20_on_P90_1-yr
+gross up: r=6.6667, net=6, wrong=6.6, wrong_net=5.94
+finance items: verified=5, to_confirm=5, project_dependent=2
+sheet cloud, limit 10.0: mw=6.6667, mwh=0.11111
+sheet cloud, limit 8.0: mw=9.3333, mwh=0.19444
+small plant: q95=6.5737, q90=9.6864, short=2.2864
+chance sheet: p=39.347
+sheet network: total=7, slack=1

@@ -1,0 +1,19 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{m/.style={minimum width=27mm, text width=26mm, minimum height=21mm}}
+  \node[blkBESS, m] (a) at (13.2,0) {\textbf{سلول}\\$3.2\ \text{V}$\\$1.005\ \text{kWh}$};
+  \node[blkBESS, m] (b) at (9.9,0) {\textbf{ماژول}\\$166\ \text{V}$\\$52\ \text{kWh}$};
+  \node[blkBESS, m] (c) at (6.6,0) {\textbf{رک}\\$1331\ \text{V}$\\$418\ \text{kWh}$};
+  \node[blkBESS, m] (d) at (3.3,0) {\textbf{کانتینر}\\$1331\ \text{V}$\\$5.02\ \text{MWh}$};
+  \node[blkBESS, m] (e) at (0,0) {\textbf{باتری}\\هشت کانتینر\\$40.13\ \text{MWh}$};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \node[note, text width=24mm] at (11.55,-1.75) {$52$ سری};
+  \node[note, text width=24mm] at (8.25,-1.75) {$8$ سری};
+  \node[note, text width=24mm] at (4.95,-1.75) {$12$ موازی};
+  \node[note, text width=28mm] at (1.65,-1.75) {هر دو کانتینر\\یک مبدل $5\ \text{MW}$};
+  \draw[decorate, decoration={brace, amplitude=5pt}, draw=cInkB] (5.3,1.35) -- (14.5,1.35) node[midway, above=6pt, note] {ولتاژ بیشتر می‌شود، جریان ثابت می‌ماند};
+  \draw[decorate, decoration={brace, amplitude=5pt}, draw=cInkB] (-1.3,1.35) -- (4.7,1.35) node[midway, above=6pt, note] {جریان بیشتر می‌شود، ولتاژ ثابت می‌ماند};
+\end{tikzpicture}}
+\end{document}

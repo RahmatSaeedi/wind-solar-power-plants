@@ -1,0 +1,10 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=128mm, height=64mm, xlabel={ماه سال}, ylabel={نسبت عملکرد}, xmin=0.5, xmax=12.5, xtick={1,...,12}, ymin=0.76, ymax=0.91, ytick={0.76,0.80,0.84,0.88}, yticklabel style={/pgf/number format/.cd, fixed, fixed zerofill, precision=2}, legend columns=2, legend style={at={(0.5,-0.24)}, anchor=north}]
+    \addplot[sPV, mark=square*, mark size=1.7pt, mark options={solid}] table[col sep=comma, x=m, y=pr] {data/ch37-r-months.csv}; \addlegendentry{با حس‌گر اول}
+    \addplot[sInk, mark=*, mark size=1.4pt] table[col sep=comma, x=m, y=prb] {data/ch37-r-months.csv}; \addlegendentry{با حس‌گر دوم}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

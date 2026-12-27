@@ -1,0 +1,33 @@
+% Chapter 55 (rewrite 2026-12) - the one-year limit of state land, right to left
+% x = 13.6 - 0.62 * month. Numbers: companion/ch55/expected/lessons.txt (clock)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \m in {0,3,...,21} {\pgfmathsetmacro{\x}{13.6-0.62*\m}
+     \draw[cGridline] (\x,-1.7) -- (\x,4.7); \node[note, anchor=north] at (\x,-1.7) {$\m$};}
+  \node[note, anchor=north] at (7.1,-2.15) {ماه از آغاز پیگیری تأییدها};
+  % handed over 6.5, deadline 18.5 (last row 8.5 and 20.5)
+  \fill[cBESS!30] (9.57,3.75) rectangle (2.13,4.35);
+  \node at (5.85,4.05) {یک سال مهلت زمین};
+  \fill[cBESS!30] (8.33,-1.6) rectangle (0.89,-1.35);
+  \foreach \y/\a/\b/\c in {2.75/11.5/15.5/16.5, 1.5/13/17/18, 0.25/14.5/18.5/19.5, -1.0/13.5/17.5/18.5} {
+     \pgfmathsetmacro{\xa}{13.6-0.62*\a} \pgfmathsetmacro{\xb}{13.6-0.62*\b} \pgfmathsetmacro{\xc}{13.6-0.62*\c}
+     \fill[cWind!35] (13.6,\y) rectangle (\xa,\y+0.55);
+     \fill[cPV!40] (\xa,\y) rectangle (\xb,\y+0.55);
+     \fill[cLoad!45] (\xb,\y) rectangle (\xc,\y+0.55);}
+  \draw[sLoss] (2.13,-0.15) -- (2.13,4.7);
+  \node[note, anchor=south, text=cLoss] at (2.13,4.7) {پایان مهلت، ماه $18.5$};
+  \draw[sLoss] (0.89,-1.7) -- (0.89,-0.35);
+  \node[note, anchor=south, text=cLoss] at (0.89,-0.4) {$20.5$};
+  \node at (10.2,3.03) {تأییدها}; \node[font=\footnotesize] at (5.23,3.03) {بستن وام};
+  \node[note, anchor=south, font=\scriptsize] at (3.68,3.28) {پیمانکار};
+  \node[note, anchor=west] at (13.7,3.03) {برنامه};
+  \node[note, anchor=west, text width=26mm, align=right] at (13.7,1.78) {مطالعه اتصال\\سه ماه دیرتر};
+  \node[note, anchor=west, text width=26mm, align=right] at (13.7,0.53) {پروانه احداث\\سه ماه دیرتر};
+  \node[note, anchor=west, text width=26mm, align=right] at (13.7,-0.72) {مطالعه سه ماه و زمین دو ماه دیرتر};
+  \node[note, anchor=east] at (0.3,3.03) {$2$ ماه مانده};
+  \node[note, anchor=east] at (0.3,1.78) {نیم ماه مانده};
+  \node[note, anchor=east, text=cLoss] at (0.3,0.53) {$1$ ماه دیر};
+  \node[note, anchor=east] at (0.3,-0.72) {$2$ ماه مانده};
+\end{tikzpicture}}
+\end{document}

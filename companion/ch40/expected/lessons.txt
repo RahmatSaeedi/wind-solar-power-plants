@@ -1,0 +1,295 @@
+# line
+lugs: ends_a_skid=54, ends_ten=540, op40_h=15.35
+joints: links=4, joints=24, amp=1323, watt_12=21.7041, watt_20=35.0066, watt_62=108.52
+joint rise 12.4: kelvin=14.4694
+joint rise 20: kelvin=23.3377
+joint rise 62: kelvin=72.3469
+order: ready=74, line_start=75, plan_ready=78, plan_start=79
+rty: rty=0.757779, reworked=0.242221, simple_mean=0.97, lowest=0.92
+rty OP10: h=16, y=0.97, cum=0.97, rework=0.18
+rty OP20: h=4, y=0.99, cum=0.9603, rework=0.08
+rty OP30: h=10, y=0.99, cum=0.950697, rework=0.04
+rty OP40: h=15.35, y=0.95, cum=0.903162, rework=0.25
+rty OP50: h=6, y=0.98, cum=0.885099, rework=0.12
+rty OP60: h=12, y=0.94, cum=0.831993, rework=0.24
+rty OP70: h=4, y=0.99, cum=0.823673, rework=0.02
+rty OP80: h=8, y=0.92, cum=0.757779, rework=0.48
+rty OP90: h=5, y=1, cum=0.757779, rework=0
+work: hours=80.35, rework=1.41
+rty better OP80: gain=0.0164735, rty=0.774253
+rty better OP60: gain=0.016123, rty=0.773902
+rty better OP20: gain=0.00765434, rty=0.765434
+rty halve fat faults: rty=0.790726
+rty halve all faults: rty=0.872144
+takt: takt=16
+stations made: S1=16.18, S2=14.12, S3=15.6, S4=10.14, S5=12.24, S6=13.48, neck=S1, cycle=16.18, eff=84.2192, ten_h=161.8
+stations bought: S2=14.12, S3=15.6, S4=10.14, S5=12.24, S6=13.48, neck=S3, cycle=15.6, eff=84.0769, ten_h=156
+frame: make=9.5, buy=11, extra_ten=15
+flow: first=68.94, last=207.22, weeks=5.1805, step=15.6, gap=47.22
+first skid: work=65.58, wait=3.36, wait_before=OP70 at S4
+flow learning: first=103.927, last=237.601, weeks=5.94002, step=14.535
+learning: b=-0.234465, x2=0.85, x4=0.7225, third=0.772915, reach=7.07859, n1=158.228, n2=134.494, n3=122.297, n4=114.32, n7=100.262, n8=100
+little: wip=4.41923, first=68.94, step=15.6, wip8_h=124.8, wip8_weeks=3.12, simple=209.34, weeks_plan=5.2335
+oee: a=0.8625, p=0.753623, q=0.923077, oee=0.6
+kanban: a_day=0.5, cards=2
+reorder: safety=93.635, point=693.635
+order quantity: a_year=15000, order=40, hold=0.3, q=2000, orders=7.5, cost=600
+joint time: normal=3.629, std=4.17335, all24=1.66934
+# calendar
+line no measuring: extra=0, s3=15.6, no_learning=207.22, first=103.927, last=237.601, weeks=5.94002, p50=239.443, p90=248.808, weeks90=6.22021, over240=0.42585
+line two people: extra=0.133333, s3=15.7333, no_learning=208.553, first=104.318, last=239.123, weeks=5.97809, p50=240.694, p90=249.574, weeks90=6.23934, over240=0.55705
+line one person: extra=1.6, s3=17.2, no_learning=223.22, first=108.611, last=255.873, weeks=6.39683, p50=256.728, p90=263.444, weeks90=6.58611, over240=1
+weeks promise: arrive=74, start=75, first=77.6079, tenth=80.9781, tenth90=81.2393
+weeks latest planned: arrive=78, start=79, first=81.6079, tenth=84.9781, tenth90=85.2393
+weeks with late transformers: tenth50=81.0571, tenth80=85.0728, tenth90=87.4074, arrive90=80.363, in_time=0.798545
+first two transformers 1 weeks earlier: last=199.123, gain=40
+first two transformers 2 weeks earlier: last=187.995, gain=51.1283
+first two transformers 4 weeks earlier: last=187.995, gain=51.1283
+follower: fitter_min=4.17335, measure_min=4, left_min=8
+from joints to factory test: S05_h=34.22, S06_h=34.22, S07_h=34.22
+frame time: made=228.62, bought=207.22, overtime=220.164, save_buy=21.4, save_overtime=8.456, cost_buy=15, cost_overtime=5.8248, overtime_h=32.36
+frames ahead: start_earlier_h=34.72, last=207.22
+# fmea
+fmea by rpn: order=LV joint under-torqued=216 > lug crimped with wrong die=144 > MV stress cone misplaced=140 > earth bond missing=90 > desiccant missing in packing=90 > control wire on wrong terminal=75 > paint film too thin=64 > transformer damaged in handling=56
+fmea by severity: order=LV joint under-torqued=216 > MV stress cone misplaced=140 > earth bond missing=90 > lug crimped with wrong die=144 > transformer damaged in handling=56 > desiccant missing in packing=90 > control wire on wrong terminal=75 > paint film too thin=64
+risk bond: rpn=90, per_skid=0.2, in_skids=5000
+risk desiccant: rpn=90, per_skid=0.01, in_skids=1000
+risk cone: rpn=140, per_skid=0.7, in_skids=2857.14
+risk die: rpn=144, per_skid=0.2, in_skids=1000
+risk wire: rpn=75, per_skid=0.02, in_skids=500
+rpn values: distinct=120, triples=1000
+coverage: modes=8, rows=5
+# wrench
+tur: tur=2.5, low=65.8, high=74.2, better=10
+wrench: reading=61.1, pct=12.7143, below_limit=1.9, p_inside=0.0873679, year=0.401519, resist_factor=1.07036, predicted=13.2724
+suspect: last_good=11, found=16, days=5, by_tool=S-05,S-06,S-07
+interval 0.95: days=20.5173
+interval 0.9: days=42.1442
+interval 0.8: days=89.2574
+# gauge
+grr hand: repeat_var=0.0722883, reprod_var=0.0118658, part_var=2.88338, sd_repeat=0.268865, sd_reprod=0.10893, sd_gauge=0.290093, sd_part=1.69805, pct=16.8399, var_share=2.83583, repeat_by_pairs=0.0722883, mean_a=12.17, mean_b=12.3655, mean_c=12.179
+inspectors hand: var_means=0.0121806, minus=0.00361442, var=0.00856617, sd=0.0925536
+gauge against the process hand: pct=22.1913
+grr fixture: repeat_var=0.011565, reprod_var=0.0260058, part_var=2.82026, sd_repeat=0.107541, sd_reprod=0.161263, sd_gauge=0.193832, sd_part=1.67936, pct=11.4659, var_share=1.31466, repeat_by_pairs=0.011565, mean_a=12.1845, mean_b=12.3905, mean_c=12.1055
+inspectors fixture: var_means=0.0216503, minus=0.00057825, var=0.0210721, sd=0.145162
+gauge against the process fixture: pct=14.8276
+grr joint 1: values=[[11.6 11.59] [11.79 12.05] [11.49 11.05]]
+seen through u=0.235: process_sd=1.28594, seen_sd=1.30724, cpk=1.92773
+seen through u=1: process_sd=1.28594, seen_sd=1.629, cpk=1.54696
+# near_limit
+reading 19.9 u 0.235: p_over=33.5224
+reading 19.5 u 0.235: p_over=1.66827
+reading 19.0 u 0.235: p_over=0.00104376
+reading 18.6 u 0.235: p_over=1.28105e-07
+reading 19.0 u 1: p_over=15.8655
+reading 18.6 u 1: p_over=8.07567
+reading 18.0 u 1: p_over=2.27501
+budget: u=0.234379, U=0.468757, limit_accept=19.5
+budget better: perfect_meter=0.42395, same_inspector=0.34254
+# capability
+capability good: n=35, mean=12.4371, sd=1.30724, z=5.78537, cpk=1.92846, ppm=0.00361772, low=1.52786, high=2.31629, max=15, over_low=0.00016454, over_high=1.32572e-10
+capability suspect: n=15, mean=15.8467, sd=2.00388, z=2.07265, cpk=0.690883, ppm=19102.5, low=0.428236, high=0.939252, max=19, over_low=7.1602, over_high=0.174098
+expected over: of72=1.37538, none=0.249403, z62=23.032, rise=1.27414, rise_uohm=3.40952
+five found: chance_poisson=0.0133036, bench_cell_72=0.0241726
+share found: p=0.0694444, low=0.02776, high=0.14048
+tail z=3: ppm=1349.9, cpk=1
+tail z=4: ppm=31.6712, cpk=1.33333
+tail z=5: ppm=0.286652, cpk=1.66667
+crimp: mean=5.14883, sd=0.265337, z=2.8222, cpk=0.940733, ppm=2384.79, in540=1.28779, need_mean=5.46135, need_sd=0.187208, n=60, low=0.779807, high=1.09737
+cpk scatter n=10: p05=1.38939, p95=3.18192
+cpk scatter n=35: p05=1.60389, p95=2.42221
+cpk scatter n=100: p05=1.72453, p95=2.19491
+# chart
+range factor: d4=2.11455, d2_2=1.12838, d2_3=1.69257, d2_4=2.05875, d2_5=2.32593
+chart: centre=12.32, rbar=3.2, sigma=1.37579, d2=2.32593, se=0.615274, ucl=14.1658, lcl=10.4742, r_ucl=6.76656, ranges=4.8 2.1 4.0 1.9
+chart S-01: mean=12.24, range=4.8, max=14, out=False
+chart S-02: mean=12.28, range=2.1, max=13.1, out=False
+chart S-03: mean=13.04, range=4, max=14.9, out=False
+chart S-04: mean=11.72, range=1.9, max=12.8, out=False
+chart S-05: mean=15.04, range=5.3, max=16.8, out=True
+chart S-06: mean=15.86, range=6.3, max=19, out=True
+chart S-07: mean=16.64, range=1.4, max=17.2, out=True
+chart S-08: mean=12.64, range=4.4, max=15, out=False
+chart S-09: mean=12.28, range=3.1, max=13.7, out=False
+chart S-10: mean=12.86, range=2.6, max=14, out=False
+false alarm: p=0.0026998, arl=370.398, ten=0.0266723, two_sigma=0.0455003, two_sigma_arl=21.9779, two_sigma_ten=0.372291
+arl shift 0.5: p=0.0299394, arl=33.4008, uohm=0.687897
+arl shift 1.0: p=0.222454, arl=4.49531, uohm=1.37579
+arl shift 1.5: p=0.638369, arl=1.56649, uohm=2.06369
+arl shift 2.0: p=0.929508, arl=1.07584, uohm=2.75159
+arl wrench only: shift=0.87242, p=0.0568176, arl=17.6002
+limits from four: p_median=0.00583095, p_90=0.0405063, ucl_low=13.4217, ucl_high=14.9387
+# components
+components good: between=0, within=1.86329, share=0, var_means=0.197657, msw_over_5=0.372657
+components all: between=2.47655, within=2.5497, share=49.2723, var_means=2.98649, msw_over_5=0.50994
+# pchart
+pchart week 1: tests=12, fails=1, share=0.0833333, ucl=0.392067
+pchart week 2: tests=14, fails=1, share=0.0714286, ucl=0.371543
+pchart week 3: tests=13, fails=1, share=0.0769231, ucl=0.381213
+pchart week 4: tests=12, fails=0, share=0, ucl=0.392067
+pchart week 5: tests=15, fails=2, share=0.133333, ucl=0.362857
+pchart week 6: tests=13, fails=1, share=0.0769231, ucl=0.381213
+pchart week 7: tests=12, fails=1, share=0.0833333, ucl=0.392067
+pchart week 8: tests=14, fails=1, share=0.0714286, ucl=0.371543
+pchart week 9: tests=13, fails=6, share=0.461538, ucl=0.381213
+pchart week 10: tests=12, fails=1, share=0.0833333, ucl=0.392067
+pchart: tests=130, fails=15, p=0.115385, without=0.0769231, chance_week9=0.000221038
+# sampling
+plan: n=132, c=3, good=0.955747, bad=0.0992283
+plan 20/0: good=0.817907, bad=0.358486, half=0.667608
+plan 50/1: good=0.910565, bad=0.279432, half=0.735771
+plan 132/3: good=0.955747, bad=0.0992283, half=0.728081
+plan search c=0: n_for_bad=45, good=0.636185
+plan search c=1: n_for_bad=77, good=0.81995
+plan search c=2: n_for_bad=105, good=0.911201
+plan search c=3: n_for_bad=132, good=0.955747
+plan lot 600: n=125, c=3, good=0.980899, bad=0.0963364, same132_good=0.976712, same132_bad=0.0731099
+variables plan 54: k=1.94, good=0.954305, bad=0.108056
+variables plan 55: k=1.95, good=0.951065, bad=0.0986603
+aoq: worst=1.14797, at=2.2, at5=0.38699
+# miss
+five of 24 with 1 bad: miss=0.791667
+five of 24 with 2 bad: miss=0.619565
+five of 24 with 3 bad: miss=0.478755
+event: mwh=291.6, energy_ku=20.412, total=63.412
+all or none joints: k1=0.008, k2=15.853, ratio=0.000504636, one_in=1981.62, all240=1.92, per_skid=0.192, hours_skid=1.6
+joint policy p=0.0002: none=0.760944, all=1.92, sample=1.00241
+joint policy p=0.001: none=3.80472, all=1.92, sample=3.41207
+joint policy p=0.02: none=76.0944, all=1.92, sample=60.6414
+kp relay: ratio=0.00888889, p=0.03, rule=all, all=0.4, none=1.35
+kp mv insulation: ratio=0.0025, p=0.002, rule=none, all=0.15, none=0.12
+kp nameplate: ratio=0.0666667, p=0.05, rule=none, all=0.02, none=0.015
+kp torque marks: ratio=0.0025, p=0.004, rule=all, all=0.05, none=0.08
+# escape
+escape today: made=4.8, station=0.48, station_ku=0.024, fat=0.9, fat_ku=0.54, site=1.71, site_ku=10.26, service=1.71, fail=0.4275, cost_event=27.1035, spent=0.4, cost=38.3275
+escape measure all: made=4.8, station=4.56, station_ku=0.228, fat=0.05, fat_ku=0.03, site=0.095, site_ku=0.57, service=0.095, fail=0.02375, cost_event=1.50575, spent=2.32, cost=4.65375
+escape prevent half: made=2.4, station=0.24, station_ku=0.012, fat=0.45, fat_ku=0.27, site=0.855, site_ku=5.13, service=0.855, fail=0.21375, cost_event=13.5518, spent=3.4, cost=22.3637
+escape prevent nine tenths: made=0.48, station=0.048, station_ku=0.0024, fat=0.09, fat_ku=0.054, site=0.171, site_ku=1.026, service=0.171, fail=0.04275, cost_event=2.71035, spent=3.4, cost=7.19275
+escape both: made=0.48, station=0.456, station_ku=0.0228, fat=0.005, fat_ku=0.003, site=0.0095, site_ku=0.057, service=0.0095, fail=0.002375, cost_event=0.150575, spent=5.32, cost=5.55337
+escape equal: p=0.111111, cut=18
+prevention on top: saving=-0.899625
+prevention pays above: p=2.85663
+three modest: three=0.027, one=0.05, common=0.201563
+cost by stage: station=1, fat=12, site=120, service=317
+cost of quality: prevention=15, appraisal=21, internal=4.8, external=71.4, total=112.2, ext_share=63.6364, prevent_share=13.369
+# ladder
+insulation S-04: read=1100, at=38, at20=3830.42
+insulation S-09: read=1500, at=21, at20=1607.66
+insulation S-01: read=2600, at=22, at20=2986.62
+insulation S-10: read=1900, at=30, at20=3800
+wiring: made=24, hand=1.2, hand_fat=0.48, tester=0.024, tester_fat=0.0096, none_fat=9.6
+# trace
+forward wrench: value=TW-14, n=3, skids=S-05 S-06 S-07
+forward fitter: value=E3, n=3, skids=S-05 S-06 S-07
+forward cleaned: value=no, n=3, skids=S-05 S-06 S-07
+forward lugs: value=L-2208, n=4, skids=S-05 S-06 S-07 S-08
+forward links: value=K-32, n=3, skids=S-04 S-05 S-06
+contain: union=S-04 S-05 S-06 S-07 S-08, n_union=5, common=S-05 S-06
+contain wrench all: skids=S-03 S-04 S-05 S-06 S-07
+found on site: weak=5, of=72, share=6.94444, of_all=2.08333, none_in_three=0.300053
+without records: skids=10, joints=240, joints_suspect=72, joints_union=120
+# trial
+trial torque_low=0 not_brushed=0: mean=12.6, sd=0.41833, values=12.4 12.8 12.0 12.7 13.1
+trial torque_low=1 not_brushed=0: mean=13.34, sd=0.770065, values=13.6 14.5 12.6 13.3 12.7
+trial torque_low=0 not_brushed=1: mean=14.92, sd=0.414729, values=14.3 14.7 15.1 15.2 15.3
+trial torque_low=1 not_brushed=1: mean=16.1, sd=1.14673, values=17.7 16.6 14.7 16.1 15.4
+trial effects: torque=0.96, brush=2.54, both=0.22, s=0.750833, se=0.335783, t_torque=2.85899, t_brush=7.56442, t_both=0.655186, sum=3.5, share_torque=0.274286, ratio=2.64583
+one at a time: needed=30, note=same precision for two effects without the interaction
+# action
+no weak joint p=0.02 c=0.9: n=114
+no weak joint p=0.02 c=0.95: n=149
+no weak joint p=0.05 c=0.9: n=45
+no weak joint p=0.05 c=0.95: n=59
+ten skids no weak: p=0.00783895, three=0.233495
+open three skids: joints=72, hours=18, cost=2.16
+retrofit: factory_each=0.48, site_each=2.16, factory=2.4, site=10.8, two_versions=20
+measure 72: cost=0.576
+# store
+desiccant: water=150, days=5.33333, six_weeks=6.3, gel_kg=31.5, sealed_days=53.3333
+# growth
+growth: n=9, sum_ln=15.5887, beta=0.57734, cum=222.222, now=384.907, check=384.907, first_half=7, second_half=2
+growth scatter: low=180.8, high=910.83
+growth need: hours=19145.5, more=17145.5, times=9.57274
+growth last three: hours=1100, fails=3, mtbf=450
+# zero
+zero failures C=0.6: factor=0.916291, hours=916.291, each_of_ten=91.6291
+zero failures C=0.8: factor=1.60944, hours=1609.44, each_of_ten=160.944
+zero failures C=0.9: factor=2.30259, hours=2302.59, each_of_ten=230.259
+zero failures C=0.95: factor=2.99573, hours=2995.73, each_of_ten=299.573
+one failure: factor=3.88972
+zero bad pass: mtbf300=0.000463517, mtbf1000=0.0999585, mtbf4000=0.562283
+returns bound: point=10950, low95=4785.04, low90=5479.39
+# latent
+burn-in cost 6: none=7.2, best_h=4, best=7.09782, left=1.14297
+burn-in cost 40: none=48, best_h=200, best=34.608, left=0.5652
+burn-in 0 h: caught=0, left=1.2, rack=0, swap=7.2, trip=48
+burn-in 24 h: caught=0.188283, left=1.01172, rack=1.44, swap=7.5103, trip=41.9087
+burn-in 48 h: caught=0.290569, left=0.909431, rack=2.88, swap=8.33658, trip=39.2572
+burn-in 168 h: caught=0.583732, left=0.616268, rack=10.08, swap=13.7776, trip=34.7307
+burn-in 336 h: caught=0.793528, left=0.406472, rack=20.16, swap=22.5988, trip=36.4189
+burn-in failing: h24=0.156902, h168=0.486443
+burn-in rate: h10=0.00647311, h1000=0.00162597, ratio=3.98107
+cycles 2: found=0.213372
+cycles 5: found=0.451188
+cycles 10: found=0.698806
+cycles 20: found=0.909282
+returns: failed=7, of=60, share=0.116667, rate_ratio=10.6003
+# strength
+strength 250/25: factor=1.68919, z=3.49857, p=0.000233879
+strength 300/25: factor=2.02703, z=5.21356, p=9.26268e-08
+strength 300/50: factor=2.02703, z=2.91179, p=0.00179681
+# ehs
+dc link: kj=13.5, four=54, tau=600, t50=2040.72, minutes=34.012, v5=909.796
+sling 60: weight=257.022, leg=148.392, four=74.1959
+sling 45: weight=257.022, leg=181.742, four=90.871
+sling 30: weight=257.022, leg=257.022, four=128.511
+paint solvent: litres=300, kg=126
+paint high solids: litres=300, kg=75
+paint abated: litres=300, kg=25.2
+waste: total=2910, hazardous=80, share=2.74914
+# project
+project chart: mean=24.925, sd=0.578595, rbar=1.25, d2=1.69257, sigma=0.738522, ucl=26.2042, lcl=23.6458, new=28.2333, z=17.4129, cpk=5.80429, max=28.9
+project kp: k1=0.15, k2=31.7, ratio=0.00473186, p=0.01, rule=all, all30=4.5, none30=9.51
+project miss: one_a_skid=0.666667
+project risk: rpn_cone=140, rpn_die=144
+project yield: rty=0.90307, of30=0.6
+project demo: n95=299, thirty=0.7397
+# worked
+worked rty: rty=0.875508, of200=175.102
+worked takt: takt=10, neck=11, a_day=40.9091
+worked chart: centre=51.9, rbar=5.6, d2=2.05875, sigma=2.7201, ucl=55.9801, lcl=47.8199, sd=2.2219, cpk=2.71539
+worked shift: mean=59, p=0.986804, cpk=1.65024, ppm=0.369704
+worked miss: p=0.635897
+worked kp: ratio=0.0025, p=0.01
+# exercises
+ex rty: five=0.815373, need=0.979148
+ex takt: takt=12, rate=23.0769
+ex little: weeks=4, wip=7.5
+ex learning: x2=180, x4=162, x3=169.241
+ex interval: days=15.388
+ex near: p=6.68072, accept=98.355
+ex capability: cpk=0.833333, ppm=6209.67, centred=30.9086
+ex 13: cpk=0.933333, ppm=2555.23, centred_cpk=1.33333, centred=63.3425
+ex 17: ratio=0.00222222, all=16, none=10.8
+ex 20: s=13.1395, beta=0.456638, cum=250, now=547.48
+ex 22: kj=10.8, tau=180, t=572.05
+ex 31: chance=0.0258588, need=99
+self capability: z=3.75, cpk=1.25
+ex chart: ucl=53, p53=0.158655, arl=6.30297
+ex sampling: p0=0.297553, n95=149, c1=0.0860538
+ex miss: p=0.833333, p2=0.690476
+ex kp: ratio=0.0025, all500=15, none500=24
+ex escape: a=0.0024, of1000=2.4, half=0.0012, better=0.0012
+ex wrench: torque=0.771429, force=0.771429, resist=1.13855
+ex doe: a=0.8, b=0.6, ab=0.2
+ex growth: s=9.59459, beta=0.521127, now=383.784, cum=200
+ex zero: hours=4605.17, each=230.259, passes=0.00138983
+ex burn: left=1.94126, caught=1.05874
+ex insulation: a=2067.66, b=1608.18
+ex discharge: t=494.567, kj=12.1
+ex sling: leg=117.487
+ex desiccant: days=12.5
+ex coq: now=70, after=47
+ex pareto: share=70
+ex joint heat: w=31.5059, k=21.0039
+ex frame: save=-10

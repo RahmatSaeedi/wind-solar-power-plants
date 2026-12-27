@@ -4,7 +4,7 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=130mm, height=64mm,
-      xlabel={ساعت از آغازِ هفته (دوشنبه ۳ آوریل، ساعتِ ۰)}, ylabel={توان (MW)},
+      xlabel={ساعت از آغاز هفته (دوشنبه ۳ آوریل، ساعت ۰)}, ylabel={توان (MW)},
       xmin=0, xmax=168, ymin=0, ymax=112, xtick={0,24,...,168}, ytick={0,20,...,100},
       legend style={at={(0.5,-0.25)}}]
     \addplot[sPV, line width=0.9pt]   table[x=h, y=pv_mw, col sep=comma] {data/ch01-week.csv};
@@ -14,7 +14,7 @@
     \addplot[sInk, line width=0.9pt]  table[x=h, y=total_mw, col sep=comma] {data/ch01-week.csv};
     \addlegendentry{مجموع}
     \addplot[sLimit, domain=0:168, samples=2] {100};
-    \addlegendentry{سقفِ تحویل}
+    \addlegendentry{سقف تحویل}
   \end{axis}
 \end{tikzpicture}}
 \end{document}

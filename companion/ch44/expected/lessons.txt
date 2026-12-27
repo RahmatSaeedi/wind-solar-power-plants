@@ -1,0 +1,170 @@
+A. the box
+tree: cost=160.28, fit=56400, rate=0.49406
+  fans and pumps: cost=6, cost_pct=3.7434, fit=15000, fit_pct=26.596
+  gate-driver boards: cost=12, cost_pct=7.4869, fit=9000, fit_pct=15.957
+  control boards: cost=2.4, cost_pct=1.4974, fit=3000, fit_pct=5.3191
+  power modules: cost=86.4, cost_pct=53.906, fit=9600, fit_pct=17.021
+  auxiliary supplies: cost=1.2, cost_pct=0.74869, fit=6000, fit_pct=10.638
+  contactors and switches: cost=9, cost_pct=5.6152, fit=5000, fit_pct=8.8652
+  sensors and insulation monitor: cost=1.92, cost_pct=1.1979, fit=4800, fit_pct=8.5106
+  link capacitors: cost=5.76, cost_pct=3.5937, fit=4000, fit_pct=7.0922
+  filter: cost=18, cost_pct=11.23, fit=0, fit_pct=0
+  busbars and cold plates: cost=5.6, cost_pct=3.4939, fit=0, fit_pct=0
+  enclosure and cables: cost=12, cost_pct=7.4869, fit=0, fit_pct=0
+leg solar: T1=987.64, T2=771.54, T3=771.58, T4=987.61, D1=8.2235, D2=3.3807, D3=3.3807, D4=8.2165, D5=318.19, D6=318.18
+leg totals: leg=4177.9, stack=12534, mean6=696.32, t1=987.64, ratio=1.4184
+battery out: i_pk=1701, outer=942.26, inner=659.27, clamp=248.67, leg=3700.4, t1=942.26, d1=0, t2=659.27, d2=0
+battery in: i_pk=1701, outer=594.88, inner=1085.4, clamp=151.99, leg=3664.5, t1=0, d1=594.88, t2=587.21, d2=498.19
+battery out at 1331 V: outer=960.15, inner=659.27, clamp=404.57
+battery in at 1331 V: outer=502.99, inner=1231.7, clamp=275.88
+battery switching voltage 1331: v=965.5
+battery out at 1450 V: outer=980.66, inner=659.27, clamp=446.8
+battery in at 1450 V: outer=483.78, inner=1284, clamp=306.6
+battery switching voltage 1450: v=1025
+cycles a year: solar=365, battery=730
+one stack out: share=0.10031, block_mwh=10880, lost_mwh=1091.4, poc_mwh=1015.2, hours=1538, worst_day=0.15411, days_nothing=60, ku_day=0.20864, mwh_day=2.9806
+B. heat
+print: formula=0.016026, share=0.26667, layers=[13.832, 7.904, 7.904]
+print sound: r=0.016, tj=74.64, swing=45.66, dmg=1, years=45
+print double: r=0.032, tj=82.544, swing=53.544, dmg=2.2159, years=20.308
+print 25 % bare: r=0.021333, tj=77.275, swing=48.25, dmg=1.3222, years=34.034
+print 55 % bare: r=0.035556, tj=84.3, swing=55.309, dmg=2.603, years=17.288
+print half: r=0.008, tj=70.688, swing=41.637, dmg=0.63787, years=70.548
+pair 3%: share=0.5075, w=501.23, dt=0.43366, cond=530.79, sw=456.85
+pair 6%: share=0.515, w=508.63, dt=0.87809, cond=530.79, sw=456.85
+pair 9%: share=0.5225, w=516.04, dt=1.3225, cond=530.79, sw=456.85
+plate 1: q=0.975, f=1, rise=3.5709, r_hs=0.016, others=0.975, d_tj=0
+plate 2: q=0.7439, f=0.76297, rise=4.6802, r_hs=0.019866, others=1.052, d_tj=2.0947
+plate 4: q=0.55714, f=0.57143, rise=6.2491, r_hs=0.025035, others=1.1143, d_tj=4.9097
+swapped hoses: rise=3.5709, d=1.7854
+swapped life: tj=76.425, swing=47.397, dmg=1.2104, years=37.178
+ageing paste: used=0.62531, r_end=0.02038, tj_end=76.804
+ageing pad: used=0.56665, r_end=0.01673, tj_end=75.001
+C. margins
+caps: per_half=12, each_mf=2, even=59.25, worst=66.75, hot=1.2173, heat=1.1983, life=0.87159
+cap voltage: at1500=0.83333, at1151=0.63944, old=1, life_ratio=6.3843
+cap energy: stack15=13500, half=6750, inv=54000, one=562.5
+overshoot: over=248, mean=0.79178, max=0.86244, l_cross=62, normal=0.25249
+gap 1.0: loop=60, v=950, over=0.25249
+gap 0.9: loop=57.5, v=937.5, over=0.066807
+gap 0.8: loop=55, v=925, over=0.0098153
+creepage DC+ to DC-: need=16.25, has=9, ok=False
+creepage DC+ to DC- coated: need=6.5, has=9, ok=True
+creepage gate to control: need=6.5, has=14, ok=True
+creepage DC+ to plate: need=6.5, has=6, ok=False
+coating: board=0.076958, s5=0.32995, s20=0.79843, boards=480, bare=36.94
+solder 0603 resistor: strain20=0.176, n20=3.2179e+05, n40=67066
+solder 1206 resistor: strain20=0.352, n20=67066, n40=13978
+solder 2512 current shunt: strain20=0.704, n20=13978, n40=2913.3
+solder 2220 ceramic capacitor: strain20=0.616, n20=18908, n40=3940.8
+solder 7 mm QFN controller: strain20=0.42, n20=44974, n40=9373.4
+solder 17 mm BGA processor: strain20=0.72, n20=13285, n40=2768.8
+solder need: cycles=9125, exponent=2.2624, factor=4.798
+solder test: accel=38.14, cycles=239.25
+desat: nominal=5.8, worst=6.849, rss=6.4183, terms=[0.44999999999999996, 0.099, 0.1, 0.4]
+heater: w=208.8, warm=1.74
+joint: w100=8.7516, w25=17.503
+D. factory
+line: into=1750, out=14.06, boards=500, per_plant=0.00703, solder_bridge=5.76, open_joint=3, missing_part=0.4, wrong_part_or_polarity=0.9, tombstone=4
+line in: per_plant=0.875
+line without in-circuit: out=34.76
+line without optical: out=101.4
+access 60 %: ict=0.582, opens=6.27
+access 100 %: ict=0.97, opens=0.45
+paste: target=6.65, lo=5.985, hi=7.315, readings=(6.6, 6.8, 6.4, 7.9, 6.7, 5.5)
+lot: inverters=['INV-05', 'INV-06', 'INV-07'], modules=288
+torque: n40=0.19023, n100=0.43797, n90=274, marks=0.9025
+E. tests
+family: median=74.682, s=1.3267, hot=84.3, next=78.743, z=7.2495, z_next=3.0611, accept=88.5, limit_z=79.989
+sound machines: over3=0.1602, over4=0.02015, ten=0.18418, heavy=0.1755
+rule catches 25% bare: p=0.0691
+rule catches 30% bare: p=0.143
+rule catches 40% bare: p=0.45365
+rule catches 50% bare: p=0.83445
+rule catches 55% bare: p=0.9444
+cool day: hot=69.3, med=59.682
+run 1 min: share=0.079956, z=1.5046, left=27.233
+run 2 min: share=0.15352, z=2.7349, left=25.056
+run 3 min: share=0.2212, z=3.6697, left=23.053
+run 5 min: share=0.34076, z=4.8621, left=19.514
+run 10 min: share=0.5654, z=6.0323, left=12.864
+run 20 min: share=0.81112, z=6.5745, left=5.5907
+run 30 min: share=0.91792, z=6.7063, left=2.4297
+run 60 min: share=0.99326, z=6.778, left=0.19944
+run crossing: z4=3.5
+bench: pairs=5, h=12, days=3.75, rerun=0.75
+holdup: ms=102.38, need_mf=2.1978
+camera good painted: shows=53.821
+camera hot bare: shows=38.119
+camera hot painted: shows=87.517
+camera good bare: shows=32.933
+qv released: q=[0.75, 0.5, -0.0, -0.5, -0.75], fails=0
+qv droop 5 %: q=[0.6, 0.4, -0.0, -0.4, -0.6], fails=4
+qv reading +1 %: q=[0.507, 0.255, -0.25, -0.755, -1.0], fails=5
+offset 0.1 %: dc=6, over=1.0337e-05, limit=26.46
+offset 0.3 %: dc=18, over=0.14156, limit=26.46
+fans 4 air 35 derate False: s=1, loss=84.347, cool=45, tj=74.631
+fans 4 air 45 derate False: s=1, loss=84.347, cool=55, tj=84.631
+fans 4 air 45 derate True: s=0.882, loss=73.446, cool=53.708, tj=79.14
+fans 3 air 35 derate False: s=1, loss=84.347, cool=46.884, tj=76.515
+fans 3 air 45 derate False: s=1, loss=84.347, cool=56.884, tj=86.515
+fans 3 air 45 derate True: s=0.882, loss=73.446, cool=55.348, tj=80.78
+fans 2 air 35 derate False: s=1, loss=84.347, cool=50.157, tj=79.788
+fans 2 air 45 derate False: s=1, loss=84.347, cool=60.157, tj=89.788
+fans 2 air 45 derate True: s=0.882, loss=73.446, cool=58.198, tj=83.63
+efficiency: direct=7.0711, pair=2.5653, loss=84.347, eta=0.98341, flow=3.905
+F. versions
+INV-01: firmware=4.2.1, params=879e58a8bb6331e1, same=True
+INV-02: firmware=4.2.1, params=879e58a8bb6331e1, same=True
+INV-03: firmware=4.2.1, params=879e58a8bb6331e1, same=True
+INV-04: firmware=4.2.1, params=1595c0c9eaca94de, same=False
+INV-05: firmware=4.2.1, params=879e58a8bb6331e1, same=True
+INV-06: firmware=4.2.1, params=879e58a8bb6331e1, same=True
+INV-07: firmware=4.2.1, params=879e58a8bb6331e1, same=True
+INV-08: firmware=4.2.1, params=879e58a8bb6331e1, same=True
+INV-09: firmware=4.2.0, params=879e58a8bb6331e1, same=True
+INV-10: firmware=4.2.1, params=879e58a8bb6331e1, same=True
+same value written 4 and 4.0: raw=('91bb7d9292286671', '574a81aef7ff49af'), canon=('879e58a8bb6331e1', '879e58a8bb6331e1')
+site: authorised=057f3ab5083f8b7f, read=d63854f944b28d5b, one_digit=24879060f6619280
+chance same: hex4=1.5259e-05, hex16=5.421e-20
+rollout: all=3, p1=0.7534, p2=0.985, both=0.9963, staged=1.3038, p30=0.95021, false14=0.018619, false_total=0.072422, no_dip=0.79442
+demonstration: n=22
+G. simulations
+old limits: first=FAULT, new=RUN, old_cases=True
+array: voc25=1297.4, voc_m15=1437.5, warm=21.471
+release 1.1: ten=[], cold=[], more=[], old=['link 932.9 V', 'cold morning, 1380 V, grid present', 'same, array warmed to 1290 V', 'link lost when ready', 'link lost while synchronising', 'link lost while running', 'reset without a measurement', 'reset with 1501 V on the link']
+planted NoTimeout: ten=['precharge too slow'], cold=[], more=[], edge=[]
+planted DeafStop: ten=[], cold=[], more=['stop while running'], edge=[]
+planted OneLimit: ten=['above 1300 V while running'], cold=['cold morning, 1380 V, grid present'], more=['1400 V while synchronising'], edge=[]
+planted EasyReset: ten=['reset, cause still there'], cold=[], more=[], edge=[]
+planted BlindSync: ten=[], cold=[], more=['fault while synchronising', '1400 V while synchronising'], edge=[]
+transitions: all=23, ten=9, cold=10, full=23, missing=[('PRECHARGE', 'fault'), ('PRECHARGE', 'stop'), ('READY', 'DC link low'), ('READY', 'DC overvoltage'), ('READY', 'fault'), ('READY', 'stop'), ('RUN', 'DC link low'), ('RUN', 'fault'), ('RUN', 'stop'), ('SYNC', 'DC link low'), ('SYNC', 'DC overvoltage'), ('SYNC', 'fault'), ('SYNC', 'stop')]
+ramp perturb and observe: lo=0.76826, hi=0.95217, all=[0.774, 0.9516, 0.7683, 0.9504, 0.9499, 0.7702, 0.9522, 0.7722]
+ramp perturb, hold, compare: lo=0.99988, hi=0.99992, all=[0.9999, 0.9999, 0.9999, 0.9999, 0.9999, 0.9999, 0.9999, 0.9999]
+step 1 V po: steady=1, lo=0.94542, hi=0.99646
+step 1 V hc: steady=1, lo=0.9794, hi=0.9986
+step 4 V po: steady=0.99994, lo=0.76826, hi=0.95217
+step 4 V hc: steady=0.99994, lo=0.99988, hi=0.99992
+step 16 V po: steady=0.99909, lo=0.98327, hi=0.98605
+step 16 V hc: steady=0.99909, lo=0.99881, hi=0.99896
+H. shipping
+line after each station: steps=[('paste inspection', 1020.0), ('optical inspection', 208.0), ('X-ray (hidden joints)', 86.9), ('in-circuit test', 35.2), ('functional test', 14.1)]
+bad print: years=17.288, rework=1.3, field=6.9432, pv=2.1557
+if the year is uncertain: y17.3=2.4978, y21=1.8986, y30=0.74462, y37=0.35806, breakeven=24.9, last_year=24
+four alike: field=27.773, pv=8.6227
+fleet fans and pumps: a_year=1.314
+fleet gate-driver boards: a_year=0.7884
+fleet control boards: a_year=0.2628
+fleet power modules: a_year=0.84096
+fleet auxiliary supplies: a_year=0.5256
+fleet contactors and switches: a_year=0.438
+fleet sensors and insulation monitor: a_year=0.42048
+fleet link capacitors: a_year=0.3504
+module stock: mu=0.19407, k0=0.8236, k1=0.98344, k2=0.99895, wait0=14.739, ch39_rate=4.8
+no spare module: mwh_a_year=210.55, ku=14.739
+no spare gate driver: mwh_a_year=98.696, ku=6.9087
+no spare supply: mwh_a_year=655.95, ku=45.916
+lot arrives weak: modules=8
+spare stack: cost=27.44, saved_each=0.55638, pv_modules=5.4526, pv_all=12.836, n_all=1.9798, annuity=11.654
+claim: expected=9.8813, seen=14, lo=48310, hi=1.2492e+05, p=0.12703
+stored: t50=2040.7, v5min=909.8, e5min=4966.4

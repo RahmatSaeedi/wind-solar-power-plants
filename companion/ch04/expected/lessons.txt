@@ -1,0 +1,78 @@
+A. force, motion, air
+  area 17671 m2; q(10 m/s) 52.8 Pa; thrust 795 kN = 81 t; moment at 100 m 79.5 MN m; weight above base 5.99 MN
+  shaft 5.32 MW at 1.2043 rad/s: 4.42 MN m; generator 1155 rpm 44.0 kN m; tip 90.3 m/s
+  chain at 10 m/s (MW): wind 9.331, rotor 4.525, gearbox 4.435, generator 4.324, converter 4.259, transformer 4.216; drive 0.932; heat 309 kW
+  inertia 3 m L^2/6 = 5.862e+07, uniform rod 1.172e+08 kg m2; energy 42.5 MJ = 11.8 kWh; H 7.7 s; down to 80 % speed 15.3 MJ = 3.1 s of 5 MW
+  blade: pull 702 kN, weight 216 kN, root moment 4.75 MN m; turns in 20 a at 10 rpm 1.05e+08
+  air: p(1200) 877.2 hPa; exponent 5.26; rho(877 hPa, 15 C) 1.061
+  table wind: q(30) 491 Pa, module 1.52 kN against 0.27 kN; table 52 modules 79 kN
+  tower drag at 10.0 m/s: 8.6 kN, 0.47 MN m
+  tower drag at 36.6 m/s: 125.4 kN, 6.81 MN m
+  section r 50 m: tangential 56.7, axial 6.67, W 57.0 m/s, phi 6.71 deg; L 3436, D 34 N/m; drive 367, without drag 402, thrust 3417 N/m
+  base r 10 m production: N 35.3 MN, e 2.71 m, r/4 2.50 m, mean pressure 112 kPa, edge 234 / -9, overturning factor 3.69
+  base r 10 m storm: N 35.3 MN, e 5.39 m, r/4 2.50 m, mean pressure 112 kPa, edge 354 / -130, overturning factor 1.85
+  base r 12 m production: N 48.2 MN, e 1.98 m, r/4 3.00 m, mean pressure 106 kPa, edge 177 / 36, overturning factor 6.05
+  base r 12 m storm: N 48.2 MN, e 3.95 m, r/4 3.00 m, mean pressure 106 kPa, edge 247 / -34, overturning factor 3.04
+B. heat
+  power module 494 W: junction 74.4 C; interface twice as resistive 82.1 C
+  module at 11: G 1038, air 34.2, cell 66.6 C, -14.6 %; day -11.9 %
+  bar Cu 80x10: 21.50 uohm/m, 0.18 m2/m, runaway 4616 A
+       460 A:   4.56 W/m (20 C), k 2.53 K, k alpha 0.010, T 42.8 C, rise 2.8 K
+       921 A:  18.23 W/m (20 C), k 10.13 K, k alpha 0.040, T 51.4 C, rise 11.4 K
+      1102 A:  26.11 W/m (20 C), k 14.51 K, k alpha 0.057, T 56.6 C, rise 16.6 K
+      1600 A:  55.04 W/m (20 C), k 30.58 K, k alpha 0.120, T 77.5 C, rise 37.5 K
+      2000 A:  86.00 W/m (20 C), k 47.78 K, k alpha 0.188, T 103.4 C, rise 63.4 K
+  bar heat capacity 2760 J/(K m), tau 25.6 min (with feedback at 2000 A 31.5); 921 -> 2000 A: 51.4 -> 103.4 C; after 10/30/60 min 65.6, 83.4, 95.7
+  fault: K Al 146, Cu 226 A s^0.5/mm2; 90->250 C: 93; 240 mm2, 12.5 kA, 1 s -> 133 C; time to 250 C 3.20 s
+  camera set 0.95, room 30, joint 80 C: eps 0.95: 80.0, eps 0.6: 64.1, eps 0.2: 42.6, eps 0.05: 33.3; peak wavelength at 80 C 8.2 um
+  rail 29.5 m, 74.3 K: 26.3 mm; held: 187 MPa; Cu on Si 100 K: strain 1.44e-03, 158 MPa
+  block 5 MW, 98.5 %: 76 kW; air for 15 K: sea 4.21, site 4.81 m3/s; fan power x 1.31; hottest hour 40.7 C
+  relative air density: mean 0.877, lowest 0.807
+  cable 250 A: 30.0 W/m; soil rise at 0.8 m, 80 mm: rho 0.7: 0.411 K m/W 12 K, rho 1.0: 0.587 K m/W 18 K, rho 2.5: 1.468 K m/W 44 K; sun 48 W/m
+C. fields, light, waves
+  coax U0 19.05 kV: E in 3.24, out 1.80, mean 2.38 kV/mm; C 0.218 uF/km, Ic 1.30 A/km, dielectric loss 9.9 W/km
+  bars 0.25 m: fault peak 32.0 kA 819 N/m; normal peak 1302 A 1.36 N/m; current x 24.6, force x 604
+  core: 110 V a turn, 1.7 T -> 0.291 m2; turns 300, 692.8; +10 % voltage 1.87 T; sheet 0.27/0.35: 0.60; magnetising peak gap 0 mm 0.90 A, gap 0.2 mm 1.80 A, gap 1.0 mm 5.41 A
+  skin: Cu 9.33 mm, Al 11.95 mm; ratio 240: 1.016, 630: 1.101, 1000: 1.228, 2000: 1.612
+  reactance: cable 0.125, line 0.326 ohm/km; poles at 11.5 rpm 522; 4 poles 1500 rpm
+  tower D 4.0 t 30: I 0.737 m4, k 464 kN/m, m 341 t, f1 0.186 Hz (1P 0.192, 3P 0.575)
+  tower D 4.4 t 31: I 1.015 m4, k 640 kN/m, m 351 t, f1 0.215 Hz (1P 0.192, 3P 0.575)
+  sound 106 dB(A), hemisphere: 250 m 50.0, 500 m 44.0, 1000 m 38.0; farm: nearest 39.9, farthest 25.9 (4021 m), all 44.6, three nearest 43.1, without the nearest 42.8
+  40 MWh: water 100 m 146789 t; rotors 3388; cells of 1.005 kWh 39809; LFP 170 mAh/g; heat 157 A 6.16 W a cell, 246 kW
+  photon 1.12 eV: 1107 nm; share above gap 0.769; ultimate 0.438
+D. behaviour of materials
+  tower base 4.5 m x 46 mm: A 0.644 m2, I 1.596 m4, W 0.709 m3; bending 112 MPa, axial 9.3 MPa; solid bar of equal area: d 0.91 m, bending 1091 MPa
+  M12, 70 N m: K 0.15: 38.9 kN, K 0.2: 29.2 kN, K 0.25: 23.3 kN; share that stretches 11.6 %; stress 346 MPa; torsion 164 MPa; equivalent 447 MPa
+  flange 120 bolts on 4.3 m: pull 666 kN, bolt feels 80 kN; loose x 8.3, damage x 579
+  fatigue shares: 10: 0.279, 20: 0.335, 30: 0.226, 40: 0.134, 50: 0.070, 60: 0.030, 70: 0.010, 80: 0.003; sum 1.09; +10 % 1.45
+  two slopes: 10: 0.010, 20: 0.049, 30: 0.074, 40: 0.078, 50: 0.064, 60: 0.030, 70: 0.010, 80: 0.003; sum 0.32; with cut-off 0.26; range +10 % 0.49
+  crack at 200 MPa: 100: 63.4 mm, 50: 15.9 mm, 30: 5.7 mm
+  ageing: 70 kJ/mol x2 every 9.4 K near 60 C, 100 kJ/mol 7.8 K near 90 C; 40 -> 60/80/100 C: 5.0, 21.0, 75.4
+  corrosion 0.1 A/m2: Zn 150, Fe 116 um/a; 85 um at 0.7/2/4: 121, 42, 21 a
+E-F. choice, making, inspection
+  Al for Cu: area x 1.64, mass x 0.494, metal cost x 0.143
+  contact: four M12, 117 kN on copper of hardness 1 GPa: touching 117 mm2 of 5784 mm2 = 2.0 %; one spot 1.41 uohm, ten spots 0.45; the 80 mm of bar 1.72 uohm
+  force 1, 1/2, 1/4: resistance x 1, 1.41, 2.00
+F9. joint: largest 921 A, mean 305 A, rms 372 A; room mean 31.8, max 55.7 C
+  10 uohm: heat at largest 8.5 W, rise 5.7 K, at mean current 0.6 K above the bar; first-year top 70.2 C; 105 C after 20.5 a
+  20 uohm: heat at largest 17.0 W, rise 11.3 K, at mean current 1.2 K above the bar; first-year top 76.0 C; 105 C after 11.5 a
+  30 uohm: heat at largest 25.4 W, rise 17.0 K, at mean current 1.9 K above the bar; first-year top 82.0 C; 105 C after 7.5 a
+  60 uohm: heat at largest 50.9 W, rise 33.9 K, at mean current 3.7 K above the bar; first-year top 100.6 C; 105 C after 1.5 a
+  30 uohm with 1.5 W/K: 7.5 a
+  30 uohm with 2.0 W/K: 10.5 a
+  fin conductance of one bar 0.75 W/K; above the room: 305 A 10 uohm 1.8 K, 20 uohm 2.4 K, 60 uohm 4.9 K; 460 A 10 uohm 4.2 K, 20 uohm 5.6 K, 60 uohm 11.2 K; 921 A 10 uohm 17.0 K, 20 uohm 22.7 K, 60 uohm 45.3 K; 1102 A 10 uohm 24.7 K, 20 uohm 32.8 K, 60 uohm 65.2 K
+  60 uohm joint after 0 months: 60.0 uohm, at 921 A 33.9 K above the bar
+  60 uohm joint after 3 months: 60.7 uohm, at 921 A 34.3 K above the bar
+  60 uohm joint after 6 months: 64.3 uohm, at 921 A 36.4 K above the bar
+  60 uohm joint after 9 months: 70.4 uohm, at 921 A 39.8 K above the bar
+  60 uohm joint after 12 months: 71.6 uohm, at 921 A 40.5 K above the bar
+  60 uohm joint after 15 months: 72.6 uohm, at 921 A 41.1 K above the bar
+  60 uohm joint after 18 months: 78.1 uohm, at 921 A 44.1 K above the bar
+  bars with one transformer out, room = air + 15 K, limit 90 C:
+    Cu 60x5     57.3 uohm/m  2.7 kg/m  half 101.5 C, 32 h; one transformer 133.1 C, 1487 h
+    Cu 80x5     43.0 uohm/m  3.6 kg/m  half  78.7 C, 0 h; one transformer  95.5 C, 45 h
+    Cu 80x10    21.5 uohm/m  7.2 kg/m  half  64.4 C, 0 h; one transformer  73.2 C, 0 h
+    Al 80x10    35.2 uohm/m  2.2 kg/m  half  72.5 C, 0 h; one transformer  85.8 C, 0 h
+    Al 100x10   28.2 uohm/m  2.7 kg/m  half  65.3 C, 0 h; one transformer  74.7 C, 0 h
+example 1: wind 52.8 GWh, Betz 31.3, turbine 16.68, 31.6 % of the wind, 53.3 % of Betz, capacity factor 38.1 %; mean hub density 1.046
+  embodied 27115 GJ, 5.4 months

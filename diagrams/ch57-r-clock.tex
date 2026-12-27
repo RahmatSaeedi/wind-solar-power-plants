@@ -1,0 +1,19 @@
+% Chapter 57 (rewrite 2026-12) - lease, contract and loan on one axis, right to left
+% x = 14 - 0.45 * year; lease starts at month 13, operation at month 39 (26 months = 2.167 years)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y in {0,5,...,25} {\pgfmathsetmacro{\x}{14-0.45*\y}
+     \draw[cGridline] (\x,-0.2) -- (\x,4.0); \node[note, anchor=north] at (\x,-0.2) {$\y$};}
+  \node[note, anchor=north] at (8.4,-0.65) {سال از آغاز بهره‌برداری};
+  \fill[cBESS!30] (14.975,2.9) rectangle (5.975,3.45);
+  \node at (10.5,3.17) {اجاره $20$ ساله زمین};
+  \fill[cWind!30] (14,1.6) rectangle (5.975,2.15); \fill[cLoss!35] (5.975,1.6) rectangle (2.75,2.15);
+  \node at (10,1.87) {قرارداد فروش $25$ ساله};
+  \node[font=\footnotesize] at (4.36,1.87) {بدون زمین};
+  \fill[cPV!35] (14,0.3) rectangle (7.25,0.85);
+  \node at (10.6,0.57) {وام $15$ ساله};
+  \draw[sLoss] (5.975,-0.2) -- (5.975,4.0);
+  \node[note, anchor=south, text=cLoss] at (5.975,4.0) {پایان اجاره: سال $17.8$};
+\end{tikzpicture}}
+\end{document}

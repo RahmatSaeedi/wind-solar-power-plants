@@ -1,0 +1,147 @@
+-- hour
+hour: k=6229, stamp=2023-09-17 13:00:00+04:00, v=10.19, wd=291, t=28.9, p=884.9, poa=847.054
+hour chain: w_gross=54.5306, w_dens=48.42, w_terr=48.2356, w_wake=43.337, w_lt=44.5395, w_av=43.6932, pv_stc=50.8741, pv_dc=45.7439, pv_clip=45.005, pv_soil=44.3303, pv_av=43.1436, both=86.8368, losses=-1.23109, own_use=-0.359842, connection=85.2459
+hour money: mwh=85.2459, u=5967.21, amps=392.478, amps_pf1=372.854, trafo=44.8662, tan=28.019
+hour forecast: day=81.333, one=93.1259, miss=3.91287
+hour share: installed=0.774962, of_free=0.808748
+-- energies
+life mean: ch15=288.854, ch21=285.965, last=282.568
+p90: one=276.16, p99=260.687
+without grid outage: gwh=295.631, net=295.141
+terminals: mv=301.494, loss=3.29264, own=2.34347, cut=0.226888
+-- limits
+limit contract: mw=100, hours=0, gwh=0
+limit voltage help, no banks: mw=83, hours=356, gwh=3.63754
+limit one transformer out: mw=57, hours=1861, gwh=22.5534
+limit line, still air at 45 C: mw=69.7861, hours=636, gwh=10.0336
+limit line, worst hour of the year: mw=108.491, hours=0, gwh=0
+83 or banks: lost=3.63754, money=254.628, npv_cap=-2368.03, npv_bank=-501.697, irr_cap=12.3848, irr_bank=12.6654
+-- stack
+base: irr=12.7562, npv=19609.7, cover=1.27449, debt=113526, equity=42117.3
+gone mild: total=3.44645, left=291.694, share=1.16773, own_use=1.14, sky_masking=0.35, electrical_losses=0.45, failures_and_service=0.616478, dust=0.0999735, first_light=0, quiet_nights=0.79
+all mild: irr=11.3379, npv=10797.6, cover=1.21618, debt=116051, yearly=359.32
+least price mild: ten=67.1929, ten_p80=67.8401
+gone middle: total=7.78802, left=287.352, share=2.63875, own_use=1.14, sky_masking=0.35, electrical_losses=2.3, failures_and_service=0.616478, dust=1.46272, first_light=1.12882, quiet_nights=0.79
+all middle: irr=11.1074, npv=9329.04, cover=1.20709, debt=116051, yearly=228.28
+least price middle: ten=67.7287, ten_p80=68.3857
+gone severe: total=15.345, left=279.795, share=5.19924, own_use=1.14, sky_masking=0.35, electrical_losses=3.5, failures_and_service=2.26093, dust=2.6253, first_light=1.12882, quiet_nights=4.34
+all severe: irr=10.2281, npv=4723.26, cover=1.20284, debt=113001, yearly=195.52
+least price severe: ten=69.5137, ten_p80=70.1884
+least price base: ten=63.8343, full=65.8381, margin=6.16566
+extras: capex=3176, share=2.22409, yearly=228.28, yearly4=195.52
+rates: gwh=650.997, thousand=895.888, opex100=1036.18, income=9.29996
+steps: base=19609.7, own_use=18867.6, sky_masking=18639.8, electrical_losses=17142.5, failures_and_service=16741.1, dust=15788.9, first_light=15054.1, quiet_nights=14539.8, cost=11694.4, yearly=9329.04, permit=9105.38, wait=4946.31
+all middle, with battery: irr=8.54987, npv=-5195.83, cover=1.21394, debt=114785
+committee, with battery: irr=8.08327
+-- pairs
+committee energy: gwh=286.487, income10=19.7763, spare=1.38534, over=1.4048
+energy -1 %, price 70.0: irr=10.1109, npv=3073.16, cover=1.19991, debt=115084
+energy -0 %, price 69.3: irr=10.1264, npv=3222.16, cover=1.19991, debt=115084
+energy -1 %, price 69.3: irr=9.78945, npv=1361.33, cover=1.20207, debt=113540
+turning price at 255 GWh: ten=77.97
+turning price at 260 GWh: ten=76.4
+turning price at 265 GWh: ten=74.9
+turning price at 270 GWh: ten=73.45
+turning price at 275 GWh: ten=72.05
+turning price at 280 GWh: ten=70.71
+turning price at 285 GWh: ten=69.41
+turning price at 290 GWh: ten=68.15
+turning price at 295 GWh: ten=66.94
+turning price at 300 GWh: ten=65.77
+wait of 0 months: irr=11.072, npv=9105.38, cover=1.20572, debt=116051
+wait of 2 months: irr=10.6019, npv=6051.38, cover=1.20572, debt=116051
+wait of 3 months: irr=10.3822, npv=4524.38, cover=1.20572, debt=116051
+wait of 6 months: irr=9.77535, npv=-56.6214, cover=1.20572, debt=116051
+wait of 12 months: irr=8.74776, npv=-9218.62, cover=1.20572, debt=116051
+two more months: irr=10.0246, npv=1892.31, cover=1.20572, debt=116051
+two more months, price 69.3: irr=9.72516, npv=168.162, cover=1.19991, debt=115084
+-- distances
+chance energy alone: p=0.356716
+distance price: turn=0.0138534, can=nobody knows, ratio=-
+distance energy: turn=0.0132211, can=0.0461376, ratio=0.286557
+distance cost: turn=0.0182151, can=0.0300352, ratio=0.606458
+distance running cost: turn=0.0554527, can=0.1, ratio=0.554527
+distance interest: turn=0.00389175, can=0.01, ratio=0.389175
+distance delay: turn=2.12312, can=5.2017, ratio=0.408158
+-- calendar
+calendar all wait: start=14, end=19.7237, ready=20.7237, float=-2.72368
+calendar eight first: start=10, first_done=13.8158, second=14, end=15.9079, ready=16.9079, float=1.09211
+calendar none waits: start=10, first_done=15.7237, second=15.7237, end=15.7237, ready=16.7237, float=1.27632
+calendar no slot: start=18, end=23.7237, ready=24.7237, float=-6.72368
+no slot: irr=9.63939, npv=-1161.69, cover=1.20572, debt=116051, least=71.0703
+wait costs: months=2.72368, ku=4159.07, cash=2132.64, irr=10.4751, before=11.1074, idle=0.184211, idle_days=5.6
+transformer: order=18, ready=42, now=30, months=12, first_power=12
+net now: close=30, operation=48
+net: months=20.7237, crit=bird_count+foundations+erection+tests
+-- permit
+permit 200: year=2400, left=1305, washes=8.36538
+permit 180: year=2160, left=1065, washes=6.82692
+permit 150: year=1800, left=705, washes=4.51923
+permit 120: year=1440, left=345, washes=2.21154
+dust share: w4=3.44711, w5=3.02668, w6=2.66769, clean=111.04
+six to four: gwh=0.865465, money=60.5825, saved=32.76, water=312, per_m3=89.1748
+before permit: irr=11.1074, npv=9329.04, cover=1.20709, debt=116051
+energy only: irr=11.0199, npv=8765.62, cover=1.20355, debt=116051, d_npv=-563.415
+after permit: irr=11.072, npv=9105.08, cover=1.20572, debt=116051, d_npv=-223.964, d_irr=-0.0354155
+-- records
+belief: mean=0.5, low=0.0888404, high=1.18597
+records nine in ten: mean=0.785714, low=0.440643, high=1.21159, alone=0.9
+records one in ten: mean=0.214286, low=0.0584065, high=0.4497, alone=0.1
+records two in one: mean=0.8, low=0.273264, high=1.55073, alone=2
+records one hundred: mean=0.884615, low=0.738574, high=1.04158, alone=0.9
+energy of the rate: mwh=257.031, ku=17.9922, npv=168.613, share=0.087088
+-- forecast
+plan nothing: mean of the hour and month: ku=2994.14, short=74853.4, long=74853.4, rmse=20.5368, per_mwh=10.1448
+plan yesterday: ku=3333.88, short=83347.1, long=83347.1, rmse=25.566, per_mwh=11.2959
+plan day ahead: ku=1262.62, short=32185.7, long=29705.3, rmse=10.6636, per_mwh=4.27804
+plan six hours: ku=955.771, short=24663.5, long=21586.7, rmse=8.23229, per_mwh=3.23836
+plan one hour: ku=874.807, short=22578.8, long=19744.2, rmse=7.58363, per_mwh=2.96403
+day ahead, offer lower: ku=1068, shift=-6
+worth: over_yesterday=2071.26, hour_over_day=387.817, price=4.27804
+we pay the bill, day ahead: irr=8.20221, npv=-8224.67, cover=1.21305, debt=105581, least=74.1586
+bill as price, day ahead: simple=4.40722, worth=4.90954
+we pay the bill, one hour: irr=8.85224, npv=-4177.65, cover=1.20805, debt=108979, least=72.5835
+bill as price, one hour: simple=3.05353, worth=3.40157
+errors: wind=10.3118, sun=2.98501, both=10.6958, root=10.7352, half_sun=10.4193, half_wind=5.95766
+-- countries
+country Iran: rows=68, known=39, ask=24, project=2, closed=3, share=57.3529
+country Afghanistan: rows=64, known=13, ask=50, project=0, closed=1, share=20.3125
+country Tajikistan: rows=92, known=64, ask=26, project=1, closed=1, share=69.5652
+-- exercises
+eleven turbines: irr=9.82696, npv=1343.31, cover=1.20123, debt=108533, least=70.3755
+one turbine: saved=6825
+price 67: irr=9.10257, npv=-2459.27, cover=1.20732, debt=109960
+price at the limit: irr=10, npv=2555.86, cover=1.20074, debt=114483
+banks of ten: irr=10.409, npv=4731.3, cover=1.20429, debt=116242, least=69.1178
+interest 7: irr=9.33981, npv=5071.88, cover=1.109, debt=116051, least=71.892
+price up one: irr=10.8092, npv=7397.78, cover=1.22246, debt=116051
+price up two, interest 7: irr=10.0377, npv=9974.81, cover=1.14551, debt=116051
+quiet nights later: irr=10.0285, npv=2624.01, cover=1.20042, debt=114711, least=69.9384
+-- verdict
+verdict middle: irr=10.442, npv=4946.31, cover=1.20572, debt=116051, least=69.0303
+verdict cost at P80: irr=10.1422, npv=3309.42, cover=1.19983, debt=116643, least=69.6937
+verdict severe: irr=9.65838, npv=564.193, cover=1.20284, debt=113001, least=70.7614
+verdict, imbalance on us: irr=8.20221, npv=-8224.67, cover=1.21305, debt=105581, least=74.1586
+verdict, letters of DEV-001: irr=9.74949, npv=1145.6, cover=1.20245, debt=115827, least=70.5577
+verdict, noise reserve: irr=9.87682, npv=1778.93, cover=1.2012, debt=113980, least=70.265
+verdict, closing fund: irr=10.2919
+verdict, 1000 once: irr=10.2844, npv=4048.72, cover=1.19891, debt=116643, least=69.395
+energy 1 % less: irr=10.1109, npv=3073.16, cover=1.19991, debt=115084
+cost 1.5 % more: irr=10.079, npv=2974.99, cover=1.20025, debt=116643
+both: irr=9.74449, npv=1096.86, cover=1.20242, debt=115084, least=70.568
+wait for all, slots kept a year: irr=10.2319, npv=5033.83, cover=1.20307
+wait for all, slots lost: irr=8.68056, npv=-4199, cover=1.21502
+wait, money already spent, 12 months: irr=8.74776, npv=-9218.62, cover=1.20572, debt=116051
+value at the limit: npv=2555.86, now=4946.31
+-- project
+project: irr=10.1468, npv=2945.39, cover=1.19868, debt=114210, least=72.1946
+project margin: energy=0.00402622, chance=0.455475, irr=10.1468
+-- studio
+offer: irr=10.1932, npv=3425.54, cover=1.19926, debt=115550, least=70.5828
+offer, cost at P80: irr=9.8826, npv=1783.66, cover=1.20134, debt=115550, least=71.2605
+offer, cap of ten per cent: irr=9.47286, npv=-570.404, cover=1.20396, debt=112228, least=72.2034
+offer at 70: irr=9.73689, npv=1007.23, cover=1.20232, debt=113369
+offer at 74: irr=11.3127, npv=10629.7, cover=1.24666, debt=116051
+offer at 74, energy at P90: irr=9.92993, npv=1750.91, cover=1.20052, debt=114646
+offer margins: energy=0.00561134, cost=0.00767175, cap=0.0630798, chance=0.438068, worth=69.509
+energy 2 % less: irr=9.77035, npv=1195.04, cover=1.20209, debt=113524

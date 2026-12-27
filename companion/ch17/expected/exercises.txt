@@ -1,0 +1,42 @@
+T rooftop 0 MW: mva=56.339, hour=17, years=5.6433
+T rooftop 20 MW: mva=51.529, hour=17, years=10.15
+T rooftop 40 MW: mva=50.45, hour=17, years=11.218
+T rooftop sun at the peak: share=26.367
+T interval: half=50, hour=46, mwh=88
+T metrics: lf=0.68493, h=6000
+T diversity: cf=0.7, df=1.4286
+T growth: double=23.45, rate=1.1236
+T night: kw=395
+T hvac: mwh=255.5
+T resilience: h35=47.692, soc400=35.806
+T netflow: up=40, down=10, largest=72.8
+T security: h=1.488
+T capacity: use=95.238, rise=0.24311, scr=6
+T hosting: cap=85, up120=135.1, thermal=133, volt=107.96, less=97.1
+T dynamic: static=29.9, moving=7
+T loss: p80=0.31118, half_year=2129.7
+T cost: deep=21.48
+T factory: lf=0.74179
+9: mwh=180, mean=30, lf=0.68182
+10: mean=35, more=17.143
+11: cf=0.79487, df=1.2581
+12: n=5.6894
+13: s=34.091, q=8.6736, s2=30.928
+14: up=80, down=38, sum=42
+15: rise=1.0101, kv=1.3333
+16: one=14, both=5
+17: loss=1337.1, mean=39.954, wrong=679.94
+18: up=57, heat=85.5
+19: mwh=5.8065, soc=39.032, real=3.871, soc_real=29.355
+20: own=14.9, shallow=16.7, deep=22.3
+21: a=97.687, b=96.545
+31: cap=95.1
+32: save=6.132e+05, pay=1.4677
+34: ratio=1.5576, share=33.7
+35 pumps from 6: peak=51.781, hour=17
+35 pumps from 18: peak=53.163, hour=18
+35 pumps from 22: peak=46.319, hour=9
+36: hours=1599, gwh=37.836, share=12.813
+S1: kva=298.61, kva320=743.06
+S2 line: mw=0.48623, year=52771
+S2 rent: factor=0.085811, build=0.42734, rent=0.48014, rent_no_interest=0.252

@@ -1,0 +1,224 @@
+[known_sign]
+known sign: own use -1.14, sky masking -0.35 GWh; P50 295.14 -> 293.65; P90 276.16 -> 274.67
+  with the first estimates, 1 GWh each: P50 291.65, P90 272.67
+  if the 1.14 were put under the root: sigma 14.81 -> 14.85, P90 276.11
+[sensitivity]
+energy per speed: one turbine in standard air 1.61; in the thin air of the site 1.75; farm with wakes 1.82
+  mean speed 7.10, density-equivalent 6.74 m/s
+  farm -5 % speed: -9.26 % energy
+  farm -3 % speed: -5.51 % energy
+  farm +3 % speed: +5.41 % energy
+  farm +5 % speed: +8.94 % energy
+  farm in the long-term wind (2.04 % faster): 1.76
+  twenty synthetic years: speed 2.55 %, energy 4.51 %, ratio 1.77; years 20
+[tables]
+wind budget, 193.14 GWh at MV: combined 5.78 % = 11.16 GWh; simple sum 13.6 %; squares 33.37
+  anemometer and mounting           2.57 %  square   6.62   4.97 GWh
+  long-term correction and period   3.79 %  square  14.37   7.32 GWh
+  mast to turbines                  2.46 %  square   6.04   4.75 GWh
+  wake model                        1.00 %  square   1.00   1.93 GWh
+  air density                       0.30 %  square   0.09   0.58 GWh
+  power curve                       2.00 %  square   4.00   3.86 GWh
+  availability                      1.00 %  square   1.00   1.93 GWh
+  icing and stops                   0.50 %  square   0.25   0.97 GWh
+PV budget, 108.36 GWh at MV: combined 3.09 % = 3.35 GWh; simple sum 8.0 %; squares 9.55
+  irradiance sensor and upkeep      1.86 %  square   3.44   2.01 GWh
+  long-term correction and period   1.34 %  square   1.80   1.45 GWh
+  transposition                     0.83 %  square   0.69   0.90 GWh
+  module power                      0.83 %  square   0.69   0.90 GWh
+  module and cell model             1.50 %  square   2.25   1.63 GWh
+  inverter efficiency               0.30 %  square   0.09   0.33 GWh
+  ageing in year 1                  0.30 %  square   0.09   0.33 GWh
+  soiling                           0.50 %  square   0.25   0.54 GWh
+  availability                      0.50 %  square   0.25   0.54 GWh
+plant budget, 301.49 GWh at MV: combined 0.42 % = 1.28 GWh; simple sum 0.6 %; squares 0.18
+  electrical losses                 0.30 %  square   0.09   0.90 GWh
+  grid outages                      0.30 %  square   0.09   0.90 GWh
+  the 3 % of each turbine kept, 3/sqrt(12) = 0.87 %: wind 5.78 -> 5.84 %
+  model rows: wake 1.93, density 0.58, transposition 0.90, module model 1.63, losses 0.90 GWh
+  yearly parts at MV: wind 4.51 % = 8.71, PV 2.80 % = 3.04, r 0.12 -> 9.57 GWh
+  95 % interval of r from 20 years: -0.34 to 0.53
+  yearly scatter of the availability (1.0 point) added: sigma 14.81 -> 14.93, P90 276.01
+mast  6 months: r 0.7: 2.97 %  r 0.8: 2.52 %  r 0.9: 1.87 %
+mast 12 months: r 0.7: 2.14 %  r 0.8: 1.83 %  r 0.9: 1.39 %
+mast 24 months: r 0.7: 1.57 %  r 0.8: 1.36 %  r 0.9: 1.06 %
+mast 36 months: r 0.7: 1.32 %  r 0.8: 1.16 %  r 0.9: 0.93 %
+[slow_changes]
+PV year  1: 108.36 GWh, sigma from the rate 0.22, other parts 3.35, together 3.36
+PV year  5: 106.18 GWh, sigma from the rate 1.09, other parts 3.28, together 3.46
+PV year 10: 103.46 GWh, sigma from the rate 2.18, other parts 3.20, together 3.87
+PV year 15: 100.73 GWh, sigma from the rate 3.27, other parts 3.11, together 4.51
+PV year 20: 98.01 GWh, sigma from the rate 4.36, other parts 3.03, together 5.31
+PV year 25: 95.29 GWh, sigma from the rate 5.45, other parts 2.94, together 6.19
+trend -0.5 % a decade over 17.5 years: speed -0.875 %, energy -1.59 % = -3.08 GWh at MV
+[shares]
+one year at MV: 15.13 GWh; long-term 11.72; year to year 9.57
+  year to year                              9.57 GWh   40.0 %
+  wind: long-term correction and period     7.32 GWh   23.4 %
+  wind: anemometer and mounting             4.97 GWh   10.8 %
+  wind: mast to turbines                    4.75 GWh    9.8 %
+  wind: power curve                         3.86 GWh    6.5 %
+  PV: irradiance sensor and upkeep          2.01 GWh    1.8 %
+  wind: wake model                          1.93 GWh    1.6 %
+  wind: availability                        1.93 GWh    1.6 %
+  PV: module and cell model                 1.63 GWh    1.2 %
+  all others 3.2 %
+[correlation]
+long-term errors, r -0.50: wind and PV 9.92 GWh; plant one year at the POC 13.55, P90 277.8
+long-term errors, r +0.00: wind and PV 11.65 GWh; plant one year at the POC 14.81, P90 276.2
+long-term errors, r +0.25: wind and PV 12.42 GWh; plant one year at the POC 15.40, P90 275.4
+long-term errors, r +0.50: wind and PV 13.15 GWh; plant one year at the POC 15.97, P90 274.7
+long-term errors, r +1.00: wind and PV 14.51 GWh; plant one year at the POC 17.06, P90 273.3
+power curve, 2 % shared and 3 % each turbine:  1 turbines 3.61 %
+power curve, 2 % shared and 3 % each turbine:  3 turbines 2.65 %
+power curve, 2 % shared and 3 % each turbine: 12 turbines 2.18 %
+power curve, 2 % shared and 3 % each turbine: 50 turbines 2.04 %
+[hybrid]
+one year at MV: wind 193.14 sigma 14.16 P90 174.99; PV 108.36 sigma 4.52 P90 102.56; sum 277.56
+  hybrid sigma 15.07, P90 282.18; gap 4.62 GWh
+  the sum of the two P90s is passed with probability 94.4 %
+  loan per GWh in the P90 case, same cost per GWh: wind 404, hybrid 421 k u (+4.2 %)
+  relative: wind 7.33 %, PV 4.17 %, hybrid 5.00 %
+[monte_carlo]
+40,000 plants, limit 100 MW: mean 294.97, P50 294.78, sd 14.51, P90 276.55, P99 262.19; root 14.81, 276.16, 260.69
+  shares from the draws: w year 36.4 %; w long-term correction and period 23.4 %; w anemometer and mounting 11.1 %; w mast to turbines 10.5 %; p year 7.3 %; w power curve 6.0 %; sum 103.2 %
+  product of the parts (40,000): P50 294.78, sd 14.51, P90 276.55, P99 262.19, skewness +0.09
+  sum of the parts (40,000): P50 295.13, sd 14.52, P90 276.33, P99 260.63, skewness -0.05
+  speed errors hour by hour through the farm curve (20,000): P50 294.18, sd 14.59, P90 275.48, P99 260.41, skewness +0.01
+  5 % less at MV: -14.57 GWh; 5 % more: +14.19; straight line 14.76
+limit 60 MW: best estimate 277.33; draws mean 276.09, P50 276.87, sd 9.97, P90 262.72, P10 288.33, P99 251.03; same relative sigma would give P90 259.50
+  P50 to P99 25.8 GWh, P50 to P1 19.6 GWh
+  noise of the P90 with 100 draws: 2.53 GWh
+  noise of the P90 with 1000 draws: 0.80 GWh
+  noise of the P90 with 10000 draws: 0.25 GWh
+  noise of the P90 with 100000 draws: 0.08 GWh
+[repeat]
+  repeated 400 times with 100 draws: spread 2.51 GWh
+  repeated 400 times with 1000 draws: spread 0.76 GWh
+  repeated 400 times with 10000 draws: spread 0.26 GWh
+[shapes]
+5 % spread: normal P90 0.9359 P99 0.8837; uniform 0.9307 0.9151
+[availability]
+availability: mean 98.34 %, median 98.82 %, sd 1.01 %; P90 97.06, P99 95.03; normal 97.05, 95.99; no major failure in 61 % (exact 61.3 %)
+[p_values]
+P50: z 0.000; one year 295.14; ten 295.14; long term 295.14
+P75: z 0.674; one year 285.15; ten 287.15; long term 287.40
+P90: z 1.282; one year 276.16; ten 279.96; long term 280.44
+P95: z 1.645; one year 270.78; ten 275.65; long term 276.27
+P99: z 2.326; one year 260.69; ten 267.58; long term 268.45
+sigma at the POC: one year 14.81 (5.02 %), ten 11.85, long term 11.47, year to year 9.36
+chance of more than 285: 75.3 %; below 250: 0.12 %
+[horizon]
+mean of  1 years: sigma 14.81, P90 276.16; with ageing P50 295.14, P90 276.16
+mean of  2 years: sigma 13.25, P90 278.16; with ageing P50 294.88, P90 277.90
+mean of  5 years: sigma 12.21, P90 279.49; with ageing P50 294.10, P90 278.45
+mean of 10 years: sigma 11.85, P90 279.96; with ageing P50 292.80, P90 277.61
+mean of 15 years: sigma 11.72, P90 280.11; with ageing P50 291.49, P90 276.47
+mean of 20 years: sigma 11.66, P90 280.19; with ageing P50 290.19, P90 275.25
+mean of 25 years: sigma 11.62, P90 280.24; with ageing P50 288.89, P90 273.99
+runs of good and bad years, r1 0.2: ten years count as 6.7; sigma 12.03
+runs of good and bad years, r1 0.4: ten years count as 4.3; sigma 12.33
+r1 of the synthetic series -0.21 +/- 0.22
+spread of the speed in twenty years 2.55 % (itself known to 16 %); 95 % interval 1.9 to 3.7 %
+cautious case 3.5 %: energy 6.2 %, long term 11.61, year to year 12.40, one year 16.99 (5.8 %), P90 273.4, P99 255.6, ten-year P90 279.4; the base P90 is then passed with 87 %
+[years_below]
+years under the one-year P90 in 15: independent 20.6 34.4 26.7 12.8 4.3 1.0 0.2; shared 58.7 13.9 7.4 4.8 3.5 2.6 9.1; means 1.50 1.50
+  true mean 283: chance of a year under 276 is 22.8 %, so 3.4 years of 15
+  true mean 295: chance of a year under 276 is 2.1 %, so 0.3 years of 15
+  true mean 307: chance of a year under 276 is 0.0 %, so 0.0 years of 15
+  the two drawn projects: 2 and 0 years under 276; lowest 260 and 284; means 283.1 307.1, spread 9.4 9.4
+[digits]
+sigma 20 % smaller or larger: P90 280.0 and 272.4
+[two_estimates]
+two estimates, r 0.0: weights 0.61 0.39; 292.3 +/- 9.4
+two estimates, r 0.5: weights 0.71 0.29; 293.0 +/- 11.3
+two estimates, r 0.8: weights 1.00 -0.00; 295.0 +/- 12.0
+  gap 7 GWh = 0.36 sigma of the gap
+  model parts of the budget 2.89 GWh; reviewer 5.91 away = 2.0 sigma, 1.4 sigma of the gap of two models
+[months]
+months at the POC, mean: 21.6 24.6 27.7 24.7 31.1 20.5 25.2 19.7 29.6 22.8 18.7 28.9
+  sd in per cent: 3.4 2.4 3.2 4.4 3.0 4.2 3.1 4.1 2.8 3.6 4.4 2.9
+  year 295.1, sd 9.31; sum of twelve P90s 282.3, P90 of the year 283.2
+  service 1065 k u a month; cash of the mean month 975 to 1844; months short 36 of 240; largest yearly sum of gaps 435 k u; six months 6388
+[drivers]
+halve year to year                             P90 +3.10 GWh
+halve wind: long-term correction and period    P90 +1.75 GWh
+halve wind: anemometer and mounting            P90 +0.78 GWh
+halve wind: mast to turbines                   P90 +0.71 GWh
+halve wind: power curve                        P90 +0.47 GWh
+halve PV: irradiance sensor and upkeep         P90 +0.13 GWh
+halve wind: wake model                         P90 +0.12 GWh
+second mast year      : sigma 14.09, P90 +0.92 GWh; debt +380 k u (P50)
+lidar at the turbines : sigma 14.33, P90 +0.62 GWh; debt +349 k u (P90)
+clean station         : sigma 14.79, P90 +0.03 GWh; debt +14 k u (P90)
+all three             : sigma 13.56, P90 +1.59 GWh; debt +380 k u (P50)
+[own_weather]
+  z of a healthy plant 1.04, of a plant 5 % short 0.69
+model with the year's own weather: wind 8.14, PV 2.90, electrical 0.90 GWh = 2.88 %; a healthy plant falls under 97 % with probability 14.9 %
+  a plant 5 % short is caught by 97 % with probability 76 %
+[update]
+after  0 operating years: long term 11.47, one-year sigma 14.81, P90 276.2
+after  1 operating years: long term 7.25, one-year sigma 11.85, P90 280.0
+after  2 operating years: long term 5.73, one-year sigma 10.98, P90 281.1
+after  3 operating years: long term 4.89, one-year sigma 10.56, P90 281.6
+after  5 operating years: long term 3.93, one-year sigma 10.16, P90 282.1
+after 10 operating years: long term 2.87, one-year sigma 9.79, P90 282.6
+  three years with mean 288: new P50 289.3, P90 275.8
+[bank]
+P50: 295.14 GWh, cash 16,660, /1.30 = 12,815, debt 124,465 k u
+P90: 276.16 GWh, cash 15,331, /1.20 = 12,776, debt 124,084 k u
+P99: 260.69 GWh, cash 14,248, /1.05 = 13,570, debt 131,794 k u
+annuity 9.7122; debt 124,084 k u (P90); service 12,776; cover of the P50 1.304
+  corrected P50 293.65: 123,240 k u (-844)
+  corrected P50 291.65: 122,107 k u (-1,977)
+  year 15: P50 287.85, cover 1.26; P90 268.87, cover 1.16
+P90 takes over at sigma 14.28 GWh (4.84 %), P99 at 24.69 (8.4 %)
+one GWh of P90 is 567 k u of debt; most that a smaller sigma can add 380 k u; one point of sigma beyond the switch costs 2,143 k u
+  price 60: 1.15: 102.4 (P50)  1.20: 101.7 (P90)  1.30: 93.9 (P90)
+  price 65: 1.15: 113.4 (P50)  1.20: 112.9 (P90)  1.30: 104.2 (P90)
+  price 70: 1.15: 124.5 (P50)  1.20: 124.1 (P90)  1.30: 114.5 (P90)
+  price 75: 1.15: 135.5 (P50)  1.20: 135.3 (P90)  1.30: 124.9 (P90)
+[downside]
+downside P50                            cash 16,660, cover 1.30
+downside P90                            cash 15,331, cover 1.20
+downside P50, price -10 %               cash 14,594, cover 1.14
+downside P50, opex +15 %                cash 16,060, cover 1.26
+downside P50, whole plant -2 %          cash 16,247, cover 1.27
+downside P50, 5 GWh of curtailment unpaid cash 16,310, cover 1.28
+downside P90, price -10 %, opex +15 %   cash 12,798, cover 1.00
+  cover 1.00 needs 239.7 GWh = 3.75 sigma under the P50, probability 0.01 %
+  floating interest 6 -> 7 %: instalment 13,624, cover of the P50 1.22
+  currency of the income -10 %: instalment 14,196, cover of the P50 1.17
+guarantee at 276.2 GWh: mean shortfall over all years 0.701 GWh, in the short years 7.01; at 100 u/MWh 70 k u a year; P99 year 1,547 k u
+scenarios, hour by hour: wind availability 95 instead of 98.1 %: -5.87 GWh; soiling three times -2.98; washing at 8 instead of 4 % -1.28
+[layouts]
+ridge W1: linear 333.5, hourly with the limit 333.7 GWh
+sensitivity with the chapter 14 wake model: W2b 1.83, W1 1.53 (faster wind on the ridge, more hours at rated power)
+  W2b                    P50 295.1 sigma 14.8 P90 276.2 P99 260.7; debt 124,084 (P90)
+  W1                     P50 333.7 sigma 30.2 P90 294.9 P99 263.4; debt 133,529 (P99)
+  W1 with its own mast   P50 333.7 sigma 15.2 P90 314.1 P99 298.2; debt 144,612 (P50)
+  W1 with 1.82 all the same P50 333.7 sigma 35.7 P90 287.9 P99 250.6; debt 125,244 (P99)
+[shift_and_pair]
+battery S1: energy into it 11.76 GWh, loss 1.65 +/- 0.24; with 15 GWh 14.811 against 14.809
+two plants, years r 0: sigma 3.55 %, P90 563.4 against twice 552.3
+two plants, years r 0.5: sigma 3.89 %, P90 560.9 against twice 552.3
+two plants, years r 0.9: sigma 4.14 %, P90 559.0 against twice 552.3
+  shared long-term errors, years r 0: 4.49 %
+  shared long-term errors, years r 0.5: 4.76 %
+  shared long-term errors, years r 0.9: 4.97 %
+  same errors and same years in both: 5.02 %
+[studio]
+studio wind: shear 0.219; 110 m 7.195 (report 7.022); long term 6.955 (report 7.264)
+  a turbine: 18.16 in the report, 16.80 corrected
+  wind 132.2 -> 117.6 -> 102.2 GWh; sun 1948 kWh/m2, 54.8 -> 53.6 GWh
+  P50 186.9 -> 154.3 GWh (own use 1.56)
+  long-term 7.80 % and 3.1 %: 7.97, 1.66; years 6.3 %: 6.44, 1.50; together 8.14, one year 10.49 (6.8 %)
+  P90 report 177.4, corrected one year 140.8, long term 143.8; report's P90 is reached with probability 1.4 %
+  debt 79,450 -> 58,750 k u; service 8,180; cover of the true P50 1.00, of the true P90 0.89
+  step report                 186.9
+  step year direction         171.8 (-15.2)
+  step measured shear         177.1 (+5.3)
+  step seven turbines         161.8 (-15.3)
+  step losses                 157.0 (-4.8)
+  step sun of the mean year   155.8 (-1.2)
+  step own use                154.3 (-1.6)

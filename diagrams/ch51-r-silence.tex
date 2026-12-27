@@ -1,0 +1,18 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % 1.2 cm an hour, 22:00 at x = 0
+  \draw[flow] (-0.3,0) -- (12.6,0);
+  \foreach \h/\t in {0/22,2/24,4/2,6/4,8/6,9/7} { \draw[cInkB] ({1.2*\h},0.09) -- ({1.2*\h},-0.09); \node[note] at ({1.2*\h},-0.35) {$\t$}; }
+  \node[note] at (12.0,-0.35) {ساعت};
+  \draw[fill=cLoss!22, draw=cLoss] (0,1.5) rectangle (10.8,2.1);
+  \node at (2.9,1.8) {هشدار کنارگذاشته، «تا صبح»};
+  \draw[fill=cBESS!25, draw=cBESS] (0,0.45) rectangle (5.20,1.05);
+  \node at (2.6,0.75) {باتری پست، $4.3$ ساعت};
+  \draw[fill=cLoss!55, draw=cLoss] (5.20,0.45) rectangle (10.8,1.05);
+  \node[text=cInk] at (8.0,0.75) {پست بدون حفاظت};
+  \draw[cLoss, line width=0.9pt] (5.20,0) -- (5.20,2.4);
+  \node[note, text=cLoss, anchor=south] at (5.20,2.4) {زمان آسیب};
+\end{tikzpicture}}
+\end{document}

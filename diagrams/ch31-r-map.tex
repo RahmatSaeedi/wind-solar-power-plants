@@ -1,0 +1,14 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{mp/.style={minimum width=40mm, text width=38mm, minimum height=18mm}}
+  \node[blkLoad, mp] (a) at (9.6,0) {\textbf{الف. راه}\\جرم، محور، پل، قوس، شیب};
+  \node[blkWind, mp] (b) at (4.8,0) {\textbf{ب. بالابری}\\شعاع، زمین، اسلینگ، باد};
+  \node[blk, mp] (c) at (0,0) {\textbf{پ. دریافت و انبار}\\آسیب، زنجیره تحویل، جا};
+  \node[blkWarn, mp] (d) at (0,-2.8) {\textbf{ت. برنامه نصب}\\ترتیب، کارزار، طرح بالابری};
+  \node[blkPV, mp] (e) at (4.8,-2.8) {\textbf{ث. خط و پست}\\قرقره، سیم، ترانسفورماتور};
+  \node[blk, mp, line width=1.1pt] (f) at (9.6,-2.8) {\textbf{برگه $\text{LG-001}$}\\حدها و نقطه‌های توقف};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+\end{tikzpicture}}
+\end{document}

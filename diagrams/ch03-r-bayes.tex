@@ -1,0 +1,15 @@
+% Chapter 3 (rewrite) - 1000 turbine-months counted
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk] (a) at (12,0) {$1000$\\ توربین-ماه};
+  \node[blkWarn] (f) at (7.6,1.7) {$20$ معیوب}; \node[blkBESS] (h) at (7.6,-1.7) {$980$ سالم};
+  \node[blkWarn, fill=cLoss!25] (f1) at (3.2,2.4) {$18$ هشدار}; \node[blk] (f0) at (3.2,1.0) {$2$ بی‌هشدار};
+  \node[blkBESS, fill=cBESS!25] (h1) at (3.2,-1.0) {$49$ هشدار}; \node[blk] (h0) at (3.2,-2.4) {$931$ بی‌هشدار};
+  \draw[flow] (a.west) -- (f.east); \draw[flow] (a.west) -- (h.east);
+  \draw[flow] (f.west) -- (f1.east); \draw[flow] (f.west) -- (f0.east);
+  \draw[flow] (h.west) -- (h1.east); \draw[flow] (h.west) -- (h0.east);
+  \draw[decorate, decoration={brace, mirror, amplitude=5pt}, cInkB] (1.75,2.9) -- (1.75,-1.5);
+  \node[text=cInk, align=center, anchor=east] at (1.4,0.7) {$67$ هشدار\\ $18/67=27\,\%$};
+\end{tikzpicture}}
+\end{document}

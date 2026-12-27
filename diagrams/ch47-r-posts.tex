@@ -1,0 +1,12 @@
+% Chapter 47 (rewrite 2026-12) - offsets of 120 posts by row
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}\begin{axis}[plantp, width=120mm, height=66mm, xmin=0.4, xmax=10.6, ymin=-35, ymax=55, xtick={1,...,10},
+    xlabel={ردیف میز}, ylabel={فاصله از جای نقشه ($\text{mm}$)}]
+  \addplot[only marks, mark=*, mark size=1.5pt, color=cPV] table[col sep=comma, x=row, y=off] {data/ch47-r-posts.csv};
+  \addplot[sLimit] coordinates {(0.4,25) (10.6,25)}; \addplot[sLimit] coordinates {(0.4,-25) (10.6,-25)};
+  \node[note, text=cInk, anchor=south west] at (axis cs:0.5,25.5) {رواداری $25\ \text{mm}$};
+  \node[note, text=cInk, anchor=south] at (axis cs:7,46) {ردیف ۷};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

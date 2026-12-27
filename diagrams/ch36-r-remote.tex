@@ -1,0 +1,13 @@
+% Chapter 36 (rewrite 2026-12). Numbers: companion/ch36/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y in {0,-1.5,-3.0} \draw[cRule, line width=0.8pt] (0,\y) -- (12,\y);
+  \fill[cLoss!55] (0,-0.25) rectangle (12,0.25);
+  \foreach \m in {0.5,1.6,2.4,3.7,4.5,5.5,6.6,7.3,8.6,9.4,10.5,11.4} { \fill[cWind] (\m,-1.75) rectangle +(0.045,0.5); \fill[cWind] (\m,-3.25) rectangle +(0.045,0.5); }
+  \fill[cLoss!55] (4.5,-3.25) rectangle (6.0,-2.75);
+  \node[note, text=cInk, anchor=west] at (12.3,0) {همیشه باز}; \node[note, text=cInk, anchor=west] at (12.3,-1.5) {دوازده نشست خواسته‌شده}; \node[note, text=cInk, anchor=west] at (12.3,-3.0) {یکی فراموش شد};
+  \draw[cInk, line width=0.8pt] (0,-3.9) -- (12,-3.9); \foreach \m in {0,3,6,9,12} { \draw[cInk] (\m,-3.9) -- +(0,-0.12); \node[note] at (\m,-4.3) {$\m$}; }
+  \node[note] at (6,-4.85) {ماه};
+\end{tikzpicture}}
+\end{document}

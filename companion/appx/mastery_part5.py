@@ -1,107 +1,112 @@
-"""Appendix X - answers of the Part V diagnostic mastery test (chapters
-23-28): for each study or design check, what it proves, the data it
-needs, who approves it and what evidence closes the requirement - with
-the numbers computed from the chapters' companion code.
+"""Appendix X - numbers of the Part V mastery test (chapters 23 to 28).
 
 Run from the project root:   python -m companion.appx.mastery_part5
-Writes companion/appx/expected/mastery_part5.txt.
-Data pack 1.1.0 (synthetic), S0 unless stated; decisions D-027 to D-032.
-Values marked (test) are used only here.
+Writes companion/appx/expected/mastery_part5.txt and the data of one figure.
+The test goes on with the invented plant "Gardaneh": two 40 MVA transformers
+of 12 %, 33 kV, a grid of 600 MVA (least) or 1,100 MVA (greatest).
 """
 from __future__ import annotations
 
 import math
 
-import numpy as np
+from companion.appx.common import csv
+from companion.appx.mastery import Sheet
+from companion.appx.mastery_part1 import annuity
 
-from companion.appx.common import emit
-from companion.ch24 import sources as s24
-from companion.ch28 import sources as s28
-from plantp import gridstudy as gs
-from plantp import pq
-from plantp import protection as pr
-
-OUT: list[str] = []
+KV = 33.0
 
 
-def p(pid: str, text: str) -> None:
-    OUT.append(f"{pid}: {text}")
+def level(grid, units):
+    """Fault level (MVA) of the 33 kV bus behind `units` transformers in parallel."""
+    return 1 / (1 / grid + 0.12 / (40 * units))
 
 
-def circuits() -> None:
-    br = s28.branches("max")
-    zbus = np.linalg.inv(gs.ybus(s28.N, br)[1:, 1:])
-    s_mv = 100 / abs(zbus[2, 2])
-    p("M61", f"grid fault level at the 33 kV bus MV-A: {s_mv:.0f} MVA"
-             f" ({s_mv / (math.sqrt(3) * 33):.2f} kA); proves switchgear duty"
-             " with the grid maximum; data: POC level, transformer uk; evidence:"
-             " study + rating plates")
-    i = 20e6 / (math.sqrt(3) * 33e3)
-    f = float(np.prod(list(s24.FACTORS.values())))
-    need = i / f
-    pick = min(s for s, d in s24.MV_CABLES.items() if d["i0"] >= need)
-    p("M62", f"20 MW feeder: {i:.0f} A; installation factor {f:.3f};"
-             f" reference rating needed {need:.0f} A -> {pick} mm2"
-             f" ({s24.MV_CABLES[pick]['i0'] - need:.0f} A to spare: marginal;"
-             " a worse route section needs 630 mm2)")
-    p("M63", "S1 battery HVAC about 320 kW against the 250 kVA station"
-             " transformer (ch 25 finding): a separate supply is needed")
-    p("M64", "132 kV line: 437 A needs at least 0.74 m/s of wind at 45 C"
-             " (ch 24); in the data year no hour bound (ch 28, wind cools it)")
+def ka(mva):
+    return mva / (math.sqrt(3) * KV)
 
 
-def transformers_protection() -> None:
-    from companion.ch15 import sources as s15
-    mv = np.clip(s15.plant_year()["mv"], 0, None)
-    load_mwh = 0.250 * float(np.sum((mv / 2 / 63.0) ** 2)) * 2
-    noload_mwh = 2 * 0.035 * 8760
-    p("M65", f"two main transformers a year: load losses {load_mwh:.0f} MWh,"
-             f" no-load {noload_mwh:.0f} MWh (all year)")
-    p("M66", "taps +/-10 % hold the 33 kV bus except at a 1.10 pu grid with"
-             " output (ch 28): the units then absorb Q - an operating"
-             " restriction")
-    i_f = 5000.0                                         # A at 33 kV (test)
-    t_f = pr.trip_time(i_f, 480.0, 0.10)
-    t_i = pr.trip_time(i_f, 1600.0, 0.11)
-    p("M67", f"5 kA feeder fault (test): feeder relay {t_f:.2f} s, incomer"
-             f" {t_i:.2f} s, margin {t_i - t_f:.2f} s"
-             f" ({'graded' if pr.grading_ok(t_f, t_i) else 'NOT graded'} at 0.3 s)")
-    p("M68", "line plant end: fault resistance seen x12 (grid infeed),"
-             " plant fault current 1.35 x full load: differential or"
-             " intertrip, agreed at the shared boundary")
+def relay(i, start, tms):
+    """Standard inverse curve, seconds."""
+    return 0.14 * tms / ((i / start) ** 0.02 - 1)
 
 
-def power_quality() -> None:
-    hr = math.sqrt(365 / 1.77)
-    c, l_mh, xc, xl = pq.tuned_filter(5.0, 4.7, 33.0)
-    pst = [0.3] * 11 + [0.9]
-    plt_ = (sum(x ** 3 for x in pst) / 12) ** (1 / 3)
-    p("M69", f"33 kV bus with 1.77 Mvar of cables on 365 MVA: resonance"
-             f" h = {hr:.1f}")
-    p("M70", f"5 Mvar filter tuned to 4.7 at 33 kV: C {c:.2f} uF, L {l_mh:.1f} mH"
-             " per phase")
-    p("M71", f"Plt of eleven Pst 0.3 and one 0.9: {plt_:.3f}")
-    p("M72", "5th harmonic 95th percentile 1.83 % against a teaching 2.0 %:"
-             " margin 9 % - inside the measurement uncertainty; evidence:"
-             " class-A instrument, flagged intervals, uncertainty statement")
+def step(grid, p=60.0, q=19.8, xr=8.0):
+    z = math.hypot(1, xr)
+    return 100 * (p / z + q * xr / z) / grid
 
 
-def grid_studies() -> None:
-    z = gs.thevenin(1500, 8)
-    p("M73", f"POC rise for 100 MW at Q = 0 by hand {100 * z.real:.2f} %;"
-             " load flow 0.61 %")
-    p("M74", "REQ-G04 ride-through: study C-frt with RMS (and EMT on a weak"
-             " grid) models; unit type test; evidence: type test + validated"
-             " model; approved by the operator")
-    p("M75", "passive islanding relays blind ~1,760 h a year; intertrip on a"
-             f" 99.9 % channel leaves {0.001 * 1760:.2f} h a year")
-    p("M76", "N-1: line maintenance day 810 MWh at random, 76 on a calm day;"
-             " losses 4.41 against model 15.1's 3.29 GWh")
+def sheet() -> Sheet:
+    s = Sheet(5)
+    # 1 two reports, two fault currents
+    lo, hi = level(600, 1), level(1100, 2)
+    s.put(1, "one transformer", 40 / 0.12, ".0f", "MVA")
+    s.put(1, "low level", lo, ".0f", "MVA")
+    s.put(1, "low current", ka(lo), ".1f", "kA")
+    s.put(1, "high level", hi, ".0f", "MVA")
+    s.put(1, "high current", ka(hi), ".1f", "kA")
+    s.put(1, "with converters", ka(hi) + 1.1 * 70 / 0.95 / (math.sqrt(3) * KV), ".1f", "kA")
+    s.put(1, "converters", 1.1 * 73.7 / (math.sqrt(3) * KV), ".1f", "kA")
+    s.put(1, "two-phase", 0.87 * 3.7, ".1f", "kA")
+    # 2 a slower relay
+    s.put(2, "screen time", (143 * 25 / 5500) ** 2, ".2f", "s")
+    s.put(2, "conductor time", (94 * 240 / 5500) ** 2, ".0f", "s")
+    s.put(2, "arc", 1.0 / 0.25, ".0f")
+    s.put(2, "needed screen", 5500 * math.sqrt(1.0) / 143, ".1f", "mm2")
+    s.put(2, "time of 50 mm2", (143 * 50 / 5500) ** 2, ".1f", "s")
+    # 3 curves of feeder and incomer
+    i = 3700.0
+    f, c = relay(i, 500, 0.10), relay(i, 900, 0.10)
+    s.put(3, "feeder", f, ".2f", "s")
+    s.put(3, "incomer", c, ".2f", "s")
+    s.put(3, "margin", c - f, ".2f", "s")
+    tms = 0.10 * (f + 0.30) / c
+    s.put(3, "TMS needed", tms, ".3f")
+    top = relay(4500, 500, 0.10)                  # greatest current both relays see
+    s.put(3, "feeder at 4.5 kA", top, ".3f", "s")
+    s.put(3, "incomer at 4.5 kA", relay(4500, 900, 0.10), ".3f", "s")
+    s.put(3, "TMS needed at 4.5 kA", 0.10 * (top + 0.30) / relay(4500, 900, 0.10), ".3f")
+    s.put(3, "0.14 at 4.5 kA", relay(4500, 900, 0.14) - top, ".2f", "s")
+    s.put(3, "0.15 at 4.5 kA", relay(4500, 900, 0.15) - top, ".2f", "s")
+    s.put(3, "0.15 at 3.7 kA", relay(i, 900, 0.15) - f, ".2f", "s")
+    # 4 two transformer offers
+    a = 8760 * 62 * annuity(0.07, 25) / 1e6
+    b = 0.18 * a
+    s.put(4, "A factor", a, ".2f")
+    s.put(4, "B factor", b, ".2f")
+    ta, tb = 1050 + 22 * a + 170 * b, 1120 + 16 * a + 150 * b
+    s.put(4, "offer 1", ta, ",.0f")
+    s.put(4, "offer 2", tb, ",.0f")
+    s.put(4, "difference", tb - ta, ".0f")
+    s.put(4, "price", 62 * 70 / (6 * a + 20 * b), ".0f")
+    # 5 reactive power from the units to the grid
+    qu = 0.06 * 63 ** 2 / 77
+    qm = 2 * 0.12 * 32 ** 2 / 40
+    net = 24 - qu - qm + 2 + 0.5
+    s.put(5, "asked", 60 * 0.33, ".1f", "Mvar")
+    s.put(5, "unit transformers", qu, ".1f", "Mvar")
+    s.put(5, "main transformers", qm, ".1f", "Mvar")
+    s.put(5, "at the grid", net, ".1f", "Mvar")
+    s.put(5, "short", 19.8 - net, ".1f", "Mvar")
+    # 7 sequence of events, milliseconds after 12:04:31
+    s.put(7, "fault lasts", 910 - 210, ".0f", "ms")
+    s.put(7, "after the contact", 910 - 290, ".0f", "ms")
+    s.put(7, "incomer", 850 - 210, ".0f", "ms")
+    # 8 a stronger grid
+    s.put(8, "step 600", step(600), ".1f", "%")
+    s.put(8, "step 1100", step(1100), ".1f", "%")
+    s.put(8, "level 600", lo, ".0f", "MVA")
+    s.put(8, "level 1100", level(1100, 1), ".0f", "MVA")
+    s.put(8, "current 1100", ka(level(1100, 1)), ".1f", "kA")
+    s.put(8, "order 600", math.sqrt(lo / 2.1), ".1f")
+    s.put(8, "order 1100", math.sqrt(level(1100, 1) / 2.1), ".1f")
+    return s
+
+
+def main() -> None:
+    sheet().emit()
+    csv("appx-p5-relay.csv", "i,feeder,incomer",
+        [[f"{x / 1000:.2f}", f"{relay(x, 500, 0.1):.4f}", f"{relay(x, 900, 0.1):.4f}"] for x in range(1500, 8001, 100)])
 
 
 if __name__ == "__main__":
-    circuits()
-    transformers_protection()
-    power_quality()
-    grid_studies()
-    emit("mastery_part5", OUT)
+    main()

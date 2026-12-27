@@ -1,0 +1,20 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/targets.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0.9, xmax=1.1, ymin=-18, ymax=74, width=124mm, height=82mm, xtick={0.9,0.95,1,1.05,1.1},
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={ولتاژ نقطه اتصال، $\text{pu}$}, ylabel={بیشترین توان راکتیو، $\text{Mvar}$}]
+    \addplot[sWind] table[x=e, y=c104, col sep=comma] {data/ch28-r-target.csv};
+    \addplot[sWind, densely dashed] table[x=e, y=cur0, col sep=comma] {data/ch28-r-qlimits.csv};
+    \addplot[sWind, dotted, line width=1.4pt] table[x=e, y=lcur, col sep=comma] {data/ch28-r-target.csv};
+    \addplot[sBESS] table[x=e, y=m104, col sep=comma] {data/ch28-r-target.csv};
+    \draw[sLimit] (axis cs:0.9,32.9) -- (axis cs:1.1,32.9);
+    \node[note, anchor=south east] at (axis cs:1.098,33.3) {الزام: $32.9$};
+    \node[note, anchor=south, text=cWind] at (axis cs:0.97,59.5) {حد جریان، تپ خودکار، هدف $1.04$};
+    \node[note, anchor=south west, text=cWind] at (axis cs:1.008,42.5) {حد جریان، تپ صفر};
+    \node[note, anchor=west, text=cWind] at (axis cs:1.013,-6) {حد جریان، تپ ثابت $-6.25\,\%$};
+    \node[note, anchor=north east, text=cBESS] at (axis cs:1.098,22) {حد سازنده، هدف $1.04$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

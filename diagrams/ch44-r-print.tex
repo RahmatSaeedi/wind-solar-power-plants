@@ -1,0 +1,13 @@
+% Chapter 44 (rewrite 2026-12) - three prints seen from below
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x in {0,4.6,9.2}{\draw[cInkB, line width=0.7pt, fill=white] (\x,0) rectangle +(3.6,2.4);}
+  \fill[cLoad!35] (9.3,0.1) rectangle +(3.4,2.2);
+  \begin{scope}\clip (4.6,0) rectangle +(3.6,2.4); \fill[cLoad!75] (6.7,1.25) ellipse (1.02 and 1.22);\end{scope}
+  \fill[cLoad!15] (0.1,0.1) rectangle +(3.4,2.2);
+  \node[note, text=cInk, text width=38mm] at (11.0,-0.75) {خوب\\$6.6$ گرم، همه‌جا};
+  \node[note, text=cInk, text width=38mm] at (6.4,-0.75) {ماژول $38$\\$6.6$ گرم، بیش از نیمی خالی};
+  \node[note, text=cInk, text width=38mm] at (1.8,-0.75) {کم‌خمیر\\$5.5$ گرم، ترازو می‌گیرد};
+\end{tikzpicture}}
+\end{document}

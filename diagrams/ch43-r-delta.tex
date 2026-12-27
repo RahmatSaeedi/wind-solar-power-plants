@@ -1,0 +1,16 @@
+% Chapter 43 (rewrite 2026-12) - delta winding: one phase is 2 % high, three readings between lines
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    w/.style={fill=white, minimum width=17mm, minimum height=6mm, font=\footnotesize}]
+  \coordinate (A) at (0,0); \coordinate (B) at (6,0); \coordinate (C) at (3,4.4);
+  \draw[cInk, line width=1pt] (A) -- (B) -- (C) -- cycle;
+  \node[w, draw=cLoss, line width=1.2pt] at (3,0) {$1.02$};
+  \node[w, draw=cInkB] at (1.5,2.2) {$1$};
+  \node[w, draw=cInkB] at (4.5,2.2) {$1$};
+  \foreach \p/\n/\a in {A/a/north east, B/b/north west, C/c/south}{\fill[cInk] (\p) circle (2.2pt); \node[anchor=\a] at (\p) {$\n$};}
+  \draw[cLoss, <->, line width=1pt] (0,-0.95) -- (6,-0.95) node[midway, below, text=cInk] {خوانش $ab$: $0.675$};
+  \draw[cWind, <->, line width=1pt] (7.1,0.2) -- (4.1,4.6) node[midway, right=2mm, text=cInk] {خوانش $bc$: $0.669$};
+  \draw[cWind, <->, line width=1pt] (-1.1,0.2) -- (1.9,4.6) node[midway, left=2mm, text=cInk] {خوانش $ca$: $0.669$};
+\end{tikzpicture}}
+\end{document}

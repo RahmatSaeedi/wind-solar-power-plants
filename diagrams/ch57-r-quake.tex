@@ -1,0 +1,19 @@
+% Chapter 57 (rewrite 2026-12) - zone, sliding and tipping of the main transformer
+% Numbers: companion/ch57/lessons.py (quake)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=104mm, height=66mm, ymin=0, ymax=1.7, xmin=0.4, xmax=4.6, xtick={1,2,3,4},
+      xticklabels={$7$,$8$,$9$,{$>9$}}, xlabel={پهنه لرزه‌ای}, ylabel={شتاب قله، برابر $g$}, clip=false]
+    \addplot[ybar, bar width=9mm, draw=cPV, fill=cPV!45] coordinates {(1,0.25) (2,0.5) (3,1.0) (4,1.5)};
+    \draw[sLimit] (axis cs:0.4,0.30) -- (axis cs:4.6,0.30);
+    \node[note, anchor=west] at (axis cs:4.65,0.30) {لغزش از $0.30$};
+    \draw[sLoss] (axis cs:0.4,1.125) -- (axis cs:4.6,1.125);
+    \node[note, anchor=west, text=cLoss] at (axis cs:4.65,1.125) {واژگونی از $1.13$};
+    \node[note, anchor=south] at (axis cs:1,0.32) {$0.25$};
+    \node[note, anchor=south] at (axis cs:2,0.5) {$0.50$};
+    \node[note, anchor=north] at (axis cs:3,1.0) {$1.00$};
+    \node[note, anchor=south] at (axis cs:4,1.5) {$1.50$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

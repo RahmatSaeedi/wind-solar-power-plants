@@ -1,0 +1,19 @@
+% Chapter 11 - relative wind without (W1) and with (W) the effect of the rotor; phi = 2/3 phi1 (36 and 24 deg).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[sLimit] (-7.2,0) -- (1.2,0);
+  \node[note, text=cInk, anchor=west] at (1.3,0) {صفحه روتور};
+  \draw[->, cInkB, line width=1.6pt] (-4.854,3.527) -- (0,0);
+  \draw[->, cWind, line width=2.2pt] (-5.362,2.387) -- (0,0);
+  \draw[->, cLoss, line width=1.6pt] (-4.854,3.527) -- (-5.362,2.387);
+  \draw[cInkB, line width=0.6pt] (-5.17,2.302) -- (-5.092,2.485) -- (-5.284,2.57);
+  \draw[cWind, line width=0.9pt] (-2.6,0) arc[start angle=180, end angle=156, radius=2.6];
+  \node[note, text=cInk] at (-2.95,0.6) {$\phi$};
+  \draw[cInkB, line width=0.9pt] (-1.5,0) arc[start angle=180, end angle=144, radius=1.5];
+  \node[note, text=cInk] at (-1.0,1.35) {$\phi_1$};
+  \node[note, text=cInk, anchor=west] at (-3.2,2.75) {$W_1$: بدون اثر روتور};
+  \node[note, text=cInk, anchor=north] at (-4.55,1.75) {$W$};
+  \node[note, text=cInk, anchor=east] at (-5.35,3.1) {تغییر روتور، عمود بر $W$};
+\end{tikzpicture}}
+\end{document}

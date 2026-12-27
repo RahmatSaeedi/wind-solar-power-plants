@@ -1,0 +1,20 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{e/.style={minimum width=24mm, minimum height=12mm, text width=22mm}}
+  \node[blkWarn, minimum width=62mm, minimum height=9mm] (top) at (6.6,4.6) {هیچ صادراتی نیست};
+  \draw[cInk, line width=0.9pt, fill=cFill] (6.0,2.75) .. controls (6.3,2.95) and (6.9,2.95) .. (7.2,2.75) .. controls (7.2,3.3) and (6.95,3.6) .. (6.6,3.85) .. controls (6.25,3.6) and (6.0,3.3) .. (6.0,2.75) -- cycle;
+  \draw[cInk, line width=0.8pt] (6.6,3.85) -- (top.south);
+  \node[text=cInk, anchor=west] at (7.4,3.35) {\textbf{یا}: یکی کافی است};
+  \draw[cInk, line width=0.8pt] (6.6,2.89) -- (6.6,2.2) (0,2.2) -- (13.2,2.2);
+  \node[e, blk] (a) at (13.2,1.1) {خط، دکل}; \node[e, blk] (b) at (9.9,1.1) {تابلوی \\ $132\,\text{kV}$}; \node[e, blk] (c) at (6.6,1.1) {برق مستقیم\\پست}; \node[e, blkWarn] (d) at (3.3,1.1) {علت مشترک\\ T1 و T2};
+  \foreach \n in {a,b,c,d} {\draw[cInk, line width=0.8pt] (\n.north) -- (\n.north |- 0,2.2);}
+  \draw[cInk, line width=0.9pt, fill=cFill] (-0.55,0.75) -- (0.55,0.75) -- (0.55,1.2) arc[start angle=0, end angle=180, radius=0.55] -- cycle;
+  \draw[cInk, line width=0.8pt] (0,1.75) -- (0,2.2);
+  \draw[cInk, line width=0.8pt] (0.3,0.75) -- (0.3,0.35) -- (1.1,0.35) -- (1.1,-0.1) (-0.3,0.75) -- (-0.3,0.35) -- (-1.1,0.35) -- (-1.1,-0.1);
+  \node[text=cInk, anchor=east] at (-0.7,1.25) {\textbf{و}، هر دو با هم};
+  \node[blk, minimum width=16mm, minimum height=9mm] at (1.1,-0.55) {T1}; \node[blk, minimum width=16mm, minimum height=9mm] at (-1.1,-0.55) {T2};
+  \node[note, text=cInk] at (0,-1.35) {هر دو، جدا از هم};
+\end{tikzpicture}}
+\end{document}

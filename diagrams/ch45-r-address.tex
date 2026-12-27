@@ -1,0 +1,19 @@
+% Chapter 45 (rewrite 2026-12) - one cell, two addresses: where it was made and where it lives
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    b/.style={minimum width=21.5mm, minimum height=13mm, text width=21.3mm}]
+  \node[b, blkWarn, minimum height=15mm] (c) at (5.4,0) {سلول\\\babelsublr{L4507-0412}};
+  \node[b, blkBESS] (m) at (2.7,-2.2) {ماژول\\\babelsublr{C5-R03-M2}};
+  \node[b, blkBESS] (r) at (0,-2.2) {رک\\\babelsublr{C5-R03}};
+  \node[b, blkBESS] (k) at (-2.7,-2.2) {کانتینر\\\babelsublr{C5}};
+  \node[b, blkWind] (l) at (8.1,-2.2) {محموله\\\babelsublr{L4507}};
+  \node[b, blkWind] (w) at (10.8,-2.2) {سابقه‌های\\کارخانه سلول};
+  \draw[flow] (c.west) -| (m.north); \draw[flow] (m) -- (r); \draw[flow] (r) -- (k);
+  \draw[flowinfo] (c.east) -| (l.north); \draw[flowinfo] (l) -- (w);
+  \node[note] at (2.7,-3.25) {۵۲ سلول}; \node[note] at (0,-3.25) {۸ ماژول}; \node[note] at (-2.7,-3.25) {۱۲ رک};
+  \node[note] at (8.1,-3.25) {۲۰۰۰ سلول}; \node[note] at (10.8,-3.25) {روزها، دستگاه‌ها، افت};
+  \node[note, text=cInk] at (0,-0.55) {کجا کار می‌کند؟};
+  \node[note, text=cInk] at (10.6,-0.55) {از کجا آمده؟};
+\end{tikzpicture}}
+\end{document}

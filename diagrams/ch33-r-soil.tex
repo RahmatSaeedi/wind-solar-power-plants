@@ -1,0 +1,13 @@
+% Chapter 33 (rewrite 2026-12): nickel before and after a fire. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=68mm, xmin=0.3, xmax=6.9, ymin=0, ymax=130, xtick={1,2.6,3.6,4.6,5.6}, xticklabels={پیش از ساخت, قطعه ۱, قطعه ۲, قطعه ۳, قطعه ۴}, xticklabel style={text=cInk}, ylabel={نیکل، $\text{mg}/\text{kg}$}]
+    \draw[sLimit, line width=1.2pt] (axis cs:0.3,60) -- (axis cs:6.2,60); \draw[sLoss, line width=1.4pt] (axis cs:0.3,87) -- (axis cs:6.2,87);
+    \addplot[only marks, mark=*, mark size=2pt, cLoad] coordinates {(0.8,39) (1.0,39) (1.2,41) (0.9,42) (1.1,50) (0.85,51) (1.0,56) (1.15,56) (0.9,66) (1.1,74) (0.95,76) (1.08,79)};
+    \addplot[only marks, mark=diamond*, mark size=3.6pt, cPV] coordinates {(2.6,41) (3.6,55) (4.6,72) (5.6,118)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1.4,87) {بالاترین مقدار طبیعی، $87$}; \node[note, text=cInk, anchor=north west] at (axis cs:1.4,60) {عدد عمومی مجوز، $60$};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.72,73) {طبیعی}; \node[note, text=cInk, anchor=west] at (axis cs:5.72,118) {آلوده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

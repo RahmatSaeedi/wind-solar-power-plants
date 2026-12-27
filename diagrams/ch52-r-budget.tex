@@ -1,0 +1,16 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=72mm, xbar stacked, bar width=9mm, ymin=0.3, ymax=3.75, xmin=0, xmax=7.6, ytick={1,2,3}, yticklabels={{مدل ۱۵.۱},{با دو یدک},{بدون یدک}}, yticklabel style={text=cInk}, ymajorgrids=false, xmajorgrids=true, after end axis/.code={
+    \node[note, text=cInk] at (axis cs:1.9,3) {توربین‌ها، خرابی}; \node[note, text=cInk, text width=17mm] at (axis cs:4.34,3.52) {ترانسفورماتور\\توربین}; \node[note, text=cInk] at (axis cs:5.54,3) {خورشید}; \node[note, text=cInk] at (axis cs:6.42,3.44) {سرویس}; \node[note, text=cInk] at (axis cs:7.1,2.52) {مسیر صادرات};
+    \node[note, text=cInk] at (axis cs:1.9,1) {باد، $1.9$ درصد}; \node[note, text=cInk] at (axis cs:4.29,1) {خورشید،\\ $1.0$ درصد};
+    }, xlabel={زیان انتظاری در سال (GWh)}]
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(3.741,1) (3.776,2) (3.776,3)};
+    \addplot[draw=cLoss, fill=cLoss!40] coordinates {(0,1) (0.076,2) (1.133,3)};
+    \addplot[draw=cPV, fill=cPV!35] coordinates {(1.095,1) (0.684,2) (1.271,3)};
+    \addplot[draw=cBESS, fill=cBESS!35] coordinates {(0,1) (0.554,2) (0.554,3)};
+    \addplot[draw=cLoad, fill=cLoad!35] coordinates {(0,1) (0.362,2) (0.362,3)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

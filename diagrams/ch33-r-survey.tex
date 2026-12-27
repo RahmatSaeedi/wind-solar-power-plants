@@ -1,0 +1,13 @@
+% Chapter 33 (rewrite 2026-12): camp sound after construction, quiet programme on, synthetic. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=70mm, xmin=3.7, xmax=13.6, ymin=22, ymax=46, xtick={4,...,12}, ytick={25,30,35,40,45}, xlabel={تندی باد در توپی، $\text{m}/\text{s}$}, ylabel={تراز صدا، $\mathrm{dB}(\mathrm{A})$}]
+    \draw[sLimit, line width=1.2pt] (axis cs:3.7,40) -- (axis cs:12.3,40);
+    \addplot[sInk, mark=*, line width=1.2pt] table[x=v, y=total, col sep=comma] {data/ch33r-survey.csv};
+    \addplot[sLoad, mark=square*, mark options={solid}] table[x=v, y=bg, col sep=comma] {data/ch33r-survey.csv};
+    \addplot[sWind, dashed, mark=o, mark options={solid}, line width=1.4pt, unbounded coords=jump] table[x=v, y=alone, col sep=comma] {data/ch33r-survey.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:12.1,43) {کل}; \node[note, text=cInk, anchor=west] at (axis cs:12.1,40.9) {توربین‌ها}; \node[note, text=cInk, anchor=west] at (axis cs:12.1,35.6) {زمینه}; \node[note, text=cInk, anchor=south west] at (axis cs:3.8,40) {حد آموزشی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+% Chapter 6 (rewrite 2026-12). Numbers: companion/ch06/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \j in {0,1,2,3,4}{ \node[draw=cPV, fill=cPV!10, line width=0.6pt, minimum width=8mm, minimum height=8mm, inner sep=0pt] (m\j) at ({1.7*\j},2) {}; }
+  \draw (m0.east) -- (m1.west); \draw (m1.east) -- ++(0.25,0); \draw (m2.west) -- ++(-0.25,0);
+  \draw (m2.east) -- (m3.west); \draw (m3.east) -- (m4.west);
+  \draw (m0.west) -- (-1.1,2) -- (-1.1,0.3) -- (8.6,0.3) -- (8.6,2) -- (m4.east);
+  \node[blk, minimum width=17mm, minimum height=9mm] at (8.6,1.15) {اینورتر};
+  \draw[cInkB, line width=0.9pt] (-1.1,-1.0) -- (8.1,-1.0) node[cground]{};
+  \begin{scope}[cLoss, line width=1.2pt, decoration={zigzag, segment length=1.6mm, amplitude=0.8mm}]
+    \draw[decorate] ($(m1.east)+(0.25,0)$) -- ($(m2.west)+(-0.25,0)$);
+    \draw[decorate] (4.25,2) -- (4.25,0.3);
+    \draw[decorate] (6.6,0.3) -- (6.6,-1.0);
+  \end{scope}
+  \node[note, text=cInk, anchor=south] at (2.55,2.5) {قوس سری: در مسیر جریان};
+  \node[note, text=cInk, anchor=east] at (4.0,1.0) {قوس موازی: میان دو قطب};
+  \node[note, text=cInk, anchor=east] at (6.35,-0.35) {قوس زمین: میان یک قطب و زمین};
+  \node[note, text=cInk, anchor=north] at (1.2,-1.1) {قاب و سازه زمین‌شده};
+\end{tikzpicture}}
+\end{document}

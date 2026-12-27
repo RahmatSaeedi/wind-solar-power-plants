@@ -1,0 +1,64 @@
+id,subject,decision,introduced_in,state,later_change
+D-001,Starting numbers,the ratings of the project sheet; the ownership of the export line is assumed,ch01,current,ownership open in U-001 and U-065
+D-002,Modules in a string,26,ch06,current,confirmed for the 600 V inverter by D-012
+D-003,Feeder of the combiner box,"400 mm2 cable for the 180 m feeder, subject to a thermal check",ch06,current,
+D-004,Packages,two contract packages,ch01,current,ch 39 studies the packages again (D-043)
+D-005,Units and signs,the conventions of tbl-ch02-conventions for every document,ch02,current,sign of reactive power added by D-010
+D-006,Energy sheet,approved for screening only,ch02,refined,energy basis D-019
+D-007,Models,every model has a model card and a row in register PLP-GEN-REG-0001,ch03,current,
+D-008,Wind density; bolted joints,"wind energy with the site density and an equivalent speed; joints of 33 kV and above inspected by thermography under load after commissioning, with the current recorded",ch04,current,wind basis D-015 and D-017
+D-009,Data version,"from ch 5 on the examples use release 1.1.0; every result carries data version, digest of its input and tool version",ch05,current,
+D-010,Signs of power,generator convention at the point of connection: exported active and supplied reactive power are positive; load convention for internal loads,ch07,current,closes U-015
+D-011,Turbine generator,geared drivetrain with a full converter as the teaching basis,ch08,current,
+D-012,PV inverter,600 V output; DC window 933 to 1300 V; strings of 26; transformer 0.6/33 kV,ch09,current,
+D-013,Array layout,"10 blocks, 21 combiner boxes a block, 20 strings a box, 26 modules a string",ch10,current,
+D-014,Washing,"two soiling stations, a threshold policy, robot or truck chosen at the tender price",ch10,current,
+D-015,Wind-energy basis,"power curve of the pack, hourly equivalent wind, wake decay 0.05",ch11,refined,measuring and long-term basis D-017; layout D-018
+D-016,Solar-energy basis,station year times 0.9859; fixed order of data cleaning; P90 from the root sum of squares; performance-ratio contracts name their sensor,ch12,current,
+D-017,Wind basis,variance-ratio long-term correction after a homogeneity check; hourly shear and veer from 60 and 100 m; hub density; representative turbulence; Gumbel compared with peaks over a threshold; lidar above 100 m; farm P50 191.87 and long-term P90 180.6 GWh for hubs at 100 m,ch13,current,the wind P90 covers the wind at the mast only
+D-018,First layout,"layout W2b, eastern PV block, substation between the two, corridor with a 5 percent margin; the ridge is neither rejected nor chosen",ch14,current,first alternative: a mixed layout with seven turbines on the ridge
+D-019,Energy basis,"model 15.1, digest af78d930fe5b: 295.14 GWh in the first year at the point of connection, P50, scenario S0",ch15,current,a new version needs a new decision
+D-020,Uncertainty basis,"P50 295.1 GWh, standard deviation about 15 GWh; one-year P90 about 276 and P99 about 260, ten-year P90 about 280 GWh; finance cases kept separate",ch16,current,
+D-021,Requirements,the requirements register of ch 17 is the baseline; the point of connection stays open between plant substation and grid bay; one metering point; four steps of change control,ch17,current,
+D-022,Architecture A1,grid-connected; island for critical loads only; battery on the AC side; radial 33 kV strings; three PV feeders; split bus; 2 x 63 MVA; one 132 kV circuit of 7.06 km; well and 2500 m3 tank with a provisional fire reserve,ch18,current,cables in D-028; fire reserve waits for U-072 and U-105
+D-023,Battery of scenario S1,"LFP, 8 containers, 39 936 cells, 40.13 MWh, window 10 to 90 percent; 120 kW of cooling a container; protection of each rack; four layers of detection; 4 MWh added in years 8 and 13",ch19,refined,"ch 21 adds a condition: only with a wider price spread, a service contract or a requirement"
+D-024,Control,"five layers; tuned loop with anti-windup; delay at most 0.5 s; order of priorities; one hour of hold, then the fallback; no grid forming or black start offered",ch20,current,each main transformer below 63 MVA; in the island the battery carries only its own loads
+D-025,Finance basis,exm-ch21-int-3; design without the battery until its condition is met,ch21,current,washing shortfall noted in A-305
+D-026,Site,"develop P-Central to the financing gate, without a battery but with space for one; P-South kept on file; P-North stopped",ch22,current,depends on the nest survey
+D-027,Electrical basis,"feeder split, open coupler, limit for each transformer, neutral earthing on each half of the 33 kV bus, split essential bus; 2 x 400 kVA auxiliary transformers; diesel 125 kVA; separate auxiliary bus for the battery",ch23,current,provisional values wait for U-089 to U-092
+D-028,Circuits,"turbine strings 630, 400, 240, 240 mm2; PV feeders 630 and 400 mm2; 33 kV switchgear 25 kA, 63 kA peak; incomer 1600 A; one 132 kV circuit; PV string cable 6 mm2",ch24,current,provisional until U-093
+D-029,Transformers and substation,"two 63 MVA units at the site conditions, offer B, 12 percent, YNd11, tap changer of 10 percent each way; unit transformers 5.5 MVA; single 132 kV bus",ch25,current,
+D-030,"Protection, earthing, lightning","line differential with distance and intertrip; transformer differential and gas relay; coordinated overcurrent, bus blocking and breaker failure; two trip coils; unit stage 0.35 s; one common earth grid; arresters beside the transformers",ch26,current,
+D-031,Power quality and services,allowed share set by the operator; no plain capacitor on 33 kV; damped filter near the seventh order; every number of connected units studied; two reactive limits,ch27,current,
+D-032,Grid study,open coupler; transformers not in parallel; automatic tap changer with a target of 1.045 above 83 MW and two capacitor banks; differential or intertrip at the plant end; two-path intertrip against an island; a requirement is met only after an accepted test,ch28,current,waits for U-102 and U-103
+D-033,Civil works and water,exm-ch29-c; tbl-ch29-interfaces,ch29,current,waits for U-104 to U-107
+D-034,Structures,"gravity base of 24 m on dense soil only, T07 open; 32 t more tower steel provisional; frequency of every tower open; anchor bolts of 1250 kN; stronger angle towers on the line",ch30,current,waits for U-108
+D-035,Transport and erection,weighed masses; section 1 on 16 axles; three loads a convoy; T07 last,ch31,current,
+D-036,"Safety, fire, emergency",basis of eight items,ch32,current,waits for U-110 and U-111
+D-037,Environment and society,basis of nine items,ch33,current,waits for U-112 to U-114
+D-038,Instrumentation and control,basis of seven items,ch34,current,waits for U-115
+D-039,Monitoring and communication,basis of seven items,ch35,current,waits for U-115 and U-116
+D-040,Security of the control systems,basis of eight items,ch36,current,waits for U-117
+D-041,Performance monitoring,"seven rules, based on model 15.1",ch37,current,
+D-042,Detailed design and information,basis of nine items,ch38,current,
+D-043,Procurement,basis of nine items; recommends offer U-A on conditions,ch39,current,waits for U-120
+D-044,Manufacturing quality of the skid,basis of eleven items,ch40,current,
+D-045,Module manufacture and acceptance,basis of ten items,ch41,current,
+D-046,Quality of turbine components,basis of thirteen items,ch42,current,
+D-047,Transformer review and factory acceptance,basis of twelve items,ch43,current,
+D-048,Converter manufacture and acceptance,basis of fourteen items,ch44,current,
+D-049,Battery manufacture and evidence,basis of ten items for scenario S1,ch45,current,
+D-050,"Cable, switchgear and panels",basis of eight items,ch46,current,
+D-051,Civil and structural parts,basis of eleven items,ch47,current,the tracker items hold only if trackers are chosen
+D-052,"Measuring hardware, panels and network",basis of eleven items,ch48,current,
+D-053,Construction and installation,basis of eight items,ch49,current,
+D-054,"Commissioning, acceptance, handover",basis of fourteen items,ch50,current,
+D-055,Operation,basis of seventeen items,ch51,current,
+D-056,Maintenance and reliability,basis of ten items,ch52,current,
+D-057,"Performance, asset life, closure",basis of eight items,ch53,current,
+D-058,Compliance method,basis of eight items,ch54,current,
+D-059,Iran dossier,basis of nine items,ch55,current,
+D-060,Afghanistan dossier,basis of eight items,ch56,current,
+D-061,Tajikistan dossier,basis of eight items,ch57,current,
+D-062,Standards,basis of eight items,ch58,current,
+D-063,Verdict on Plant P,"basis of eight items; S0 without battery, with space kept for one",ch59,current,

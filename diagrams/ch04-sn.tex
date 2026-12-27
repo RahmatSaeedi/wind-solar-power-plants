@@ -4,12 +4,16 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{loglogaxis}[plantp, width=120mm, height=64mm,
-      xlabel={تعدادِ چرخه}, ylabel={گسترهٔ تنش (MPa)},
+      xlabel={تعداد چرخه}, ylabel={گستره تنش (MPa)},
       xmin=1e3, xmax=1e9, ymin=8, ymax=300, ytick={10,20,50,100,200}, yticklabels={10,20,50,100,200}]
     \addplot[sInk] table[x=n, y=s, col sep=comma] {data/ch04-sn.csv};
-    \addlegendentry{منحنیِ تنش-عمر}
+    \addlegendentry{منحنی تنش-عمر}
+    \addplot[cInkB, dashed, line width=0.9pt] coordinates {(5.0e6,52.3) (1e9,18.1)};
+    \addlegendentry{دو شیب}
     \addplot[only marks, mark=*, mark size=1.8pt, color=cLoad] table[x=n, y=s, col sep=comma] {data/ch04-sn-load.csv};
     \addlegendentry{چرخه‌های بار در ۲۰ سال}
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:2e8,10) {$10$};
+    \node[text=cInk, anchor=east, font=\footnotesize] at (axis cs:3.2e3,80) {$80$};
   \end{loglogaxis}
 \end{tikzpicture}}
 \end{document}

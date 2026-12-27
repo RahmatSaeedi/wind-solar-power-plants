@@ -1,0 +1,15 @@
+% Chapter 33 (rewrite 2026-12): source, pathway, receptor. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWarn, text width=26mm] (s) at (10.6,0) {منشأ\\جاده خاکی};
+  \node[blk, text width=26mm] (p) at (5.7,0) {مسیر\\باد به سوی خانه};
+  \node[blkWind, text width=26mm] (r) at (0.8,0) {گیرنده\\ساکنان خانه الف};
+  \draw[flow, line width=1.3pt] (s) -- (p); \draw[flow, line width=1.3pt] (p) -- (r);
+  \node[note, text=cInk, text width=34mm] (a) at (10.6,-2.1) {غبارنشانی با آب، سرعت کم};
+  \node[note, text=cInk, text width=36mm] (b) at (5.7,-2.1) {توقف خاک‌برداری وقتی باد به سوی خانه است};
+  \node[note, text=cInk, text width=34mm] (c) at (0.8,-2.1) {گردسنج، خبر دادن از پیش};
+  \draw[flowinfo] (a) -- (s); \draw[flowinfo] (b) -- (p); \draw[flowinfo] (c) -- (r);
+  \node[note, text=cInk] at (10.6,1.1) {اول اینجا}; \node[note, text=cInk] at (0.8,1.1) {آخر اینجا};
+\end{tikzpicture}}
+\end{document}

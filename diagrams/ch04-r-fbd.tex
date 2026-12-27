@@ -1,0 +1,21 @@
+% Chapter 4 (rewrite) - free body of a wind turbine at 10 m/s
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.7pt] (-3.4,0) -- (3.6,0);
+  \draw[cInk, fill=white] (-0.42,0) -- (-0.24,5.4) -- (0.24,5.4) -- (0.42,0) -- cycle;
+  \draw[cInk, fill=white, rounded corners=2pt] (-0.45,5.4) rectangle (1.2,5.95);
+  \draw[cWind, line width=1.6pt] (-0.62,3.4) -- (-0.62,7.95);
+  \foreach \y in {4.4,5.68,6.9} \draw[cWind, ->, line width=0.7pt] (-3.3,\y) -- (-2.3,\y);
+  \node[text=cInkB, font=\footnotesize] at (-2.8,7.4) {باد};
+  \draw[cLoss, ->, line width=1.6pt] (-0.62,5.68) -- (2.6,5.68) node[anchor=west, text=cInk] {رانش $F=795\,\text{kN}$};
+  \draw[cLoad, ->, line width=1.6pt] (0,3.6) -- (0,1.6);
+  \node[text=cInk, anchor=west] at (0.5,2.7) {وزن $W=5.99\,\text{MN}$};
+  \draw[cBESS, ->, line width=1.6pt] (0,-1.7) -- (0,-0.1) node[pos=0, anchor=north, text=cInk] {$N=W$};
+  \draw[cBESS, ->, line width=1.6pt] (2.4,-0.45) -- (0.6,-0.45) node[pos=0, anchor=west, text=cInk] {$V=F$};
+  \draw[cBESS, ->, line width=1.6pt] (-0.95,0.5) arc[start angle=135, end angle=225, radius=1.05];
+  \node[text=cInk, anchor=east] at (-1.45,-0.45) {$M=Fh$};
+  \draw[dimline] (-1.55,0) -- node[left, text=cInk] {$h=100\,\text{m}$} (-1.55,5.68);
+  \draw[cMuted, dashed] (-1.75,5.68) -- (-0.7,5.68);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+% Chapter 48 (rewrite 2026-12) - sales meter and check meter: shared and separate instrument transformers
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1cm, y=1cm,
+    c/.style={minimum width=25mm, minimum height=10mm, text width=23.5mm}]
+  \foreach \o/\ttl/\two in {8.2/{ترانسفورماتور مشترک}/0,0/{ترانسفورماتور جدا، نیروگاه \babelsublr{P}}/1} {
+    \begin{scope}[shift={(\o,0)}]
+      \node[text=cInk] at (3,1.15) {\textbf{\ttl}};
+      \draw[line width=2pt, cInk] (0,0.35) -- (6,0.35);
+      \node[note, anchor=south east] at (6,0.38) {محل اتصال};
+      \node[c, blkWind] (m1) at (1.4,-3.3) {کنتور فروش};
+      \node[c, blkBESS] (m2) at (4.6,-3.3) {کنتور وارسی};
+      \ifnum\two=0
+        \node[c, blkWarn] (t) at (3,-1.2) {ترانسفورماتورهای مشترک};
+        \draw[flow] (3,0.35) -- (t);
+        \draw[flow] (t.south) -- ++(0,-0.45) -| (m1.north); \draw[flow] (t.south) -- ++(0,-0.45) -| (m2.north);
+      \else
+        \node[c, blk] (t1) at (1.4,-1.2) {ترانسفورماتورهای فروش}; \node[c, blk] (t2) at (4.6,-1.2) {ترانسفورماتورهای وارسی};
+        \draw[flow] (1.4,0.35) -- (t1); \draw[flow] (4.6,0.35) -- (t2);
+        \draw[flow] (t1) -- (m1); \draw[flow] (t2) -- (m2);
+      \fi
+    \end{scope}}
+\end{tikzpicture}}
+\end{document}

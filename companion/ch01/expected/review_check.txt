@@ -1,0 +1,11 @@
+largest wind 52.8 MW, largest sum 102.7 MW
+60 wind + 50 PV   289.8 GWh, use 0.33, below 10 MW 1882 h, above 80 MW 0.8 %
+110 wind          353.0 GWh, use 0.40, below 10 MW 2573 h, above 80 MW 7.7 %
+110 PV            214.1 GWh, use 0.24, below 10 MW 5070 h, above 80 MW 6.6 %
+limit 100: surplus 13.8 MWh, at most 0.40 fillings, hour by hour 0.40
+limit 80: surplus 2362.9 MWh, at most 68.48 fillings, hour by hour 41.82
+least energy before 18:00 on any day: 71 MWh
+tariff 2: mean of hours 67.7, mean of sales 63.8; below 70 by 8.9 %, of this price level 3.3 %
+months with both below their yearly mean power: [1, 10, 11]
+wind by month: 20.5, 26.2, 23.8, 20.8, 28.2, 12.7, 20.8, 14.9, 28.6, 18.6, 17.3, 31.6; year 22.0
+hours with output: PV 4569, sum 8422

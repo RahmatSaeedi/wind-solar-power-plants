@@ -1,0 +1,20 @@
+% Chapter 49 (rewrite 2026-12) - one signed list, one dark block
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[draw=cInkB, line width=0.7pt, fill=cFill] (8.2,0) rectangle (13.8,5.2);
+  \node[font=\small\bfseries, text=cInk] at (11,4.75) {برگه‌های وارسی بلوک ۳};
+  \foreach \y/\t/\n in {4.0/رشته‌ها و جعبه‌ها/{$454\,/\,460$}, 3.3/مبدل/{$72\,/\,72$}, 2.6/فشار متوسط/{$58\,/\,58$}, 1.9/کنترل/{$86\,/\,86$}}
+    {\node[text=cInk, anchor=east] at (13.5,\y) {\t}; \node[text=cInk, anchor=west] at (8.5,\y) {\n};}
+  \node[text=cLoss, anchor=east] at (13.5,1.2) {\textbf{تغذیه کمکی}}; \node[text=cLoss, anchor=west] at (8.5,1.2) {$52\,/\,64$};
+  \draw[cRule] (8.5,1.55) -- (13.5,1.55);
+  \node[text=cInk] at (11,0.45) {\textbf{جمع: ۹۸ درصد}};
+  \node[font=\small\bfseries, text=cInk] at (3.2,4.75) {چند چیز را می‌شود روشن کرد؟};
+  \foreach \x in {0.3,1.7,3.1,4.5} {\draw[draw=cPV, fill=cPV!15, line width=0.7pt] (\x,2.9) -- ++(1.1,0) -- ++(0.25,0.9) -- ++(-1.1,0) -- cycle; \draw[cInkB, line width=0.8pt] (\x+0.6,2.9) -- (\x+0.6,2.4);}
+  \draw[cInkB, line width=0.8pt] (0,2.4) -- (6.4,2.4);
+  \draw[draw=cInkB, fill=cFill, line width=0.7pt] (2.2,0.9) rectangle (4.2,2.0); \node[text=cInk] at (3.2,1.45) {اسکید};
+  \draw[cInkB, line width=0.8pt] (3.2,2.4) -- (3.2,2.0);
+  \draw[cLoss, line width=1pt] (0.9,1.45) -- (1.4,1.45) (1.8,1.45) -- (2.2,1.45); \draw[cLoss, line width=1pt] (1.4,1.45) -- (1.72,1.75);
+  \node[note, text=cInk] at (0.9,0.9) {تغذیه کمکی}; \node[note, text=cInk] at (3.2,0.4) {هیچ‌کدام};
+\end{tikzpicture}}
+\end{document}

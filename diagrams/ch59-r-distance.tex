@@ -1,0 +1,13 @@
+% Chapter 59 (rewrite 2026-12). Numbers: companion/ch59/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=80mm, xbar=1.5pt, bar width=4.6mm, x dir=reverse, ymin=-0.6, ymax=5.6, xmin=0, xmax=1.15, axis y line=right, ytick={0,...,5}, y dir=reverse, ymajorgrids=false, xmajorgrids=true, yticklabel style={text=cInk, align=right, text width=22mm}, yticklabels={{انرژی},{نرخ وام},{تأخیر بیشتر},{هزینه سالانه},{هزینه ساخت},{قیمت فروش}}, xlabel={فاصله تا برگشت رأی، تقسیم بر فاصله‌ای که ممکن است جابه‌جا شود}]
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(0.29,0) (0.39,1) (0.41,2) (0.55,3) (0.61,4)};
+    \foreach \x/\y in {0.29/0,0.39/1,0.41/2,0.55/3,0.61/4} {\edef\q{\noexpand\node[anchor=east, font=\noexpand\footnotesize, text=cInk] at (axis cs:\x+0.01,\y) {$\x$};}\q}
+    \addplot[sLoss, forget plot, mark=none, line width=1.2pt, sharp plot] coordinates {(1,-0.6) (1,5.6)};
+    \node[anchor=east, font=\footnotesize, text=cInk] at (axis cs:0.03,5) {هنوز سندی نداریم};
+    \node[anchor=south, font=\footnotesize, text=cInk] at (axis cs:1.05,-0.62) {یک};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

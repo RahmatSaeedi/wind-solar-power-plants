@@ -1,0 +1,19 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{as/.style={blk, minimum width=21mm, text width=20mm, minimum height=15mm, font=\footnotesize}}
+  \node[as, draw=cWind, fill=cWind!9] (a) at (0,0) {۲۲ واحد و\\فیدرها\\$33\,\text{kV}$};
+  \node[as, draw=cWind, fill=cWind!9] (b) at (3.2,0) {پست برق نیروگاه\\$33/132\,\text{kV}$};
+  \node[as, dash pattern=on 4pt off 2pt] (c) at (6.9,0) {خط خروجی و\\دالان آن\\$7.06\,\text{km}$};
+  \node[as, draw=cLoad, fill=cLoad!8] (d) at (10.6,0) {بخش اتصال در پست منطقه};
+  \node[as, draw=cLoad, fill=cLoad!8] (e) at (13.8,0) {شبکه\\$132\,\text{kV}$};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[cLoss, line width=1.2pt, dash pattern=on 4pt off 2pt] (5.05,1.5) -- (5.05,-1.5);
+  \draw[cLoss, line width=1.2pt, dash pattern=on 4pt off 2pt] (8.75,1.5) -- (8.75,-1.5);
+  \node[note, text=cInk, anchor=south] at (5.05,1.55) {جای یک};
+  \node[note, text=cInk, anchor=south] at (8.75,1.55) {جای دو};
+  \node[note, anchor=north, text width=38mm] at (3.6,-1.6) {مالک خط: شرکت برق\\کنتور در پست نیروگاه};
+  \node[note, anchor=north, text width=38mm] at (10.2,-1.6) {مالک خط: پروژه\\کنتور در پست منطقه};
+\end{tikzpicture}}
+\end{document}

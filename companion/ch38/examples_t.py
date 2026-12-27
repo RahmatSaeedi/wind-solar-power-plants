@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import re
 
-from companion.ch38 import sources as src  # noqa: F401  (plantp on path)
+from companion.ch38 import sources_first as src  # noqa: F401  (plantp on path)
 from companion.ch38.common import emit
 
 # ------------------------------------------------- requirement wording

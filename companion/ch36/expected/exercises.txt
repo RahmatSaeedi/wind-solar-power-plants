@@ -1,0 +1,27 @@
+example 1: switch=1.5, servers=6.5, clock=2, screens=8, historian=15.5
+example 1 faster server: switch=1.5, servers=4.5, clock=2, screens=6, historian=13.5
+example 2: year=0.160212, quarter=0.0436798, small4=0.06, four=0.0576703
+example 3: hit=b, vendor=d
+sheet chain: serial=8.5, parallel=6.5
+sheet restore: year=0.110949, quarter=0.0294089
+sheet window: mean=104, worst=194
+sheet logs: need=129, have=400
+sheet supplier: generations=4
+ex stop 3 days: mwh=2425.81, u=169807
+ex pair 10 %: hours=1.2813, with_version_min=3.50451
+ex bits: ten=59.542, letters=12.6673
+ex logs: gb=14.6
+ex window: mean=40, worst=70
+ex restore: six=0.0576703, one_percent_months=1
+ex alerts: true=9, false=249.995, right=0.0347497
+ex rules: twelve=27.5784, limit=60
+ex vendor: forgotten=168, planned=30
+ex copies: p=0.0298
+ex quiet: upper=0.374467, none_if_one_in_ten=0.449329
+ex support: generations=4, bought=114
+ex clock: s=77.76
+ex queue: best=1d 2d 4d, cost=50, given=69, brute=50
+ex logins: n=149
+ex drift: quarter=540, week=42
+ex training: h=122
+ex small plant: firewall=1.5, clock=0.5, key=0.5, directory=1.5, server=4.5, screens=3, end=4.5, one=6

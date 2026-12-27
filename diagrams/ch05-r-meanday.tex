@@ -1,0 +1,13 @@
+% Chapter 5 (rewrite) - mean day of the year, solar and wind
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=56mm, xlabel={ساعت محلی}, ylabel={توان میانگین (MW)},
+      xmin=0, xmax=24, ymin=0, ymax=40, xtick={0,3,...,24}, ytick={0,10,...,40}]
+    \addplot[sPV] table[x=h, y=g, col sep=comma] {data/ch05-r-meanday.csv};
+    \addplot[sWind] table[x=h, y=v, col sep=comma] {data/ch05-r-meanday.csv};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:11.5,33) {خورشیدی};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:3,25) {بادی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

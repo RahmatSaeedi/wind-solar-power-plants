@@ -1,0 +1,13 @@
+% Chapter 4 (rewrite) - three lines of a data sheet and what each promises
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, fill=white] (0,0) rectangle (6.4,3.6);
+  \node[text=cInk, font=\small\bfseries] at (3.2,3.2) {برگه داده یک ماده};
+  \foreach \y/\t in {2.35/{استحکام نوعی: $48\,\text{MPa}$}, 1.45/{کمینه تضمین‌شده: $40\,\text{MPa}$}, 0.55/{آزمون در $23\,^\circ\text{C}$، نمونه خشک}}
+    \node[text=cInk, anchor=east] at (6.2,\y) {\t};
+  \foreach \y/\t in {2.35/{میانگین؛ نیمی از نمونه‌ها کمتر}, 1.45/{عدد طراحی}, 0.55/{آیا قطعه شما هم در این دما و خشک کار می‌کند؟}} {
+    \draw[flowinfo] (7.6,\y) -- (6.5,\y);
+    \node[text=cInk, anchor=west, font=\footnotesize] at (7.7,\y) {\t};}
+\end{tikzpicture}}
+\end{document}

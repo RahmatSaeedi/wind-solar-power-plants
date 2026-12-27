@@ -1,0 +1,11 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=62mm, xmin=0, xmax=4, ymin=0, ymax=5.4, xlabel={فاصله در جهت باد (km)}, ylabel={غلظت دود نزدیک زمین ($\text{mg/m}^3$)}]
+    \addplot[sInk] table[col sep=comma, x=x, y=c] {data/ch32-r-plume.csv};
+    \addplot[only marks, mark=*, cLoss, mark size=2.2pt] coordinates {(0.27,4.68) (1.58,0.61) (2.57,0.30)};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.36,4.75) {بیشترین: $0.27\,\text{km}$}; \draw[flowinfo] (axis cs:1.7,2.0) node[above, note, text=cInk] {خانه الف} -- (axis cs:1.59,0.75); \draw[flowinfo] (axis cs:2.75,1.6) node[above, note, text=cInk] {نخستین خانه روستا} -- (axis cs:2.58,0.42);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

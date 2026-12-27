@@ -1,0 +1,13 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xbar=2pt, bar width=8pt, xmin=0, xmax=72, ymin=0.4, ymax=4.6, y dir=reverse,
+      ytick={1,2,3,4}, yticklabels={آب, سنگ‌دانه, بتن, قطعات و جرثقیل}, ymajorgrids=false, xmajorgrids=true,
+      xlabel={سهم از کل (\%)}, tick label style={font=\footnotesize, text=cInk}, enlarge y limits=false]
+    \addplot[fill=cRule, draw=cInkB, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, anchor=west}] coordinates {(39,1)(49,2)(11,3)(1,4)};
+    \addplot[fill=cLoss!60, draw=cLoss, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk, anchor=west}] coordinates {(42,1)(34,2)(14,3)(10,4)};
+    \legend{سهم سفرها, سهم آسیب}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

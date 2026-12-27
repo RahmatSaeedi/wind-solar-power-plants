@@ -1,0 +1,98 @@
+A. switch, average, devices, rectifier
+A1 linear 500 V x 100 A = 50 kW; switch: 100 + 500 W, eff 0.9881
+A1 converters 55 + 63.1 + 22 = 140 MVA; 1 % of 295 GWh = 2.95 GWh
+A2 buck 1000 -> 400 V: D 0.4, on 40 us, ripple 24 A; boost 600 -> 1000 V: D
+    0.40, I_in 83.3 A, L 0.90 mH
+A3 IGBT = MOSFET at 444 A; at 100 A 87 / 25 W; at 800 A 1088 / 1600 W
+A4 six-pulse 400 V: peak 566, valley 490, mean 540.2 (averaged 540.2); 0.1 mH
+    at 200 A 534.2 V
+A4 harmonics h3 0.000, h5 0.200, h7 0.143, h11 0.091, h13 0.077
+B. sine, window, levels, filter
+B3 400 V: peak 566 V; sine only 653; +10 % 622 V
+B3 600 V: peak 849 V; sine only 980; +10 % 933 V
+B3 630 V: peak 891 V; sine only 1029; +10 % 980 V
+B3 690 V: peak 976 V; sine only 1127; +10 % 1073 V
+B3 headroom product 1.05 x 1.03 x 1.02 = 1.103
+B3 third harmonic 1/6: peak 0.8660 = sqrt3/2; gain 1.1547
+B4 600 V: floor 933; 48 h of 4347 light hours, 39 in strong sun; energy left
+    0.003 %
+B4 630 V: floor 980; 645 h of 4347 light hours, 475 in strong sun; energy left
+    0.150 %
+B4 690 V: floor 1073; 3389 h of 4347 light hours, 1923 in strong sun; energy
+    left 6.773 %
+B4 voltage at the inverter: min 902, median 1032, max 1151 V; without cable
+    933 V: 17 h
+B4 rated current of 5.5 MVA: 600 V 5292 A, 630 V 5040 A, 690 V 4602 A
+B6 stack I 1323 A rms, 1871 A peak; ripple 374 A; L1 55.7 uH; Z_b 0.2618 ohm;
+    C 608 uF; L2 50.9 uH; f_res 1252 Hz; R_d 70 mohm, 915 W
+B6 L only 557 uH: drop 231 V of 346 V; energy 118 J, gap 296 cm3
+C. losses, heat, link
+C1 turbine grid side: I_pk 6224 A, m 0.980; IGBT 6311 + 2813 W, diode 711 +
+    615 W; six: 42.1 + 20.6 = 62.7 kW = 1.25 % of 5.0 MW; equal at 5121 Hz
+C3 c0 13.7 kW, c1 0.00298, c2 0.01154; peak 0.9860 at 0.49; 5 % 0.9447; Euro
+    0.9824, CEC 0.9842
+C4 year: DC 115738 MWh, conversion 1923 (1.66 %), clipped 456, derated 327, AC
+    113033 MWh; site-weighted efficiency 0.9834; hours above 40 C 4, max 40.7
+    C
+C4 share of DC energy near load 5 %: 1, 10 %: 2, 20 %: 3, 30 %: 7, 50 %: 24,
+    100 %: 63
+C4 hours with DC above 4.5 MW an inverter: 924
+C5 link ripple: two-level closed form 718 A (pf 1), 711 A (pf 0.909); three-
+    level simulated 717 / 711 A
+C5 energy 12 mF: 1500 V 13.5 kJ, 1000 V 6.0 kJ; 1.25 MW from 1050 to 950 V
+    0.96 ms; 50 kohm: tau 600 s, to 50 V 2041 s
+C8 budget kW: semi 50.1, inductors 19.2, damping 3.7, capacitors 0.2, busbars
+    4.4, control 1.2, cooling 5.5, total 84.3
+C8 eta 0.9834; T1 988 W; T_j 74.6 C; flow 3.90 kg/s; sheet loss at 5 MW 86.3
+    kW
+C8 with m 0.98 instead of 0.95: semiconductors 50.1 kW
+D. source side
+D1 800 W/m2, 45 C: MPP 1006 V, 10.52 kW
+D4 chopper: 0.294 ohm; link 30 mF 1150 -> 1250 V: 3600 J in 0.68 ms; 150 ms x
+    5 MW = 0.75 MJ
+D3 central: 10 units, 5.0 failures a year, lost 465 MWh (0.41 %), mismatch 678
+    MWh
+D3 string: 167 units, 25.1 failures a year, lost 46 MWh (0.04 %), mismatch 339
+    MWh
+X1 13:00 on 23 June: poa 961.0, t 37.4, tc 59.3, v_mp 964.8, v_inv 947.8, p_dc
+    4924399.7, p_ac 4842125.0, i_ac 4659.3, q 2608414.4, loss 82274.8
+F2 hours above 4.5 MW by month: 15 58 106 107 106 114 117 96 94 82 24 5
+B7 simulated ripple of one stack 299 A, four aligned 1195 A, four shifted 230
+    A
+B6 top of the window, 1300 V, m 0.754: ripple 462 A; link ripple 801 A,
+    simulated 801 A
+B2 voltage distortion, m 0.9: two-level to order 200 0.663, all orders 0.796;
+    three-level with carriers in phase 0.330
+B6 grid current of one stack at 5 MW after the filter: distortion 1.42 %,
+    carriers in phase 0.85 %
+B4 every cell 3 K hotter: 93 h below 933 V
+F5 daily swing: max 55, median 46, min 17 K; hottest 81 C; damage share by
+    month 4 7 12 12 11 10 10 9 10 8 4 3
+F5 thermal resistance +25 %: median swing 53 K, damage x 2.1
+P  split 600 V: linear 21.7, square 14.4, switching 14.0 kW; L1 55.7 uH
+P  split 630 V: linear 20.6, square 13.1, switching 11.1 kW; L1 70.1 uH
+P  resonance at 2.5 kHz, limit 1250 Hz: first filter 1252 Hz; larger L1 1188
+    Hz
+E. grid side
+E7 capacitor pulse: zeta 0.61, peak 12.1 kA at 0.56 ms
+E7 step by step: 12.1 kA at 0.565 ms with 604 V left; 209 V at 1 ms; empty at
+    1.38 ms
+E1 current loop, one sample + hold: 300 Hz overshoot 2 %; 600 Hz overshoot 49
+    %
+E4 SCR 10: P = 1 +0.5 %; Q = 0.33 3.2 %, linear 3.3 %
+E4 SCR 5: P = 1 -0.0 %; Q = 0.33 6.2 %, linear 6.6 %
+E4 SCR 3: P = 1 -2.6 %; Q = 0.33 9.9 %, linear 10.9 %
+E4 SCR 2: P = 1 -11.8 %; Q = 0.33 14.3 %, linear 16.4 %
+E2 ten inverters, 4380 night hours: idle 601 MWh; with 2 Mvar each 28.9 kW a
+    unit, 1267 MWh
+E6 limit 1.1: I+ alone P 0.77, swing 0.33, link 55 V; balanced I+ 0.77, I-
+    0.33, P 0.44
+E10 forty stacks, ten clocks: 1.42 % / sqrt(10) = 0.45 %
+E11 cut 8.0 MW: battery 5.0, wind 1.64, PV 1.36 MW
+E5 dips: V 0.85: Iq 0.30, Ip 1.00, P 0.85; V 0.7: Iq 0.60, Ip 0.92, P 0.65; V
+    0.5: Iq 1.00, Ip 0.46, P 0.23; V 0.2: Iq 1.10, Ip 0.00, P 0.00
+P. project: offer of a 630 V inverter for block 2, 2.5 kHz
+P  600 V, 3000 Hz: I 1323 A a stack, semi 50.1, total 84.3 kW, eta 0.9834, T1
+    988 W, T_j 74.6 C, flow 3.90 kg/s
+P  630 V, 2500 Hz: I 1260 A a stack, semi 44.9, total 79.1 kW, eta 0.9844, T1
+    858 W, T_j 70.7 C, flow 3.66 kg/s

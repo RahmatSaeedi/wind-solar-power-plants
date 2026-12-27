@@ -1,0 +1,73 @@
+group A
+three-term equation of time: 23 June -1.92 min, 11 February -14.6, 3 November
+    16.4; largest error 1.2 min
+23 June 10:30: solar time 10.468 h, hour angle -22.98 deg, declination 23.44,
+    cos zenith 0.9227, elevation 67.3 deg
+  mean cos zenith of the hour (six steps) 0.9210
+G0n day 174 1316.6, sunset angle 107.00 deg, H0 11.49 kWh/m2
+  day: GHI 8.80, DNI 10.43, DHI 1.63, provider 8.94
+hour 10: GHI 955.4 DNI 866.5 DHI 157.4 k_t 0.788 k_d 0.165 clear 951
+fixed table, kWh/m2 (beam, round the sun, rest of the sky, ground): 1570, 262,
+    300, 18; sum 2150
+tracker: 2033, 354, 278, 38; sum 2703
+group B
+sensor leaning 1 deg south: year +0.62 %, December +1.57 %
+broken day: mean of all minutes 5.44 kWh/m2, one minute of ten 5.38; worst ten
+    minutes 453 W/m2, rms 97
+sensor leaning 1 deg east: middle of the clear day moves -3.5 min
+DNI x 0.9: closure limit tripped in 55 % of testable hours, 76 % of clear
+    ones; median ratio 1.086
+DNI x 0.85: closure limit tripped in 83 % of testable hours, 100 % of clear
+    ones; median ratio 1.134
+sensor uncertainty: one day 1.85 %, one year 1.79 %
+group C
+limits hour 10: rare 1481, impossible 1889; hour 7: cos z 0.507, GHI 494, rare
+    750, impossible 975
+lag found (true 60 min): shift only 60, shadow 60, dust 57, gap as zero 52,
+    gap as zero+dust 50, gap missing 60, gap missing+dust 57
+clear day, clock one hour ahead: 64 values over the physical limit, 18.33 to
+    19.38 h,
+  15 of them after sunset (19.13 h); over either limit 144
+clock by equal values of 400 W/m2: up 8.05 h, down 17.92 h, middle 12.98 h,
+    solar noon 12.02 h
+two-hour gaps, noon GHI: bias -53.0, rms 69 W/m2, 451 hours
+two-hour gaps, noon k_t: bias -2.7, rms 38 W/m2, 451 hours
+two-hour gaps, edge GHI: bias -18.9, rms 25 W/m2, 151 hours
+two-hour gaps, edge k_t: bias -29.0, rms 33 W/m2, 151 hours
+gap on 23 June, hour 11: true 1038, line in GHI 964, k_t 0.7934 -> 1017 (top
+    of air 1282)
+gap on 23 June, hour 12: true 1030, line in GHI 972, k_t 0.7989 -> 1026 (top
+    of air 1284)
+provider - station: -9.3 kWh/m2, of it sun below 5 deg -8.6; above 5 deg -0.04
+    %
+  sun above 5 deg: 4073 hours, mean GHI 476 W/m2, bias -0.2, rms 40
+factor 0.9859, P50 1919.7, one-year sd 2.66 %, u 2.76 %, u of one year 3.83 %
+  P90 1851.8, one-year P90 1825.4; lowest years 1790, 1815; highest 1986
+  years below it from weather alone: z -1.84, 3.3 %; two or more in 20 years:
+    14 %
+field 70.6 ha: side 840 m, a cloud at 10 m/s needs 84 s
+group D
+energy per 1 % of irradiation: whole days drawn again 1.05 (sd of the years
+    1.3 %)
+  mean year: 110082 MWh by level, 109736 MWh by cloudier days
+March, station / source: year, clean 1.000, March, clean 0.996, with dirt
+    0.987, and clock 0.971, and spikes (as logged) 0.981
+rare limit before the clock is right would flag 118 rows
+shares of the year: gap 3.92 %, stuck 0.55 %, spikes 0.96 %, dirt 0.85 %
+  as logged                  0 h   1863.1  -4.32 %
+  spikes removed            20 h   1834.1  -5.81 %
+  stuck runs removed        60 h   1834.1  -5.81 %
+  clock shifted           1464 h   1834.1  -5.81 %
+  limits with the sun        0 h   1834.1  -5.81 %
+  short gaps filled         20 h   1844.2  -5.29 %
+  long gaps filled         300 h   1929.3  -0.92 %
+  dome dirt corrected     8760 h   1945.9  -0.06 %
+  hourly rms              4073 h      8.1  +0.00 %
+group E
+dry-season slopes, %/day, daily-cleaned reference: 0.295, 0.293; weekly:
+    0.294, 0.297
+mean loss of the weekly reference in the dry season 0.88 %; year: 8.47 % true,
+    7.98 % seen
+longest dry spell days (206, 299), starts at 0.3 %; 8 % reached on day 27
+    (true) and 32 (seen)
+  seen, by washing day: [27, 28, 29, 30, 31, 32, 33]

@@ -1,0 +1,12 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=58mm, xmin=0.4, xmax=12.6, ymin=-3, ymax=3, xtick={1,...,12}, ytick={-3,-2,...,3},
+      ybar, bar width=4.5mm, xlabel={ماه}, ylabel={اختلاف با ایستگاه (درصد)}]
+    \addplot[draw=cPV, fill=cPV!45] coordinates {(1,0.7) (2,1.9) (3,0.0) (4,-0.5) (5,-1.2) (6,-1.2) (7,-2.3) (8,-1.6) (9,0.5) (10,0.3) (11,1.3) (12,1.7)};
+    \draw[cInkB, line width=0.6pt] (axis cs:0.4,0) -- (axis cs:12.6,0);
+    \node[note, text=cInk, anchor=south] at (axis cs:6.5,1.9) {زمستان بیشتر، تابستان کمتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

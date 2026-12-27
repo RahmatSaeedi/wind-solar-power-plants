@@ -4,10 +4,10 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=115mm, height=58mm,
-      xlabel={طولِ ترک (mm)}, ylabel={احتمالِ آشکارسازی},
+      xlabel={طول ترک (mm)}, ylabel={احتمال آشکارسازی},
       xmin=0, xmax=6, ymin=0, ymax=1.05, xtick={0,1,...,6}, ytick={0,0.2,...,1}]
     \addplot[sBESS] table[x=a, y=pod, col sep=comma] {data/ch04-pod.csv};
-    \addlegendentry{منحنیِ آشکارسازی}
+    \addlegendentry{منحنی آشکارسازی}
     \draw[cInkB, densely dotted] (axis cs:1.5,0) -- (axis cs:1.5,0.5) -- (axis cs:0,0.5);
     \draw[cInkB, densely dotted] (axis cs:3.61,0) -- (axis cs:3.61,0.9) -- (axis cs:0,0.9);
     \node[note, anchor=south west] at (axis cs:1.55,0.03) {$a_{50}$};

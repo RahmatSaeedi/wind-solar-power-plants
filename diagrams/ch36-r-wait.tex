@@ -1,0 +1,13 @@
+% Chapter 36 (rewrite 2026-12). Numbers: companion/ch36/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm]
+  \foreach \y/\w in {0/0,-1.2/45,-2.4/90} {
+    \draw[fill=cRule!60, draw=cInkB] (0,\y-0.27) rectangle (30,\y+0.27); \draw[fill=cWind!35, draw=cWind] (30,\y-0.27) rectangle (44,\y+0.27);
+    \draw[fill=cLoss!30, draw=cLoss] (44,\y-0.27) rectangle (44+\w,\y+0.27); }
+  \node[note, text=cInk] at (15,0.6) {خبر سازنده}; \node[note, text=cInk] at (37,0.6) {آزمون}; \node[note, text=cInk] at (66,-0.65) {انتظار پنجره};
+  \node[note, text=cInk, anchor=west] at (138,0) {بهترین}; \node[note, text=cInk, anchor=west] at (138,-1.2) {میانگین}; \node[note, text=cInk, anchor=west] at (138,-2.4) {بدترین};
+  \node[note, text=cInk, anchor=west] at (45,0) {$44$}; \node[note, text=cInk, anchor=west] at (90,-1.2) {$89$}; \node[note, text=cInk, anchor=east] at (133,-2.4) {$134$};
+  \draw[cInk, line width=0.8pt] (0,-3.4) -- (140,-3.4); \foreach \d in {0,20,...,140} { \draw[cInk] (\d,-3.4) -- +(0,-0.12); \node[note] at (\d,-3.8) {$\d$}; } \node[note] at (70,-4.35) {روز پس از آشکار شدن ایراد};
+\end{tikzpicture}}
+\end{document}

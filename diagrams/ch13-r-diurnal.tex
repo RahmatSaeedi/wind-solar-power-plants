@@ -1,0 +1,17 @@
+% Chapter 13 (rewrite 2026-12) - wind at 60 and 100 m by hour.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xmin=0, xmax=24, ymin=5.4, ymax=8.5, xtick={0,3,...,24},
+      xlabel={ساعت روز}, ylabel={میانگین تندی باد ($\text{m/s}$)}]
+    \fill[cInkB!12] (axis cs:0,5.4) rectangle (axis cs:6,8.5);
+    \fill[cInkB!12] (axis cs:20,5.4) rectangle (axis cs:24,8.5);
+    \addplot[sWind] table[x=hour, y=v100, col sep=comma] {data/ch13r-diurnal.csv};
+    \addplot[sInk, dash pattern=on 6pt off 2.5pt] table[x=hour, y=v60, col sep=comma] {data/ch13r-diurnal.csv};
+    \legend{ارتفاع $100$ متر, ارتفاع $60$ متر}
+    \node[note, text=cInk, anchor=south] at (axis cs:3,8.0) {شب: نما $0.32$};
+    \node[note, text=cInk, anchor=south] at (axis cs:13,7.35) {روز: نما $0.12$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

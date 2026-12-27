@@ -1,0 +1,24 @@
+% Appendix X, Part VI test - sketch of a small site with conflicts to find
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1.15cm, y=1.15cm]
+  % 1 unit = 100 m
+  \draw[cInkB!50] (0,0) rectangle (10,5.6);
+  \draw[cWind, line width=2pt] (0,3.9) .. controls (2.5,3.6) and (4,4.3) .. (6,3.8) .. controls (7.5,3.4) and (9,4.1) .. (10,3.7);
+  \node[note, text=cWind, anchor=south] at (1.2,3.95) {وادی};
+  \draw[cInk, line width=1.6pt] (3.2,5.6) -- (3.2,1.2) -- (8.4,1.2); \draw[white, line width=0.6pt] (3.2,5.6) -- (3.2,1.2) -- (8.4,1.2);
+  \node[note, text=cInk, anchor=west] at (3.3,5.3) {تنها راه ورود};
+  \draw[cInk, fill=white] (3.05,3.85) rectangle (3.35,4.15); \node[note, text=cInk, anchor=west] at (3.4,4.2) {آبرو};
+  \draw[cBESS, line width=1.2pt, dashed] (0.3,0.4) .. controls (2.5,2.6) and (5,2.4) .. (9.8,2.9); \node[note, text=cBESS, anchor=south] at (8.6,2.9) {راه گله};
+  \draw[cInk, fill=cInkB!12] (6.6,0.6) rectangle (7.6,1.1); \node[note, text=cInk, anchor=north] at (7.1,0.55) {سکوی G3};
+  \draw[cInk, fill=cLoad!15] (5.6,1.35) rectangle (7.0,2.25); \node[note, text=cInk] at (6.3,1.8) {انبار پره};
+  \draw[cInk, fill=cLoss!18] (3.6,1.4) rectangle (4.3,1.9); \node[note, text=cInk, anchor=west] at (4.35,1.65) {سوخت};
+  \fill[cWind] (4.4,0.75) circle (0.12); \node[note, text=cInk, anchor=west] at (4.55,0.7) {چاه خانه};
+  \draw[cInk, fill=white] (3.6,0.2) rectangle (4.0,0.55); \node[note, text=cInk, anchor=east] at (3.5,0.35) {خانه};
+  \draw[cInk, fill=cPV!20] (0.7,1.9) rectangle (2.4,3.1); \node[note, text=cInk] at (1.55,2.5) {پست برق};
+  \draw[cInk, thick] (2.55,2.9) -- (2.95,2.9) -- (2.95,3.3) -- (2.55,3.3) -- cycle; \node[note, text=cInk, anchor=south] at (2.3,3.32) {نقطه تجمع};
+  \draw[->, cInkB, line width=1.2pt] (0.4,4.8) -- (1.8,4.8); \node[note, anchor=south] at (1.1,4.85) {باد غالب};
+  \draw[->, cInkB] (9.2,2.3) -- (9.2,1.5) node[midway, right, note] {شیب}; 
+  \draw[cInk] (7.9,0.25) -- (9.9,0.25); \draw[cInk] (7.9,0.18) -- (7.9,0.32); \draw[cInk] (9.9,0.18) -- (9.9,0.32); \node[note, text=cInk, anchor=south] at (8.9,0.27) {$200\,\text{m}$};
+\end{tikzpicture}}
+\end{document}

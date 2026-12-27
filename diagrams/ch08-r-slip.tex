@@ -1,0 +1,14 @@
+% Chapter 8 (rewrite) - split of the air-gap power of the 30 kW motor
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkLoad, minimum height=14mm] (a) at (0,0) {ورودی\\ $31.69\,\text{kW}$};
+  \node[blk, minimum height=14mm] (b) at (4.6,0) {فاصله هوایی\\ $30.91\,\text{kW}$};
+  \node[blk, minimum height=14mm] (c) at (9.2,0) {مکانیکی\\ $30.40\,\text{kW}$};
+  \node[blkWind, minimum height=14mm] (d) at (13.4,0) {محور\\ $30.00\,\text{kW}$};
+  \draw[flow, line width=2pt] (a) -- (b); \draw[flow, line width=2pt] (b) -- node[above, note, text=cInk] {$1-s$} (c); \draw[flow, line width=2pt] (c) -- (d);
+  \draw[flow, cLoss] (2.3,-0.05) -- (2.3,-1.5) node[below, note, text=cInk] {مس استاتور\\ $0.78\,\text{kW}$};
+  \draw[flow, cLoss] (6.9,-0.05) -- (6.9,-1.5) node[below, note, text=cInk] {مس روتور، سهم $s$\\ $0.51\,\text{kW}$};
+  \draw[flow, cLoss] (11.35,-0.05) -- (11.35,-1.5) node[below, note, text=cInk] {اصطکاک\\ $0.40\,\text{kW}$};
+\end{tikzpicture}}
+\end{document}

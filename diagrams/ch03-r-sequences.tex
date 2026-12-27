@@ -1,0 +1,27 @@
+% Chapter 3 (rewrite) - positive, negative and zero sequence phasors
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=96mm]
+  \draw[cMuted, densely dotted] (0,0) circle[radius=1.35];
+  \draw[cInk, line width=1.5pt, -{Stealth[length=2.4mm]}] (0,0) -- ++(90:1.35); \node[text=cInk] at ($(0,0)+(90:1.68)$) {$\mathbf I_a$};
+  \draw[cWind, dash pattern=on 5pt off 2pt, line width=1.5pt, -{Stealth[length=2.4mm]}] (0,0) -- ++(-30:1.35); \node[text=cInk] at ($(0,0)+(-30:1.68)$) {$\mathbf I_b$};
+  \draw[cPV, dash pattern=on 2pt off 1.6pt, line width=1.5pt, -{Stealth[length=2.4mm]}] (0,0) -- ++(210:1.35); \node[text=cInk] at ($(0,0)+(210:1.68)$) {$\mathbf I_c$};
+  \node[text=cInk, font=\footnotesize] at (0,-2.2) {توالی مثبت};
+  \end{scope}
+  \begin{scope}[xshift=48mm]
+  \draw[cMuted, densely dotted] (0,0) circle[radius=1.35];
+  \draw[cInk, line width=1.5pt, -{Stealth[length=2.4mm]}] (0,0) -- ++(90:1.35); \node[text=cInk] at ($(0,0)+(90:1.68)$) {$\mathbf I_a$};
+  \draw[cWind, dash pattern=on 5pt off 2pt, line width=1.5pt, -{Stealth[length=2.4mm]}] (0,0) -- ++(210:1.35); \node[text=cInk] at ($(0,0)+(210:1.68)$) {$\mathbf I_b$};
+  \draw[cPV, dash pattern=on 2pt off 1.6pt, line width=1.5pt, -{Stealth[length=2.4mm]}] (0,0) -- ++(-30:1.35); \node[text=cInk] at ($(0,0)+(-30:1.68)$) {$\mathbf I_c$};
+  \node[text=cInk, font=\footnotesize] at (0,-2.2) {توالی منفی};
+  \end{scope}
+  \begin{scope}[xshift=0mm]
+  \draw[cMuted, densely dotted] (0,0) circle[radius=1.35];
+  \draw[cInk, line width=1.5pt, -{Stealth[length=2.4mm]}] (-0.6,-0.7) -- ++(90:1.35); \node[text=cInk] at ($(-0.6,-0.7)+(90:1.68)$) {$\mathbf I_a$};
+  \draw[cWind, dash pattern=on 5pt off 2pt, line width=1.5pt, -{Stealth[length=2.4mm]}] (0,-0.7) -- ++(90:1.35); \node[text=cInk] at ($(0,-0.7)+(90:1.68)$) {$\mathbf I_b$};
+  \draw[cPV, dash pattern=on 2pt off 1.6pt, line width=1.5pt, -{Stealth[length=2.4mm]}] (0.6,-0.7) -- ++(90:1.35); \node[text=cInk] at ($(0.6,-0.7)+(90:1.68)$) {$\mathbf I_c$};
+  \node[text=cInk, font=\footnotesize] at (0,-2.2) {توالی صفر};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

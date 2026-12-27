@@ -83,7 +83,7 @@ git push
 | Git | 2.52 | کنترلِ نسخه | `winget install Git.Git` |
 | Quarto | 1.11.9 (Pandoc 3.10 درونِ خودش)؛ کمینه 1.4 | رِندرِ HTML، PDF و EPUB | `winget install Posit.Quarto` |
 | TinyTeX | TeX Live 2026، LuaHBTeX 1.24.0 | PDF، شکل‌ها، جلد، معادله‌های کیندل | `quarto install tinytex --update-path` |
-| بسته‌های TeX | ۳۹ بستهٔ فهرست‌شده در [`tools/tex-packages.txt`](../tools/tex-packages.txt) | توضیحِ هر گروه در همان فایل | `tlmgr install …` |
+| بسته‌های TeX | ۴۳ بستهٔ فهرست‌شده در [`tools/tex-packages.txt`](../tools/tex-packages.txt) | توضیحِ هر گروه در همان فایل | `tlmgr install …` |
 | Python | 3.14.1 (هر 3.10 به بالا) | همهٔ ابزارهای ساخت | `winget install Python.Python.3.14` |
 | بسته‌های پایتون | PyMuPDF 2.1، pypdfium2 5.15، Pillow 13، numpy 2.5، PyYAML 6.0 ([`requirements.txt`](../requirements.txt)) | شکل‌ها، جلد، نسخهٔ کیندل، بررسی‌ها | `pip install -r requirements.txt` |
 | Java | 25 LTS (Temurin JRE، قابل‌حمل در `.tools/`) | اجرای epubcheck | `python tools/verify_epub.py --install-tools` |
@@ -441,3 +441,8 @@ SVG پشتیبانی نمی‌کند (بندِ ۱۱٫۴٫۱۱). پس `build_kind
 بلوکِ قالبِ `epub:`. نمودارهایتان تغییری نمی‌خواهند. اگر فصل‌هایتان ریاضی را در
 `[$…$]{.ltr}` پیچیده‌اند، `python tools/source-fixes/unwrap_math_ltr.py` را اجرا کنید (بخشِ
 ۴٫۳)؛ و پیوندهای میانِ فصل‌ها را از پیوندِ فایل به `@sec-…` برگردانید.
+
+## دو کتاب در یک سایت
+
+پس از `build_all.py`، این ویراست در `_book/` است. برنامه `tools/build_site.py` آن را با ویراست نخست در پوشه `_site/` کنار هم می‌گذارد:
+صفحه نخست، `learn/` و `reference/`. نشانی‌های قدیمی به `reference/` می‌روند. همین پوشه را در مخزن بگذارید؛ گردش‌کار فقط آن را منتشر می‌کند.

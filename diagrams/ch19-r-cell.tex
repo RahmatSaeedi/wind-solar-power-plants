@@ -1,0 +1,22 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[fill=cFill, draw=cInkB] (0,0) rectangle (2.6,4);
+  \draw[fill=cBESS!14, draw=cBESS] (6.4,0) rectangle (9,4);
+  \draw[fill=cLoad!5, draw=cRule] (2.6,0) rectangle (6.4,4);
+  \draw[draw=cInkB, densely dashed, line width=1pt] (4.5,0) -- (4.5,4);
+  \node[align=center, text width=22mm] at (1.3,2.9) {الکترود منفی\\گرافیت};
+  \node[align=center, text width=22mm] at (7.7,2.9) {الکترود مثبت\\لیتیم‌آهن‌فسفات};
+  \node[note] at (4.5,-0.35) {جداکننده};
+  \node[note] at (3.5,0.4) {الکترولیت};
+  \foreach \y in {1.1,1.9} {\draw[flow, draw=cBESS] (2.0,\y) -- (7.0,\y);
+     \node[circle, draw=cBESS, fill=white, inner sep=1pt, font=\footnotesize] at (3.3,\y) {$\text{Li}^+$};}
+  \draw[line width=1pt, draw=cInk] (1.3,4) -- (1.3,5.2) -- (3.6,5.2);
+  \draw[line width=1pt, draw=cInk] (5.4,5.2) -- (7.7,5.2) -- (7.7,4);
+  \node[blkLoad, minimum width=18mm, minimum height=8mm] at (4.5,5.2) {مصرف‌کننده};
+  \draw[flowinfo] (1.6,5.55) -- node[above, note] {الکترون} (3.4,5.55);
+  \draw[flowinfo] (5.6,5.55) -- (7.4,5.55);
+  \node[note, text width=80mm] at (4.5,-1.05) {در تخلیه، هر دو از چپ به راست می‌روند؛ در شارژ، برعکس.};
+\end{tikzpicture}}
+\end{document}

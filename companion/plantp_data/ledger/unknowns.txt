@@ -1,0 +1,143 @@
+# Unknowns of Plant P: data the project does not have yet. Source of unknowns.csv.
+# id | subject | chapter | closed by (person or evidence) | state | note
+# state: open; partly closed; closed.
+U-001 | Ownership of the export line | 1 | grid operator and owner | open | asked again with U-065 (ch 17)
+U-002 | Behaviour required during a grid fault | 1 | grid operator | open | asked again with U-031 and U-067
+U-003 | Place of the revenue meter | 1 | grid operator | open | asked again with U-065
+U-004 | Distance to the grid substation | 1 | connection offer; route of ch 14 | open | the teaching route is 7.06 km
+U-005 | Task of the battery | 1 | owner | open | the base design has no battery (D-026)
+U-006 | Lowest cell temperature of the site | 6 | climate data (ch 12) | open | ch 10 designs with -15 degC; see U-038
+U-007 | Installation method and conductor temperature | 6 | detailed design | open | -
+U-008 | Data of the inverter | 6 | inverter maker | open | see U-030
+U-009 | Earthing arrangement | 6 | designer of the array | open | -
+U-010 | Real routes of feeder and string cable | 6 | layout (ch 14) and survey | open | -
+U-011 | Fuse factors | 6 | governing standard and module limit | open | ch 10 uses 1.5 and 25 A (A-202)
+U-012 | Voltage-drop limit wanted by the owner | 6 | owner | open | -
+U-013 | Maker's power curve at the site density | 2 | turbine maker | open | also ch 11
+U-014 | Measured uncertainty of wind and irradiation | 2 | measuring campaign | open | method in ch 12, 13 and 16
+U-015 | Sign of reactive power | 2 | convention of the project | closed | closed by D-010 (ch 7): reactive power given to the grid is positive
+U-016 | Real geometry of the PV tables and row spacing | 3 | survey and detailed design | open | teaching geometry in D-013 (ch 10)
+U-017 | Hourly price; whether the battery may buy and sell | 3 | market rule or contract | open | -
+U-018 | Corrosivity of air and soil | 4 | survey (ch 29) | open | -
+U-019 | Real loads and frequencies of the turbine | 4 | turbine maker (ch 11, 30) | open | see U-041 and U-108
+U-020 | Temperature class of the switchgear and room ventilation | 4 | maker (ch 24, 46) | open | -
+U-021 | Export format of the monitoring system and register maps | 5 | makers (ch 35, 37) | open | -
+U-022 | Owner's information requirements | 5 | owner (ch 38, 51) | open | -
+U-023 | Record-keeping rule of each country | 5 | ch 55 to 57 and local counsel | open | -
+U-024 | Real grid data and background distortion | 7 | grid operator | open | -
+U-025 | Requirements on reactive power, power quality and metering at the point of connection | 7 | grid operator | open | -
+U-026 | Real load list and makers' capability charts | 7 | equipment makers | open | -
+U-027 | Real data of drivetrain and generator | 8 | turbine maker (ch 11, 39) | open | -
+U-028 | Motor list, starting method, rating of the backup generator | 8 | load list of ch 23 | open | ch 23 gives a provisional 125 kVA (D-027)
+U-029 | Condition-monitoring system and alarm limits | 8 | maker (ch 37, 52) | open | -
+U-030 | Real data of the chosen inverter | 9 | inverter maker | open | -
+U-031 | Real settings: ride-through, reactive power, frequency response, lowest short-circuit ratio | 9 | grid operator | open | -
+U-032 | Irradiance and cell temperature for the voltage window | 9 | model of ch 10 | closed | the model of ch 10 gives 48 hours outside the window
+U-033 | Price and upkeep of the cleaning robot; consent of the module maker | 10 | contractor and maker | open | -
+U-034 | Source, quality and permit of the washing water | 10 | water authority; ch 29 | open | -
+U-035 | Real soiling rate | 10 | two stations, at least one year | open | -
+U-036 | Test report on potential-induced degradation in the project's polarity | 10 | module maker | open | -
+U-037 | Measured power matrix and temperature factors | 10 | laboratory and site | open | -
+U-038 | Lowest long-term temperature; snow load of the code | 10 | ch 12; ch 30 | open | -
+U-039 | Real turbulence and extreme wind | 11 | long-term data; method of ch 13 | open | -
+U-040 | Icing conditions | 11 | measurement | open | -
+U-041 | Design loads and site-suitability statement | 11 | turbine maker | open | -
+U-042 | Soil and foundation stiffness | 11 | geotechnical report | open | -
+U-043 | At least one year of real irradiance measurement | 12 | measuring campaign | open | -
+U-044 | Choice, version and stability of the long-term source; site-adaptation method | 12 | resource analyst | open | -
+U-045 | Real horizon survey | 12 | surveyor | open | -
+U-046 | Class of the instruments, certificates, approved maintenance plan | 12 | station operator | open | -
+U-047 | Result of the real wind campaign | 13 | measuring campaign | open | -
+U-048 | Choice and stability of the long-term wind source | 13 | resource analyst | open | -
+U-049 | Change of the wind from the mast to the turbines | 13 | second mast or lidar | open | -
+U-050 | Survey, soil and floods | 14 | surveyor and geotechnical engineer | open | -
+U-051 | Birds and bats | 14 | ecological survey | open | see U-113
+U-052 | Land ownership and customary rights | 14 | land survey and users | open | -
+U-053 | Source and permit of water | 14 | water authority | open | see U-104
+U-054 | Place of the connection, capacity, consent for the route | 14 | grid operator and owners | open | -
+U-055 | Aviation and radar | 14 | aviation authority | open | -
+U-056 | Real forecast data and their provider | 15 | forecast provider | open | ch 17 also asks for the forecast rule of the contract
+U-057 | Statistics of grid outages and curtailment | 15 | grid operator | open | -
+U-058 | Guaranteed availability | 15 | makers | open | -
+U-059 | Market rule and price of shortfall | 15 | market operator or contract | open | -
+U-060 | Conditions of the environmental permit | 15 | authority | open | see U-112
+U-061 | The lender's real cases | 16 | lender | open | -
+U-062 | Second mast year or lidar data | 16 | measuring campaign | open | -
+U-063 | Correlation of the long-term errors | 16 | common long-term data | open | -
+U-064 | Guaranteed power curve | 16 | turbine maker | open | -
+U-065 | Place of the point of connection and the meter; owner of the export line | 17 | grid operator | open | closes with the connection offer (ch 22)
+U-066 | Measured load of the regional substation; limit of the upstream grid | 17 | grid operator | open | -
+U-067 | Ride-through curve and reactive requirement of the grid code | 17 | grid operator | open | see U-102
+U-068 | Cost model of the connection | 17 | grid operator | open | closes with the connection offer (ch 22)
+U-069 | Market use of the battery and offer on its coupling | 18 | owner and suppliers | open | -
+U-070 | Cable offer and thermal data of the soil | 18 | cable maker and soil test | open | see U-093 and U-094
+U-071 | Security rule of the grid operator on the number of circuits | 18 | grid operator | open | -
+U-072 | Volume of the fire-water store | 18 | responsible authority | open | see U-105
+U-073 | Propagation test report of the chosen battery product | 19 | battery maker | open | -
+U-074 | Spacing, gas release, water and runoff control of the battery | 19 | responsible authority and hazard analysis | open | -
+U-075 | Warranty curve and the maker's conditions | 19 | battery maker | open | -
+U-076 | Route and cost of recycling | 19 | recycler | open | -
+U-077 | Services, settings and response times asked for | 20 | grid operator or service contract | open | -
+U-078 | Settlement rule and right to change the plan within the day | 20 | market operator or contract | open | -
+U-079 | Real delay of the link and rule for holding after its loss | 20 | grid operator | open | -
+U-080 | Whether an island for outside load and a black start are wanted | 20 | grid operator | open | ch 21 uses the same number for the hourly prices, which are U-017
+U-081 | Text of the sales contract | 21 | buyer | open | -
+U-082 | Term sheet of the loan | 21 | lender | open | -
+U-083 | Law on tax and depreciation | 21 | tax adviser | open | -
+U-084 | Contractor's price and foreign share | 21 | contractors | open | -
+U-085 | Agreement on two land parcels | 22 | land owners | open | -
+U-086 | Findings of the impact assessment and permit conditions, among them the nest | 22 | authority | open | see U-112 and U-113
+U-087 | Makers' delivery times and conditions of reservation | 22 | makers | open | -
+U-088 | Result of the consultation; local workforce | 22 | community and contractor | open | -
+U-089 | Grid data: fault level, X/R ratio, protection settings on the other side | 23 | grid operator | open | ch 25 uses the same number for the ownership boundary in the line bay
+U-090 | Impedance and vector group of the transformers | 23 | transformer maker | open | -
+U-091 | Required endurance of the DC and the uninterruptible supply | 23 | owner | open | -
+U-092 | Boundary of the battery's auxiliary supply; the maker's confirmation that one block can feed the battery's own loads | 23 | battery maker | open | -
+U-093 | Thermal resistivity of the soil on the routes; surveyed length | 24 | soil test and survey | open | -
+U-094 | Cable maker's data: rating, diameter, pulling and bending limits | 24 | cable maker | open | -
+U-095 | Let-through energy curves of the low-voltage breakers | 24 | switchgear maker | open | -
+U-096 | Final tap range | 25 | grid study | open | -
+U-097 | Rules for spacing, wall and oil containment | 25 | fire authority | open | -
+U-098 | Soil resistivity measured in two seasons | 26 | site survey | open | -
+U-099 | Ground flash density of the site | 26 | lightning data | open | -
+U-100 | Emission share and planning levels | 27 | grid operator | open | -
+U-101 | Background harmonics at the point of connection | 27 | measurement | open | -
+U-102 | Text and numbers of the connection code | 28 | grid operator | open | -
+U-103 | Grid model with the weakest state and the neighbours | 28 | grid operator | open | -
+U-104 | Water right and licensed volume | 29 | water authority | open | -
+U-105 | Numbers of the fire strategy | 29 | responsible authority | open | also flow, time and volume in ch 32
+U-106 | Load limits on public and site roads | 29 | road owner | open | also travel hours and route permit in ch 31
+U-107 | Flow, level and path of the wadi flood | 29 | flood study | open | -
+U-108 | Real load document and the dynamic stiffness the maker asks for | 30 | turbine maker | open | also the fatigue curve in ch 53
+U-109 | Real capacity of the bridges and an alternative route | 31 | bridge owner | open | -
+U-110 | Fire strategy and its acceptance | 32 | responsible authority | open | -
+U-111 | Response time and ability of the medical provider | 32 | medical provider | open | -
+U-112 | Conditions of the environmental permits | 33 | authority | open | -
+U-113 | Result of the raptor and bat survey | 33 | ecologist | open | -
+U-114 | Recharge of the aquifer, link between spring and wells, water rights | 33 | hydrogeologist and water authority | open | -
+U-115 | Requirements of the grid operator on messages, confirmation, accuracy, delay, protocol and tests | 34 | grid operator | open | shared with ch 35
+U-116 | Makers' data for cards, classes, losses, output times and reactive limit; capability sheets | 34 | makers | open | shared with ch 35
+U-117 | Security requirements of the grid operator; physical-security assessment of the site | 36 | grid operator; assessor | open | -
+U-118 | Contractual definition of availability; service specification | 37 | contract; grid operator | open | -
+U-119 | Who answers for three items of the grid interface; dates of the grid data still awaited | 38 | project manager and grid operator | open | -
+U-120 | Factory and origin of the copper wire of offer U-A; result of an independent visit | 39 | independent visit | open | -
+U-121 | Process capability, yield and competence of the integrator | 40 | integrator, before the contract | open | -
+U-122 | Type-test report of the chosen maker for the same bill of materials, with the test on potential-induced degradation | 41 | module maker | open | -
+U-123 | Type and component certificates of the same turbine type, blade test report, basis of the root load, reference cycles, coolant temperature on the hottest day | 42 | turbine maker | open | -
+U-124 | Transformer maker's design data and evidence of short-circuit strength, for both kinds of unit | 43 | transformer maker | open | -
+U-125 | Converter type-test evidence for the same hardware and firmware; digest and signature; release history; switching voltage of the battery converter | 44 | converter maker | open | -
+U-126 | Qualification and lot data for the same cell and factory; the integrator's setting and balancing records | 45 | cell maker and integrator | open | -
+U-127 | Type-test reports for the same panel, termination and lug; panel builder's records; bending radius, relay output time, firmware difference, compound change point | 46 | makers | open | -
+U-128 | Welding and welder certificates, concrete acceptance rule, flange waviness model, tracker wind-tunnel test, final geotechnical values | 47 | fabricator, makers, geotechnical engineer | open | -
+U-129 | Calibration and type-test records of the real instruments; as-built network lists | 48 | makers and integrator | open | -
+U-130 | Method statements, permits and crew plan of the real contractor | 49 | contractor | open | -
+U-131 | Approved commissioning procedures, acceptance-test plan of the grid control centre, approved tap-changer setting, ramp rule on cloudy days, answer to deviation 11 | 50 | contractor, makers, grid operator | open | -
+U-132 | Operator's approved procedures, instructions of the grid control centre, market or contract rules on charges, compensation and service | 51 | operator, grid operator, contract | open | -
+U-133 | Makers' maintenance manuals and failure data, service-contract terms, the network owner's maintenance boundary | 52 | maintenance manager, before the service contract | open | -
+U-134 | Permit and land-return conditions and record retention; local receivers; the maker's load document; end of support; data of a new turbine | 53 | land officer and local counsel; environment officer; structural engineer; asset officer; owner's engineer | open | -
+U-135 | Requirements of the real project country | 54 | compliance manager, before financial close | open | ch 55 to 57 search part of it for three countries
+U-136 | Open rows of the Iran register | 55 | written answers of the bodies; compliance manager, every month | open | 26 rows: 24 to be confirmed, 2 project-dependent
+U-137 | Open rows of the Afghanistan register | 56 | written answers of the bodies | open | 50 rows to be confirmed; five answers are needed before the first payment
+U-138 | Open rows of the Tajikistan register and the row of the single buyer | 57 | written answers of the bodies | open | 26 rows to be confirmed and the project-dependent row
+U-139 | Open rows of the standards register; degree of national adoption; authorised reading of the clauses | 58 | keeper of the register; owner's engineer | open | -
+U-140 | Sales contract, its clause on the cost of deviation, and the conditions of financial close | 59 | buyer and lender; the finance manager asks before the first step | open | -

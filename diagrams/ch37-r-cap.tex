@@ -1,0 +1,14 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=64mm, xlabel={ساعت روز}, ylabel={توان (MW)}, xmin=0, xmax=23, xtick={0,3,...,21}, ymin=0, ymax=112, legend columns=2, legend style={at={(0.5,-0.24)}, anchor=north}]
+    \addplot[draw=none, fill=cLoss!25, forget plot] table[col sep=comma, x=h, y expr={min(\thisrow{p},100)}] {data/ch37-r-cap.csv} \closedcycle;
+    \addplot[draw=none, fill=white, forget plot] table[col sep=comma, x=h, y=n] {data/ch37-r-cap.csv} \closedcycle;
+    \addplot[sLoss] table[col sep=comma, x=h, y=p] {data/ch37-r-cap.csv}; \addlegendentry{توان موجود}
+    \addplot[sInk] table[col sep=comma, x=h, y=n] {data/ch37-r-cap.csv}; \addlegendentry{تحویل}
+    \addplot[sLimit, forget plot] coordinates {(0,100) (23,100)};
+    \draw[white, line width=1.6pt] (axis cs:23.08,1) -- (axis cs:23.08,57);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

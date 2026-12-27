@@ -1,0 +1,16 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=68mm, ybar, bar width=13pt, ymin=0.85, ymax=1.17, xmin=0.4, xmax=4.95, ylabel={ولتاژ شینه 33 kV (نسبت به نامی)},
+      ylabel={ولتاژ شینه (نسبت به نامی)}, xtick={1,2,3,4}, xticklabels={{شبکه $0.90$\\بی‌بار}, {شبکه $0.90$\\بار کامل}, {شبکه $1.10$\\بی‌بار}, {شبکه $1.10$\\کامل، جذب Q}},
+      xticklabel style={align=center, text=cInk, font=\footnotesize}, ytick={0.9,1.0,1.1}, legend style={at={(0.5,-0.30)}}]
+    \addplot[draw=cLoss, fill=cLoss!30] coordinates {(1,0.90) (2,0.945) (3,1.10) (4,1.078)};
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(1,1.0) (2,1.001) (3,1.0) (4,1.001)};
+    \draw[sLimit] (axis cs:0.4,1.0) -- (axis cs:4.95,1.0);
+    \node[note, text=cInk] at (axis cs:1.2,1.03) {تپ $-10\,\%$}; \node[note, text=cInk] at (axis cs:2.2,1.03) {تپ $-6.25\,\%$};
+    \node[note, text=cInk] at (axis cs:3.38,1.03) {تپ $+10\,\%$}; \node[note, text=cInk] at (axis cs:4.42,1.03) {تپ $+7.5\,\%$};
+    \legend{تپ وسط, پس از جابه‌جایی تپ}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

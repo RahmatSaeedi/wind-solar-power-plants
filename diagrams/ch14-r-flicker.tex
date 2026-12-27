@@ -1,0 +1,21 @@
+% Chapter 14 - the sky of the seasonal camp: sun paths of three days and the rotors of T05 in W2 and T06 in W2b; data ch14r-sun-*.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=128mm, height=74mm, xmin=55, xmax=185, ymin=0, ymax=62, xtick={60,90,120,150,180}, ytick={0,20,40,60},
+      xticklabels={$60$,شرق,$120$,$150$,جنوب}, xlabel={جهت در افق، درجه از شمال}, ylabel={ارتفاع بالای افق، درجه}, clip=true]
+    \addplot[sPV, solid, line width=1.2pt] table[x=az, y=el, col sep=comma] {data/ch14r-sun-winter.csv};
+    \addplot[sPV, line width=1.2pt] table[x=az, y=el, col sep=comma] {data/ch14r-sun-equinox.csv};
+    \addplot[sPV, line width=1.2pt, dash pattern=on 1.4pt off 1.8pt] table[x=az, y=el, col sep=comma] {data/ch14r-sun-summer.csv};
+    \draw[cInkB, line width=1.2pt] (axis cs:104,0) -- (axis cs:104,13.6);
+    \draw[cLoss, line width=1.1pt, fill=cLoss!18] (axis cs:104,13.6) ellipse[x radius=10.5, y radius=10.2];
+    \draw[cInkB, line width=1.2pt] (axis cs:150,0) -- (axis cs:150,7.1);
+    \draw[cWind, line width=1.1pt, fill=cWind!15] (axis cs:150,7.1) ellipse[x radius=5.3, y radius=5.3];
+    \node[note, text=cInk, anchor=south east] at (axis cs:92.5,12) {T05 در W2};
+    \node[note, text=cInk, anchor=west] at (axis cs:156,8.5) {T06 در W2b};
+    \node[note, text=cInk, anchor=west] at (axis cs:158,24.5) {آغاز زمستان};
+    \node[note, text=cInk, anchor=south east] at (axis cs:134,46) {آغاز بهار};
+    \node[note, text=cInk, anchor=east] at (axis cs:81,42) {آغاز تابستان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

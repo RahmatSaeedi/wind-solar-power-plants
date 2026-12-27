@@ -1,0 +1,17 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=33mm, text width=31mm, minimum height=19mm, align=center}}
+  \node[blkLoad, st] (a) at (11.4,0) {گروه الف\\[2pt]\footnotesize شار، جریان و ولتاژ چه می‌کنند؟};
+  \node[blkWarn, st] (b) at (7.6,0) {گروه ب\\[2pt]\footnotesize گرما و تلفات چه می‌ارزند؟};
+  \node[blk, st] (c) at (3.8,0) {گروه پ\\[2pt]\footnotesize درون مخزن چیست و چگونه ساخته می‌شود؟};
+  \node[blk, st] (d) at (0,0) {گروه ت\\[2pt]\footnotesize آزمون و حمل چه را نشان می‌دهند؟};
+  \node[blkWind, st] (e) at (0,-2.9) {گروه ث\\[2pt]\footnotesize پرونده را بپذیریم؟};
+  \node[blkBESS, st] (f) at (3.8,-2.9) {گروه ج\\[2pt]\footnotesize برق کمکی، خرابی و یدک};
+  \node[blkPV, st] (g) at (7.6,-2.9) {گروه چ\\[2pt]\footnotesize روغن، آتش، صدا};
+  \node[blkLoad, st] (h) at (11.4,-2.9) {گروه ح\\[2pt]\footnotesize پستی که دور آن می‌سازیم};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (g) -- (h);
+\end{tikzpicture}}
+\end{document}

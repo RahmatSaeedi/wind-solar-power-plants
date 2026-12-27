@@ -1,0 +1,17 @@
+% Chapter 4 (rewrite) - twelve turbines seen from a house, distance in m
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.0027cm, y=0.0027cm]
+  \foreach \c in {0,1,2,3} \foreach \r in {-1,0,1} \fill[cWind!55] (800+1050*\c,750*\r) circle[radius=3pt];
+  \foreach \r in {-1,0,1} \fill[cPV] (800,750*\r) circle[radius=4pt];
+  \fill[cInk] (-70,-70) rectangle (70,70);
+  \node[text=cInk, anchor=east] at (-110,0) {خانه};
+  \foreach \r in {-1,0,1} \draw[cPV, line width=0.8pt] (75,0) -- (740,700*\r);
+  \node[text=cInk, anchor=south, font=\footnotesize] at (800,860) {سه توربین نزدیک: $43.1\,\text{dB}(\text{A})$};
+  \node[text=cInk, anchor=north, font=\footnotesize] at (2700,-860) {همه دوازده توربین: $44.6\,\text{dB}(\text{A})$};
+  \draw[dimline] (1850,-450) -- node[below, text=cInk, font=\footnotesize] {$1050\,\text{m}$} (2900,-450);
+  \draw[dimline] (4250,0) -- node[right, text=cInk, font=\footnotesize] {$750\,\text{m}$} (4250,750);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

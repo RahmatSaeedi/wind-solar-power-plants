@@ -9,6 +9,7 @@ change. Teaching helpers on plain data, not legal advice.
 """
 from __future__ import annotations
 
+import math
 from datetime import date
 
 # [start: rank]
@@ -147,3 +148,52 @@ def edition_impact(links: dict, document: str) -> list:
         if doc == document:
             out += [(rid, r) for r in recs]
     return out
+
+
+# [start: applicability]
+def applicability(req: dict, project: dict) -> str:
+    """'yes', 'no' or 'unknown'. A project fact that is missing, or a text
+    whose scope says nothing on it ('?'), gives 'unknown', never 'no'."""
+    s, answers = req.get("scope", {}), []
+    v = project.get("voltage_kv")
+    for key, bad in (("v_min", lambda x: v < x), ("v_max", lambda x: v > x)):
+        x = s.get(key)
+        if x is not None:
+            answers.append("unknown" if v is None or x == "?" else "no" if bad(x) else "yes")
+    for key in ("ownership", "location", "technology"):
+        allowed = s.get(key)
+        if allowed:
+            unclear = allowed == "?" or project.get(key) is None
+            answers.append("unknown" if unclear else "yes" if project[key] in allowed else "no")
+    return "no" if "no" in answers else "unknown" if "unknown" in answers else "yes"
+# [end: applicability]
+
+
+# [start: window]
+def window(limits: list[tuple]) -> tuple | None:
+    """limits: ('min' or 'max', value) of ONE quantity, same place, same
+    condition. Returns the range that satisfies all, or None when empty."""
+    lo = max((x for k, x in limits if k == "min"), default=float("-inf"))
+    hi = min((x for k, x in limits if k == "max"), default=float("inf"))
+    return (lo, hi) if lo <= hi else None
+# [end: window]
+
+
+# [start: change]
+def change_chance(rate: float, years: float, steps: int = 0) -> float:
+    """Chance of at least one rule change. steps > 0: each of the steps a
+    year is change-free with chance 1 - rate/steps; 0: the limit."""
+    if steps:
+        return 1 - (1 - rate / steps) ** round(steps * years)
+    return 1 - math.exp(-rate * years)
+# [end: change]
+
+
+# [start: regret]
+def regrets(cost: dict) -> dict:
+    """cost: action -> {answer: cost}. Regret = cost minus the cost of the
+    best action for that answer; zero under every answer = safe now."""
+    answers = next(iter(cost.values()))
+    best = {a: min(c[a] for c in cost.values()) for a in answers}
+    return {act: {a: c[a] - best[a] for a in answers} for act, c in cost.items()}
+# [end: regret]

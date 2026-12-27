@@ -1,0 +1,20 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/tables.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=70mm, xlabel={نرخ تنزیل (درصد در سال)}, ylabel={ارزش فعلی خالص (میلیون واحد)},
+      xmin=4, xmax=13.6, ymin=-55, ymax=95, xtick={4,5,...,12}, ytick={-40,0,40,80}]
+    \draw[cInkB, line width=0.6pt] (axis cs:4,0) -- (axis cs:12,0);
+    \addplot[sWind, dash pattern=on 7pt off 2pt] table[x=r, y=s0, col sep=comma] {data/ch21-r-npv.csv};
+    \addplot[sInk] table[x=r, y=npv, col sep=comma] {data/ch21-r-npv.csv};
+    \draw[cInkB, line width=0.6pt, dash pattern=on 2pt off 2pt] (axis cs:7.5,-55) -- (axis cs:7.5,30);
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(7.5,5.16) (7.5,19.61) (7.84,0)};
+    \node[anchor=south west, text=cInk, font=\footnotesize] at (axis cs:7.55,20) {$19.6$};
+    \node[anchor=north east, text=cInk, font=\footnotesize] at (axis cs:7.45,-1) {$5.2$};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:7.5,31) {نرخ مدل $7.5\,\%$};
+    \node[anchor=north east, text=cInk, font=\footnotesize] at (axis cs:7.45,-14) {بازده پروژه با باتری $7.8\,\%$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:12.02,-31) {بدون باتری};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:12.02,-48) {با باتری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

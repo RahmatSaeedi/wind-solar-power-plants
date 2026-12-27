@@ -1,0 +1,15 @@
+% Chapter 8 (rewrite) - who feeds a fault on the 33 kV bus
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, xbar, bar width=7mm, width=110mm, height=66mm, xmin=0, xmax=13, y dir=reverse, ymin=0.4, ymax=4.6,
+  ytick={1,2,3,4}, yticklabels={شبکه, {۱۲ توربین با مبدل}, {۱۰ اینورتر خورشیدی}, {همین نیروگاه با ماشین همگام}},
+  y tick label style={text=cInk, font=\small}, xlabel={جریان خطا، $\text{kA}$}, ymajorgrids=false, xmajorgrids=true,
+  nodes near coords, nodes near coords style={text=cInk, font=\footnotesize, anchor=west}, point meta=explicit symbolic]
+  \addplot[draw=cLoad, fill=cLoad!30, bar shift=0pt] coordinates {(8.96,1) [$8.96$]};
+  \addplot[draw=cWind, fill=cWind!30, bar shift=0pt] coordinates {(1.27,2) [$1.27$]};
+  \addplot[draw=cPV, fill=cPV!30, bar shift=0pt] coordinates {(1.058,3) [$1.06$]};
+  \addplot[draw=cInkB, fill=cFill, bar shift=0pt] coordinates {(10.6,4) [$10.6$]};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

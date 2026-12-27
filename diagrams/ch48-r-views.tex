@@ -1,0 +1,20 @@
+% Chapter 48 (rewrite 2026-12) - the same devices in the physical and the logical plan
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1cm, y=1cm,
+    d/.style={blk, minimum width=30mm, minimum height=8mm, text width=28mm},
+    miss/.style={d, draw=cLoss, fill=none, dashed, text=cLoss}]
+  \node[text=cInk] at (11.2,1.1) {\textbf{نقشه فیزیکی: سیم‌ها}};
+  \node[text=cInk] at (2.2,1.1) {\textbf{نقشه منطقی: ناحیه‌ها}};
+  \node[blkWind, minimum width=22mm, minimum height=10mm, text width=20mm] (sw) at (13.6,-1.65) {سوئیچ هسته};
+  \foreach \y/\n in {0/{سرور نخست},-1.1/{صفحه دوم},-2.2/{صفحه سوم}} {\node[d] (p) at (9.4,\y) {\n}; \draw[sInk] (sw.west) -- (p.east);}
+  \node[miss] at (9.4,-3.3) {تاریخ‌نگار دوم};
+  \draw[cPV, line width=0.9pt, rounded corners=3pt, fill=cPV!6] (0.1,0.62) rectangle (4.3,-1.62);
+  \node[d] at (2.2,0) {سرور نخست}; \node[d] at (2.2,-1.1) {صفحه دوم};
+  \node[note, text=cInk, anchor=east] at (0,-0.5) {ناحیه کنترل};
+  \node[miss] at (2.2,-2.2) {صفحه سوم};
+  \draw[cBESS, line width=0.9pt, rounded corners=3pt, fill=cBESS!6] (0.1,-2.78) rectangle (4.3,-3.82);
+  \node[d] at (2.2,-3.3) {تاریخ‌نگار دوم};
+  \node[note, text=cInk, anchor=east] at (0,-3.3) {ناحیه داده};
+\end{tikzpicture}}
+\end{document}

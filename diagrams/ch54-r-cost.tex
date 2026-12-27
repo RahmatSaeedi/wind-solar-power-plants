@@ -1,0 +1,19 @@
+% Chapter 54 (rewrite 2026-12) - wrong assumption: return and cover
+% Numbers: companion/ch54/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=7, xmax=15, ymin=0.8, ymax=1.4, width=112mm, height=74mm, xmajorgrids=true,
+      xlabel={بازده سهام‌داران، درصد}, ylabel={کمترین نسبت پوشش}, xtick={7,...,15}, ytick={.8,.9,...,1.4}]
+    \draw[sLimit] (axis cs:7,1.10) -- (axis cs:15,1.10);
+    \draw[sLoss] (axis cs:7,1.00) -- (axis cs:15,1.00);
+    \node[note, anchor=south west] at (axis cs:7.1,1.10) {قفل توزیع};
+    \node[note, anchor=north east, text=cLoss] at (axis cs:15,1.00) {پول قسط کافی نیست};
+    \fill[cInk] (axis cs:12.76,1.2745) circle (2.2pt) node[note, anchor=south west, text=cInk] {مبنا};
+    \fill[cPV] (axis cs:13.83,1.154) circle (2pt) node[note, anchor=north east] {استهلاک پنج‌ساله};
+    \fill[cWind] (axis cs:12.18,1.2745) circle (2pt) node[note, anchor=south east] {سود نگه‌داشته در کشور};
+    \fill[cLoad] (axis cs:11.89,1.208) circle (2pt) node[note, anchor=east, xshift=-1mm] {مالیات تکلیفی};
+    \fill[cLoss] (axis cs:8.02,0.901) circle (2pt) node[note, anchor=west] {ارز، سالی ۲ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,172 @@
+section 1: shell=132.864, full=148.808, weighed=147, diff_pct=-1.21466
+section 2: shell=109.312, full=122.43, weighed=120.8, diff_pct=-1.33102
+section 3: shell=79.0155, full=88.4973, weighed=87, diff_pct=-1.69192
+section 4: shell=51.1356, full=57.2719, weighed=56.2, diff_pct=-1.8716
+tower: shell=372.327, full=417.006, weighed=411, short=6.00628, diff_pct=-1.44033, twelve=5004
+thin plate: wall=49.2798, stress_pct=1.46138, damage=0.99997
+thin 49.0: damage=1.02885
+thin 49.5: damage=0.977928
+frequency: mass_only_pct=0.194595
+site: concrete=10716, bars=684, cans=480
+site steel: tables=3211.01
+weld line: n_per_mm=11869.2, t_per_mm=1.20991, stress=237.384, weight_per_mm=482.83
+flange bolt: kn=1374.76
+anchor: kn=1031.07
+closed to: kn=1860.47
+flange bolt in service: production=659.254, storm=1005.77
+heat H5521: grade=S355, cev=0.405, mean=63.6667, low=58, verdict=ok
+heat H5523: grade=S355, cev=0.406, mean=48.3333, low=45, verdict=unknown
+heat H5524: grade=S355, cev=0.382667, mean=34, low=22, verdict=ok
+heat H5530: grade=S355, cev=0.485, mean=57.3333, low=55, verdict=ok
+heat H5531: grade=S275, cev=0.342, mean=50, low=48, verdict=ok
+heat H5532: grade=S355, cev=0.389333, mean=63.6667, low=61, verdict=ok
+heat H5533: grade=S355, cev=0.375333, mean=70.3333, low=68, verdict=ok
+impact rule: need=27, single=18.9
+plate: t=13.2864, per_heat=11.2898
+containment H5523: here=4, elsewhere=7
+containment H5531: cans=3-01 3-02 3-03
+section 3 capacity: s355=258.299, s275=210.681, kept=0.815647, needed_mm=44.1367
+hydrogen 25: rel=1
+hydrogen 36: rel=2.0736
+hydrogen 45: rel=3.24
+hydrogen 50: rel=4
+weld C1-01: who=W-11, verdict=ok
+weld C1-02: who=W-12, verdict=late
+weld L1-01: who=W-12, verdict=ok
+weld F1-01: who=W-13, verdict=position
+weld F1-02: who=W-14, verdict=ok
+weld D1-01: who=W-12, verdict=no process
+radiograph 0: way=5, pct=10
+radiograph 2: way=1.43269, pct=2.86537
+radiograph 5: way=0.573686, pct=1.14737
+radiograph 10: way=0.287939, pct=0.575877
+radiograph 30: way=0.1, pct=0.2
+attachments 2: find3=0.0983051, find1=0.0333333, find6=0.191525
+attachments 6: find3=0.275161, find1=0.1, find6=0.484116
+attachments 12: find3=0.494565, find1=0.2, find6=0.754883
+attachments 30: find3=0.881356, find1=0.5, find6=0.98814
+attachments 90: n=32, share=0.533333
+attachments done: planned=3, done=1.2, share=0.04
+seams: length=173.5, repair=1.4, pct=0.806916
+repairs W-11: by_length=1, by_seam=40
+repairs W-14: by_length=2.5, by_seam=18.1818
+seam 1: step=0.477465, factor=1.02865
+seam 2: step=2.06901, factor=1.12414
+seam 3: step=3.34225, factor=1.20054
+seam 4: step=1.59155, factor=1.09549
+seam 5: step=0.159155, factor=1.00955
+seam 6: step=1.11408, factor=1.06685
+seam 7: step=1.43239, factor=1.08594
+seam 8: step=0.31831, factor=1.0191
+seam 9: step=0.95493, factor=1.0573
+seam at 0 m: stress_ratio=1, damage=0.93, with_step=1.01379
+seam at 7.5 m: stress_ratio=0.974557, damage=0.817558, with_step=0.891216
+step damage: at_limit=1.18, worst=1.20054, ratio=1.0901, damage=1.01379, thin_wall=1.34615
+ovality: diff82=35.342, out82=8.8355, out50=5.3875, crossed=14.223, aligned=3.448, limit=7.5425, limit_diff=30.17
+flange 0.0: closing=0, opens=1674.42, ratio=1.21776
+flange 0.55: closing=110, opens=1546.51, ratio=1.12474
+flange 1.1: closing=220, opens=1418.6, ratio=1.03171
+flange 1.2: closing=240, opens=1395.35, ratio=1.0148
+flange 1.6: closing=320, opens=1302.33, ratio=0.947146
+flange limit: mm=1.2875, need=1182.5, low=1440
+cage grout: low_side=43.956
+cage: before=0.08, after=0.92, hub=92, high=3.956, moved=3.612, budget=2.45, budget_flat=1.53, day_one=50.6667, year_25=81.6667
+bars B1: drawing=22.2499
+bars B2: drawing=11.5042
+bars T1: drawing=11.5741
+bars P1: drawing=5.12
+bars L1: drawing=6.63704
+shop B1: mass=22.2499
+shop B2: mass=11.5042
+shop T1: mass=7.40741
+shop P1: mass=0.00512
+shop L1: mass=6.63704
+shop L1: mass=6.63704
+bars total: drawing=57.0852, shop=54.4407, diff=-2.64451, pct=-4.63257
+bar rule: exact=0.998791
+trucks: number=111.625, late=1, hot=15, wet=1, sample_share=0.0267857
+water 40: per_m3=5, wc=0.447368, loss_pct=3.76641
+water 100: per_m3=12.5, wc=0.467105, loss_pct=9.15172
+water 200: per_m3=25, wc=0.5, loss_pct=17.4659
+water 230: per_m3=28.75, wc=0.509868, loss_pct=19.8085
+water needed: loss_pct=19.8241, dwc=0.0757248, per_truck=230.204
+one hundredth: pct=2.87561
+F05: mean=33.4333, low=31.8
+accept 33.4: fck=27.149, rule35=0.232914, rule39=0.00534771
+accept 35.0: fck=28.749, rule35=0.5, rule39=0.0341357
+accept 37.0: fck=30.749, rule35=0.819012, rule39=0.180988
+accept 39.0: fck=32.749, rule35=0.965864, rule39=0.5
+accept 41.25: fck=34.999, rule35=0.997806, rule39=0.84745
+accept 41.7: fck=35.449, rule35=0.99887, rule39=0.890776
+accept 44.0: fck=37.749, rule35=0.99998, rule39=0.988667
+accept six: bad35=0.901337, bad39=0.0986634, good39=0.959108
+accept two parts 37.0: mean_only=0.180636, both=0.179453
+accept two parts 41.7: mean_only=0.890681, both=0.888909
+one bad truck: mean=39.3333
+seven days: good=29.19, f05=23.4033
+bar RB-01: ratio=1.23077
+bar RB-03: ratio=1.03704
+bar RB-06: ratio=1.16923
+cores: mean=31.8333, low=30.4, need=29.75, single=26.25
+mound 1.0: v=48.9
+mound 0.5: v=44.75
+mound 0.0: v=40.6
+zinc Z-01: mean=98, sd=7.15142, low=88, lower=93.2087, salt=12.25, wet=32.6667, dry=98, salt_low=11.6511, wet_low=31.0696, dry_low=93.2087
+zinc Z-02: mean=72.625, sd=4.71888, low=66, lower=69.4634, salt=9.07812, wet=24.2083, dry=72.625, salt_low=8.68293, wet_low=23.1545, dry_low=69.4634
+zinc need 25: salt=200, wet=75, dry=25
+zinc mass: g_per_um=7.14, face=606.9, both=1213.8, steel=23.55, pct=5.15414, z02=1037.09
+tube: j=7.90254
+wind 12: q=78.48, per_m=40.7255, drive=2.44353, share=0.0610883, twist=1.66091, edge_mm=33.0176
+wind 18: q=176.58, per_m=91.6324, drive=5.49794, share=0.137449, twist=3.73704, edge_mm=74.2897
+wind 25: q=340.625, per_m=176.76, drive=10.6056, share=0.26514, twist=7.20879, edge_mm=143.306
+wind 41.1: q=920.619, per_m=477.736, drive=28.6641, share=0.716603, twist=19.4835, edge_mm=387.318
+play 0.08: edge_mm=1.59034
+play 0.15: edge_mm=2.9819
+play 0.21: edge_mm=4.17465
+tube bow: mm=18.7, at=30
+rigs: rig_days=114.545
+thermal: mm=28.8
+posts: outside=9, in_row7=9, inside_row7=3, pct=7.5, mean7=31, se=2.04959, sigmas=15.125, chance_pct=0.0429717
+bearing gap: set_at_25=14.4, longer_from_5=21.6, shorter_from_5=7.2
+fasteners: n=298.073, diag=4.32666
+register: came=52, per_week=2, open_mean=13.2143, open_end=12, closed_mean=13.0609, closed_n=41, little_days=46.25, true_mean=45.0231, slow_share=0.2, slow_days=173
+little: w=45.5, two_weeks=4
+lead 9: days=9, with_buffer=16
+lead 13: days=13, with_buffer=20
+lead 16: days=49, with_buffer=56
+lead 17: days=61, with_buffer=68
+lead first tower: ready_before=44
+late section: cost=203
+reviewer: records=4128, days=14.7429
+p mass: shell=79.0155, full=88.4973, weighed=86.1, pct=-2.7089
+p cev: h1=0.392, h2=0.454
+p step: e=2.70563, factor=1.22547
+p ndt: planned=2.4, done=1.8, pct=7.5
+p zinc: mean=85, sd=3.92792, low=79, lower=82.3684, wet=28.3333, wet_low=27.4561
+p cubes: mean=41.5, low=40.7, pass_if_bad=0.180988
+p oval: pct=0.61, limit=0.7
+x takeoff: s1=35.5126, s2=23.0832, full=65.6272
+x buckling: knock=813.12, cap=242.226, weight=9.72614, pressed=216.038, used=0.891888
+x path: n=4951.49, stress=206.312, bolt=575.948, opens=837.209
+x step: e=2.54648, factor=1.31831
+e shell: t=109.312, can=10.9312
+e cev: v=0.432
+e hydrogen: h36=24.8832, t24=35.3553
+e sample: eight=0.349518, n90=35, share=43.75
+e step: e=2.38732, f36=1.19894
+e oval: out=5.34, diff=21.36
+e flange: wave5=1.6875, opens=1488.37, ratio=1.08245
+e cage: hub=50, high=2.15, left=0.8, left_hub=80, left_edge=3.44
+e bar rows: a=3.55556, a_shop=4.30222, b=5.40123, b_shop=4.64506, total=8.95679, shop=8.94728
+e bars: mass=9.02778, wrong=11.3244
+e water: per_m3=8, wc=0.455263, loss=5.95782
+e water 10: dw=0.0361099, litres=109.774
+e equal errors: limit=39.35, error=0.142054, n=7.0756
+e accept: p35=0.958368, p39=0.281851, fck=33.065
+e zinc: mass=1428, wet=33.3333, salt=12.5
+e tube: twist=2.59517, short=1.15341
+e tube length: l=18.6195
+e little: w=42, quick=1.8, slow=6
+e lead: d=49, pace40=15.25
+e posts: se=2.3094, z=3.89711, n=18.1476, smallest=6.14878
+e xray: way=0.956677, pct=2.65744, lost_deg=10.6719

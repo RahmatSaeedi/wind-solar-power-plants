@@ -1,0 +1,14 @@
+% Chapter 4 (rewrite) - critical crack length against toughness at 200 MPa
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=110mm, height=58mm, xlabel={چقرمگی شکست ($\text{MPa}\sqrt{\text{m}}$)}, ylabel={طول بحرانی ترک (mm)},
+      xmin=0, xmax=110, ymin=0, ymax=75, xtick={0,20,...,100}, ytick={0,20,40,60}]
+    \addplot[sInk, domain=0:108, samples=60] {63.44*(x/100)^2};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cLoss] coordinates {(30,5.7) (50,15.9) (100,63.4)};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:30,7) {فولاد سرد و ترد $5.7$};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:98,63) {فولاد چقرمه $63$};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:51,15) {$15.9$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

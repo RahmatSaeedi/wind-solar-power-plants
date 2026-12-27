@@ -1,0 +1,19 @@
+% Chapter 44 (rewrite 2026-12) - four plates in parallel, one half blocked
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[bus, cWind] (11.4,0.4) -- (11.4,6.0);
+  \draw[bus, cWind!50] (2.4,0.4) -- (2.4,6.0);
+  \foreach \i/\y/\q/\t in {1/5.5/1.05/3.3, 2/4.0/1.05/3.3, 3/2.5/0.74/4.7, 4/1.0/1.05/3.3}{
+    \ifnum\i=3 \def\st{blkWarn}\else\def\st{blk}\fi
+    \node[\st, minimum width=42mm] (p\i) at (6.9,\y) {صفحه \babelsublr{$\i$}};
+    \draw[flow, draw=cWind] (11.4,\y) -- (p\i.east);
+    \draw[flow, draw=cWind] (p\i.west) -- (2.4,\y);
+    \node[note, anchor=south, text=cInk] at (10.15,\y) {$\q$};
+    \node[note, anchor=south, text=cInk] at (3.6,\y) {$+\t$};
+  }
+  \node[note] at (10.15,6.6) {کیلوگرم در ثانیه}; \node[note] at (3.6,6.6) {گرم شدن، درجه};
+  \node[blkLoad, minimum width=20mm] (m) at (13.4,3.2) {جریان‌سنج\\$3.9$};
+  \draw[flow, draw=cWind] (m) -- (11.4,3.2);
+\end{tikzpicture}}
+\end{document}

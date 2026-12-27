@@ -1,0 +1,380 @@
+fault 900 open: bus=5505.27, bus_ll=4767.7, far3=4832.67, far_ll=4185.22, regional=3936.48
+fault 900 closed: bus=7861.12, bus_ll=6807.93, far3=6539.41, far_ll=5663.3, regional=3936.48
+fault 1000 open: bus=5704.72, bus_ll=4940.44, far3=4984.74, far_ll=4316.91, regional=4373.87
+fault 1000 closed: bus=8274.21, bus_ll=7165.68, far3=6819.47, far_ll=5905.84, regional=4373.87
+fault 1500 open: bus=6400.38, bus_ll=5542.89, far3=5503.88, far_ll=4766.5, regional=6560.8
+fault 1500 closed: bus=9822.71, bus_ll=8506.72, far3=7822.22, far_ll=6774.24, regional=6560.8
+far end WS1: z=0.625349, r=0.425057, x=0.45868, min_ll=4185.22
+feeder WS1: head=11728, head_open=7141.31, far_weak=4832.67, load=405.158
+far end WS2: z=0.634605, r=0.451144, x=0.44631, min_ll=4195.21
+feeder WS2: head=11728, head_open=7141.31, far_weak=4844.21, load=405.158
+far end WS3: z=0.76198, r=0.546909, x=0.53057, min_ll=4095.66
+feeder WS3: head=11728, head_open=7141.31, far_weak=4729.26, load=405.158
+far end PVF1: z=0.200655, r=0.128691, x=0.153952, min_ll=4561.76
+feeder PVF1: head=11728, head_open=7141.31, far_weak=5267.46, load=405.158
+far end PVF2: z=0.302155, r=0.229421, x=0.196632, min_ll=4502.53
+feeder PVF2: head=11833.8, head_open=7247.16, far_weak=5199.07, load=303.869
+far end PVF3: z=0.309832, r=0.219771, x=0.218396, min_ll=4476.71
+feeder PVF3: head=11833.8, head_open=7247.16, far_weak=5169.26, load=303.869
+resistance check: x=0.306684, z=0.30748
+one unit: rated=96.225, fault=105.848, times_grid=53.8957
+converters: half=1164.32, both=2328.65, half_batt=1356.77, both_batt=2713.55, pct_open=20.4098, hv=582.162, hv_batt=678.387
+relay sees head WS1: others=740.933, grid=5704.72, total=6445.66, own=423.39
+relay sees head PVF3: others=846.78, grid=5704.72, total=6551.51, own=317.543
+no grid: seen=740.933, t=1.77281, of_load=1.1, seen_night=211.695, ws2=423.39, seen_all=1905.26, t_all=0.516293
+sequence of one phase: i0=100, i1=100, i2=100
+sequence line-line: i0=0, i1=173.205, i2=173.205
+slg: z1=3.33979, three=5704.72, ll=4940.44, solid=6585.31, ner=399.527, three_r=142.8
+slg fault resistance 0: a=399.527
+slg fault resistance 10: a=330.357
+slg fault resistance 50: a=195.125
+slg fault resistance 100: a=129.058
+slg fault resistance 430: a=39.8916
+LL through Yd: a=-0.5, b=1, c=-0.5, _=1
+capacitive WS1: c=1.116, a=20.0396
+capacitive WS2: c=1.041, a=18.6928
+capacitive WS3: c=1.224, a=21.9789
+capacitive PVF1: c=0.3995, a=7.17367
+capacitive PVF2: c=0.4025, a=7.22754
+capacitive PVF3: c=0.48565, a=8.72063
+capacitive half A: a=47.453, times=8.42939
+capacitive half B: a=36.3801, times=10.995
+earth fault total: a=402.805, healthy=1.73205
+solid screen: solid=6585.31
+ct feeder: isec=20.8333, steady=93.75, need=187.5, knee=200
+ct feeder small: isec=20.8333, steady=93.75, need=187.5, knee=100
+ct incomer: isec=7.8125, steady=50.7812, need=101.562, knee=200
+burden leads: r=1.84, va1=1.84, va5=46, total1=2.34, total5=46.5
+offset X/R 5: tau=15.9155, kappa=1.55784, size=6
+offset X/R 14: tau=44.5634, kappa=1.81098, size=15
+offset X/R 20: tau=63.662, kappa=1.86349, size=21
+offset X/R 40: tau=127.324, kappa=1.92919, size=41
+core flux 3 ms: k=0.102437
+core flux 5 ms: k=0.48588
+core flux 8.5 ms: k=1.97714
+core flux 10 ms: k=2.81406
+core flux 20 ms: k=5.06248
+core flux 60 ms: k=10.3575
+core flux 70 ms: k=11.0897
+core of factor two: ms=8.55
+two relays: p=0.0002, per=5000
+common cause 0.05: p=0.00069, times=3.45
+common cause 0.1: p=0.00118, times=5.9
+common cause 0.2: p=0.00216, times=10.8
+performance: dep=0.975, sec=0.95122
+hidden 1: bare=1, watched=0.2
+hidden 2: bare=2, watched=0.4
+hidden 4: bare=4, watched=0.8
+hidden 6: bare=6, watched=1.2
+hidden 8: bare=8, watched=1.6
+dc fault: a=3142.86, v=110
+coil: w=550
+feeder load rated: a=384.9, need=461.88
+feeder load 0.95: a=405.158, need=486.19
+feeder load 0.90: a=427.667, need=513.2
+feeder load by plant share: a=368.326, need=465.254
+window feeder: load=405.158, fmin=4095.66, lo=486.19, hi=2730.44, pick=500, inside=1
+window incomer: load=1160.23, fmin=4767.7, lo=1392.27, hi=3178.47, pick=1600, inside=1
+window hv: load=290.056, fmin=1376.32, lo=348.068, hi=917.545, pick=400, inside=1
+incomer load: rated=1102.21, over=1212.44, low=1160.23, over_low=1276.25, ratio=1.37904
+reset: at95=475, at480=456
+backup far closed: ll=2745.96, top=1830.64, hv=792.691, hv_top=528.461
+tms need: incomer=0.11172, hv=0.194332, hv_3ph=0.180247
+grade head 3ph 900 open: f_ka=6.2462, tf=0.270273, i_ka=5.50527, ti=0.67141, h=1376.32, th=1.11902, m1=0.401137, m2=0.447607
+grade head LL 900 open: f_ka=5.40937, tf=0.287015, i_ka=4.7677, ti=0.760959, h=1376.32, th=1.11902, m1=0.473944, m2=0.358058
+grade far 3ph 900 open: f_ka=4.83267, tf=0.30162, i_ka=4.83267, ti=0.751539, h=1208.17, th=1.25257, m1=0.449919, m2=0.501026
+grade far LL 900 open: f_ka=4.18522, tf=0.322507, i_ka=4.18522, ti=0.865212, h=1208.17, th=1.25257, m1=0.542705, m2=0.387354
+grade head 3ph 900 closed: f_ka=9.76638, tf=0.228594, i_ka=3.93056, ti=0.926227, h=982.641, th=1.54371, m1=0.697633, m2=0.617484
+grade head LL 900 closed: f_ka=8.45793, tf=0.240569, i_ka=3.40397, ti=1.1043, h=982.641, th=1.54371, m1=0.863727, m2=0.439415
+grade far 3ph 900 closed: f_ka=6.53941, tf=0.265328, i_ka=3.26971, ti=1.16694, h=817.427, th=1.94491, m1=0.901615, m2=0.777962
+grade far LL 900 closed: f_ka=5.6633, tf=0.28146, i_ka=2.83165, ti=1.46309, h=817.427, th=1.94491, m1=1.18163, m2=0.481815
+grade head 3ph 1000 open: f_ka=6.44566, tf=0.266866, i_ka=5.70472, ti=0.652381, h=1426.18, th=1.0873, m1=0.385515, m2=0.434921
+grade head LL 1000 open: f_ka=5.5821, tf=0.283186, i_ka=4.94044, ti=0.736676, h=1426.18, th=1.0873, m1=0.453489, m2=0.350626
+grade far 3ph 1000 open: f_ka=4.98474, tf=0.297464, i_ka=4.98474, ti=0.730822, h=1246.19, th=1.21804, m1=0.433358, m2=0.487215
+grade far LL 1000 open: f_ka=4.31691, tf=0.317773, i_ka=4.31691, ti=0.837944, h=1246.19, th=1.21804, m1=0.520171, m2=0.380093
+grade head 3ph 1000 closed: f_ka=10.1795, tf=0.225357, i_ka=4.13711, ti=0.875844, h=1034.28, th=1.45974, m1=0.650487, m2=0.583896
+grade head LL 1000 closed: f_ka=8.81568, tf=0.236997, i_ka=3.58284, ti=1.03361, h=1034.28, th=1.45974, m1=0.796613, m2=0.42613
+grade far 3ph 1000 closed: f_ka=6.81947, tf=0.26096, i_ka=3.40974, ti=1.10181, h=852.434, th=1.83634, m1=0.840846, m2=0.734537
+grade far LL 1000 closed: f_ka=5.90584, tf=0.276563, i_ka=2.95292, ti=1.3624, h=852.434, th=1.83634, m1=1.08583, m2=0.473946
+grade head 3ph 1500 open: f_ka=7.14131, tf=0.256315, i_ka=6.40038, ti=0.597545, h=1600.09, th=0.995908, m1=0.34123, m2=0.398363
+grade head LL 1500 open: f_ka=6.18456, tf=0.271366, i_ka=5.54289, ti=0.667684, h=1600.09, th=0.995908, m1=0.396318, m2=0.328224
+grade far 3ph 1500 open: f_ka=5.50388, tf=0.284893, i_ka=5.50388, ti=0.671549, h=1375.97, th=1.11925, m1=0.386656, m2=0.447699
+grade far LL 1500 open: f_ka=4.7665, tf=0.303507, i_ka=4.7665, ti=0.761137, h=1375.97, th=1.11925, m1=0.45763, m2=0.358111
+grade head 3ph 1500 closed: f_ka=11.728, tf=0.214935, i_ka=4.91136, ti=0.740597, h=1227.84, th=1.23433, m1=0.525662, m2=0.493731
+grade head LL 1500 closed: f_ka=10.1567, tf=0.225529, i_ka=4.25336, ti=0.850782, h=1227.84, th=1.23433, m1=0.625252, m2=0.383547
+grade far 3ph 1500 closed: f_ka=7.82222, tf=0.247599, i_ka=3.91111, ti=0.931415, h=977.777, th=1.55236, m1=0.683816, m2=0.620943
+grade far LL 1500 closed: f_ka=6.77424, tf=0.261643, i_ka=3.38712, ti=1.11166, h=977.777, th=1.55236, m1=0.850013, m2=0.440701
+least margins: feeder_incomer=0.34123, incomer_hv=0.328224
+feeder old 480: t=0.252335
+feeder new 500: t=0.256315
+hv 3 kA to ratio: ex_t=0.383719, m=6
+curve at 2: si=1.0029, vi=1.35, ei=2.66667
+curve at 5: si=0.427972, vi=0.3375, ei=0.333333
+curve at 10: si=0.29706, vi=0.15, ei=0.0808081
+curve at 20: si=0.226736, vi=0.0710526, ei=0.0200501
+margins c=1.0 converters=True: feeder_incomer=0.34123, at=1500 False, incomer_hv=0.328224
+margins c=1.0 converters=False: feeder_incomer=0.329922, at=1500 False, incomer_hv=0.328224
+margins c=1.1 converters=True: feeder_incomer=0.310487, at=1500 False, incomer_hv=0.31143
+margins c=1.1 converters=False: feeder_incomer=0.300841, at=1500 False, incomer_hv=0.31143
+quiet night: feeder=0.267623, incomer=0.597545, margin=0.329922
+hv step 3: inc=5542.89, ti=0.667684, hv=1600.09, one=4.97954, tms=0.194332
+earth grading: sens=10, rf=428.714, margin=0.91, joule=11.424, full=76.16
+standby coupler closed: fault=800, each=400, seen_feeder=800
+cbct: res600=0.0666667, res100=0.4, sb=80
+sympathetic 1.1: a=423.39, t=inf
+sympathetic 1.3: a=500.37, t=945.693
+sympathetic 1.5: a=577.35, t=4.85949
+screen 400 A: ka=0.4, holds=156.563
+screen 800 A: ka=0.8, holds=39.1407
+screen double open: ka=5.54289, holds=0.815334
+screen double closed: ka=8.50672, holds=0.346166
+double 900 False: ka=4.7677, all=5.40937, t=0.287015, clear=0.347015, holds=0.856081, need=22.2836
+double 1000 False: ka=4.94044, all=5.5821, t=0.283186, clear=0.343186, holds=0.803919, need=22.8679
+double 1500 False: ka=5.54289, all=6.18456, t=0.271366, clear=0.331366, holds=0.654924, need=24.8958
+double 900 True: ka=6.80793, all=8.45793, t=0.240569, clear=0.300569, holds=0.350171, need=32.4265
+double 1000 True: ka=7.16568, all=8.81568, t=0.236997, clear=0.296997, holds=0.322327, need=33.5966
+double 1500 True: ka=8.50672, all=10.1567, t=0.225529, clear=0.285529, holds=0.242829, need=37.9527
+screen open c=1.0: ka=6.71789, h35=0.555063, h50=1.13278, main=0.331366, bf=0.481366, inc_ka=5.54289, inc_relay=0.667684, incomer=0.727684, mm_main=27.0428, mm_bf=32.5938, mm_inc=40.0745
+screen one transformer c=1.0: ka=7.89289, h35=0.402102, h50=0.820616, main=0.315604, bf=0.465604, inc_ka=5.54289, inc_relay=0.667684, incomer=0.727684, mm_main=31.0078, mm_bf=37.6624, mm_inc=47.0838
+screen both c=1.0: ka=10.8567, h35=0.212525, h50=0.433725, main=0.285529, bf=0.435529, inc_ka=4.25336, inc_relay=0.850782, incomer=0.910782, mm_main=40.5684, mm_bf=50.1039, mm_inc=72.4552
+screen open c=1.1: ka=7.27218, h35=0.473673, h50=0.96668, main=0.322184, bf=0.472184, inc_ka=6.09718, inc_relay=0.619523, incomer=0.679523, mm_main=28.8656, mm_bf=34.9449, mm_inc=41.9209
+screen one transformer c=1.1: ka=8.44718, h35=0.351063, h50=0.716454, main=0.308494, bf=0.458494, inc_ka=6.09718, inc_relay=0.619523, incomer=0.679523, mm_main=32.8095, mm_bf=39.9984, mm_inc=48.6943
+screen both c=1.1: ka=11.7074, h35=0.182763, h50=0.372985, main=0.279484, bf=0.429484, inc_ka=4.6787, inc_relay=0.77447, incomer=0.83447, mm_main=43.2815, mm_bf=53.6534, mm_inc=74.7876
+screen both no battery: ka=10.5234, h35=0.226202
+one feeder, sum of the phases: one=200.132, two=400.264, sensor=55.4289
+withstand head closed: ka=11.728, holds=25.4971, tf=0.274935, tb=0.800597, need_f=65.4199, need_b=111.635
+withstand 400 closed: ka=9.82271, holds=14.6525, tf=0.288139, tb=0.800597, need_f=56.0925, need_b=93.4998
+withstand 240 closed: ka=8.38921, holds=7.23163, tf=0.301285, tb=0.923182, need_f=48.9871, need_b=85.7505
+replica 386: cold=78.9182, warm=40.7028
+replica 420: cold=53.9422, warm=24.2241
+replica 500: cold=30.5486, warm=11.7783
+replica 600: cold=18.8502, warm=6.68695
+replica pre: pct=69.2072
+lv fault weak far: grid=1205.46, conv=0, share=21.8965, total=1205.46, feeder=0.788465, slg=695.974, lv_ka=57.6526
+lv fault first far: grid=1214.76, conv=0, share=21.2939, total=1214.76, feeder=0.781582, slg=701.342, lv_ka=58.0972
+lv fault strong near: grid=1266.2, conv=146.58, share=19.7831, total=1412.78, feeder=0.666941, slg=815.666, lv_ka=67.5675
+lv fault strong near closed: grid=1359.93, conv=263.777, share=13.8447, total=1623.71, feeder=0.587327, slg=937.447, lv_ka=77.6555
+unit window 0.30: lo=0.35, hi=0.366941
+unit window 0.25: lo=0.3, hi=0.416941
+unit window closed: lo=0.3, hi=0.337327, margin=0.237327
+unit and WS1 open: ka=1.41278, t500=0.666941, margin=0.316941, margin_11=0.265505, no_conv=0.396387, t400=0.547772, margin400=0.197772
+unit and WS1 closed: ka=1.62371, t500=0.587327, margin=0.237327, margin_11=0.19934, no_conv=0.342618, t400=0.492675, margin400=0.142675
+unit and WS2 open: ka=1.4144, t500=0.666198, margin=0.316198, margin_11=0.264871, no_conv=0.395459, t400=0.547268, margin400=0.197268
+unit and WS2 closed: ka=1.62571, t500=0.586706, margin=0.236706, margin_11=0.198796, no_conv=0.341758, t400=0.492236, margin400=0.142236
+unit and WS3 open: ka=1.41192, t500=0.667335, margin=0.317335, margin_11=0.265841, no_conv=0.396879, t400=0.548039, margin400=0.198039
+unit and WS3 closed: ka=1.62265, t500=0.587656, margin=0.237656, margin_11=0.199628, no_conv=0.343074, t400=0.492908, margin400=0.142908
+unit and PVF1 open: ka=1.42166, t500=0.662898, margin=0.312898, margin_11=0.262054, no_conv=0.391338, t400=0.545029, margin400=0.195029
+unit and PVF1 closed: ka=1.63468, t500=0.583947, margin=0.233947, margin_11=0.196378, no_conv=0.33794, t400=0.490284, margin400=0.140284
+unit and PVF2 open: ka=1.4431, t500=0.65344, margin=0.30344, margin_11=0.25461, no_conv=0.391135, t400=0.538591, margin400=0.188591
+unit and PVF2 closed: ka=1.64988, t500=0.579366, margin=0.229366, margin_11=0.192657, no_conv=0.337753, t400=0.487036, margin400=0.137036
+unit and PVF3 open: ka=1.43471, t500=0.657092, margin=0.307092, margin_11=0.25774, no_conv=0.395825, t400=0.541081, margin400=0.191081
+unit and PVF3 closed: ka=1.63958, t500=0.582459, margin=0.232459, margin_11=0.195374, no_conv=0.342099, t400=0.48923, margin400=0.13923
+unit relay sees: ka=1.67268, ratio=1.31526, top=2730.44
+unit inrush: peak=1154.7, fundamental=319.252, at_035=224.973, below_125=0.937666, at_035_slow=267.998, below_slow=1.87533, inst=6.89112, low_load=121.547, load=101.29
+unit relay: rated=96.225, pick=125.093, inrush=1154.7, inst=2174.48, fmin=4095.66, top=2730.44
+four LV fault: ka=1.41278, lv=0.05, unit=0.35, feeder=0.666941, incomer=0, m_uf=0.316941, m_fi=0
+four HV fault at the unit, weak: ka=4.09566, lv=0, unit=0.03, feeder=0.325895, incomer=0.885315, m_uf=0.295895, m_fi=0.55942
+four HV fault at the unit, strong: ka=6.7537, lv=0, unit=0.03, feeder=0.261957, incomer=0.626135, m_uf=0.231957, m_fi=0.364178
+four cable far end, weak: ka=4.09566, lv=0, unit=0, feeder=0.325895, incomer=0.885315, m_uf=0, m_fi=0.55942
+four bus side of feeder, strong: ka=7.14131, lv=0, unit=0, feeder=0.256315, incomer=0.597545, m_uf=0, m_fi=0.34123
+fuse unit 1.0: rated=17.4955, inrush=209.946, fuse=26.2432
+fuse unit 2.5: rated=43.7387, inrush=524.864, fuse=65.608
+fuse unit 5.5: rated=96.225, inrush=1154.7, fuse=144.338
+bus fault: ka=6.40038, slow=0.597545, slow_all=0.657545, fast=0.16, ratio=0.243329
+high impedance: v=112.5, set=135, knee=270
+inrush share: fundamental=0.27648, rms=0.415941, peak=2771.28, relay=766.205, rms_a=1152.69
+inrush feeder 0.2: i0=766.205, way=2.61325, trip=0
+inrush feeder 0.5: i0=766.205, way=6.52853, trip=0
+inrush feeder 1.0: i0=766.205, way=13.054, trip=0
+inrush feeder 2.0: i0=766.205, way=26.1049, trip=0
+steady feeder: t=1.63296
+inrush feeder rms 0.2: i0=1152.69, way=10.0279, trip=0
+inrush feeder rms 0.5: i0=1152.69, way=25.0608, trip=0
+inrush feeder rms 1.0: i0=1152.69, way=50.1156, trip=0
+inrush feeder rms 2.0: i0=1152.69, way=100, trip=1.5911
+steady feeder rms: t=0.831098
+inrush feeder all in phase 0.2: i0=1277.01, way=12.6459, trip=0
+inrush feeder all in phase 0.5: i0=1277.01, way=31.6047, trip=0
+inrush feeder all in phase 1.0: i0=1277.01, way=63.2026, trip=0
+inrush feeder all in phase 2.0: i0=1277.01, way=100.002, trip=1.0168
+steady feeder all in phase: t=0.739556
+inrush hv 0.2: i0=467.252, way=0.173237, trip=0
+inrush hv 0.5: i0=467.252, way=0.432258, trip=0
+inrush hv 1.0: i0=467.252, way=0.86396, trip=0
+inrush hv 2.0: i0=467.252, way=1.72736, trip=0
+steady hv: t=8.99481
+through fault: pu=5.80684
+spill 1.00: spill=0.127, bias=0.48095
+spill 2.00: spill=0.254, bias=0.7619
+spill 4.00: spill=0.508, bias=1.3238
+spill 5.81: spill=0.737469, bias=1.83143
+flat trips from: pu=1.5748
+ref 0.1: fault=40, line=0.209524, ref=3.62906
+ref 0.2: fault=80, line=0.838095, ref=7.25812
+ref 0.4: fault=160, line=3.35238, ref=14.5162
+ref 0.5: fault=200, line=5.2381, ref=18.1453
+ref 0.75: fault=300, line=11.7857, ref=27.2179
+ref 0.8: fault=320, line=13.4095, ref=29.0325
+ref 1.0: fault=400, line=20.9524, ref=36.2906
+ref reach: ref=0.137777, diff=0.977008
+second harmonic 90: pct=82.5872
+second harmonic 120: pct=70.502
+second harmonic 180: pct=42.4413
+second harmonic 240: pct=17.1327
+second harmonic of an offset fault, cycle 1: pct=5.76063
+second harmonic of an offset fault, cycle 2: pct=3.68105
+polarity: right=0, wrong=0.634921, bias=0.295238, trips_from=0.117647, mva=7.41176
+line z: z=2.94829, z1=2.35863, z2=7.12433, z3=12.9708
+arc shift: arc_r=2, x=2.2592
+directional: t1=7240, t2=4911.36, tt1=0.548074, tt2=0.740597, margin=0.192523
+directional with battery: t1=7624.9, t2=4911.36, tt1=0.529617, tt2=0.740597, margin=0.21098
+line fault currents: from_grid=6.5608, from_plant=582.162, rated=529.238, full=437.4, ratio=1.33096
+asymmetry 0.5: deg=4.5, a=34.3445
+asymmetry 1: deg=9, a=68.636
+asymmetry 2: deg=18, a=136.849
+asymmetry 4: deg=36, a=270.328
+asymmetry limit: ms=2.9369
+charging line: a=1.5, cable=33.8063, cable20=95.7686
+transfer trip: ms=105, one=8.76, two=31.536
+bf: normal=90, backup=240
+bf open 31: need=111
+bf open 42: need=122
+bf open 60: need=140
+bf arc at 60: need=140
+uv 0.8 0.2: env=0.0314815, ok=0
+uv 0.8 2.0: env=0.85, ok=1
+uv 0.3 0.1: env=0, ok=0
+uv 0.2 0.3: env=0.0944444, ok=0
+uv 0.3 1.0: env=0.535185, ok=1
+rocof 2.0 0.1: hz=1.25
+rocof 2.0 0.02: hz=0.25
+rocof 2.0 0.01: hz=0.125
+rocof 4.0 0.3: hz=1.875
+reclose 0.1 0.5: deg=18
+reclose 0.5 0.5: deg=90
+reclose 1.0 0.5: deg=180
+reclose 0.5 1.0: deg=180
+advance angle: deg=2.88
+locator 1.0: x=0.101, one_x=1, err=0
+locator 2.5: x=0.25684, one_x=2.54297, err=42.9703
+locator 3.5: x=0.3682, one_x=3.64554, err=145.545
+locator 4.28: x=0.45868, one_x=4.54139, err=261.386
+locator infeed: ratio=1.02117, zf=3.81051, pct=6.35085
+board: z=24.4374, ka=9.45027
+lv run 0: a=9411.8, trips=1
+lv run 10: a=1968.94, trips=1
+lv run 30: a=693.181, trips=1
+lv run 50: a=419.68, trips=1
+lv run 60: a=350.484, trips=1
+lv run 70: a=300.867, trips=0
+zs limit: ohm=0.71875
+longest transformer: a=9450.27, c32=65.7767, b32=132.171, c10=132.394, c32_6=98.665
+longest diesel first: a=1503.5, c32=64.8434, b32=131.994, c10=132.457, c32_6=97.2651
+longest diesel transient: a=902.1, c32=62.0237, b32=130.632, c10=131.929, c32_6=93.0356
+longest diesel boosted: a=541.3, c32=53.4182, b32=126.772, c10=130.45, c32_6=80.1272
+longest diesel steady: a=90.2, c32=0, b32=0, c10=0, c32_6=0
+diesel loop by hand: per_m=0.0108283, xs=0.425926, limit=0.71875, rl=0.578955, m=53.4667, resistive_c32=27.0424, resistive_c10=108.17, resistive_c32_6=40.5636, resistive_b32=93.4193
+main breaker: inst=4000, sel=1
+diesel main: rated=180.4, boost=541.3, instant10=1804
+string fuse: low=20.97, back=265.62, two=13.98, three=27.96, share=1.06636
+box fault: feeder=5592, own=279.6
+insulation 40: k=95.2381, ma=13.65
+insulation 20: k=47.619, ma=27.3
+insulation 2: k=4.7619, ma=273
+wenner 1: rho=199.805
+wenner 2: rho=179.699
+wenner 4: rho=128.177
+wenner 8: rho=120.637
+wenner 16: rho=155.823
+wenner 32: rho=164.871
+grid: r=47.2035, rg=0.856933, part1=0.794433, part2=0.0625, double=0.825683, area4=0.459716
+earth circuit: z1_grid=11.616, z1=14.44, z0_grid=16.2624, z0_line=8.472, z0=24.7344, zt=29.8697
+earth fault 900 n0: total=2859.89, far=2859.89, local=0, soil=1143.95, gpr=980.292, zz=35.576
+earth fault 900 n1: total=3772.47, far=1721.77, local=2050.7, soil=688.709, gpr=590.177, zz=16.237
+earth fault 900 n2: total=4165.48, far=1231.63, local=2933.85, soil=492.654, gpr=422.171, zz=10.519
+earth fault 900 n0 bound: total=3198.88, far=3198.88, local=4.54747e-13, soil=1279.55, gpr=1096.49, zz=27.104
+earth fault 900 n1 bound: total=3903.02, far=2046.24, local=1856.78, soil=818.498, gpr=701.398, zz=14.2099
+earth fault 900 n2 bound: total=4234.13, far=1504.23, local=2729.9, soil=601.693, gpr=515.61, zz=9.62905
+earth fault 1000 n0: total=3116.49, far=3116.49, local=0, soil=1246.6, gpr=1068.25, zz=32.8656
+earth fault 1000 n1: total=4072.22, far=1938.87, local=2133.34, soil=775.55, gpr=664.594, zz=15.6481
+earth fault 1000 n2: total=4503.74, far=1407.16, local=3096.59, soil=562.863, gpr=482.336, zz=10.2686
+earth fault 1000 n0 bound: total=3523.38, far=3523.38, local=0, soil=1409.35, gpr=1207.72, zz=24.3936
+earth fault 1000 n1 bound: total=4239.9, far=2333.89, local=1906.01, soil=933.555, gpr=799.994, zz=13.4277
+earth fault 1000 n2 bound: total=4594.72, far=1744.83, local=2849.89, soil=697.933, gpr=598.082, zz=9.26339
+earth fault 1500 n0: total=4264.35, far=4264.35, local=0, soil=1705.74, gpr=1461.71, zz=24.7344
+earth fault 1500 n1: total=5390.93, far=2948.96, local=2441.96, soil=1179.58, gpr=1010.82, zz=13.5303
+earth fault 1500 n2: total=5986.33, far=2253.76, local=3732.57, soil=901.504, gpr=772.529, zz=9.31212
+earth fault 1500 n0 bound: total=5064.66, far=5064.66, local=0, soil=2025.86, gpr=1736.03, zz=16.2624
+earth fault 1500 n1 bound: total=5801.39, far=3756.3, local=2045.1, soil=1502.52, gpr=1287.56, zz=10.5296
+earth fault 1500 n2 bound: total=6235.63, far=2985.14, local=3250.49, soil=1194.06, gpr=1023.23, zz=7.78519
+line earth fault 0: from_plant=2441.96
+line earth fault 0.5: from_plant=2208.69
+line earth fault 1: from_plant=1965.07
+conductor: total=5986.33, mm_1500=41.8625, mm_315=220.28, mm_315_3=381.536
+rod: r=44.7231, ten=4.47231
+joined: rg=0.856933, turbines=0.416667, all=0.280351
+hemisphere: r=47.7465, half_at=1, step=66.6667, step10=0.454545, one_kA=47.7465
+body soil: foot=468.75, touch=405.063, step=258.065
+body wet gravel: foot=3125, touch=195.122, step=68.9655
+body rock: foot=9375, touch=87.9121, step=25.3165
+tolerable touch soil: ma=164.049, v=200.96, pct=13.7483, pct_one=19.897, pct_bound=11.5827
+tolerable touch wet gravel: ma=164.049, v=410.122, pct=28.0578, pct_one=40.6061, pct_bound=23.6382
+tolerable touch rock: ma=164.049, v=902.268, pct=61.7271, pct_one=89.3335, pct_bound=52.0039
+fall 0.2: ohm=15.1595, true=15.9155, pct=-4.75
+fall 0.4: ohm=15.6237, true=15.9155, pct=-1.83333
+fall 0.5: ohm=15.7563, true=15.9155, pct=-1
+fall 0.618: ohm=15.9154, true=15.9155, pct=-0.00032193
+fall 0.7: ohm=16.0595, true=15.9155, pct=0.904762
+fall 0.8: ohm=16.3532, true=15.9155, pct=2.75
+fall 0.9: ohm=17.171, true=15.9155, pct=7.88889
+golden: x=0.618034
+turbine strikes: km2=0.865901, n=1.7318, all=20.7816, life=519.541, b1=5.19541, b2=10.3908, b5=25.977, radius=525
+building: m2=3585.56, n=0.00717111, years=139.448
+mast 30 m: n=0.0508938
+sphere 20: ground=20, at8=4
+sphere 30: ground=28.2843, at8=7.88819
+sphere 45: ground=37.4166, at8=11.8041
+sphere 60: ground=44.7214, at8=14.7881
+down 16: linear=194.746, real=292.558
+down 25: linear=79.7681, real=93.687
+down 35: linear=40.698, real=44.1334
+down 50: linear=19.942, real=20.7443
+down 70: linear=10.1745, real=10.3807
+risk 1: r=7.17111e-06
+risk 0.2: r=1.43422e-06
+risk 0.05: r=3.58556e-07
+risk 0.01: r=7.17111e-08
+share 1: ka=50, wire=12.5
+share 2: ka=25, wire=6.25
+share 3: ka=16.6667, wire=4.16667
+share 4: ka=12.5, wire=3.125
+lead 0.3: induced=1.8, direct=4.5
+lead 0.5: induced=2, direct=6.5
+lead 1.0: induced=2.5, direct=11.5
+lead 2.0: induced=3.5, direct=21.5
+arrester 5: kv=363.333, margin=1.78899
+arrester 15: kv=430, margin=1.51163
+arrester 30: kv=530, margin=1.22642
+arrester 32: kv=543.333, margin=1.19632
+arrester 40: kv=596.667, margin=1.08939
+arrester limit: m=31.75
+tov: phase=20.7846, res=58.1969, full=100.8, m1=2.92112, m2=1.68651
+loop edges: kv=4.744
+loop half: kv=1.184
+loop tray: kv=0.12
+arc 1.0: cal=8, m=1.1748
+arc 0.61: cal=4.88, m=0.917552
+arc 0.5: cal=4, m=0.830713
+arc 0.2: cal=1.6, m=0.525389
+arc 0.16: cal=1.28, m=0.469922
+arc 0.08: cal=0.64, m=0.332285
+arc bus: slow=0.657545, cal=5.26036, m=0.952639, m_fast=0.469922
+injection 2: expect=1.0029, lo=0.942729, hi=1.06308
+injection 5: expect=0.427972, lo=0.393692, hi=0.462252
+injection 10: expect=0.29706, lo=0.264089, hi=0.33003
+injection 20: expect=0.226736, lo=0.194468, hi=0.259003
+wires 0.0005: n=0.9, none=40.657
+wires 0.001: n=1.8, none=16.5299
+wires 0.002: n=3.6, none=2.73237
+trace: z=0.509469, r=0.3289, x=0.38908, three=5089.72, three_weak=4930.93, ll=4270.31, tf=0.319416, ti=0.847301, th=1.22992, earth=394.641, km=3.68
+events: op51n=0.503, trip=0.505, bf=0.655, open=0.716, dur=0.716, since=0.151

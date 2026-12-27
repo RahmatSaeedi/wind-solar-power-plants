@@ -1,0 +1,16 @@
+% Chapter 46 (rewrite 2026-12) - temperature rise of the busbar joint against current
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=72mm, xmin=600, xmax=1700, ymin=0, ymax=100, xtick={600,800,...,1600}, xlabel={جریان (\babelsublr{A})}, ylabel={افزایش دما (\babelsublr{K})}]
+  \addplot[draw=cWind!60, line width=0.5pt] table[x=i, y=lo, col sep=comma] {data/ch46-r-rise.csv};
+  \addplot[draw=cWind!60, line width=0.5pt] table[x=i, y=hi, col sep=comma] {data/ch46-r-rise.csv};
+  \addplot[sWind] table[x=i, y=k, col sep=comma] {data/ch46-r-rise.csv};
+  \draw[sLimit] (axis cs:600,65) -- (axis cs:1700,65);
+  \addplot[only marks, mark=*, mark size=2.6pt, cInk] coordinates {(1250,55)}; \draw[draw=cLoss, line width=0.8pt, densely dotted] (axis cs:600,60) -- (axis cs:1700,60); \node[note, text=cInk, anchor=north west] at (axis cs:620,59) {در اتاق ما: $60$}; \addplot[only marks, mark=o, mark size=3pt, line width=1pt, cLoss] coordinates {(1600,85.8)};
+  \addplot[only marks, mark=square*, mark size=2.2pt, cPV] coordinates {(1212,52.0) (1276,57.1)};
+  \node[note, text=cInk, anchor=south west] at (axis cs:620,65) {حد: $65$};
+  \draw[flowinfo] (axis cs:1330,25) -- (axis cs:1254,52.6); \node[note, text=cInk, anchor=west] at (axis cs:1320,23) {آزموده: $1250$}; \node[note, text=cInk, anchor=east] at (axis cs:1575,88) {سفارش، اگر مس همان باشد}; \node[note, text=cInk, anchor=south east] at (axis cs:1200,51) {نیاز عادی}; \draw[flowinfo] (axis cs:1400,40) -- (axis cs:1285,55.7); \node[note, text=cInk, anchor=west] at (axis cs:1390,38) {بدترین نیاز: $1276$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

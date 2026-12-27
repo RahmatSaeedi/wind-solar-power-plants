@@ -1,0 +1,13 @@
+% Chapter 53 (rewrite 2026-12) - studio: wind of the week and the two plans
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=128mm, height=78mm, xmin=0, xmax=7, ymin=-7.5, ymax=18.5, xtick={0.5,1.5,2.5,3.5,4.5,5.5,6.5}, xticklabels={دوشنبه,سه‌شنبه,چهارشنبه,پنجشنبه,جمعه,شنبه,یکشنبه}, xticklabel style={text=cInk, font=\footnotesize}, ytick={0,5,10,15}, ylabel={باد در ارتفاع محور ($\text{m/s}$)}, xmajorgrids=false]
+    \addplot[sWind] table[x=h, y=v, col sep=comma] {data/ch53-r-week.csv};
+    \draw[sLimit] (axis cs:0,10) -- (axis cs:7,10); \node[note, text=cInk, anchor=south east] at (axis cs:7,10) {حد بالابری}; \draw[sLimit] (axis cs:0,15) -- (axis cs:7,15); \node[note, text=cInk, anchor=south east] at (axis cs:7,15) {حد ناسل باز};
+    \draw[draw=cLoss, fill=cLoss!30] (axis cs:0.25,-2.6) rectangle (axis cs:3.75,-0.7); \node[note, text=cInk] at (axis cs:2,-1.65) {برنامه ۱: ناسل باز};
+    \draw[draw=cInkB, fill=cInkB!12] (axis cs:0.75,-4.9) rectangle (axis cs:3.25,-3.0); \node[note, text=cInk] at (axis cs:2,-3.95) {ایستاده، ناسل بسته}; \draw[draw=cBESS, fill=cBESS!25] (axis cs:3.25,-4.9) rectangle (axis cs:5.75,-3.0); \node[note, text=cInk] at (axis cs:4.5,-3.95) {برنامه ۲: ناسل باز};
+    \draw[draw=cPV, fill=cPV!25] (axis cs:2.75,-7.2) rectangle (axis cs:7,-5.3); \node[note, text=cInk] at (axis cs:4.9,-6.25) {سرویس $\text{T1}$، سقف $57\ \mathrm{MW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

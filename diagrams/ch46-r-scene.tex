@@ -1,0 +1,26 @@
+% Chapter 46 (rewrite 2026-12) - one test sheet, two readings
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[draw=cInkB, line width=0.7pt, fill=cFill] (7.6,0) rectangle (13.6,5.4);
+  \node[font=\small\bfseries, text=cInk] at (10.6,4.95) {برگه آزمون تابلوی رله};
+  \node[text=cInk, anchor=east] at (13.3,4.1) {فرمان خرابی کلید \babelsublr{{}=WS1}};
+  \node[text=cInk, anchor=east] at (13.3,3.3) {چراغ قطع};
+  \node[text=cInk, anchor=west] at (7.9,3.3) {روشن};
+  \node[text=cInk, anchor=east] at (13.3,2.5) {کلیدها};
+  \node[text=cInk, anchor=west] at (7.9,2.5) {باز شدند};
+  \draw[cRule] (7.9,3.7) -- (13.3,3.7) (7.9,2.9) -- (13.3,2.9) (7.9,2.1) -- (13.3,2.1);
+  \node[text=cInk] at (10.6,1.4) {\textbf{نتیجه: قبول}};
+  \node[text=cInkB, anchor=east] at (13.3,0.55) {امضا: آزمونگر};
+  \node[font=\small\bfseries, text=cInk] at (3.1,4.95) {کدام کلیدها؟};
+  \draw[bus] (0,3.0) -- (2.7,3.0); \draw[bus] (3.5,3.0) -- (6.2,3.0);
+  \draw[sInk] (2.7,3.0) -- (2.85,3.0) (3.35,3.0) -- (3.5,3.0); \draw[draw=cInk, fill=white, line width=0.7pt] (2.85,2.75) rectangle (3.35,3.25);
+  \node[note] at (0.5,2.6) {نیمه \babelsublr{A}}; \node[note] at (5.7,2.6) {نیمه \babelsublr{B}};
+  \draw[sInk] (0.9,3.0) -- (0.9,4.4); \draw[draw=cInk, fill=cInk, line width=0.7pt] (0.65,3.45) rectangle (1.15,3.95);
+  \draw[sInk] (5.3,3.0) -- (5.3,3.45) (5.3,3.95) -- (5.3,4.4); \draw[draw=cLoss, fill=white, line width=1.4pt] (5.05,3.45) rectangle (5.55,3.95);
+  \draw[sInk] (1.7,3.0) -- (1.7,1.1); \draw[draw=cInk, fill=cInk, line width=0.7pt] (1.45,1.85) rectangle (1.95,2.35);
+  \node[note, text=cInk] at (1.7,0.75) {\babelsublr{WS1}، گیر کرده};
+  \node[note, text=cInk, anchor=west] at (1.2,3.7) {باید باز می‌شد}; \node[note, text=cInk, anchor=north] (o) at (4.6,1.95) {چرا این باز شد؟};
+  \draw[flowinfo] (o) -- (5.2,3.4);
+\end{tikzpicture}}
+\end{document}

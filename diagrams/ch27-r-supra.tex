@@ -1,0 +1,16 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmode=log, ymode=log, xmin=100, xmax=20000, ymin=0.002, ymax=60, width=116mm, height=62mm,
+      xlabel={بسامد، $\text{Hz}$}, ylabel={سهم جریانی که به شبکه می‌رود},
+      xtick={100,1000,10000}, xticklabels={100,1000,10000}, ytick={0.01,0.1,1,10}, yticklabels={0.01,0.1,1,10}]
+    \addplot[sLoad, solid] table[x=f, y=share, col sep=comma] {data/ch27-r-supra.csv};
+    \draw[cInkB, densely dashed] (axis cs:100,1) -- (axis cs:20000,1);
+    \fill[cInk] (axis cs:2500,0.195) circle (1.5pt) (axis cs:5000,0.0426) circle (1.5pt);
+    \node[note, anchor=west] at (axis cs:2700,0.24) {$2.5\ \text{kHz}$: $0.20$};
+    \node[note, anchor=west] at (axis cs:5400,0.055) {$5\ \text{kHz}$: $0.04$};
+    \node[note, anchor=west] at (axis cs:1250,24) {تشدید شینه با کابل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Chapter 16 (rewrite 2026-12). Numbers: companion/ch16/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xbar, width=104mm, height=82mm, xmin=0, xmax=46, ymin=0.3, ymax=9.7, xmajorgrids=true, ymajorgrids=false,
+      ytick={1,2,...,9}, yticklabels={دوازده سهم دیگر, باد: دسترس‌پذیری, باد: مدل دنباله, خورشید: تابش‌سنج, باد: منحنی توان, باد: از دکل تا توربین‌ها, باد: بادسنج و نصب, باد: تصحیح بلندمدت, تغییرپذیری سال‌به‌سال},
+      bar width=5mm, xlabel={سهم از واریانس یک سال (٪)}, y tick label style={text=cInk}]
+    \addplot[fill=cInkB!45, draw=none, bar shift=0pt] coordinates {(4.5,1) (40.0,9)};
+    \addplot[fill=cPV, draw=none, bar shift=0pt] coordinates {(1.8,4)};
+    \addplot[fill=cWind, draw=none, bar shift=0pt] coordinates {(1.6,2) (1.6,3) (6.5,5) (9.8,6) (10.8,7) (23.4,8)};
+    \node[note, text=cInk, anchor=west] at (axis cs:40.4,9) {$40.0$};
+    \node[note, text=cInk, anchor=west] at (axis cs:23.8,8) {$23.4$};
+    \node[note, text=cInk, anchor=west] at (axis cs:11.2,7) {$10.8$};
+    \node[note, text=cInk, anchor=west] at (axis cs:10.2,6) {$9.8$};
+    \node[note, text=cInk, anchor=west] at (axis cs:6.9,5) {$6.5$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.2,4) {$1.8$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.0,3) {$1.6$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.0,2) {$1.6$};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.9,1) {$4.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

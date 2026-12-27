@@ -1,0 +1,21 @@
+% Chapter 47 (rewrite 2026-12) - one moment in three joints
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, fill=cWind!9, line width=0.7pt] (2.2,0.9) rectangle (4.4,4.6);
+  \draw[cInkB, fill=cFill, line width=0.7pt] (0,-1.5) -- (0,-0.8) -- (2.0,0) -- (4.6,0) -- (6.6,-0.8) -- (6.6,-1.5) -- cycle;
+  \draw[cInkB, fill=cFill] (1.9,0.35) rectangle (4.7,0.62); \draw[cInkB, fill=cFill] (1.9,0.62) rectangle (4.7,0.9);
+  \draw[cInkB, fill=cRule] (1.9,0) rectangle (4.7,0.35);
+  \draw[cLoss, line width=1.2pt] (2.2,2.7) -- (4.4,2.7);
+  \foreach \x in {2.0,4.6}{\draw[cInk, line width=1.4pt] (\x,0.2) -- (\x,1.15);}
+  \foreach \x in {2.35,4.25}{\draw[cLoad, line width=1.4pt] (\x,-1.2) -- (\x,0.75);}
+  \draw[flow, line width=1.4pt] (1.4,5.1) .. controls (2.6,5.9) and (4.0,5.9) .. (5.2,5.1);
+  \node[note, text=cInk] at (3.3,6.1) {گشتاور طراحی، $184.6\ \text{MN}\,\text{m}$};
+  \foreach \y/\ya/\t in {3.3/2.7/{جوش محیطی: $11.9\ \text{kN}$ در هر میلی‌متر}, 1.7/0.8/{پیچ فلنج: $1375\ \text{kN}$}, 0.1/-0.3/{پیچ مهار: $1031\ \text{kN}$}, -1.4/-1.35/{فشار خاک: $181\ \text{kPa}$}}{
+    \node[draw=cRule, rounded corners=2pt, fill=white, anchor=west, minimum width=62mm, minimum height=8mm] (n) at (8.0,\y) {\t};}
+  \draw[cInkB, line width=0.5pt] (8.0,3.3) -- (4.4,2.7);
+  \draw[cInkB, line width=0.5pt] (8.0,1.7) -- (4.6,1.0);
+  \draw[cInkB, line width=0.5pt] (8.0,0.1) -- (4.25,-0.5);
+  \draw[cInkB, line width=0.5pt] (8.0,-1.4) -- (6.6,-1.5);
+\end{tikzpicture}}
+\end{document}

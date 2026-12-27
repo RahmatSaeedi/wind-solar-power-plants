@@ -1,0 +1,12 @@
+% Chapter 8 (rewrite) - load angle after a step of mechanical power; data: companion/ch08/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, xmin=0, xmax=3, ymin=35, ymax=60, xlabel={زمان، $\text{s}$}, ylabel={زاویه بار، درجه}]
+  \addplot[sInk] table[x=t, y=d, col sep=comma] {data/ch08-r-swing.csv};
+  \draw[sLimit] (axis cs:0,48.6) -- (axis cs:3,48.6);
+  \node[note, text=cInk, anchor=south west, fill=white, inner sep=1pt] at (axis cs:2.2,50.5) {تعادل تازه $48.6^\circ$};
+  \node[note, text=cInk, anchor=west] at (axis cs:0.4,56.2) {بیشینه $54.6^\circ$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

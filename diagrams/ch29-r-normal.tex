@@ -1,0 +1,17 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=54mm, xmin=26, xmax=54, ymin=0, ymax=1.2, axis y line=none, ymajorgrids=false, xlabel={مقاومت فشاری (MPa)}, clip=true]
+    \addplot[draw=none, fill=cLoss!45, domain=26:35, samples=40] {exp(-0.5*((x-40)/3.04)^2)} \closedcycle;
+    \addplot[sWind, domain=26:54, samples=120] {exp(-0.5*((x-40)/3.04)^2)};
+    \draw[cInk, line width=1pt] (axis cs:40,0) -- (axis cs:40,1.02);
+    \draw[cLoss, line width=1.2pt] (axis cs:35,0) -- (axis cs:35,0.55);
+    \node[note, text=cInk, anchor=south] at (axis cs:40,1.02) {میانگین};
+    \node[note, text=cInk, anchor=south east] at (axis cs:35.2,0.55) {مقاومت مشخصه $f_\text{ck}$};
+    \node[note, text=cInk, anchor=east] at (axis cs:32.2,0.2) {$5\,\%$ بتن};
+    \draw[cInkB, line width=0.5pt] (axis cs:32.3,0.18) -- (axis cs:33.8,0.05);
+    \draw[dimline] (axis cs:35,0.3) -- node[note, above, text=cInk] {$1.645\,\sigma$} (axis cs:40,0.3);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

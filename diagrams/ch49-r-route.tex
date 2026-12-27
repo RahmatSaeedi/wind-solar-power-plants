@@ -1,0 +1,15 @@
+% Chapter 49 (rewrite 2026-12) - cable CB09: drawing and trench (hidden)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=0.31mm, y=0.31mm]
+  \draw[sLimit] (0,0) -- (395,0);
+  \draw[sPV, solid] (0,-6) -- (150,-6) -- (150,-34.5) -- (205,-34.5) -- (205,-6) -- (395,-6);
+  \draw[draw=cInkB, fill=cFill, line width=0.7pt] (178,-13) ellipse [x radius=20, y radius=12]; \node[note, text=cInk] at (178,-13) {سنگ};
+  \draw[draw=cInkB, fill=cFill, line width=0.7pt] (-34,-14) rectangle (0,10); \node[note, text=cInk] at (-17,24) {ایستگاه};
+  \draw[draw=cInkB, fill=cFill, line width=0.7pt] (395,-12) rectangle (412,8); \node[note, text=cInk] at (404,24) {\babelsublr{CB09}};
+  \fill[cLoss] (243,-6) circle (4.5); \draw[flowinfo] (243,-48) -- (243,-13); \node[note, text=cInk] at (243,-60) {عیب اینجاست};
+  \draw[draw=cInk, line width=1pt] (294,6) -- (306,-6) (294,-6) -- (306,6); \draw[flowinfo] (300,44) -- (300,8); \node[note, text=cInk] at (300,56) {نقشه می‌گوید اینجا را حفر کنید};
+  \draw[dimline] (243,-24) -- (300,-24); \node[note, text=cInk, anchor=west] at (304,-26) {$57\,\text{m}$};
+  \node[note, text=cInk] at (90,16) {نقشه: $395\,\text{m}$}; \node[note, text=cInk] at (72,-24) {خوابیده: $452\,\text{m}$};
+\end{tikzpicture}}
+\end{document}

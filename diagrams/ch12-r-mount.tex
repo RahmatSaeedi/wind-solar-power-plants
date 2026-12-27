@@ -1,0 +1,22 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.6pt] (-1.2,0) -- (10.2,0);
+  \foreach \x in {-1.0,-0.4,...,10.0} \draw[cRule] (\x,0) -- (\x-0.2,-0.18);
+  % mast
+  \draw[cInk, line width=2pt] (8.6,0) -- (8.6,3.6);
+  \node[note, text=cInk, anchor=west] at (8.75,2.9) {مانع};
+  % sensor
+  \draw[cInk, line width=1.2pt] (1.6,0) -- (1.6,0.9);
+  \fill[cFill, draw=cInkB] (1.25,0.9) rectangle (1.95,1.08);
+  \draw[cWind, line width=0.9pt] (1.35,1.08) arc[start angle=180, end angle=0, radius=0.25];
+  \node[note, text=cInk, anchor=south] at (1.6,1.45) {تابش‌سنج};
+  \draw[cPV, line width=0.9pt, densely dashed] (1.6,1.08) -- (8.6,3.6);
+  \draw[cInkB, densely dotted] (1.6,1.08) -- (8.6,1.08);
+  \draw[dimline] (8.25,1.08) -- (8.25,3.4); \node[note, anchor=east] at (8.2,2.05) {$h$};
+  \draw[dimline] (1.6,0.35) -- (8.6,0.35); \node[note, anchor=south] at (5.1,0.33) {$d$};
+  \draw[cInkB] (3.3,1.08) arc[start angle=0, end angle=19.8, radius=1.7]; \node[note, anchor=west] at (3.35,1.38) {$\varepsilon$};
+  \node[note, text=cInk, anchor=south, text width=36mm] at (3.9,2.85) {خورشید پایین‌تر از $\varepsilon$ پشت مانع پنهان است};
+\end{tikzpicture}}
+\end{document}

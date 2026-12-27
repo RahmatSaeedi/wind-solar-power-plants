@@ -1,0 +1,13 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=7.5, ymin=0.8, ymax=1.7, width=112mm, height=62mm,
+      xlabel={مجذور توان، هزار $\text{MW}^2$}, ylabel={مجذور هارمونیک پنجم}]
+    \addplot[only marks, mark=*, mark size=1pt, cPV] table[x=x, y=y, col sep=comma] {data/ch27-r-fit.csv};
+    \addplot[sInk, domain=0:7.2] {0.99438 + 0.065075*x};
+    \node[note, anchor=south west, text=cInk] at (axis cs:0.2,0.84) {عرض از مبدأ: مجذور زمینه};
+    \node[note, anchor=south east, text=cInk] at (axis cs:4.6,1.55) {شیب: مجذور سهم نیروگاه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

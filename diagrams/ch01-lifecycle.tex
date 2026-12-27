@@ -8,7 +8,7 @@
     glab/.style={font=\scriptsize, text=cInk, anchor=north}]
 
   % ---- row 1: development (no revenue yet) --------------------------------
-  \foreach \i/\name in {0/فرصت, 1/غربالگری, 2/امکان‌سنجی, 3/توسعه, 4/مجوزها, 5/طراحی, 6/تأمینِ مالی}{
+  \foreach \i/\name in {0/فرصت, 1/غربالگری, 2/امکان‌سنجی, 3/توسعه, 4/مجوزها, 5/طراحی, 6/تأمین مالی}{
     \node[st] (a\i) at ({14.7-2.45*\i},0) {\name};
   }
   \foreach \i/\j in {0/1,1/2,2/3,3/4,4/5,5/6}{ \draw[flow] (a\i.west) -- (a\j.east); }
@@ -31,11 +31,11 @@
 
   % ---- phase brackets -------------------------------------------------------
   \draw[decorate, decoration={brace, amplitude=5pt}, cInkB] ($(a6.north west)+(0,0.25)$) -- ($(a0.north east)+(0,0.25)$)
-        node[midway, above=6pt, note] {دورهٔ توسعه: هزینه می‌شود، درآمدی نیست، پروژه هنوز می‌تواند متوقف شود};
+        node[midway, above=6pt, note] {دوره توسعه: هزینه می‌شود، درآمدی نیست، پروژه هنوز می‌تواند متوقف شود};
   \draw[decorate, decoration={brace, amplitude=5pt, mirror}, cInkB] ($(b2.south west)+(0,-0.55)$) -- ($(b0.south east)+(0,-0.55)$)
-        node[midway, below=6pt, note] {دورهٔ ساخت};
+        node[midway, below=6pt, note] {دوره ساخت};
   \draw[decorate, decoration={brace, amplitude=5pt, mirror}, cInkB] ($(b5.south west)+(0,-0.55)$) -- ($(b3.south east)+(0,-0.55)$)
-        node[midway, below=6pt, note] {دورهٔ بهره‌برداری و پایانِ عمر};
+        node[midway, below=6pt, note] {دوره بهره‌برداری و پایان عمر};
 
 \end{tikzpicture}}
 \end{document}

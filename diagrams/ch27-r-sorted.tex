@@ -1,0 +1,15 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=100, ymin=0.8, ymax=2.2, width=116mm, height=60mm,
+      xlabel={درصد هفته که مقدار از این بیشتر است}, ylabel={هارمونیک پنجم ولتاژ، درصد}]
+    \addplot[sLoad, solid] table[x=share, y=v5, col sep=comma] {data/ch27-r-sorted.csv};
+    \draw[cInkB, densely dashed] (axis cs:5,0.8) -- (axis cs:5,1.83) -- (axis cs:0,1.83);
+    \fill[cInk] (axis cs:5,1.83) circle (1.5pt);
+    \node[note, anchor=west, text=cInk] at (axis cs:7,1.86) {صدک ۹۵: $1.83$ درصد};
+    \draw[cInkB, densely dotted] (axis cs:0,1.17) -- (axis cs:100,1.17);
+    \node[note, anchor=south east] at (axis cs:99,1.18) {میانگین $1.17$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

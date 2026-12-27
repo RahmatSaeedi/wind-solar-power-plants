@@ -1,0 +1,15 @@
+% Chapter 16 (rewrite 2026-12). Numbers: companion/ch16/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=29mm, text width=27mm, minimum height=20mm, align=center}, op/.style={note, text=cInk, align=center}}
+  \node[blkWind, st] (a) at (12,0) {انرژی حالت\\[2pt]$276.16$ GWh};
+  \node[blkPV, st] (b) at (8,0) {پول آزاد\\[2pt]$15331$ k u};
+  \node[blkBESS, st] (c) at (4,0) {قسط سالانه\\[2pt]$12776$ k u};
+  \node[blkLoad, st] (d) at (0,0) {وام\\[2pt]$124084$ k u};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \node[op] at (10,1.75) {ضرب در قیمت $70$\\منهای هزینه $4000$};
+  \node[op] at (6,1.75) {تقسیم بر نسبت\\پوشش $1.20$};
+  \node[op] at (2,1.75) {ضرب در ضریب\\اقساط $9.7122$};
+\end{tikzpicture}}
+\end{document}

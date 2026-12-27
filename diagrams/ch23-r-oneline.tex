@@ -1,0 +1,39 @@
+% Chapter 23 (rewrite 2026-12). Numbers: companion/ch23/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, ln/.style={draw=cInk, line width=0.8pt}, inkn/.style={note, text=cInk}]
+  \newcommand{\tr}[2]{\draw[ln, fill=white] (#1,#2+0.18) circle (0.27); \draw[ln] (#1,#2-0.18) circle (0.27);}
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13);}
+  \newcommand{\cbo}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13); \draw[cInk, line width=1.1pt] (#1-0.19,#2-0.19) -- (#1+0.19,#2+0.19);}
+  \newcommand{\ds}[2]{\draw[ln] (#1-0.14,#2+0.2) -- (#1+0.14,#2+0.2); \fill[cInk] (#1,#2-0.2) circle (0.055); \draw[ln] (#1,#2-0.2) -- (#1,#2+0.2);}
+  \newcommand{\dso}[2]{\fill[white] (#1-0.08,#2-0.18) rectangle (#1+0.08,#2+0.18); \draw[ln] (#1-0.14,#2+0.2) -- (#1+0.14,#2+0.2); \fill[cInk] (#1,#2-0.2) circle (0.055); \draw[ln] (#1,#2-0.2) -- (#1-0.27,#2+0.14);}
+  \newcommand{\es}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1+0.25,#2); \fill[cInk] (#1+0.25,#2) circle (0.045); \draw[ln] (#1+0.25,#2) -- (#1+0.62,#2+0.24); \draw[ln] (#1+0.66,#2+0.12) -- (#1+0.66,#2-0.12); \draw[ln] (#1+0.66,#2) -- (#1+0.9,#2); \draw[ln] (#1+0.9,#2+0.2) -- (#1+0.9,#2-0.2) (#1+0.98,#2+0.13) -- (#1+0.98,#2-0.13) (#1+1.06,#2+0.06) -- (#1+1.06,#2-0.06);}
+  \newcommand{\gnd}[2]{\draw[ln] (#1-0.22,#2) -- (#1+0.22,#2) (#1-0.14,#2-0.08) -- (#1+0.14,#2-0.08) (#1-0.06,#2-0.16) -- (#1+0.06,#2-0.16);}
+  \newcommand{\etr}[2]{\draw[ln, fill=white] (#1,#2) circle (0.25); \draw[ln] (#1-0.1,#2+0.1) -- (#1+0.1,#2+0.1) -- (#1-0.1,#2-0.1) -- (#1+0.1,#2-0.1); \draw[ln] (#1,#2-0.25) -- (#1,#2-0.42); \draw[ln, fill=white] (#1-0.09,#2-0.42) rectangle (#1+0.09,#2-0.9); \draw[ln] (#1,#2-0.9) -- (#1,#2-1.05); \gnd{#1}{#2-1.05}}
+  \newcommand{\ct}[2]{\draw[ln] (#1,#2) circle (0.17); \draw[ln] (#1+0.17,#2) -- (#1+0.62,#2); \draw[ln] (#1+0.3,#2-0.1) -- (#1+0.38,#2+0.1) (#1+0.42,#2-0.1) -- (#1+0.5,#2+0.1);}
+  \newcommand{\vt}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1+0.25,#2); \draw[ln] (#1+0.4,#2) circle (0.15) (#1+0.6,#2) circle (0.15);}
+  \newcommand{\sa}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1-0.45,#2) -- (#1-0.45,#2-0.12); \draw[ln, fill=white] (#1-0.57,#2-0.12) rectangle (#1-0.33,#2-0.6); \draw[cInk, line width=0.6pt, -{Stealth[length=1.3mm]}] (#1-0.45,#2-0.12) -- (#1-0.45,#2-0.47); \draw[ln] (#1-0.45,#2-0.6) -- (#1-0.45,#2-0.72); \gnd{#1-0.45}{#2-0.72}}
+  \newcommand{\mt}[3]{\node[draw=cInk, circle, fill=white, inner sep=0.6pt, font=\tiny] at (#1,#2) {$\text{#3}$};}
+  \draw[bus] (4.0,13.1) -- (8.3,13.1); \node[inkn, anchor=south] at (6.15,13.15) {پست برق منطقه، $132\,\text{kV}$};
+  \draw[ln] (6.15,13.1) -- (6.15,7.7); \cb{6.15}{12.6} \ct{6.15}{12.05} \vt{6.15}{11.5} \ds{6.15}{10.9}
+  \draw[ln] (6.77,12.05) -- (7.35,12.05) -- (7.35,11.95) (6.9,11.5) -- (7.35,11.5) -- (7.35,11.6); \mt{7.35}{11.78}{M01}
+  \draw[cLoss, line width=0.9pt, dash pattern=on 5pt off 3pt] (3.6,10.5) -- (8.7,10.5) (3.6,9.55) -- (8.7,9.55);
+  \node[inkn, anchor=east] at (5.9,12.6) {$\text{=G1-Q1}$}; \node[inkn, anchor=east] at (5.9,10.9) {$\text{=G1-Q9}$}; \node[note, anchor=west] at (7.65,11.78) {جای کنتور موقت است};
+  \node[inkn, anchor=west] at (6.3,10.05) {خط $\text{=E1-W1}$، $7.06\,\text{km}$}; \node[inkn, anchor=east] at (6.0,10.05) {مالک: تعیین‌نشده};
+  \ds{6.15}{9.15} \node[inkn, anchor=east] at (4.95,9.2) {$\text{=E1-Q9}$}; \es{6.15}{8.72} \sa{6.15}{8.8} \cb{6.15}{8.15} \node[inkn, anchor=west] at (6.4,8.15) {$\text{=E1-Q1}$};
+  \draw[bus] (1.3,7.7) -- (11.0,7.7); \node[inkn, anchor=west] at (11.1,7.7) {$132\,\text{kV}$};
+  \foreach \x/\n in {2.3/1,10.0/2} {
+    \draw[ln] (\x,7.7) -- (\x,5.75); \ds{\x}{7.2} \cb{\x}{6.45} \tr{\x}{5.3} \draw[ln] (\x,4.85) -- (\x,3.7); \cb{\x}{4.45}
+    \node[note, anchor=west] at (\x+0.35,5.45) {$\text{=T\n}$، $63\,\text{MVA}$}; \node[note, anchor=west] at (\x+0.35,5.05) {$\text{YNd11}$، $12\,\%$}; \node[note, anchor=west] at (\x+0.2,7.2) {$\text{Q9}$}; \node[note, anchor=west] at (\x+0.2,6.45) {$\text{Q1}$}; \node[note, anchor=west] at (\x+0.2,4.45) {$\text{Q2}$}; }
+  \draw[bus] (-1.1,3.7) -- (5.7,3.7); \draw[bus] (6.6,3.7) -- (13.4,3.7);
+  \node[inkn, anchor=south west] at (-1.1,3.75) {نیمه A، $33\,\text{kV}$}; \node[inkn, anchor=south east] at (13.9,3.75) {نیمه B};
+  \es{4.15}{4.15} \draw[ln] (4.15,4.15) -- (4.15,3.7); \es{11.3}{4.35} \draw[ln] (11.3,4.35) -- (11.3,3.7);
+  \draw[ln] (5.7,3.7) -- (6.6,3.7); \cbo{6.15}{3.7} \node[inkn] at (6.15,3.2) {$\text{=MV-Q0}$}; \node[inkn] at (6.15,2.8) {\textbf{باز}};
+  \foreach \x/\c/\t/\p/\m in {-0.6/cWind/WS1/20/M04,0.55/cWind/WS2/20/M05,1.7/cPV/PVF3/15/M09,7.1/cWind/WS3/20/M06,8.25/cPV/PVF1/20/M07,9.4/cPV/PVF2/15/M08} {
+    \draw[\c, line width=1.2pt] (\x,3.7) -- (\x,1.35); \cb{\x}{2.8} \mt{\x}{2.05}{\m}
+    \node[inkn] at (\x,1.1) {$\text{\t}$}; \node[note] at (\x,0.7) {$\p\,\text{MW}$}; }
+  \foreach \x/\t in {2.85/A,10.55/B} { \draw[cBESS, line width=1.1pt, dash pattern=on 4pt off 3pt] (\x,3.7) -- (\x,1.35); \node[inkn] at (\x,1.1) {$\text{BESS-\t}$}; \node[note] at (\x,0.7) {رزرو}; }
+  \foreach \x/\n in {4.0/1,11.7/2} { \draw[ln] (\x,3.7) -- (\x,2.25); \cb{\x}{2.9} \tr{\x}{1.8} \node[inkn] at (\x,1.1) {$\text{=A\n}$}; \node[note] at (\x,0.7) {$0.4\,\text{MVA}$}; }
+  \foreach \x in {5.15,12.85} { \draw[ln] (\x,3.7) -- (\x,3.05); \etr{\x}{2.8} \node[inkn] at (\x,1.1) {زمین}; \node[note] at (\x,0.7) {$400\,\text{A}$}; }
+\end{tikzpicture}}
+\end{document}

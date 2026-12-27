@@ -22,13 +22,13 @@ STRINGS = 20                 # strings per combiner (D-013)
 
 
 def string_fuses() -> None:
-    worst = (STRINGS - 1) * ISC * 1.25
+    worst = (STRINGS - 1) * ISC
     lo = 1.5 * ISC                       # the same teaching rule as ch 24
     lines = ["PV string fuses (teaching rules):",
              f"  {STRINGS} strings in parallel; a faulted string can receive the"
              f" others' current:",
-             f"  (n - 1) x Isc = {STRINGS - 1} x {ISC} = {(STRINGS - 1) * ISC:.0f} A"
-             f" (with 1.25 for high irradiance {worst:.0f} A)",
+             f"  (n - 1) x Isc = {STRINGS - 1} x {ISC} = {worst:.0f} A"
+             f"",
              f"  module reverse-current rating {I_REV:.0f} A -> fuses needed:"
              f" {'yes' if pr.fuse_needed(STRINGS, ISC, I_REV) else 'no'}",
              f"  fuse window: at least 1.5 x Isc = {lo:.1f} A (it must not blow",

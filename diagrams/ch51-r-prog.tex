@@ -1,0 +1,12 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xlabel={ساعت روز}, ylabel={توان (MW)}, xmin=10, xmax=21, xtick={10,12,...,20}, ymin=0, ymax=100, legend columns=3, legend style={at={(0.5,-0.24)}, anchor=north}]
+
+    \addplot[sLoad, mark=square*, mark size=1.3pt, mark options={solid}] table[col sep=comma, x=h, y=old] {data/ch51-r-prog.csv}; \addlegendentry{برنامه روز بعد}
+    \addplot[sPV, mark=triangle*, mark size=1.8pt, mark options={solid}] table[col sep=comma, x=h, y=new] {data/ch51-r-prog.csv}; \addlegendentry{اصلاح‌شده}
+    \addplot[sInk, mark=*, mark size=1.3pt] table[col sep=comma, x=h, y=p] {data/ch51-r-prog.csv}; \addlegendentry{تحویل}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

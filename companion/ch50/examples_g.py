@@ -25,8 +25,9 @@ def grid_trace() -> dict:
     lines += ["  four requirements have no test in the programme - the",
               "  network operator's acceptance needs an answer for each",
               "  (a test, a type test, a declaration it accepts); the",
-              "  capability failure is DEV-11; a model not yet validated",
-              "  (G21) holds the final operational notice"]
+              "  capability failure is DEV-11; telemetry repeats its week;",
+              "  a model not yet validated (G21) holds the final",
+              "  operational notice and keeps G04 and G05 conditional"]
     emit("g_trace", lines)
     return t
 

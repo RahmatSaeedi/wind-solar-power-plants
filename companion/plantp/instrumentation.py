@@ -179,3 +179,36 @@ def validate_setpoint(sp: float, lo: float, hi: float, last: float,
         return last, "step too large"
     return sp, "accepted"
 # [end: quality]
+
+
+# [start: limits]
+def judge_limits(messages, lo: float, hi: float, max_rise: float,
+                 window_s: float, standing: float):
+    """Judge received export limits one by one (chapter 34).
+
+    Each message is (time, value, quality good, sender allowed, time stamp).
+    Four checks come first: quality, sender, a newer time stamp, range. A
+    reduction is then obeyed at once. Increases of the last window_s are
+    added up; above max_rise the standing limit stays until the grid
+    confirms. Returns rows (time, value, standing limit, verdict)."""
+    rows, rises, newest = [], [], -math.inf
+    for t, value, good, allowed, stamp in messages:
+        rises = [(a, x) for a, x in rises if t - a < window_s]
+        if not good:
+            why = "bad quality"
+        elif not allowed:
+            why = "sender not allowed"
+        elif stamp <= newest:
+            why = "old message"
+        elif not lo <= value <= hi:
+            newest, why = stamp, "out of range"
+        elif value <= standing:
+            newest, standing, why = stamp, value, "obeyed"
+        elif sum(x for _, x in rises) + value - standing > max_rise:
+            newest, why = stamp, "confirmation asked"
+        else:
+            rises.append((t, value - standing))
+            newest, standing, why = stamp, value, "accepted"
+        rows.append((t, value, standing, why))
+    return rows
+# [end: limits]

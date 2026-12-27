@@ -1,0 +1,17 @@
+% Chapter 42 (rewrite 2026-12) - four load cells under the nacelle frame
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, fill=cFill] (-3.4,-2.2) rectangle (3.4,2.2);
+  \foreach \x/\y/\t in {3.4/2.2/47.1, 3.4/-2.2/44.3, -3.4/2.2/35.2, -3.4/-2.2/33.4}{
+    \draw[cLoad, fill=cLoad!15, line width=0.8pt] (\x-0.25,\y-0.25) rectangle (\x+0.25,\y+0.25);
+    \node[note, text=cInk] at (\x*1.36,\y) {$\t\ \text{t}$};}
+  \draw[flow] (0,0) -- (2.6,0) node[anchor=north] {$x$}; \draw[flow] (0,0) -- (0,1.6) node[anchor=west] {$y$};
+  \fill[cInk] (0.34,0) circle (2pt); \fill[cLoss] (0.485,0.063) circle (2.6pt);
+  \node[note, anchor=south west] at (0.55,0.1) {مرکز جرم سنجیده};
+  \node[note, anchor=north] at (0.5,-0.25) {طرح: $0.20\ \text{m}$ به جلو};
+  \draw[dimline] (-3.4,-3.0) -- (3.4,-3.0) node[midway, below, note] {$4.0\ \text{m}$};
+  \draw[dimline] (-5.9,-2.2) -- (-5.9,2.2) node[midway, left, note] {$3.0\ \text{m}$};
+  \node[note, rotate=-90] at (4.05,0) {سوی توپی};
+\end{tikzpicture}}
+\end{document}

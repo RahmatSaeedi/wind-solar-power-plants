@@ -1,0 +1,13 @@
+% Chapter 4 (rewrite) - tower section: steps, defect of each step, test
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \k/\a/\b/\c in {0/{ورق}/{لایه‌لایه بودن}/{فراصوت}, 1/{نورد خم}/{گردی نادرست}/{شابلون}, 2/{جوش}/{ترک، جوش ناقص}/{فراصوت}, 3/{پوشش}/{جای نازک}/{ضخامت‌سنج}} {
+    \node[blk, minimum width=26mm] (a\k) at (10.2-3.4*\k,0) {\a};
+    \node[blkWarn, minimum width=28mm] (b\k) at (10.2-3.4*\k,-1.8) {\b};
+    \node[blkBESS, minimum width=26mm] (c\k) at (10.2-3.4*\k,-3.6) {\c};
+    \draw[flowinfo] (a\k) -- (b\k); \draw[flowinfo] (b\k) -- (c\k);}
+  \draw[flow] (a0) -- (a1); \draw[flow] (a1) -- (a2); \draw[flow] (a2) -- (a3);
+  \foreach \y/\t in {0/{مرحله}, -1.8/{عیب}, -3.6/{آزمون}} \node[text=cInk, font=\small\bfseries, anchor=west] at (12,\y) {\t};
+\end{tikzpicture}}
+\end{document}

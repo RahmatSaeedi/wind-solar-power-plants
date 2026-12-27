@@ -1,0 +1,12 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ch/.style={minimum width=23mm, text width=21mm, font=\footnotesize}}
+  \node[blk, ch] (ct) at (12.4,0) {ترانسفورماتور جریان}; \node[blkWind, ch] (r) at (9.3,0) {رله اصلی}; \node[blkWind, ch] (rb) at (9.3,-2.2) {رله پشتیبان};
+  \node[blk, ch] (k) at (6.2,0) {بوبین یک}; \node[blk, ch] (kb) at (6.2,-2.2) {بوبین دو}; \node[blk, ch] (m) at (3.1,-1.1) {سازوکار فنری}; \node[blkWarn, ch] (q) at (0,-1.1) {کنتاکت‌ها باز، قوس خاموش};
+  \node[blkBESS, ch] (d1) at (7.75,1.9) {تغذیه یک $110\,\text{V}$}; \node[blkBESS, ch] (d2) at (7.75,-4.1) {تغذیه دو $110\,\text{V}$}; \node[blk, ch] (ct2) at (12.4,-2.2) {هسته دوم};
+  \draw[flow] (ct) -- (r); \draw[flow] (ct2) -- (rb); \draw[flow] (r) -- (k); \draw[flow] (rb) -- (kb); \draw[flow] (k) -- (m); \draw[flow] (kb) -- (m); \draw[flow] (m) -- (q);
+  \draw[flowinfo] (d1) -- (r.north); \draw[flowinfo] (d1) -- (k.north); \draw[flowinfo] (d2) -- (rb.south); \draw[flowinfo] (d2) -- (kb.south);
+\end{tikzpicture}}
+\end{document}

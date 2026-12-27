@@ -1,0 +1,15 @@
+% Chapter 53 (rewrite 2026-12) - tonnes by route
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=64mm, xbar, bar width=4.8mm, bar shift=0pt, xmin=0, xmax=9500, ymin=0.4, ymax=6.6, ytick={1,...,6}, yticklabel style={text=cInk}, ymajorgrids=false, xmajorgrids=true,
+      yticklabels={{روغن، شرکت حمل دارای مجوز}, {سنگ‌شکن بتن}, {پره، کوره سیمان}, {بازیافت ماژول}, {پیاده‌کننده تجهیزات}, {فولادسازی}}, xlabel={تن}]
+    \addplot[draw=cInkB, fill=cLoss!35] coordinates {(76,1)}; \node[note, text=cInk, anchor=west] at (axis cs:76,1) {$76$};
+    \addplot[draw=cInkB, fill=cInkB!25] coordinates {(691,2)}; \node[note, text=cInk, anchor=west] at (axis cs:691,2) {$691$};
+    \addplot[draw=cInkB, fill=cLoss!35] coordinates {(792,3)}; \node[note, text=cInk, anchor=west] at (axis cs:792,3) {$792$};
+    \addplot[draw=cInkB, fill=cPV!40] coordinates {(3069,4)}; \node[note, text=cInk, anchor=west] at (axis cs:3069,4) {$3069$};
+    \addplot[draw=cInkB, fill=cInkB!25] coordinates {(3479,5)}; \node[note, text=cInk, anchor=west] at (axis cs:3479,5) {$3479$};
+    \addplot[draw=cInkB, fill=cInkB!25] coordinates {(7904,6)}; \node[note, text=cInk, anchor=west] at (axis cs:7904,6) {$7904$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

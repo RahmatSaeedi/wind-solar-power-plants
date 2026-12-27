@@ -1,0 +1,22 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \foreach \x in {0,0.6,...,6.0}{\draw[-{Stealth[length=1.6mm]}, draw=cLoad, line width=0.5pt] (\x,1.0) -- (\x,0.35);}
+    \draw[cInk, line width=1.4pt] (0,0) .. controls (2,-0.75) and (4,-0.75) .. (6,0);
+    \fill[cInkB] (0,-0.05) -- (-0.2,-0.45) -- (0.2,-0.45) -- cycle;
+    \fill[cInkB] (6,-0.05) -- (5.8,-0.45) -- (6.2,-0.45) -- cycle;
+    \node[note, text=cInk] at (3,-1.3) {گیره در دو سر: $1765\ \mathrm{N\,m}$ در وسط};
+  \end{scope}
+  \begin{scope}[xshift=8cm]
+    \foreach \x in {0,0.6,...,6.0}{\draw[-{Stealth[length=1.6mm]}, draw=cLoad, line width=0.5pt] (\x,1.0) -- (\x,0.35);}
+    \draw[cInk, line width=1.4pt] (0,-0.07) .. controls (0.6,-0.02) and (0.9,0.0) .. (1.24,0) .. controls (2.4,-0.13) and (3.6,-0.13) .. (4.76,0) .. controls (5.1,0) and (5.4,-0.02) .. (6,-0.07);
+    \fill[cInkB] (1.24,-0.05) -- (1.04,-0.45) -- (1.44,-0.45) -- cycle;
+    \fill[cInkB] (4.76,-0.05) -- (4.56,-0.45) -- (4.96,-0.45) -- cycle;
+    \draw[dimline] (0,-0.65) -- node[below, text=cInk] {$a$} (1.24,-0.65);
+    \draw[dimline] (1.24,-0.65) -- node[below, text=cInk] {$L_\mathrm{m}-2a$} (4.76,-0.65);
+    \node[note, text=cInk] at (3,-1.6) {گیره در $a=0.207\,L_\mathrm{m}$: سه گشتاور $303\ \mathrm{N\,m}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

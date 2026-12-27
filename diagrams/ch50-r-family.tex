@@ -1,0 +1,14 @@
+% Chapter 50 (rewrite 2026-12) - twenty sister strings
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=128mm, height=58mm, xmin=0, xmax=21, ymin=94, ymax=106, clip=false, xtick={1,5,10,13,15,20},
+    xlabel={شماره رشته}, ylabel={توان، درصد مدل}]
+  \draw[sLimit] (axis cs:0,95) -- (axis cs:21,95); \draw[sLimit] (axis cs:0,105) -- (axis cs:21,105);
+  \node[note, anchor=north east] at (axis cs:21,104.9) {مرز بالای باند مطلق}; \node[note, anchor=south west] at (axis cs:0.2,95.05) {مرز پایین باند مطلق};
+  \addplot[only marks, mark=*, mark size=1.8pt, color=cPV] table[col sep=comma, x=k, y=p] {data/ch50-r-family.csv};
+  \addplot[only marks, mark=o, mark size=4pt, color=cLoss, line width=1pt] coordinates {(13,95.5)};
+  \node[note, text=cLoss, anchor=west] at (axis cs:13.5,95.9) {رشته ۱۳};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

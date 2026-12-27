@@ -1,0 +1,15 @@
+% Chapter 48 (rewrite 2026-12) - loss of one link at two wavelengths: expected, measured, limit (synthetic)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=115mm, height=60mm, ybar, bar width=11mm, xmin=0.4, xmax=2.6, ymin=0, ymax=8, ytick={0,2,4,6,7},
+      xtick={1,2}, xticklabels={$1310\ \text{nm}$,$1550\ \text{nm}$}, ylabel={افت $(\text{dB})$}, xmajorgrids=false,
+      nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}]
+    \addplot[draw=cInkB, fill=cFill] coordinates {(1,1.45) (2,1.36)};
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(1,1.62) (2,2.86)};
+    \legend{انتظار, اندازه‌گیری}
+    \draw[sLimit] (axis cs:0.4,7) -- (axis cs:2.6,7);
+    \node[note, anchor=south east] at (axis cs:2.6,7) {بودجه پیوند با حاشیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

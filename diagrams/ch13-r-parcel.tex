@@ -1,0 +1,29 @@
+% Chapter 13 (rewrite 2026-12) - a lifted parcel of air at night and at noon.
+% Numbers: companion/ch13/expected/lessons_more.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \node[note, text=cInk, font=\small\bfseries] at (2.3,4.3) {شب: پایدار};
+    \draw[cRule, line width=0.7pt] (-0.4,0) -- (5,0) (-0.4,3) -- (5,3);
+    \node[note, text=cInk, anchor=east] at (5,3.28) {هوای اطراف: $8$ درجه};
+    \node[note, text=cInk, anchor=east] at (5,0.28) {هوای اطراف: $6$ درجه};
+    \draw[cWind, line width=1pt, fill=cWind!12] (1,0) circle (0.42) node[text=cInk] {$6$};
+    \draw[cWind, line width=1pt, fill=cWind!12] (1,3) circle (0.42) node[text=cInk] {$5$};
+    \draw[flow, dash pattern=on 3pt off 2pt] (1,0.5) -- (1,2.5);
+    \draw[cLoss, line width=1.5pt, -{Stealth[length=2.6mm]}] (0.1,3) -- (0.1,1.9);
+    \node[note, text=cInk] at (2.3,-0.85) {بسته سردتر و سنگین‌تر است: برمی‌گردد};
+  \end{scope}
+  \begin{scope}[xshift=70mm]
+    \node[note, text=cInk, font=\small\bfseries] at (2.3,4.3) {ظهر: ناپایدار};
+    \draw[cRule, line width=0.7pt] (-0.4,0) -- (5,0) (-0.4,3) -- (5,3);
+    \node[note, text=cInk, anchor=east] at (5,3.28) {هوای اطراف: $18$ درجه};
+    \node[note, text=cInk, anchor=east] at (5,0.28) {هوای اطراف: $20$ درجه};
+    \draw[cLoad, line width=1pt, fill=cLoad!12] (1,0) circle (0.42) node[text=cInk] {$20$};
+    \draw[cLoad, line width=1pt, fill=cLoad!12] (1,3) circle (0.42) node[text=cInk] {$19$};
+    \draw[flow, dash pattern=on 3pt off 2pt] (1,0.5) -- (1,2.5);
+    \draw[cLoss, line width=1.5pt, -{Stealth[length=2.6mm]}] (0.1,3) -- (0.1,4.1);
+    \node[note, text=cInk] at (2.3,-0.85) {بسته گرم‌تر و سبک‌تر است: بالاتر می‌رود};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

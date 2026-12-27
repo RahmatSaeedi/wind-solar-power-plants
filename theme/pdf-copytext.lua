@@ -633,12 +633,14 @@ local function parse(head)
               for _, m in ipairs(pending) do merged[#merged + 1] = m end
               pending = merged
               stack[#stack] = nil
-              reopen[#reopen + 1] = { src = g.open, move = true }
+              -- a continued span has no marker of its own yet (open is nil)
+              reopen[#reopen + 1] = { src = g.open or g.open_src, move = g.open ~= nil }
             else
-              local sc = synthetic_close(g.open)
+              local src = g.open or g.open_src
+              local sc = synthetic_close(src)
               if not sc then return fail("unbalanced") end
               created[#created + 1] = sc
-              reopen[#reopen + 1] = { src = g.open }
+              reopen[#reopen + 1] = { src = src }
               close_top(sc)
             end
           end

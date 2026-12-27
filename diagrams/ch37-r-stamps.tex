@@ -1,0 +1,19 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=1pt, draw=cInk] (13.4,0) -- (0.2,0);
+  \draw[flow] (0.8,0) -- (0,0);
+  \fill[cLoss!30, draw=cLoss] (12.6,0) rectangle (5.4,0.7);
+  \fill[cWind!30, draw=cWind] (5.4,0) rectangle (1.8,0.7);
+  \fill[cBESS!30, draw=cBESS] (1.8,0) rectangle (1.2,0.7);
+  \node at (9,0.35) {انتظار، $4\,\text{h}$};
+  \node at (3.6,0.35) {تعمیر، $2\,\text{h}$};
+  \node[note, text=cInk] (t) at (1.5,1.5) {آزمون، $0.33\,\text{h}$};
+  \draw[line width=0.4pt, draw=cInkB] (1.5,0.7) -- (t.south);
+  \foreach \px/\lab/\txt in {12.6/{10{:}00}/ایست, 5.4/{14{:}00}/آغاز کار, 2.4/{16{:}00}/پایان کار, 0.7/{16{:}20}/بازگشت} {
+    \node[note, text=cInk, align=center] at (\px,-0.75) {$\text{\lab}$\\ \txt};
+  }
+  \foreach \px in {12.6,5.4,1.8,1.2} \draw[line width=0.8pt, draw=cInk] (\px,0) -- (\px,-0.25);
+\end{tikzpicture}}
+\end{document}

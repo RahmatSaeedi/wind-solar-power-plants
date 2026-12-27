@@ -1,0 +1,21 @@
+% Chapter 40 (rewrite 2026-12) - station load against takt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=125mm, height=66mm, ybar, bar width=6mm, ymin=0, ymax=19.5,
+    xmin=0.4, xmax=6.6, xtick={1,...,6}, xticklabels={S1,S2,S3,S4,S5,S6},
+    ylabel={کار یک اسکید، ساعت}, xlabel={ایستگاه}]
+  \addplot[draw=cWind, fill=cWind!35, bar shift=0pt] table[col sep=comma, x=k, y=bought] {data/ch40-r-stations.csv};
+  \addplot[draw=cLoss, fill=cLoss!15, dashed, bar shift=0pt] coordinates {(1,16.18)};
+  \draw[sInk] (axis cs:0.5,16) -- (axis cs:6.5,16);
+  \node[note, anchor=south east, text=cInk] at (axis cs:6.5,16.1) {زمان تکت $16\ \text{h}$};
+  \node[note, text=cInk] at (axis cs:1,17.1) {$16.18$};
+  \node[note, text=cInk, rotate=90] at (axis cs:1,7) {قاب در همین خط};
+  \node[note, text=cInk] at (axis cs:3,14.9) {$15.6$};
+  \node[note, text=cInk] at (axis cs:2,13.4) {$14.1$};
+  \node[note, text=cInk] at (axis cs:4,9.4) {$10.1$};
+  \node[note, text=cInk] at (axis cs:5,11.5) {$12.2$};
+  \node[note, text=cInk] at (axis cs:6,12.7) {$13.5$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

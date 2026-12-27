@@ -1,0 +1,16 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=68mm, xlabel={زاویه موج ولتاژ (درجه)}, ylabel={چگالی شار (T)}, xmin=0, xmax=720, ymin=-2.2, ymax=5.2,
+      xtick={0,180,360,540,720}, ytick={-1.7,0,1.7,2.03,4.76}, yticklabels={$-1.7$,$0$,$1.7$,,$4.8$}]
+    \addplot[sWind] table[x=deg, y=steady, col sep=comma] {data/ch25-r-inrush.csv};
+    \addplot[sLoss] table[x=deg, y=start, col sep=comma] {data/ch25-r-inrush.csv};
+    \draw[sLimit] (axis cs:0,2.03) -- (axis cs:720,2.03);
+    \node[note, text=cInk, anchor=south] at (axis cs:360,2.05) {مرز اشباع $2.03$};
+    \node[note, text=cInk, anchor=south] at (axis cs:180,4.75) {لحظه نامناسب با شار پسماند};
+    \node[note, text=cInk, anchor=north] at (axis cs:360,-1.72) {کار عادی};
+    \legend{کار عادی, پس از وصل}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

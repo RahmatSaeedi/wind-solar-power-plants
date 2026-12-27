@@ -1,0 +1,16 @@
+% Chapter 5 (rewrite) - six ten-minute records of one hour with two labelling rules
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=17mm]
+  \draw[cInkB, line width=0.6pt] (-0.3,0) -- (6.4,0);
+  \foreach \k/\t in {0/{14{:}00},1/{14{:}10},2/{14{:}20},3/{14{:}30},4/{14{:}40},5/{14{:}50},6/{15{:}00}} {
+    \draw[cInkB] (\k,-0.08) -- (\k,0.08); \node[note, anchor=north] at (\k,-0.12) {$\t$};}
+  \foreach \k in {0,...,5} {\fill[cWind!18, draw=cWind] (\k+0.04,0.25) rectangle (\k+0.96,0.75);}
+  \foreach \k in {0,...,5} {\fill[cBESS] (\k+0.04,1.15) circle[radius=0.9mm]; \fill[cLoss] (\k+0.96,-0.95) circle[radius=0.9mm];
+    \draw[cBESS, line width=0.5pt] (\k+0.04,1.15) -- (\k+0.04,0.78); \draw[cLoss, line width=0.5pt] (\k+0.96,-0.86) -- (\k+0.96,-0.5);}
+  \node[text=cInk, font=\footnotesize, anchor=west] at (6.25,1.15) {برچسب آغاز};
+  \node[text=cInk, font=\footnotesize, anchor=west] at (6.25,-0.95) {برچسب پایان};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

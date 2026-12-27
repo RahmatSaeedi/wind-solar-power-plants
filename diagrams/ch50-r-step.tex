@@ -1,0 +1,13 @@
+% Chapter 50 (rewrite 2026-12) - two step tests
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=128mm, height=62mm, xmin=0, xmax=14, ymin=59.5, ymax=67, clip=false,
+    xlabel={زمان از فرمان (\babelsublr{s})}, ylabel={توان نقطه اتصال (\babelsublr{MW})}]
+  \addplot[sWind] table[col sep=comma, x=t, y=good, restrict x to domain=0:14] {data/ch50-r-step.csv};
+  \addplot[sLoss] table[col sep=comma, x=t, y=slow, restrict x to domain=0:14] {data/ch50-r-step.csv};
+  \draw[sLimit] (axis cs:0,65) -- (axis cs:14,65); \node[note, anchor=south east] at (axis cs:14,65.05) {هدف};
+  \node[note, text=cLoss, anchor=west] at (axis cs:2.9,66.1) {آزمون ساختگاه}; \node[note, text=cWind, anchor=west] at (axis cs:2.2,63.6) {پیش‌بینی};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

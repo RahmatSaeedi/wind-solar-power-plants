@@ -1,0 +1,10 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=74mm, xbar stacked, bar width=5mm, xlabel={ساعت توقف در سال}, xmin=0, xmax=930, ymin=0.4, ymax=7.6, ytick={1,...,7}, yticklabels={{هیدرولیک، ۳}, {یاو، ۲}, {گام پره، ۶}, {کنترل، ۱۲}, {مبدل، ۵}, {ژنراتور، ۱}, {پره، ۱}}, legend columns=2, legend style={at={(0.5,-0.24)}, anchor=north}]
+    \addplot[draw=cLoss, fill=cLoss!65] coordinates {(46.1,1) (49.2,2) (112.7,3) (91.9,4) (144.6,5) (241.7,6) (715.4,7)}; \addlegendentry{انتظار}
+    \addplot[draw=cWind, fill=cWind!25] coordinates {(18.1,1) (29.0,2) (26.7,3) (55.9,4) (106.9,5) (70.3,6) (164.8,7)}; \addlegendentry{تعمیر}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,85 @@
+-- texts
+texts: n=10, months=27.004, changes=8, years=2.7817, rate=2.876, chance=0.93646, lo=1.4311, hi=5.1892, c_lo=0.74627, c_hi=0.99308, gap=2.7562
+phrase had effect: days=130, printed=822
+quiet since: months=6.3732
+-- counting
+study from 300: installed=0, export=0, two=0
+over 100: installed=1, export=0, two=0
+not below 100: installed=1, export=1, two=0
+class: installed=5, export=4, two=4/3
+room: before_study=190
+-- approvals
+network: total=11.5, crit=S1>S2>S3>S4>S8, S1=0, S2=0, S3=0, S4=0, S5=1.5, S6=1.5, S7=2, S8=0, S9=1
+late {'S4': 3}: total=14.5, add=3
+late {'S5': 3}: total=13, add=1.5
+late {'S4': 3, 'S5': 3}: total=14.5, add=3
+late {'S7': 3}: total=12.5, add=1
+late {'S5': 1.5}: total=11.5, add=0
+late {'S8': 1}: total=12.5, add=1
+late {'S9': 1}: total=11.5, add=0
+-- clock
+land plan: given=6.5, last=18.5, work=16.5, spare=2
+land study +3: given=6.5, last=18.5, work=18, spare=0.5
+land permit +3: given=6.5, last=18.5, work=19.5, spare=-1
+land study and permit +3: given=6.5, last=18.5, work=19.5, spare=-1
+land permit +3, land 2 later: given=8.5, last=20.5, work=21.5, spare=-1
+land study +3, land 2 later: given=8.5, last=20.5, work=18.5, spare=2
+land plan, land 2 later: given=8.5, last=20.5, work=18.5, spare=2
+land both, land 2 later: given=8.5, last=20.5, work=21.5, spare=-1
+land study +5: given=6.5, last=18.5, work=20, spare=-1.5
+-- voltage
+line 63 x1: amps=964.66, loading=1.5762, loss_mw=2.3646, drop=4.4727, year=3310.1, money=231.71
+line 63 x2: amps=482.33, loading=0.78812, loss_mw=1.1823, drop=2.2363, year=1655, money=115.85
+line 63 x3: amps=321.55, loading=0.52542, loss_mw=0.7882, drop=1.4909, year=1103.4, money=77.235
+line 132 x1: amps=460.41, loading=0.7523, loss_mw=0.53863, drop=1.0188, year=754, money=52.78
+line 230 x1: amps=264.23, loading=0.43175, loss_mw=0.17741, drop=0.33558, year=248.35, money=17.384
+line 400 x1: amps=151.93, loading=0.24826, loss_mw=0.058657, drop=0.11095, year=82.111, money=5.7477
+square: ratio=4.39, up=0.32938
+one of two lost at 63: amps=964.66, mw=63.442
+40 MW: a63=385.86, a132=184.16, a230=105.69, load63=0.6305, drop63=1.7891
+estimate chapter 22: substation=15049, all=1.49e+05, share=0.101
+-- hot_day
+wire 50 C 1500 m: still=253.16, wind06=450.97, printed_45=321.29, printed_45_06=517.16
+wind needed 50 C: for241=0, for386=0.36, for482=0.76
+still, 63 kV one circuit: mw=26.244, sun_two=241.17
+twin: x=0.29167, x40=0.28263, wire=482.33, drop=2.7723, year=1655, sun=241.17, sun40=192.93
+-- certificate
+inverter 50 C 1500 m: temp=0.8, height=0.95, k=0.76, mva=4.18, ten=41.8, need=14
+inverter 45 C 1000 m: k=0.9
+-- price_table
+price 56: debt=90935, gearing=0.59383, irr=6.81, dscr=1.219, npv=-15937, equity=62198
+price 63: debt=1.07e+05, gearing=0.69062, irr=9.6027, dscr=1.2082, npv=1876.4, equity=47933
+price 70: debt=1.1353e+05, gearing=0.7294, irr=12.756, dscr=1.2745, npv=19610, equity=42117
+price 77: debt=1.1353e+05, gearing=0.72946, irr=15.657, dscr=1.3977, npv=37288, equity=42104
+price 84: debt=1.1353e+05, gearing=0.72951, irr=18.566, dscr=1.5207, npv=54967, equity=42093
+least price for 10 %: u=63.834
+least price for the full loan: u=65.843, debt=1.1353e+05
+loan of 70, price 56: dscr=0.97645, irr=7.0338
+loan of 70, price 63: dscr=1.1477, irr=9.8822
+-- selling
+presale rest 0.5: chance=0.55556, q=25.382, share=1.0072
+presale rest 0.8: chance=0.33333, q=24.64, share=0.97778
+presale rest 0.95: chance=0.11111, q=23.613, share=0.93703
+sell 22.00: income=24.558, money=1719.1, short=0.0069175
+sell 24.64: income=24.916, money=1744.1, short=0.33333
+sell 25.20: income=24.889, money=1742.2, short=0.5
+sell 26.50: income=24.615, money=1723.1, short=0.84135
+sell 27.70: income=24.192, money=1693.4, short=0.97277
+no presale: income=20.16, money=1411.2
+short by 2: net=56
+exercise presale: chance=0.5, q=4
+-- water
+water all, wells: need=93346, bring=63020, loads=3151, day=5.8352
+water all, none: need=93346, bring=93346, loads=4667.3, day=8.6431
+water less, wells: need=55546, bring=25220, loads=1261, day=2.3352
+water less, none: need=55546, bring=55546, loads=2777.3, day=5.1431
+well share: full=0.32488, less=0.54596, saved=37800
+-- count
+register: rows=59, ok=32, dep=2, ask=22, void=3
+letters: n=12, open=24, largest=[5, 4, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1]
+late draft 8 months: cut=10, during=16, half=5
+-- project
+phase line: amps=482.33, loading=0.78812, loss_mw=0.59115, drop=2.2363, year=3310.1
+phase network: total=10.5, crit=S1>S2>S3>S4>S8, slack=2.5, start=14.5, last=17.5, spare=3
+phase presale: q=9.7846
+exercises: e5=0.67535, e6a=771.73, e6b=368.33, e7=113.89, e10=11.327, e11=4.455, e11n=11.223, calm=0.61647, e21=46546

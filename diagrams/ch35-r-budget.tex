@@ -1,0 +1,19 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xbar stacked, width=112mm, height=58mm, xmin=0, xmax=15, ymin=0.4, ymax=3.6, bar width=8mm, ytick={1,2,3},
+     yticklabels={{کل حلقه بی‌سوئیچ\\(ساخته نمی‌شود)}, {دهانه برگشت\\حلقه دوم}, {بلندترین دهانه\\میان دو سوئیچ}}, yticklabel style={align=right, text=cInk},
+     xlabel={افت (dB)}, xmajorgrids=true, ymajorgrids=false, xtick={0,2,...,14}, legend columns=4]
+    \addplot[draw=cWind, fill=cWind!45] coordinates {(5.63,1) (2.27,2) (1.09,3)}; \addlegendentry{فیبر}
+    \addplot[draw=cPV, fill=cPV!45] coordinates {(2.4,1) (0.9,2) (0.1,3)}; \addlegendentry{جوش}
+    \addplot[draw=cBESS, fill=cBESS!45] coordinates {(2.0,1) (2.0,2) (2.0,3)}; \addlegendentry{اتصال‌دهنده}
+    \addplot[draw=cInkB, fill=cFill] coordinates {(3,1) (3,2) (3,3)}; \addlegendentry{حاشیه}
+    \draw[sLimit] (axis cs:10,0.4) -- (axis cs:10,3.6);
+    \node[note, text=cInk, anchor=west] at (axis cs:10.15,3.2) {حد فرستنده و گیرنده\\$10\,\text{dB}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:13.1,1) {$13.0$};
+    \node[note, text=cInk, anchor=west] at (axis cs:8.25,2) {$8.2$};
+    \node[note, text=cInk, anchor=west] at (axis cs:6.3,3) {$6.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

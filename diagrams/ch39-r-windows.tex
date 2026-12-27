@@ -1,0 +1,20 @@
+% Chapter 39 (rewrite 2026-12) - three connection works in the outage windows of the grid operator
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\lab in {1.5/برنامه, -0.6/یک هفته دیرتر} \node[anchor=west] at (12.6,\y) {\lab};
+  \foreach \x/\m/\n in {0/مارس/6, 4.2/آوریل/6, 8.9/اکتبر/5} {
+    \node[note] at (\x+0.25*\n,2.55) {\m، $\n$ روز};
+    \foreach \y in {1.5,-0.6} \draw[cInkB, fill=cFill] (\x,\y-0.4) rectangle (\x+0.5*\n,\y+0.4);
+  }
+  \draw[fill=cLoad!40, draw=cLoad] (0,1.1) rectangle (1.5,1.9); \node at (0.75,1.5) {$3$};
+  \draw[fill=cWind!35, draw=cWind] (1.5,1.1) rectangle (2.5,1.9); \node at (2,1.5) {$2$};
+  \draw[fill=cBESS!40, draw=cBESS] (4.2,1.1) rectangle (5.2,1.9); \node at (4.7,1.5) {$2$};
+  \draw[fill=cLoad!40, draw=cLoad] (4.2,-1) rectangle (5.7,-0.2); \node at (4.95,-0.6) {$3$};
+  \draw[fill=cWind!35, draw=cWind] (5.7,-1) rectangle (6.7,-0.2); \node at (6.2,-0.6) {$2$};
+  \draw[fill=cBESS!40, draw=cBESS] (8.9,-1) rectangle (9.9,-0.2); \node at (9.4,-0.6) {$2$};
+  \foreach \x/\c/\t in {9.8/cLoad/بخش پست شبکه, 5.6/cWind/عبور خط, 0.6/cBESS/آزمون دو سر} {
+    \draw[fill=\c!40, draw=\c] (\x,-2.1) rectangle (\x+0.4,-1.8); \node[anchor=west] at (\x+0.5,-1.95) {\t};
+  }
+\end{tikzpicture}}
+\end{document}

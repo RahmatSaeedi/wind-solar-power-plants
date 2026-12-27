@@ -1,0 +1,26 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[yscale=-0.42]
+    \fill[cPV!25] (0,0) rectangle (1.2,2); \fill[cRule!70] (0,2) rectangle (1.2,8);
+    \fill[cPV!25] (9.6,0) rectangle (10.8,1.5); \fill[cRule!70] (9.6,1.5) rectangle (10.8,8);
+    \draw[cInkB, line width=0.6pt] (0,0) rectangle (1.2,8) (0,2) -- (1.2,2);
+    \draw[cInkB, line width=0.6pt] (9.6,0) rectangle (10.8,8) (9.6,1.5) -- (10.8,1.5);
+    \draw[cInk, line width=1.2pt] (-0.6,0) -- (11.4,0);
+    \draw[sLimit] (1.2,2) -- (4.8,1.7) (6,1.7) -- (9.6,1.5);
+    \draw[cLoss, line width=1pt, densely dashed] (4.8,0) rectangle (6,8);
+    \node[text=cLoss, font=\Huge] at (5.4,4.4) {$?$};
+    \node[note, text=cInk, anchor=south] at (0.6,-0.25) {$\text{T03}$};
+    \node[note, text=cInk, anchor=south] at (5.4,-0.25) {$\text{T07}$};
+    \node[note, text=cInk, anchor=south] at (10.2,-0.25) {$\text{T09}$};
+    \node[note, text=cInk] at (3,5.2) {ماسه و شن متراکم؟};
+    \node[note, text=cInk] at (7.8,5.2) {ماسه و شن متراکم؟};
+    \node[note, text=cInk] at (3,0.8) {ماسه سست؟};
+    \node[note, text=cInk] at (7.8,0.8) {ماسه سست؟};
+    \draw[dimline] (0.6,8.9) -- node[note, below] {$1200\,\text{m}$} (5.4,8.9);
+    \draw[dimline] (5.4,8.9) -- node[note, below] {$1200\,\text{m}$} (10.2,8.9);
+    \draw[dimline] (11.2,0) -- node[note, right] {$8\,\text{m}$} (11.2,8);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

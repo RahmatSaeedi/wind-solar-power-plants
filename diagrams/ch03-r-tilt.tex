@@ -1,0 +1,12 @@
+% Chapter 3 (rewrite) - clear-sky beam energy of the year against tilt, 34 deg north
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=60mm, xlabel={شیب ماژول (درجه)}, ylabel={درصد بیشترین مقدار},
+      xmin=0, xmax=60, ymin=80, ymax=103, xtick={0,10,...,60}, ytick={80,85,...,100}]
+    \addplot[sPV, solid, smooth] table[col sep=comma, x=tilt, y expr=100*\thisrow{beam}/2116.1] {data/ch03-m-tilt.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(25,99.67)};
+    \node[text=cInk, anchor=north, font=\footnotesize] at (axis cs:25,98.6) {شیب نیروگاه P};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,34 @@
+8 buck: D 0.667, I 125 A, L 2.13 mH
+9 boost: D 0.333, I_in 42.9 A, I_out 28.6 A
+10 rectifier 480 V: mean 648 V, peak 679, valley 588
+11 660 V: peak 933, floor 1027 V, I 4811 A
+12 m at 1100 V 0.891; largest line voltage 778 V
+13 27 modules: hot 945 V, Voc -10 C 1475, -15 C 1493, -20 C 1511 V
+14 C half: f_res 1770 Hz
+15 conduction: 260 + 105 = 366 W; cos -0.9: 77 W
+16 T_j 80 C; R +30 % 89 C
+17 peak at 0.577: loss 0.00831, eta 0.9858
+18 precharge: 30 A, tau 0.8 s, 14.4 kJ, 3 tau 95 %, at 3 tau current 1.5 A
+19 chopper: 2300 J, 0.77 ms, R 0.48 ohm, 200 ms 0.6 MJ
+20 mppt: 10800 -> 10815 W; dI/dV -0.0100, -I/V -0.0133
+21 Q at 4.6 MW 3.01 Mvar
+22 P(f) 50.6 Hz droop 5 % dead 0.1: 20%
+23 dip 0.75: Iq 0.50 Ip 0.98 P 0.73
+24 yield 0.98^5 0.904
+25 0.70 a year, 1.43 years, A 0.9962
+28 SCR 10 -> four plants 2.5
+32 battery 800 V: 514 V; 480 V 5 MVA 6014 A, 600 V 4811 A
+33 fans 1.31 a year x 68 h = 89 h; modules 0.84 x 476 h = 400 h
+34 meters for 5 %: 0.05702%
+38 two phasors: mean |1 + e^jx| 1.273, rms 1.414
+39 island f 51.03 Hz
+40 chopper 60 %: 40% left; at half power duty 0.50
+blank: loss 35.6 kW, eta 0.9860, I 2406 A, Q 4.90 Mvar
+plan: dR 0.0101 K/W = 17%
+project: year left 17.4 MWh; loss saved 12.2 MWh
+st mppt: 6.1; repair 24 h 155 MWh; C 6.7 F; 900 V 578 V
+st kp 600 Hz 0.40; Q 4 MW 3.77; SCR 6 dV 3.3%
+st unbalanced dip, 6 mF: 109 V; Poisson, more than two: 0.15
+st dip 0.6: 0.80 0.75 0.45
+st dc peak 24.5 kA; island 1.118; cm 600 A
+st yield 0.9971; A 24 h 0.9986; meters 0.05 % 3.6 kW

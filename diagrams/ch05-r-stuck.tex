@@ -1,0 +1,16 @@
+% Chapter 5 (rewrite) - a stuck cup anemometer beside its neighbour
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, hide axis, width=122mm, height=60mm, xmin=180, xmax=230, ymin=0, ymax=14]
+    \fill[cLoss!12] (axis cs:200,0) rectangle (axis cs:211,14);
+  \end{axis}
+  \begin{axis}[plantp, width=122mm, height=60mm, xlabel={شماره سطر ده‌دقیقه‌ای}, ylabel={تندی باد (m/s)},
+      xmin=180, xmax=230, ymin=0, ymax=14, ytick={0,2,...,14}]
+    \addplot[sWind, restrict x to domain=180:230] table[x=k, y=ws80, col sep=comma] {data/ch05-stuck.csv};
+    \addplot[sInk, dash pattern=on 4pt off 2pt, restrict x to domain=180:230] table[x=k, y=ws60, col sep=comma] {data/ch05-stuck.csv};
+    \node[text=cInk, anchor=north, font=\footnotesize] at (axis cs:205.5,7.1) {ارتفاع $80\,\text{m}$ ثابت};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:205.5,11.6) {ارتفاع $60\,\text{m}$ تغییر می‌کند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

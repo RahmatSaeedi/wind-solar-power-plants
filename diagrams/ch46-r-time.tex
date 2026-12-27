@@ -1,0 +1,9 @@
+% Chapter 46 (rewrite 2026-12) - six stations of the work on a time line
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, c/.style={minimum width=23mm, minimum height=11mm, text width=21.5mm, font=\footnotesize}]
+  \draw[flow, line width=1.2pt] (14.6,0) -- (-1.4,0);
+  \foreach \x/\t/\s/\d in {13.2/{سفارش}/blkLoad/{فهرست کابل،\\گواهی،\\رابط دو سازنده},10.6/{کارخانه کابل}/blkPV/{قرقره‌ها،\\عایق،\\گزارش آزمون},8.0/{کارخانه تابلو}/blkWind/{کلید، اینترلاک،\\سیم، ماتریس،\\رله},5.4/{حمل}/blk/{فهرست نواقص،\\اجازه ارسال،\\مقایسه با خودش},2.8/{نصب}/blkWarn/{پرس، سرکابل،\\طول چون‌ساخت،\\پرونده مدار},0.2/{دو ماه بعد}/blkBESS/{نامه کارخانه\\پلیمر}} {
+    \fill[cInk] (\x,0) circle (2.4pt); \node[c, \s] at (\x,1.05) {\t}; \node[note, text=cInk, align=center, anchor=north] at (\x,-0.25) {\d}; }
+\end{tikzpicture}}
+\end{document}

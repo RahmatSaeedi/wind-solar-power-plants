@@ -1,24 +1,56 @@
-M30: GHI P90 one year: 1,920 x (1 - 1.2816 x 3.9 %) = 1,824 kWh/m2
-M31: wind long term against the mast year: 191.87 / 186.69 = 1.0277 (+2.77 %)
-M32: MCP 12 months, r 0.80: speed 1.90 %; energy x 1.82 = 3.46 %
-M33: cross-prediction W2b 1.35 % and W1 7.64 % of speed: energy 2.46 % and
-    13.90 %
-M34: Part II test against model 15.1 at MV: wind 184.58 -> 193.14 GWh (+8.56),
-    PV 110.23 -> 108.36 GWh (-1.87)
-M35: wind steps %: -8.53, -0.28, -4.01, +2.78, -1.90; total -11.72 %
-M36: PV from STC to MV: -16.10 %; of it availability -1.00 % and degradation
-    -0.50 % (A-275)
-M37: plant MV 301.49 -> POC 295.14 GWh: -2.11 % (6.35 GWh)
-M38: losses 2 % and 3 % in a row: 4.94 % (not 5 %)
-M39: RSS of 3, 2, 2.5, 1, 1.5 %: 4.74 %; P90 of 200 GWh: 187.84 GWh
-M40: same parts fully correlated: 10.0 %; P90 174.37 GWh
-M41: Plant P at the POC: long-term 11.76, year-to-year 9.31 GWh; P90 1y 275.9,
-    P90 10y 279.6 GWh
-M42: hybrid P90 one year at MV 281.93 GWh against wind + PV P90s 174.84 +
-    102.20 = 277.04 GWh
-M43: largest shares: year-to-year (wind and PV, r 0.12) 38.5 %; long-term
-    correction and period 24.3 %; anemometer calibration, mounting 10.5 %
-M44: one-year P90 exceeded in 9 of 10 years; at least one year below it in 15
-    years: 0.79
-M45: forecast RMSE 10.72 MW (31 % of mean power, hourly) against the one-year
-    yield sigma 14.99 GWh (5.1 %)
+Part 3: numbers of the mastery test
+Q1 speed at hub: 7.42 m/s
+Q1 speed factor: 0.963
+Q1 long-term speed: 7.15 m/s
+Q1 energy factor: 0.938
+Q1 energy: 150 GWh
+Q2 sum: 17.5 %
+Q2 net: 151.2 GWh
+Q2 loss: 11.1 %
+Q2 draft: 140.2 GWh
+Q3 available: 214 GWh
+Q3 clipped 60: 1.5 GWh
+Q3 share 60: 0.7 %
+Q3 clipped 50: 7.5 GWh
+Q3 share 50: 3.5 %
+Q4 cup: 3.1 GWh
+Q4 long: 5.6 GWh
+Q4 shear: 4.6 GWh
+Q4 wake: 4.5 GWh
+Q4 sun: 2.2 GWh
+Q4 plant: 2.1 GWh
+Q4 sigma: 9.6 GWh
+Q4 mast year sigma: 8.9 GWh
+Q4 mast year P90 gain: 0.9 GWh
+Q4 mast year cost: 136
+Q4 lidar sigma: 8.5 GWh
+Q4 lidar P90 gain: 1.3 GWh
+Q4 lidar cost: 68
+Q4 solar station sigma: 9.4 GWh
+Q4 solar station P90 gain: 0.2 GWh
+Q4 solar station cost: 263
+Q5 hours: 263 h
+Q5 lost: 1,026 MWh
+Q5 year: 16,644 MWh
+Q5 share: 6.2 %
+Q6 yearly worth: 540
+Q6 delay cost: 7,740
+Q6 expected delay: 2,709
+Q6 expected gain: 351
+Q6 years to win back: 7.7
+Q7 skill 1: -11 %
+Q7 skill 6: 21 %
+Q7 skill 24: 23 %
+Q7 skill 48: 25 %
+Q7 skill A: 51 %
+Q8 wind of the year: 142.4 GWh
+Q8 sun of the year: 64.6 GWh
+Q8 cable beyond the model: 3.0 GWh
+Q8 orders beyond the model: 2.0 GWh
+Q8 expected: 200.6 GWh
+Q8 rest: 2.4 GWh
+Q8 rest share: 1.2 %
+Q8 simple gap: 4.2 %
+Q9 one-year sigma: 12.5 GWh
+Q9 P90 one year: 196 GWh
+Q9 P90 ten years: 199 GWh

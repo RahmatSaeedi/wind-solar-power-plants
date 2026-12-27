@@ -1,0 +1,18 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=76mm, xbar, bar width=9pt, xmin=0, xmax=180, ymin=0.4, ymax=8.6, y dir=reverse,
+      xlabel={درصد حد پذیرش}, legend style={at={(0.5,-0.24)}}, xmajorgrids=true, ymajorgrids=false, xtick={0,50,100,150},
+      ytick={1,...,8}, yticklabels={تلفات بی‌باری, تلفات بار, تلفات کل, امپدانس, خطای نسبت, جریان بی‌باری, افزایش دمای روغن, افزایش دمای سیم‌پیچ},
+      yticklabel style={text=cInk, font=\footnotesize}, axis line style={draw=cRule, -}]
+    \addplot[draw=cInkB, fill=cFill, bar shift=0pt] coordinates {(90,1) (91,2) (95,3) (92,6) (95,7) (105,8)};
+    \addplot[draw=cInkB, pattern={north east lines}, pattern color=cInkB, bar shift=0pt] coordinates {(156,4) (60,5)};
+    \legend{مقدار سنجیده به درصد حد, اختلاف به درصد اختلاف مجاز}
+    \draw[sLimit] (axis cs:100,0.4) -- (axis cs:100,8.6);
+    \node[note, text=cInk, anchor=south] at (axis cs:100,0.35) {حد};
+    \node[note, text=cInk, anchor=west] at (axis cs:108,8) {$68$ به جای $65\,\text{K}$};
+    \node[note, text=cInk, anchor=north] at (axis cs:135,4.4) {$13.4$ به جای $12$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

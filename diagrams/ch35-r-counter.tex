@@ -1,0 +1,14 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=0, xmax=92, ymin=-40, ymax=80, xlabel={روز}, ylabel={انرژی (GWh)}, xtick={0,20,40,60,80}]
+    \addplot[sBESS] table[x=day, y=true, col sep=comma] {data/ch35-r-counter.csv};
+    \addplot[sLoss, unbounded coords=jump, restrict expr to domain={x}{0:40.5}] table[x=day, y=shown, col sep=comma] {data/ch35-r-counter.csv};
+    \addplot[sLoss, unbounded coords=jump, restrict expr to domain={x}{40.6:90}] table[x=day, y=shown, col sep=comma] {data/ch35-r-counter.csv};
+    \draw[cRule] (axis cs:0,0) -- (axis cs:92,0);
+    \node[note, text=cInk, anchor=east] at (axis cs:69,62) {انرژی واقعی}; \node[note, text=cInk, anchor=west] at (axis cs:66,-20) {شمارنده ۱۶ بیتی};
+    \draw[cInkB, densely dotted] (axis cs:40.5,-33) -- (axis cs:40.5,33); \node[note, text=cInk, anchor=west] at (axis cs:41.5,-9) {روز ۴۱};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

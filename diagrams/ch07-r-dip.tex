@@ -1,0 +1,13 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=62mm, xlabel={زمان (ms)}, ylabel={ولتاژ (V)},
+      xmin=0, xmax=240, ymin=-380, ymax=430, xtick={0,40,...,240}, ytick={-300,0,300}]
+    \fill[cLoss!12] (axis cs:60,-345) rectangle (axis cs:180,345);
+    \addplot[sWind, line width=1pt, domain=0:240, samples=700] {325.3*(x<60 ? 1 : (x<180 ? 0.7217 : 1))*sin(18*x)};
+    \draw[dimline] (axis cs:60,365) -- (axis cs:180,365);
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:120,362) {$0.12\,\text{s}$، مقدار مؤثر $166\,\text{V}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

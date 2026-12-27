@@ -1,0 +1,15 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=66mm, ybar, bar width=6mm, xmin=0.4, xmax=3.6, ymin=0, ymax=280, xtick={1,2,3},
+      xticklabels={{قطر $20\ \text{m}$},{قطر $24\ \text{m}$},{قطر $24$ و لایه شن}}, ylabel={سختی، $\text{GN}\,\text{m}/\text{rad}$}, legend columns=2,
+      nodes near coords, every node near coord/.append style={font=\scriptsize, text=cInk}]
+    \addplot[draw=cInkB, fill=cRule!70] coordinates {(1,103)(2,177)(3,225)};
+    \addplot[draw=cWind, fill=cWind!25] coordinates {(1,82)(2,142)(3,187)};
+    \draw[cLoss, line width=1.3pt, dashed] (axis cs:0.4,161) -- (axis cs:3.6,161);
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.45,164) {کمینه لازم $161$};
+    \legend{آب پایین, آب نزدیک سطح}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,205 @@
+one node p 1.0 q 0.0: b=1.0365, c=0.012346, v=1.0122, linear=1.0183
+  newton 0: v=1, g=-0.024187, d=1.9269
+  newton 1: v=1.0126, g=0.00078998, d=2.0534
+  newton 2: v=1.0122, g=7.5681e-07, d=2.0495
+one node p 1.0 q 0.329: b=1.1086, c=0.013682, v=1.047, linear=1.0543
+  newton 0: v=1, g=-0.094967, d=1.7827
+  newton 1: v=1.0533, g=0.014494, d=2.3385
+  newton 2: v=1.0471, g=0.00021211, d=2.2702
+nose of the grid alone: mw=538.53
+peak after the fault, source 1.0: peak=1.1455
+peak after the fault, source 1.05: peak=1.1955
+peak after the fault, source 0.95: peak=1.0955
+year losses, cable 70 C: all=5511.5, solar_unit_load=566.94, solar_unit_idle=394.2, main_idle=735.84, unit_idle=1130
+year losses, cable 90 C: all=5550, solar_unit_load=566.83, solar_unit_idle=394.2, main_idle=735.84, unit_idle=1130
+power of each transformer at full output: t1=52.366, t2=49.221
+same, evening wind: t1=39.682, t2=19.766
+half and its units: unit=91.667, eleven=1008.3, together=240.02
+scan 6 at 4.7: top=1.8956, h=3.85, n=11, g=900, a3=1.4641, a4=1.8675, a5=1.2282, a7=1.047, a11=1.328, a13=1.2179
+scan 6 at 4.7 and 2 at 7: top=2.2672, h=3.8, n=11, g=900, a3=1.6192, a4=2.1972, a5=1.3015, a7=0.85652, a11=0.78863, a13=0.75022
+scan 2 at 7: top=2.4373, h=6, n=11, g=900, a3=1.181, a4=1.4076, a5=1.8927, a7=1.9325, a11=1.8292, a13=1.828
+scan none: top=62.218, h=20.2, n=0, g=1000, a3=1.0948, a4=1.1845, a5=1.3283, a7=2.0212, a11=32.569, a13=17.728
+capacitor: factor=1.0474, mvar=6.2845, kv=34.565, at1068=1.1186, kv1068=36.915
+resistor: kw=42.267, high=2.0889, year=51.837
+return none target 1.0 units keep: tap=-6.25, bus=1.1068, unit=1.1366, q=24.775
+return none target 1.0 units zero: tap=-6.25, bus=1.0654, unit=1.0761, q=-14.655
+return none target 1.0 units absorb: tap=-6.25, bus=1.0185, unit=1.0076, q=-59.341
+return none target 1.04 units keep: tap=-10, bus=1.1512, unit=1.18, q=25.838
+return none target 1.04 units zero: tap=-10, bus=1.111, unit=1.1213, q=-13.516
+return none target 1.04 units absorb: tap=-10, bus=1.0658, unit=1.0555, q=-57.665
+return 2x6 target 1.0 units keep: tap=-5, bus=1.1076, unit=1.1373, q=38.378
+return 2x6 target 1.0 units zero: tap=-5, bus=1.0658, unit=1.0765, q=-1.0599
+return 2x6 target 1.0 units absorb: tap=-5, bus=1.0184, unit=1.0075, q=-45.793
+return 2x6 target 1.04 units keep: tap=-8.75, bus=1.1516, unit=1.1803, q=40.583
+return 2x6 target 1.04 units zero: tap=-8.75, bus=1.111, unit=1.1213, q=1.2213
+return 2x6 target 1.04 units absorb: tap=-8.75, bus=1.0654, unit=1.0551, q=-42.973
+take 32.9 at 0.9 tap 0.0: each=-0.48275, u_lo=0.87842, u_hi=0.884, bus=0.87721
+take 32.9 at 0.9 tap -5.0: each=-0.57431, u_lo=0.9253, u_hi=0.93047, bus=0.92514
+take 32.9 at 0.9 tap 5.0: each=-0.38679, u_lo=0.8363, u_hi=0.84231, bus=0.83388
+most taken at 0.9, target 1.0: q=-57.048, u_lo=0.93472, tap=-10
+take 32.9 at 0.95 tap 0.0: each=-0.58953, u_lo=0.92754, u_hi=0.9327, bus=0.92757
+take 32.9 at 0.95 tap -5.0: each=-0.67206, u_lo=0.97733, u_hi=0.9821, bus=0.97821
+take 32.9 at 0.95 tap 5.0: each=-0.50309, u_lo=0.88272, u_hi=0.88827, bus=0.88178
+most taken at 0.95, target 1.0: q=-60.146, u_lo=0.99108, tap=-10
+take 32.9 at 1.0 tap 0.0: each=-0.68111, u_lo=0.97703, u_hi=0.98181, bus=0.97802
+take 32.9 at 1.0 tap -5.0: each=-0.75597, u_lo=1.0296, u_hi=1.0341, bus=1.0313
+take 32.9 at 1.0 tap 5.0: each=-0.60278, u_lo=0.92958, u_hi=0.93473, bus=0.92978
+most taken at 1.0, target 1.0: q=-59.974, u_lo=0.98849, tap=-5
+take 32.9 at 1.05 tap 0.0: each=-0.76034, u_lo=1.0267, u_hi=1.0312, bus=1.0285
+take 32.9 at 1.05 tap -5.0: each=-0.82861, u_lo=1.0821, u_hi=1.0863, bus=1.0845
+take 32.9 at 1.05 tap 5.0: each=-0.68895, u_lo=0.97677, u_hi=0.98156, bus=0.97786
+most taken at 1.05, target 1.0: q=-59.832, u_lo=0.98613, tap=0
+locked/target at 0.9: lock_cur=58.046, lock_mak=21.398, cur100=47.971, cur104=56.551, mak100=21.398, mak104=22.657
+locked/target at 0.92: lock_cur=48.481, lock_mak=22.173, cur100=48.923, cur104=56.974, mak100=21.344, mak104=22.581
+locked/target at 0.94: lock_cur=37.805, lock_mak=22.903, cur100=47.981, cur104=57.609, mak100=21.507, mak104=22.903
+locked/target at 0.96: lock_cur=26.501, lock_mak=23.592, cur100=48.557, cur104=57.993, mak100=21.639, mak104=22.822
+locked/target at 0.98: lock_cur=14.082, lock_mak=13.909, cur100=49.436, cur104=58.577, mak100=21.579, mak104=22.946
+locked/target at 1.0: lock_cur=1.1133, lock_mak=1.0016, cur100=48.546, cur104=57.588, mak100=21.905, mak104=23.04
+locked/target at 1.02: lock_cur=-12.46, lock_mak=-12.45, cur100=49.074, cur104=57.947, mak100=21.841, mak104=23.323
+locked/target at 1.04: lock_cur=-13.319, lock_mak=-13.319, cur100=54.154, cur104=58.503, mak100=22.147, mak104=23.236
+locked/target at 1.06: lock_cur=-12.761, lock_mak=-12.761, cur100=58.832, cur104=58.832, mak100=22.079, mak104=23.151
+locked/target at 1.08: lock_cur=-12.235, lock_mak=-12.235, cur100=50.906, cur104=50.906, mak100=22.72, mak104=23.415
+locked/target at 1.1: lock_cur=-11.738, lock_mak=-11.738, cur100=41.62, cur104=41.62, mak100=23.328, mak104=23.328
+tap +2.5 at 1.05, maker: q=23.898, u_hi=1.0946
+current limit 0.9 target 1.0 derate 1.0: q=47.971, tap=-2.5, u_hi=1.0517
+current limit 0.9 target 1.0 derate 0.9: q=14.923, tap=-7.5, u_hi=1.0491
+current limit 0.9 target 1.04 derate 1.0: q=56.551, tap=-6.25, u_hi=1.0912
+current limit 0.9 target 1.04 derate 0.9: q=32.249, tap=-8.75, u_hi=1.0756
+current limit 0.95 target 1.0 derate 1.0: q=49.021, tap=2.5, u_hi=1.0549
+current limit 0.95 target 1.0 derate 0.9: q=15.687, tap=-2.5, u_hi=1.0514
+current limit 0.95 target 1.04 derate 1.0: q=57.097, tap=-1.25, u_hi=1.0918
+current limit 0.95 target 1.04 derate 0.9: q=32.499, tap=-3.75, u_hi=1.0749
+current limit 1.0 target 1.0 derate 1.0: q=48.546, tap=7.5, u_hi=1.048
+current limit 1.0 target 1.0 derate 0.9: q=10.381, tap=2.5, u_hi=1.0307
+current limit 1.0 target 1.04 derate 1.0: q=57.588, tap=3.75, u_hi=1.0925
+current limit 1.0 target 1.04 derate 0.9: q=32.728, tap=1.25, u_hi=1.0744
+current limit 1.05 target 1.0 derate 1.0: q=56.536, tap=10, u_hi=1.0873
+current limit 1.05 target 1.0 derate 0.9: q=10.782, tap=7.5, u_hi=1.0314
+current limit 1.05 target 1.04 derate 1.0: q=58.032, tap=8.75, u_hi=1.0931
+current limit 1.05 target 1.04 derate 0.9: q=32.94, tap=6.25, u_hi=1.074
+U-Q at 20 MW, maker, target 1.04: q0.95=37.44, q1.0=37.476, q1.05=37.509
+U-Q at 60 MW, maker, target 1.04: q0.95=32.646, q1.0=32.727, q1.05=32.798
+U-Q at 80 MW, maker, target 1.04: q0.95=28.4, q1.0=28.522, q1.05=28.628
+U-Q at 100 MW, maker, target 1.04: q0.95=22.863, q1.0=23.04, q1.05=23.194
+today, power for pf 0.95, target 1.0: mw=81.641, hours=378, mwh=4130.8
+one bank of 5.0 left, derate 0.9, target 1.0: mw=89.219
+one bank of 5.5 left, derate 0.9, target 1.0: mw=90
+one bank of 6.0 left, derate 0.9, target 1.0: mw=90.781
+one bank of 5.7 left, derate 0.9, target 1.0: mw=90.312
+today, power for pf 0.95, target 1.04: mw=83.359, hours=353, mwh=3509.9
+one bank of 5.0 left, derate 0.9, target 1.04: mw=91.562
+one bank of 5.5 left, derate 0.9, target 1.04: mw=92.422
+one bank of 6.0 left, derate 0.9, target 1.04: mw=93.203
+one bank of 5.7 left, derate 0.9, target 1.04: mw=92.734
+always at most 83.0: mwh=3637.5, ku=254.63, hours=356
+always at most 83.4: mwh=3495.6, ku=244.69, hours=353
+today 0.33 derate 1.0 target 1.0: q0.9=21.398, q0.95=21.669, q1.0=21.905, q1.05=22.113, least=21.398, tap90=-6.25/-6.25, tap105=8.75, u_hi=1.0373, bus_hi=1.0041, s=53.023
+today 0.33 derate 1.0 target 1.04: q0.9=22.657, q0.95=22.863, q1.0=23.04, q1.05=23.194, least=22.657, tap90=-10.0/-10.0, tap105=5, u_hi=1.0735, bus_hi=1.0415, s=53.194
+today 0.33 derate 1.0 target 1.05: q0.9=22.657, q0.95=23.253, q1.0=23.411, q1.05=23.547, least=22.657, tap90=-10.0/-10.0, tap105=3.75, u_hi=1.0855, bus_hi=1.0538, s=53.229
+today 0.33 derate 0.9 target 1.0: q0.9=0.79007, q0.95=1.033, q1.0=4.585, q1.05=5.1262, least=0.79007, tap90=-8.75/-7.5, tap105=6.25, u_hi=1.0342, bus_hi=0.99735, s=51.886
+today 0.33 derate 0.9 target 1.04: q0.9=21.831, q0.95=21.76, q1.0=21.697, q1.05=21.641, least=21.641, tap90=-10.0/-10.0, tap105=5, u_hi=1.0726, bus_hi=1.0402, s=53.061
+today 0.33 derate 0.9 target 1.05: q0.9=21.831, q0.95=23.253, q1.0=23.411, q1.05=23.547, least=21.831, tap90=-10.0/-10.0, tap105=3.75, u_hi=1.0855, bus_hi=1.0538, s=53.229
+written 0.45 derate 1.0 target 1.0: q0.9=34.168, q0.95=34.469, q1.0=34.732, q1.05=34.964, least=34.168, tap90=-5.0/-5.0, tap105=10, u_hi=1.0485, bus_hi=1.008, s=54.753
+written 0.45 derate 1.0 target 1.04: q0.9=35.471, q0.95=35.704, q1.0=35.907, q1.05=36.083, least=35.471, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0821, bus_hi=1.0429, s=55.006
+written 0.45 derate 1.0 target 1.05: q0.9=35.471, q0.95=35.919, q1.0=36.292, q1.05=36.451, least=35.471, tap90=-8.75/-8.75, tap105=5, u_hi=1.0934, bus_hi=1.0552, s=55.071
+written 0.45 derate 0.9 target 1.0: q0.9=6.6617, q0.95=6.9244, q1.0=7.1526, q1.05=7.3524, least=6.6617, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0319, bus_hi=0.98961, s=51.824
+written 0.45 derate 0.9 target 1.04: q0.9=28.142, q0.95=28.128, q1.0=28.118, q1.05=28.112, least=28.112, tap90=-10.0/-8.75, tap105=5, u_hi=1.0796, bus_hi=1.0463, s=53.695
+written 0.45 derate 0.9 target 1.05: q0.9=29.35, q0.95=29.279, q1.0=29.217, q1.05=29.162, least=29.162, tap90=-10.0/-10.0, tap105=5, u_hi=1.0849, bus_hi=1.0466, s=53.705
+written 0.50 derate 1.0 target 1.0: q0.9=39.044, q0.95=39.382, q1.0=39.671, q1.05=40.311, least=39.044, tap90=-3.75/-3.75, tap105=10, u_hi=1.0574, bus_hi=1.014, s=55.679
+written 0.50 derate 1.0 target 1.04: q0.9=40.389, q0.95=40.649, q1.0=40.875, q1.05=41.273, least=40.389, tap90=-7.5/-7.5, tap105=6.25, u_hi=1.0888, bus_hi=1.0473, s=55.929
+written 0.50 derate 1.0 target 1.05: q0.9=40.827, q0.95=41.065, q1.0=41.271, q1.05=41.451, least=40.827, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.091, bus_hi=1.049, s=55.978
+written 0.50 derate 0.9 target 1.0: q0.9=9.2372, q0.95=12.841, q1.0=13.468, q1.05=9.7484, least=9.2372, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0451, bus_hi=0.99153, s=51.819
+written 0.50 derate 0.9 target 1.04: q0.9=31.221, q0.95=31.206, q1.0=31.194, q1.05=31.185, least=31.185, tap90=-10.0/-8.75, tap105=5, u_hi=1.0849, bus_hi=1.0489, s=53.989
+written 0.50 derate 0.9 target 1.05: q0.9=32.369, q0.95=32.3, q1.0=32.238, q1.05=32.184, least=32.184, tap90=-10.0/-10.0, tap105=5, u_hi=1.0918, bus_hi=1.0492, s=53.998
+written 0.55 derate 1.0 target 1.0: q0.9=42.162, q0.95=42.778, q1.0=43.33, q1.05=45.538, least=42.162, tap90=-3.75/-3.75, tap105=10, u_hi=1.0661, bus_hi=1.0198, s=56.703
+written 0.55 derate 1.0 target 1.02: q0.9=44.427, q0.95=44.892, q1.0=45.249, q1.05=45.538, least=44.427, tap90=-5.0/-5.0, tap105=10, u_hi=1.0661, bus_hi=1.0198, s=56.703
+written 0.55 derate 1.0 target 1.03: q0.9=45.199, q0.95=45.488, q1.0=45.74, q1.05=45.962, least=45.199, tap90=-6.25/-6.25, tap105=8.75, u_hi=1.0765, bus_hi=1.0307, s=56.832
+written 0.55 derate 1.0 target 1.04: q0.9=45.65, q0.95=45.916, q1.0=46.147, q1.05=46.35, least=45.65, tap90=-7.5/-7.5, tap105=7.5, u_hi=1.0871, bus_hi=1.0418, s=56.939
+written 0.55 derate 1.0 target 1.05: q0.9=45.885, q0.95=46.342, q1.0=46.552, q1.05=46.736, least=45.885, tap90=-8.75/-7.5, tap105=6.25, u_hi=1.0992, bus_hi=1.055, s=57.05
+written 0.55 derate 0.9 target 1.0: q0.9=14.923, q0.95=15.676, q1.0=10.381, q1.05=10.782, least=10.381, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0514, bus_hi=0.99229, s=51.828
+written 0.55 derate 0.9 target 1.02: q0.9=30.291, q0.95=28.908, q1.0=29.166, q1.05=29.4, least=28.908, tap90=-8.75/-7.5, tap105=6.25, u_hi=1.0718, bus_hi=1.0324, s=53.55
+written 0.55 derate 0.9 target 1.03: q0.9=30.291, q0.95=30.449, q1.0=30.599, q1.05=30.74, least=30.291, tap90=-8.75/-7.5, tap105=6.25, u_hi=1.0718, bus_hi=1.0324, s=53.55
+written 0.55 derate 0.9 target 1.04: q0.9=31.573, q0.95=31.662, q1.0=31.748, q1.05=34.193, least=31.573, tap90=-8.75/-8.75, tap105=5, u_hi=1.086, bus_hi=1.0471, s=54.086
+written 0.55 derate 0.9 target 1.05: q0.9=34.233, q0.95=34.216, q1.0=34.203, q1.05=35.148, least=34.203, tap90=-10.0/-8.75, tap105=5, u_hi=1.0949, bus_hi=1.0515, s=54.296
+bank 2x4 derate 1.0 target 1.0: q0.9=28.57, q0.95=28.89, q1.0=29.171, q1.05=29.419, least=28.57, tap90=-5.0/-5.0, tap105=10, u_hi=1.035, bus_hi=1.0017, s=53.91
+bank 2x4 derate 1.0 target 1.04: q0.9=30.447, q0.95=30.67, q1.0=30.864, q1.05=31.033, least=30.447, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0693, bus_hi=1.0371, s=54.216
+bank 2x4 derate 1.0 target 1.05: q0.9=31.082, q0.95=31.272, q1.0=31.435, q1.05=31.578, least=31.082, tap90=-10.0/-10.0, tap105=5, u_hi=1.0828, bus_hi=1.0511, s=54.323
+bank 2x4 derate 0.9 target 1.0: q0.9=8.264, q0.95=8.541, q1.0=8.7826, q1.05=8.9951, least=8.264, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0242, bus_hi=0.99384, s=51.837
+bank 2x4 derate 0.9 target 1.04: q0.9=28.401, q0.95=28.492, q1.0=28.581, q1.05=30.678, least=28.401, tap90=-8.75/-8.75, tap105=5, u_hi=1.0789, bus_hi=1.0477, s=54.26
+bank 2x4 derate 0.9 target 1.05: q0.9=31.082, q0.95=31.272, q1.0=31.435, q1.05=31.578, least=31.082, tap90=-10.0/-10.0, tap105=5, u_hi=1.0828, bus_hi=1.0511, s=54.323
+bank 2x5 derate 1.0 target 1.0: q0.9=30.491, q0.95=30.817, q1.0=31.103, q1.05=31.357, least=30.491, tap90=-5.0/-5.0, tap105=10, u_hi=1.0371, bus_hi=1.0039, s=54.19
+bank 2x5 derate 1.0 target 1.04: q0.9=32.521, q0.95=32.743, q1.0=32.935, q1.05=33.104, least=32.521, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0716, bus_hi=1.0395, s=54.536
+bank 2x5 derate 1.0 target 1.05: q0.9=33.211, q0.95=33.397, q1.0=33.557, q1.05=33.696, least=33.211, tap90=-10.0/-10.0, tap105=5, u_hi=1.0852, bus_hi=1.0535, s=54.658
+bank 2x5 derate 0.9 target 1.0: q0.9=10.264, q0.95=10.544, q1.0=10.788, q1.05=14.577, least=10.264, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0336, bus_hi=0.9966, s=51.873
+bank 2x5 derate 0.9 target 1.04: q0.9=31.151, q0.95=31.234, q1.0=31.315, q1.05=31.395, least=31.151, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0698, bus_hi=1.0373, s=54.235
+bank 2x5 derate 0.9 target 1.05: q0.9=33.211, q0.95=33.397, q1.0=33.557, q1.05=33.696, least=33.211, tap90=-10.0/-10.0, tap105=5, u_hi=1.0852, bus_hi=1.0535, s=54.658
+bank 2x5 less 5 % derate 1.0 target 1.0: q0.9=30.01, q0.95=30.334, q1.0=30.62, q1.05=30.872, least=30.01, tap90=-5.0/-5.0, tap105=10, u_hi=1.0366, bus_hi=1.0034, s=54.119
+bank 2x5 less 5 % derate 1.0 target 1.04: q0.9=32.002, q0.95=32.224, q1.0=32.417, q1.05=32.585, least=32.002, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.071, bus_hi=1.0389, s=54.454
+bank 2x5 less 5 % derate 1.0 target 1.05: q0.9=32.678, q0.95=32.865, q1.0=33.026, q1.05=33.166, least=32.678, tap90=-10.0/-10.0, tap105=5, u_hi=1.0846, bus_hi=1.0529, s=54.572
+bank 2x5 less 5 % derate 0.9 target 1.0: q0.9=9.7635, q0.95=10.042, q1.0=10.286, q1.05=10.5, least=9.7635, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0258, bus_hi=0.99552, s=51.862
+bank 2x5 less 5 % derate 0.9 target 1.04: q0.9=30.466, q0.95=30.551, q1.0=30.634, q1.05=30.715, least=30.466, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.069, bus_hi=1.0365, s=54.123
+bank 2x5 less 5 % derate 0.9 target 1.05: q0.9=32.678, q0.95=32.865, q1.0=33.026, q1.05=33.166, least=32.678, tap90=-10.0/-10.0, tap105=5, u_hi=1.0846, bus_hi=1.0529, s=54.572
+bank 2x5.5 derate 1.0 target 1.0: q0.9=31.454, q0.95=31.783, q1.0=32.073, q1.05=32.33, least=31.454, tap90=-5.0/-5.0, tap105=10, u_hi=1.0382, bus_hi=1.005, s=54.337
+bank 2x5.5 derate 1.0 target 1.04: q0.9=33.562, q0.95=33.782, q1.0=33.974, q1.05=34.143, least=33.562, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0727, bus_hi=1.0407, s=54.704
+bank 2x5.5 derate 1.0 target 1.05: q0.9=34.28, q0.95=34.463, q1.0=34.621, q1.05=34.758, least=34.28, tap90=-10.0/-10.0, tap105=5, u_hi=1.0864, bus_hi=1.0547, s=54.834
+bank 2x5.5 derate 0.9 target 1.0: q0.9=11.268, q0.95=11.548, q1.0=15.388, q1.05=15.87, least=11.268, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0353, bus_hi=0.99777, s=51.899
+bank 2x5.5 derate 0.9 target 1.04: q0.9=32.517, q0.95=32.594, q1.0=32.672, q1.05=32.748, least=32.517, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0715, bus_hi=1.039, s=54.464
+bank 2x5.5 derate 0.9 target 1.05: q0.9=34.28, q0.95=34.463, q1.0=34.621, q1.05=34.758, least=34.28, tap90=-10.0/-10.0, tap105=5, u_hi=1.0864, bus_hi=1.0547, s=54.834
+bank 2x5.5 less 5 % derate 1.0 target 1.0: q0.9=30.924, q0.95=31.251, q1.0=31.539, q1.05=31.795, least=30.924, tap90=-5.0/-5.0, tap105=10, u_hi=1.0376, bus_hi=1.0044, s=54.256
+bank 2x5.5 less 5 % derate 1.0 target 1.04: q0.9=32.989, q0.95=33.21, q1.0=33.403, q1.05=33.571, least=32.989, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0721, bus_hi=1.04, s=54.611
+bank 2x5.5 less 5 % derate 1.0 target 1.05: q0.9=33.692, q0.95=33.876, q1.0=34.035, q1.05=34.174, least=33.692, tap90=-10.0/-10.0, tap105=5, u_hi=1.0857, bus_hi=1.054, s=54.736
+bank 2x5.5 less 5 % derate 0.9 target 1.0: q0.9=10.716, q0.95=10.995, q1.0=11.24, q1.05=15.185, least=10.716, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0344, bus_hi=0.99713, s=51.884
+bank 2x5.5 less 5 % derate 0.9 target 1.04: q0.9=31.766, q0.95=31.847, q1.0=31.926, q1.05=32.004, least=31.766, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0706, bus_hi=1.0381, s=54.337
+bank 2x5.5 less 5 % derate 0.9 target 1.05: q0.9=33.692, q0.95=33.876, q1.0=34.035, q1.05=34.174, least=33.692, tap90=-10.0/-10.0, tap105=5, u_hi=1.0857, bus_hi=1.054, s=54.736
+bank 2x6 derate 1.0 target 1.0: q0.9=32.42, q0.95=32.752, q1.0=33.044, q1.05=33.304, least=32.42, tap90=-5.0/-5.0, tap105=10, u_hi=1.0392, bus_hi=1.0061, s=54.49
+bank 2x6 derate 1.0 target 1.02: q0.9=33.14, q0.95=33.435, q1.0=33.695, q1.05=33.924, least=33.14, tap90=-6.25/-6.25, tap105=8.75, u_hi=1.0501, bus_hi=1.0173, s=54.614
+bank 2x6 derate 1.0 target 1.03: q0.9=33.868, q0.95=34.126, q1.0=34.352, q1.05=34.551, least=33.868, tap90=-7.5/-7.5, tap105=7.5, u_hi=1.0612, bus_hi=1.0287, s=54.744
+bank 2x6 derate 1.0 target 1.04: q0.9=34.604, q0.95=34.824, q1.0=35.016, q1.05=35.183, least=34.604, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0739, bus_hi=1.0419, s=54.877
+bank 2x6 derate 1.0 target 1.05: q0.9=34.99, q0.95=35.531, q1.0=35.687, q1.05=35.823, least=34.99, tap90=-10.0/-8.75, tap105=5, u_hi=1.0868, bus_hi=1.0558, s=55.017
+bank 2x6 derate 0.9 target 1.0: q0.9=12.274, q0.95=16.14, q1.0=16.68, q1.05=17.083, least=12.274, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0368, bus_hi=0.99893, s=51.93
+bank 2x6 derate 0.9 target 1.02: q0.9=18.019, q0.95=18.327, q1.0=18.601, q1.05=29.126, least=18.019, tap90=-7.5/-7.5, tap105=7.5, u_hi=1.0542, bus_hi=1.0201, s=53.532
+bank 2x6 derate 0.9 target 1.03: q0.9=32.318, q0.95=32.476, q1.0=32.626, q1.05=32.769, least=32.318, tap90=-8.75/-7.5, tap105=6.25, u_hi=1.0711, bus_hi=1.0403, s=54.682
+bank 2x6 derate 0.9 target 1.04: q0.9=33.876, q0.95=33.95, q1.0=34.023, q1.05=34.096, least=33.876, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0732, bus_hi=1.0407, s=54.702
+bank 2x6 derate 0.9 target 1.05: q0.9=35.35, q0.95=35.531, q1.0=35.687, q1.05=35.823, least=35.35, tap90=-10.0/-10.0, tap105=5, u_hi=1.0875, bus_hi=1.0559, s=55.014
+bank 2x6 less 5 % derate 1.0 target 1.0: q0.9=31.84, q0.95=32.171, q1.0=32.461, q1.05=32.719, least=31.84, tap90=-5.0/-5.0, tap105=10, u_hi=1.0386, bus_hi=1.0054, s=54.398
+bank 2x6 less 5 % derate 1.0 target 1.02: q0.9=32.545, q0.95=32.84, q1.0=33.098, q1.05=33.327, least=32.545, tap90=-6.25/-6.25, tap105=8.75, u_hi=1.0494, bus_hi=1.0166, s=54.519
+bank 2x6 less 5 % derate 1.0 target 1.03: q0.9=33.258, q0.95=33.516, q1.0=33.741, q1.05=33.94, least=33.258, tap90=-7.5/-7.5, tap105=7.5, u_hi=1.0605, bus_hi=1.0281, s=54.644
+bank 2x6 less 5 % derate 1.0 target 1.04: q0.9=33.978, q0.95=34.199, q1.0=34.391, q1.05=34.559, least=33.978, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0732, bus_hi=1.0411, s=54.773
+bank 2x6 less 5 % derate 1.0 target 1.05: q0.9=34.708, q0.95=34.89, q1.0=35.047, q1.05=35.184, least=34.708, tap90=-10.0/-10.0, tap105=5, u_hi=1.0868, bus_hi=1.0552, s=54.905
+bank 2x6 less 5 % derate 0.9 target 1.0: q0.9=11.67, q0.95=11.951, q1.0=15.931, q1.05=16.358, least=11.67, tap90=-7.5/-6.25, tap105=7.5, u_hi=1.0359, bus_hi=0.99823, s=51.91
+bank 2x6 less 5 % derate 0.9 target 1.02: q0.9=31.493, q0.95=31.654, q1.0=31.808, q1.05=31.953, least=31.493, tap90=-8.75/-7.5, tap105=6.25, u_hi=1.0699, bus_hi=1.0393, s=54.538
+bank 2x6 less 5 % derate 0.9 target 1.03: q0.9=31.493, q0.95=31.654, q1.0=31.808, q1.05=31.953, least=31.493, tap90=-8.75/-7.5, tap105=6.25, u_hi=1.0699, bus_hi=1.0393, s=54.538
+bank 2x6 less 5 % derate 0.9 target 1.04: q0.9=33.061, q0.95=33.137, q1.0=33.213, q1.05=33.288, least=33.061, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0722, bus_hi=1.0397, s=54.558
+bank 2x6 less 5 % derate 0.9 target 1.05: q0.9=34.708, q0.95=34.89, q1.0=35.047, q1.05=35.184, least=34.708, tap90=-10.0/-10.0, tap105=5, u_hi=1.0868, bus_hi=1.0552, s=54.905
+bank 1x10 derate 1.0 target 1.0: q0.9=30.332, q0.95=30.67, q1.0=30.969, q1.05=31.635, least=30.332, tap90=-3.75/-6.25, tap105=10, u_hi=1.0457, bus_hi=1.0136, s=55.837
+bank 1x10 derate 1.0 target 1.04: q0.9=32.339, q0.95=32.575, q1.0=32.782, q1.05=32.963, least=32.339, tap90=-7.5/-10.0, tap105=7.5, u_hi=1.0754, bus_hi=1.0364, s=56.19
+bank 1x10 derate 1.0 target 1.05: q0.9=32.828, q0.95=33.039, q1.0=33.396, q1.05=33.548, least=32.828, tap90=-8.75/-10.0, tap105=6.25, u_hi=1.0855, bus_hi=1.0495, s=56.393
+bank 1x10 derate 0.9 target 1.0: q0.9=10.012, q0.95=10.311, q1.0=14.638, q1.05=14.952, least=10.012, tap90=-6.25/-6.25, tap105=8.75, u_hi=1.0361, bus_hi=0.99476, s=52.269
+bank 1x10 derate 0.9 target 1.04: q0.9=30.503, q0.95=30.697, q1.0=30.875, q1.05=31.042, least=30.503, tap90=-7.5/-10.0, tap105=7.5, u_hi=1.0748, bus_hi=1.0331, s=55.564
+bank 1x10 derate 0.9 target 1.05: q0.9=32.751, q0.95=32.884, q1.0=33.396, q1.05=33.548, least=32.751, tap90=-8.75/-10.0, tap105=6.25, u_hi=1.0855, bus_hi=1.0495, s=56.393
+bank 2x5 one out derate 1.0 target 1.0: q0.9=25.935, q0.95=26.235, q1.0=26.498, q1.05=26.729, least=25.935, tap90=-5.0/-6.25, tap105=10, u_hi=1.0379, bus_hi=1.0033, s=54.176
+bank 2x5 one out derate 1.0 target 1.04: q0.9=27.579, q0.95=27.794, q1.0=27.98, q1.05=28.142, least=27.579, tap90=-8.75/-10.0, tap105=6.25, u_hi=1.0745, bus_hi=1.0385, s=54.519
+bank 2x5 one out derate 1.0 target 1.05: q0.9=27.937, q0.95=28.316, q1.0=28.476, q1.05=28.615, least=27.937, tap90=-10.0/-10.0, tap105=5, u_hi=1.0864, bus_hi=1.0524, s=54.643
+bank 2x5 one out derate 0.9 target 1.0: q0.9=5.5803, q0.95=9.3309, q1.0=9.7936, q1.05=10.112, least=5.5803, tap90=-7.5/-7.5, tap105=7.5, u_hi=1.0352, bus_hi=0.99595, s=51.866
+bank 2x5 one out derate 0.9 target 1.04: q0.9=26.251, q0.95=26.296, q1.0=26.343, q1.05=26.389, least=26.251, tap90=-8.75/-10.0, tap105=6.25, u_hi=1.0738, bus_hi=1.036, s=54.166
+bank 2x5 one out derate 0.9 target 1.05: q0.9=27.804, q0.95=28.316, q1.0=28.476, q1.05=28.615, least=27.804, tap90=-10.0/-10.0, tap105=5, u_hi=1.0864, bus_hi=1.0524, s=54.642
+bank 2x6 one out derate 1.0 target 1.0: q0.9=26.9, q0.95=27.203, q1.0=27.468, q1.05=27.703, least=26.9, tap90=-5.0/-6.25, tap105=10, u_hi=1.0381, bus_hi=1.0053, s=54.474
+bank 2x6 one out derate 1.0 target 1.02: q0.9=27.471, q0.95=27.745, q1.0=27.984, q1.05=28.194, least=27.471, tap90=-6.25/-7.5, tap105=8.75, u_hi=1.049, bus_hi=1.0165, s=54.593
+bank 2x6 one out derate 1.0 target 1.03: q0.9=28.045, q0.95=28.289, q1.0=28.501, q1.05=28.687, least=28.045, tap90=-7.5/-8.75, tap105=7.5, u_hi=1.0612, bus_hi=1.0279, s=54.722
+bank 2x6 one out derate 1.0 target 1.04: q0.9=28.62, q0.95=28.835, q1.0=29.02, q1.05=29.182, least=28.62, tap90=-8.75/-10.0, tap105=6.25, u_hi=1.0747, bus_hi=1.0407, s=54.855
+bank 2x6 one out derate 1.0 target 1.05: q0.9=29.006, q0.95=29.383, q1.0=29.541, q1.05=29.678, least=29.006, tap90=-10.0/-10.0, tap105=5, u_hi=1.0866, bus_hi=1.0546, s=54.994
+bank 2x6 one out derate 0.9 target 1.0: q0.9=6.5982, q0.95=10.452, q1.0=10.848, q1.05=11.16, least=6.5982, tap90=-7.5/-7.5, tap105=7.5, u_hi=1.0354, bus_hi=0.99805, s=51.921
+bank 2x6 one out derate 0.9 target 1.02: q0.9=26.342, q0.95=26.448, q1.0=26.549, q1.05=26.647, least=26.342, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0692, bus_hi=1.0387, s=54.595
+bank 2x6 one out derate 0.9 target 1.03: q0.9=26.342, q0.95=26.448, q1.0=26.549, q1.05=26.647, least=26.342, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0692, bus_hi=1.0387, s=54.595
+bank 2x6 one out derate 0.9 target 1.04: q0.9=27.733, q0.95=27.775, q1.0=27.818, q1.05=27.862, least=27.733, tap90=-8.75/-10.0, tap105=6.25, u_hi=1.0742, bus_hi=1.0391, s=54.612
+bank 2x6 one out derate 0.9 target 1.05: q0.9=28.888, q0.95=29.383, q1.0=29.541, q1.05=29.678, least=28.888, tap90=-10.0/-10.0, tap105=5, u_hi=1.0866, bus_hi=1.0546, s=54.994
+bank 2x6 less 5 % one out derate 1.0 target 1.0: q0.9=26.61, q0.95=26.912, q1.0=27.177, q1.05=27.41, least=26.61, tap90=-5.0/-6.25, tap105=10, u_hi=1.038, bus_hi=1.0047, s=54.383
+bank 2x6 less 5 % one out derate 1.0 target 1.02: q0.9=27.174, q0.95=27.447, q1.0=28.019, q1.05=28.213, least=27.174, tap90=-6.25/-7.5, tap105=7.5, u_hi=1.059, bus_hi=1.0272, s=54.605
+bank 2x6 less 5 % one out derate 1.0 target 1.03: q0.9=27.74, q0.95=27.984, q1.0=28.196, q1.05=28.382, least=27.74, tap90=-7.5/-8.75, tap105=7.5, u_hi=1.0612, bus_hi=1.0273, s=54.624
+bank 2x6 less 5 % one out derate 1.0 target 1.04: q0.9=28.308, q0.95=28.522, q1.0=28.708, q1.05=28.869, least=28.308, tap90=-8.75/-10.0, tap105=6.25, u_hi=1.0746, bus_hi=1.04, s=54.752
+bank 2x6 less 5 % one out derate 1.0 target 1.05: q0.9=28.685, q0.95=29.062, q1.0=29.221, q1.05=29.359, least=28.685, tap90=-10.0/-10.0, tap105=5, u_hi=1.0865, bus_hi=1.054, s=54.887
+bank 2x6 less 5 % one out derate 0.9 target 1.0: q0.9=6.2924, q0.95=10.106, q1.0=10.532, q1.05=10.846, least=6.2924, tap90=-7.5/-7.5, tap105=7.5, u_hi=1.0353, bus_hi=0.99742, s=51.902
+bank 2x6 less 5 % one out derate 0.9 target 1.02: q0.9=25.897, q0.95=26.004, q1.0=26.106, q1.05=26.205, least=25.897, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0682, bus_hi=1.0378, s=54.458
+bank 2x6 less 5 % one out derate 0.9 target 1.03: q0.9=25.897, q0.95=26.004, q1.0=26.106, q1.05=26.205, least=25.897, tap90=-8.75/-8.75, tap105=6.25, u_hi=1.0682, bus_hi=1.0378, s=54.458
+bank 2x6 less 5 % one out derate 0.9 target 1.04: q0.9=27.29, q0.95=27.333, q1.0=27.377, q1.05=27.422, least=27.29, tap90=-8.75/-10.0, tap105=6.25, u_hi=1.074, bus_hi=1.0382, s=54.475
+bank 2x6 less 5 % one out derate 0.9 target 1.05: q0.9=28.563, q0.95=29.062, q1.0=29.221, q1.05=29.359, least=28.563, tap90=-10.0/-10.0, tap105=5, u_hi=1.0865, bus_hi=1.054, s=54.886

@@ -1,0 +1,15 @@
+% Chapter 40 (rewrite 2026-12) - finishing week of each skid
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=120mm, height=70mm, ymin=0, ymax=6.8, xmin=0.5, xmax=12.4,
+    xtick={1,...,10}, ylabel={هفته پایان ساخت}, xlabel={شماره اسکید}]
+  \addplot[sPV, mark=square*, mark size=1.6pt, mark options={solid}] table[col sep=comma, x=k, y=slow] {data/ch40-r-flow.csv};
+  \addplot[sWind, mark=*, mark size=1.6pt] table[col sep=comma, x=k, y=base] {data/ch40-r-flow.csv};
+  \addplot[sLimit] table[col sep=comma, x=k, y=takt] {data/ch40-r-flow.csv};
+  \node[note, anchor=west, text=cInk] at (axis cs:10.2,5.94) {با یادگیری};
+  \node[note, anchor=west, text=cInk] at (axis cs:10.2,5.15) {بدون یادگیری};
+  \node[note, anchor=west, text=cInk] at (axis cs:10.2,4.0) {فقط ضرب در تکت};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

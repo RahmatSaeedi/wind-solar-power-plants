@@ -1,0 +1,11 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \pgfplotsset{tri/.style={plantp, width=120mm, height=31mm, xmin=0, xmax=22, ymin=-3.4, ymax=3.4, ytick={-3,0,3}, xtick={0,5,...,20}}}
+  \begin{axis}[tri, at={(0,63mm)}, xticklabels={}] \addplot[sWind, domain=0:20, samples=300] {(1)*sin(1*(18*x-0))+(-0.8)*sin(3*(18*x-0))+(0.55)*sin(5*(18*x-0))+(-0.3)*sin(7*(18*x-0))+(0.15)*sin(9*(18*x-0))+(-0.08)*sin(11*(18*x-0))}; \node[text=cInk] at (axis cs:21,0) {$\text{a}$}; \end{axis}
+  \begin{axis}[tri, at={(0,42mm)}, xticklabels={}] \addplot[sPV, solid, domain=0:20, samples=300] {(1)*sin(1*(18*x-120))+(-0.8)*sin(3*(18*x-120))+(0.55)*sin(5*(18*x-120))+(-0.3)*sin(7*(18*x-120))+(0.15)*sin(9*(18*x-120))+(-0.08)*sin(11*(18*x-120))}; \node[text=cInk] at (axis cs:21,0) {$\text{b}$}; \end{axis}
+  \begin{axis}[tri, at={(0,21mm)}, xticklabels={}] \addplot[sBESS, solid, domain=0:20, samples=300] {(1)*sin(1*(18*x-240))+(-0.8)*sin(3*(18*x-240))+(0.55)*sin(5*(18*x-240))+(-0.3)*sin(7*(18*x-240))+(0.15)*sin(9*(18*x-240))+(-0.08)*sin(11*(18*x-240))}; \node[text=cInk] at (axis cs:21,0) {$\text{c}$}; \end{axis}
+  \begin{axis}[tri, at={(0,0)}, xlabel={زمان (ms)}] \addplot[sInk, line width=1.6pt, domain=0:20, samples=300] {-2.4*sin(54*x)+0.45*sin(162*x)}; \node[text=cInk] at (axis cs:21,0) {$\text{N}$}; \end{axis}
+\end{tikzpicture}}
+\end{document}

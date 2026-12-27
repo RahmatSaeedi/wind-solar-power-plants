@@ -26,23 +26,20 @@
     \fill[cPV!25, draw=cPV, line width=0.8pt] (-1.55,-1.15) rectangle (-0.75,-0.85);
     \draw[-{Stealth[length=2mm]}, cPV, line width=1pt, dash pattern=on 4pt off 2pt] (-1.15,-1.15) -- (-1.15,-1.95);
     \node[text=cInk, anchor=east, align=center] at (-1.25,-1.75) {رو به جنوب:\\سمت $180^\circ$};
-    \node[text=cInk, font=\small\bfseries] at (0,-4.1) {الف) سمت از شمالِ جغرافیایی، ساعت‌گرد};
+    \node[text=cInk, font=\small\bfseries] at (0,-4.1) {الف) سمت از شمال جغرافیایی، ساعت‌گرد};
   \end{scope}
 
   % ---------------- right: sign of power ----------------
   \begin{scope}[xshift=8.6cm, yshift=0.2cm]
-    \node[blk, minimum width=26mm, minimum height=14mm] (plant) at (-1.9,0) {نیروگاهِ P};
-    \node[blkLoad, minimum width=26mm, minimum height=14mm] (grid) at (3.1,0) {شبکه};
-    \draw[cLoss, line width=1pt] (0.6,1.6) -- (0.6,-1.6);
-    \node[text=cInk, anchor=south] at (0.6,1.6) {نقطهٔ اتصال};
-    \draw[flow, line width=1.1pt] (-0.55,0.45) -- (1.75,0.45);
-    \node[text=cInk, anchor=south] at (0.6,0.5) {$P > 0$: صادرات};
-    \draw[flow, line width=1.1pt, densely dashed] (1.75,-0.45) -- (-0.55,-0.45);
-    \node[text=cInk, anchor=north] at (0.6,-0.5) {$P < 0$: واردات};
-    \node[note, anchor=north, text width=64mm] at (0.6,-2.0)
-       {قراردادِ نیروگاهِ P: توانِ اکتیو در نقطهٔ اتصال با جهتِ \emph{بیرون از نیروگاه} مثبت است
-        (قراردادِ مولد). هر جدول و نرم‌افزار باید قراردادِ خود را بنویسد.};
-    \node[text=cInk, font=\small\bfseries] at (0.6,-4.3) {ب) علامتِ توان};
+    \node[blk, minimum width=26mm, minimum height=14mm] (plant) at (-1.9,0) {نیروگاه P};
+    \node[blkLoad, minimum width=26mm, minimum height=14mm] (grid) at (4.3,0) {شبکه};
+    \draw[cLoss, line width=1pt] (1.2,1.6) -- (1.2,-1.6);
+    \node[text=cInk, anchor=south] at (1.2,1.6) {نقطه اتصال};
+    \draw[flow, line width=1.1pt] (-0.55,0.45) -- (2.95,0.45);
+    \node[text=cInk, anchor=south, fill=white, inner sep=1.5pt] at (1.2,0.53) {$P > 0$: تحویل به شبکه};
+    \draw[flow, line width=1.1pt, densely dashed] (2.95,-0.45) -- (-0.55,-0.45);
+    \node[text=cInk, anchor=north, fill=white, inner sep=1.5pt] at (1.2,-0.53) {$P < 0$: دریافت از شبکه};
+    \node[text=cInk, font=\small\bfseries] at (1.2,-4.3) {ب) علامت توان};
   \end{scope}
 \end{tikzpicture}}
 \end{document}

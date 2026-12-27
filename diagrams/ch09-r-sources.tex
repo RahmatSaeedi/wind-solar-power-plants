@@ -1,0 +1,17 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw (0,0) to[I, l={$i$}] (0,2.4) -- (3.2,2.4) node[ocirc] {}; \draw (0,0) -- (3.2,0) node[ocirc] {};
+    \node[blkLoad, minimum width=14mm, minimum height=26mm] at (4.4,1.2) {شبکه};
+    \draw[flowinfo] (3.6,1.2) -- node[note, above, text=cInk] {زاویه} (0.8,1.2);
+    \node[note, text=cInk, text width=50mm] at (2.2,-0.8) {\textbf{پیرو شبکه}\\ زاویه را از شبکه می‌گیرد};
+  \end{scope}
+  \begin{scope}[xshift=8cm]
+    \draw (0,0) to[sV, l={$e$}] (0,2.4) to[L, l={$X$}] (3.2,2.4) node[ocirc] {}; \draw (0,0) -- (3.2,0) node[ocirc] {};
+    \node[blkLoad, minimum width=14mm, minimum height=26mm] at (4.4,1.2) {شبکه};
+    \node[note, text=cInk, text width=50mm] at (2.2,-0.8) {\textbf{سازنده شبکه}\\ زاویه را خودش می‌سازد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

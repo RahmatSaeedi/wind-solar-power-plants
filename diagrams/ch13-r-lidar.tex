@@ -1,0 +1,21 @@
+% Chapter 13 (rewrite 2026-12) - two beams, along-beam speeds, scan circle.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=0.8pt] (-3.6,0) -- (3.6,0);
+  \draw[cInk, fill=cFill] (-0.35,0) rectangle (0.35,0.45);
+  \draw[cLoad, line width=1pt] (0,0.45) -- (-2.2,4.6) (0,0.45) -- (2.2,4.6);
+  \draw[cInkB, dash pattern=on 3pt off 2pt] (0,0.45) -- (0,4.9);
+  \draw[cInkB, line width=0.6pt] (0,2.2) arc[start angle=90, end angle=62, radius=1.75];
+  \node[note, text=cInk] at (0.5,2.55) {$28^\circ$};
+  \draw[cInkB, line width=0.7pt] (0,4.6) ellipse (2.2 and 0.45);
+  \draw[cWind, line width=1.6pt, -{Stealth[length=2.6mm]}] (-5.1,4.6) -- (-2.9,4.6);
+  \node[note, text=cInk, anchor=south] at (-4.0,4.7) {باد افقی $u$};
+  \draw[dimline] (-2.2,5.35) -- node[note, fill=white, inner sep=1.5pt] {$106\ \text{m}$} (2.2,5.35);
+  \draw[dimline] (3.1,0) -- node[note, fill=white, inner sep=1.5pt] {$100\ \text{m}$} (3.1,4.6);
+  \node[note, text=cInk, anchor=east] at (-1.35,2.1) {پرتو غربی\\$-u\sin\varphi+w\cos\varphi$};
+  \node[note, text=cInk, anchor=west] at (3.45,2.9) {پرتو شرقی\\$u\sin\varphi+w\cos\varphi$};
+  \draw[cInkB, line width=0.4pt] (3.4,2.9) -- (1.4,2.95);
+\end{tikzpicture}}
+\end{document}

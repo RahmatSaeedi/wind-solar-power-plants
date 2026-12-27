@@ -1,0 +1,36 @@
+E1 charge in 6 h 283176 C, electrons 1.77e+24
+E2 Rp 5.00 I 2.40 V 12.0 branches 1.20 0.80 0.40
+E3 250 m Cu 6 mm2 at 20: 0.717 ohm
+E3 250 m Cu 6 mm2 at 70: 0.857 ohm
+E4 Vx 12.0 V, I through 3 ohm 0.00 A
+E5 Vth 8.0 Rth 2.0 Pmax 8.0 W; 8 ohm: 5.12 W, efficiency 80%
+E6 Rs 20 mohm; 150 A: 48.2 V, 450 W, Isc 2560 A
+E7 loop 0.1341 ohm, drop 2.68 V 22.3%, loss 53.6 W
+E7 area for 3 %: 29.8 mm2; at 48 V, 5 A, 4 mm2: 1.40%
+E8 energy 1504 J tau 470 s to 50 V 1303 s
+E9 95 mm2 Cu 12 kA: 1.28 s; 20 kA 0.5 s: 99 mm2
+E10 loop 2.288 ohm drop 13.7 coil 81.3 V; 4 mm2 86.4 V
+E11 cell 67.7 C; Voc 26 there 1148 V
+E12 racks 150 100 A
+E13 27 at -15: 1493 V, max 27
+E14 back-feed 4 strings 41.94 A
+E15 one reading 2.25 V, difference 4.5 V, of 14.9 V 30%
+E16 runaway 140 A
+E17 factor 0.757, year loss 0.83 %
+E18 induced 2 m2 at 100 m: 120 V
+D1 I 209.8 P 228.8 kW Amin 145.9 mm2
+D1 120: 63.2 mohm 13.26 V 1.22% 2782 W
+D1 150: 50.6 mohm 10.61 V 0.97% 2225 W
+D1 185: 41.0 mohm 8.60 V 0.79% 1804 W
+D2 module at -25 56.64 V, 1500 -> 26.48; 26: 1473 V
+D2 25 modules hot 75 C, model scaled: 875 V
+D2 26 modules hot 75 C, model scaled: 910 V
+D3 R 9.73 kohm, power 122 W; the 50 kohm 24 W
+D4 three coils area 8.13 mm2; 10 mm2: 80.1 V
+C1 1000 V: 18.31 -> 18 modules, Vmp 755 V, I 454 A, loss 9.8 kW 2.85%, strings 6061
+C2 6 instead of 4 mm2: 201 MWh a year; per string 47.9 kWh, worth 2.40, so up to 30
+C3 one string of 24 out: 4.2%
+T1 touch 800 V, 20 kohm: 19.0 mA
+T2 battery 12.6 V: Rs 14 mohm, Isc 900 A
+T3 cell 35 C, 900 W/m2: 63.1 C; -35 C: 25.87 modules
+T4 two coils on 4 mm2: 71.2 V; 17.5 A x 1.5 = 26.25 A

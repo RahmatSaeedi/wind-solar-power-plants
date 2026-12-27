@@ -1,0 +1,16 @@
+% Chapter 40 (rewrite 2026-12) - where 4.8 weak joints go
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={blk, minimum width=25mm, minimum height=14mm, text width=25mm}, lab/.style={text=cInk, align=center, font=\small}]
+  \node[s, blkLoad] (m) at (12.4,0) {ساخته شد\\$4.80$};
+  \node[s] (a) at (9.2,0) {نگاه مونتاژکار\\$10\,\%$};
+  \node[s] (b) at (6.0,0) {آزمون کارخانه\\$5/24$};
+  \node[s] (d) at (2.8,0) {آزمون ساختگاه\\$50\,\%$};
+  \node[s, blkWarn] (e) at (-0.4,0) {به بهره‌برداری رسید\\$1.71$};
+  \draw[flow] (m) -- (a); \draw[flow] (a) -- node[note, above, text=cInk] {} (b); \draw[flow] (b) -- (d); \draw[flow] (d) -- (e);
+  \foreach \n/\v/\c in {a/0.48/0.05, b/0.90/0.6, d/1.71/6}{
+    \draw[flowinfo] (\n.south) -- ++(0,-1.0) node[lab, below] {پیدا شد $\v$\\هزینه هر یک $\c$};}
+  \draw[flowinfo] (e.south) -- ++(0,-1.0) node[lab, below] {هزینه هر یک $15.9$\\به طور میانگین};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 44 (rewrite 2026-12) - the same stack in a battery converter, energy out and in
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, ybar, width=118mm, height=66mm, ymin=0, ymax=1280, xmin=0.5, xmax=3.5, bar width=19pt,
+    ylabel={گرما در هر جایگاه (\babelsublr{W})}, xtick={1,2,3}, xticklabels={کلید بیرونی,کلید درونی,دیود میانی},
+    xticklabel style={text=cInk, font=\footnotesize}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk},
+    legend image code/.code={\draw[#1] (0mm,-0.8mm) rectangle (3.2mm,1.4mm);}]
+  \addplot[fill=cBESS!35, draw=cBESS] coordinates {(1,942) (2,659) (3,249)};
+  \addplot[fill=cLoad!30, draw=cLoad] coordinates {(1,595) (2,1085) (3,152)};
+  \legend{تخلیه, شارژ}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

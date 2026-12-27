@@ -1,0 +1,15 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[name=bg, hide axis, width=112mm, height=66mm, xmin=0.3, xmax=12.7, ymin=536, ymax=562, clip=false]
+    \fill[cPV!14] (axis cs:0.3,550) rectangle (axis cs:12.7,555);
+  \end{axis}
+  \begin{axis}[plantp, width=112mm, height=66mm, xmin=0.3, xmax=12.7, ymin=536, ymax=562, xtick={1,...,12},
+      xlabel={شماره ماژول نمونه}, ylabel={بیشینه توان ($\text{W}$)}, ytick={540,545,550,555,560}]
+    \addplot[only marks, mark=square*, mark size=1.9pt, color=cInk] table[x expr=\thisrow{k}+1, y=factory, col sep=comma] {data/ch10-flash.csv};
+    \addplot[only marks, mark=*, mark size=1.9pt, color=cLoss] table[x expr=\thisrow{k}+1, y=lab, col sep=comma] {data/ch10-flash.csv};
+    \node[note, text=cInk, anchor=south] at (axis cs:7,557.2) {مربع: کارخانه؛ دایره: آزمایشگاه؛ نوار رنگی: رده برچسب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

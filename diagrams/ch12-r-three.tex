@@ -1,0 +1,32 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lab/.style={note, text=cInk, text width=36mm}}
+  % right: open pyranometer
+  \begin{scope}[shift={(9.2,0)}]
+    \fill[cFill, draw=cInkB] (-0.7,0) rectangle (0.7,0.35);
+    \draw[cWind, line width=1pt] (-0.5,0.35) arc[start angle=180, end angle=0, radius=0.5];
+    \foreach \a in {25,60,90,120,155} \draw[->, cWind, line width=0.7pt, densely dashed] (0,0.45) ++(\a:2.0) -- ++(\a+180:1.25);
+    \draw[->, cPV, line width=1.2pt] (0,0.45) ++(45:2.3) -- ++(225:1.55);
+    \node[lab, anchor=north] at (0,-0.25) {\textbf{کل}\\ همه آسمان را می‌بیند};
+  \end{scope}
+  % middle: shaded pyranometer
+  \begin{scope}[shift={(4.6,0)}]
+    \fill[cFill, draw=cInkB] (-0.7,0) rectangle (0.7,0.35);
+    \draw[cWind, line width=1pt] (-0.5,0.35) arc[start angle=180, end angle=0, radius=0.5];
+    \foreach \a in {25,75,100,125,155} \draw[->, cWind, line width=0.7pt, densely dashed] (0,0.45) ++(\a:2.0) -- ++(\a+180:1.25);
+    \fill[cInk] (0,0.45) ++(45:1.55) circle[radius=0.2];
+    \draw[->, cPV, line width=1.2pt] (0,0.45) ++(45:2.7) -- ++(225:0.9);
+    \node[lab, anchor=north] at (0,-0.25) {\textbf{پخشیده}\\ گوی سایه خورشید را می‌پوشاند};
+  \end{scope}
+  % left: pyrheliometer
+  \begin{scope}[shift={(0,0)}]
+    \fill[cFill, draw=cInkB] (-0.55,0) rectangle (0.55,0.35);
+    \draw[cInkB, line width=1.4pt] (0,0.35) -- (0,0.75);
+    \draw[cInk, fill=cFill, rotate around={45:(0,0.95)}] (-0.75,0.75) rectangle (0.75,1.15);
+    \draw[->, cPV, line width=1.2pt] (0,0.95) ++(45:2.3) -- ++(225:1.45);
+    \node[lab, anchor=north] at (0,-0.25) {\textbf{مستقیم}\\ لوله همیشه رو به خورشید};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

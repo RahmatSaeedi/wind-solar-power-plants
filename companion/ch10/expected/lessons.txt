@@ -1,0 +1,144 @@
+cells: area 2.385 m2 = 92.3 % of 2.583 m2; J = 42.2 mA/cm2
+efficiency 21.3 %; V_oc per cell 0.6931 V; V_t 25.69 mV
+SDM: I_L 13.9965 I_0 1.311e-11 a 1.8033 R_s 0.1719 R_sh 145.7; a ln(I_L/I_0) =
+    49.94 V
+balance at MPP: vj 44.213, p_l 618.829, p 550.096, rs 29.539, sh 13.417, diode
+    25.777, i_sh 0.303, i_d 0.583
+dV_oc for light: a ln 2 = 1.25 V, a ln 10 = 4.15 V; I_0 ratio 35/25 C 5.09,
+    65/25 C 384
+gamma: R_s constant -0.319, R_s +0.4 %/K -0.341 %/K
+  G 1000 T 25: Isc 13.98 Voc 49.90 Vmp 41.96 Imp 13.11 P 550.1
+  G 1000 T 45: Isc 14.11 Voc 47.19 Vmp 39.12 Imp 13.17 P 515.3
+  G 1000 T 65: Isc 14.25 Voc 44.47 Vmp 36.30 Imp 13.22 P 479.9
+  G 600 T 25: Isc 8.39 Voc 48.98 Vmp 41.90 Imp 7.88 P 330.1
+  G 200 T 25: Isc 2.80 Voc 47.00 Vmp 40.83 Imp 2.63 P 107.3
+  G 1000 T -10: Isc 13.75 Voc 54.58 Vmp 46.95 Imp 12.97 P 609.1
+  G 1000 T -15: Isc 13.71 Voc 55.24 Vmp 47.67 Imp 12.95 P 617.4
+  G 1000 T 72: Isc 14.30 Voc 43.51 Vmp 35.32 Imp 13.23 P 467.3
+  G 1000 T 70: Isc 14.28 Voc 43.78 Vmp 35.60 Imp 13.23 P 470.9
+hour: ghi 980.100, dni 884.300, dhi 161.700, ta 37.400, ws100 6.050, ws2
+    2.767, ci 0.900, cz 0.925, beam 795.649, sky 156.199, ground 9.183, poa
+    961.032, eff 948.330, tc 59.279, v 37.108, i 12.528, p 464.899
+  string 26 x V = 965 V, at the inverter 947 V; R per string 1.411 ohm; STC
+    drop 18.5 V
+below 933 V: 26 modules, cable False, V x 1: 17 h (8 above 500 on module), min
+    906 V, lost 0.0001 %
+below 933 V: 26 modules, cable True, V x 1: 48 h (39 above 500 on module), min
+    901 V, lost 0.0022 %
+below 933 V: 25 modules, cable True, V x 1: 459 h (340 above 500 on module),
+    min 866 V, lost 0.0751 %
+below 933 V: 27 modules, cable True, V x 1: 0 h (0 above 500 on module), min
+    937 V, lost 0.0000 %
+below 933 V: 26 modules, cable True, V x 0.97: 301 h (223 above 500 on
+    module), min 874 V, lost 0.0401 %
+below 933 V: 26 modules, cable False, V x 0.97: 159 h (84 above 500 on
+    module), min 879 V, lost 0.0111 %
+sum x2/sum x: GHI 0.638, effective POA 0.695, I_mp 0.699
+  27 against 26, energy per module: +0.047 % before the floor loss
+string 24: Voc -10 1311 -15 1327 -25 1359; model -15 1326; Vmp 72 848; T limit
+    -68.5 C
+string 25: Voc -10 1365 -15 1382 -25 1416; model -15 1381; Vmp 72 883; T limit
+    -50.0 C
+string 26: Voc -10 1420 -15 1438 -25 1473; model -15 1436; Vmp 72 918; T limit
+    -32.8 C
+string 27: Voc -10 1475 -15 1493 -25 1529; model -15 1492; Vmp 72 954; T limit
+    -17.0 C
+string 28: Voc -10 1529 -15 1548 -25 1586; model -15 1547; Vmp 72 989; T limit
+    -2.3 C
+rows: L 4.556, d 11.390, rise 1.925, gap 7.261, a0 14.852; f(12) 0.136, f(10)
+    0.243
+  GCR 0.3: linear 0.007, full 0.029, half 0.015
+  GCR 0.4: linear 0.032, full 0.072, half 0.051
+  GCR 0.5: linear 0.077, full 0.228, half 0.146
+  GCR 0.6: linear 0.290, full 1.133, half 0.622
+mismatch: curvature c 22.53
+  sigma 0.007: formula 0.055 %, string of 26 0.053 %, box (old curve) 0.04 %
+  sigma 0.02: formula 0.451 %, string of 26 0.480 %, box (old curve) 0.33 %
+  sigma 0.03: formula 1.014 %, string of 26 1.168 %, box (old curve) 0.80 %
+  sigma 0.05: formula 2.816 %, string of 26 3.313 %, box (old curve) 2.72 %
+  two modules, one 0.02 weaker: 1087.8 of 1089.1 W, loss 0.12 %, at 12.95 A
+  two modules, one 0.05 weaker: 1065.1 of 1072.4 W, loss 0.68 %, at 12.62 A
+  two modules, one 0.10 weaker: 1020.3 of 1044.4 W, loss 2.32 %, at 12.00 A
+cables of box 2: 1.70 % at STC, 1.25 % of the year's energy
+kWh per kW and year: poa 2150.3, eff 2086.3, low 2078.4, temp 1986.4, below200
+    5.7
+crack 0.00: string I 13.33 A, cell +0.58 V, heat 0 W, diode off, module loss
+    0.0 % (alone 0.0 %, cell +0.58 V)
+crack 0.05: string I 13.26 A, cell +0.35 V, heat 0 W, diode off, module loss
+    0.6 % (alone 0.3 %, cell +0.51 V)
+crack 0.10: string I 13.29 A, cell -4.87 V, heat 65 W, diode off, module loss
+    13.0 % (alone 2.6 %, cell +0.48 V)
+crack 0.20: string I 13.32 A, cell -7.98 V, heat 106 W, diode off, module loss
+    20.4 % (alone 10.5 %, cell +0.47 V)
+crack 0.30: string I 13.32 A, cell -8.98 V, heat 120 W, diode off, module loss
+    22.8 % (alone 20.1 %, cell +0.48 V)
+crack 0.50: string I 13.32 A, cell -9.89 V, heat 132 W, diode off, module loss
+    24.9 % (alone 24.7 %, cell -9.84 V)
+energy a day: year 309.7, days 121-300 350.2 MWh; sum 113033
+  T* manual wet: cost 38220 u, year mean 39.8 d, dry season 37.4 d
+  T* truck wet: cost 16380 u, year mean 25.3 d, dry season 23.8 d
+  T* manual dry: cost 13104 u, year mean 20.4 d, dry season 19.2 d
+  T* robot dry: cost 3276 u, year mean 10.7 d, dry season 10.1 d
+  policy (None, None, None): 0 cleanings, loss 8.47 %, lost 478,247 + cleaning
+    0 = 478,247 u, water 0 m3
+  policy ('truck wet', None, 30): 12 cleanings, loss 2.55 %, lost 144,185 +
+    cleaning 196,560 = 340,745 u, water 1,310 m3
+  policy ('truck wet', None, 14): 26 cleanings, loss 1.24 %, lost 70,107 +
+    cleaning 425,880 = 495,987 u, water 2,839 m3
+  policy ('truck wet', 0.04, None): 14 cleanings, loss 1.43 %, lost 80,705 +
+    cleaning 229,320 = 310,025 u, water 1,529 m3
+  policy ('truck wet', 0.06, None): 9 cleanings, loss 1.98 %, lost 111,616 +
+    cleaning 147,420 = 259,036 u, water 983 m3
+  policy ('truck wet', 0.08, None): 6 cleanings, loss 2.53 %, lost 142,614 +
+    cleaning 98,280 = 240,894 u, water 655 m3
+  policy ('truck wet', 0.1, None): 5 cleanings, loss 3.18 %, lost 179,303 +
+    cleaning 81,900 = 261,203 u, water 546 m3
+  policy ('manual dry', None, 10): 36 cleanings, loss 1.08 %, lost 61,239 +
+    cleaning 471,744 = 532,983 u, water 0 m3
+  policy ('robot dry', None, 2): 182 cleanings, loss 0.14 %, lost 7,858 +
+    cleaning 596,232 = 604,090 u, water 0 m3
+  policy ('robot dry', None, 12): 30 cleanings, loss 1.18 %, lost 66,503 +
+    cleaning 98,280 = 164,783 u, water 0 m3
+  policy ('robot dry', 0.04, None): 14 cleanings, loss 1.51 %, lost 85,098 +
+    cleaning 45,864 = 130,962 u, water 0 m3
+robot saves 109,932 u a year; annuity 9.108; break-even 477 u a robot without
+    upkeep, 374 u with 3 % upkeep
+best truck trigger at 70 u/MWh: 0.04 342,307, 0.06 303,683, 0.07 308,861, 0.08
+    297,940, 0.1 332,925
+  matrix, robot 300 u, water weight 0.2: none 478,247 1.0 3.00; truck 30 d
+    340,745 3.1 2.99; truck 8 % 240,894 4.7 3.68; robot 4 % 219,032 5.0 4.10
+  matrix, robot 400 u, water weight 0.2: none 478,247 1.0 3.00; truck 30 d
+    340,745 3.3 3.06; truck 8 % 240,894 5.0 3.80; robot 4 % 248,389 4.9 4.06
+  matrix, robot 700 u, water weight 0.2: none 478,247 1.0 3.00; truck 30 d
+    340,745 3.3 3.06; truck 8 % 240,894 5.0 3.80; robot 4 % 336,460 3.4 3.54
+  matrix, robot 400 u, water weight 0.05: none 478,247 1.0 2.80; truck 30 d
+    340,745 3.3 3.26; truck 8 % 240,894 5.0 4.05; robot 4 % 248,389 4.9 3.76
+feeder fault: 5592 A from 20 boxes, own 279.6 A, 240 mm2 Al holds 16.3 s
+snow days: mean 250 MWh against year mean 317; lost 2251 MWh = 1.94 %
+reader: voc_mod 56.232, n_max 26.000, vmp_mod 35.877, n_min 26.000, voc
+    1462.040, vmp 932.800, v_inv 914.144, p_str 14300.000, strings 369.231,
+    boxes 18.462, ratio18 1.170, ratio19 1.235, noon 28.550, d20 10.204, gcr20
+    0.446
+site B: heat 0.9685, pr 0.8726, y 1527, kw 5148, mwh 7861, cost 1404, t 31.26,
+    trigger 6.581
+light budget: photons 51.5, ideal_cell 19.1, module 8.109, module_eff 21.29,
+    gap_fill 37.81, gap_volt 28.97, gap_cover 25.15, gap_current 8.077
+heat by hand, 65 C: a 2.045, i0 5.037e-09, il 14.26, voc 44.51, wrong_a 39.25
+faiman max: hour 4788, g 982, ta 37, wind 0.4847, faiman 71.68, rule 67.69
+rule max: hour 4548, g 1001, ta 39.4, wind 3.53, faiman 59.76, rule 70.67
+lowest voltage hour: v 905.9, g 10.06, tc 32.38
+crack 10 %, full cell 10 ohm: string 12.95, alone 2.551
+crack 10 %, full cell 30 ohm: string 20.65, alone 2.557
+crack 10 %, full cell 100 ohm: string 25.53, alone 2.56
+crack 10 %, full cell 300 ohm: string 28.48, alone 2.562
+crack 10 %, half cell: string 2.927, alone 1.362
+sky hidden by the row ahead, GCR 0.4: 0.403 %
+sky hidden by the row ahead, GCR 0.6: 0.801 %
+feeder fault at 200 W/m2: 1118 A, 4.0 times own, 407 s
+robot, 300 synthetic years: save 1.071e+05, mean 464.6, lo 386.3, hi 539.3,
+    mean3 364.9, lo3 303.4, hi3 423.6
+search for the best interval, eta 0.95: 23.8 d (truck), eta 0.90: 10.1 d
+    (robot)
+truck trigger scan: 0.05 278,371, 0.06 259,036, 0.065 249,854, 0.07 258,055,
+    0.075 252,406, 0.08 240,894, 0.085 243,545, 0.09 251,460, 0.1 261,203,
+    0.11 249,318

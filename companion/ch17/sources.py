@@ -25,7 +25,13 @@ NETWORK = {                            # teaching values (A-285)
     "r_ohm_km": 0.12, "x_ohm_km": 0.40,
     "line_rating_mva": 140.0,
     "v_kv": 132.0,
-    "s_sc_mva": 1500.0,                # short-circuit power at the POC
+    "s_sc_mva": 1500.0,                # used by the first-draft outputs of
+                                       # chapters 17, 19, 23 and 28: the
+                                       # highest value, all in service
+    # one story for the book, at the regional 132 kV bus:
+    "s_sc_first": 1000.0,              # first estimate (chapters 7, 17)
+    "s_sc_min": 900.0,                 # one grid element out (chapter 28)
+    "s_sc_max": 1500.0,                # everything in service (chapter 28)
     "upstream_mw": 90.0,               # export the 132 kV network beyond
                                        # the grid substation can take
     "trafo_mva": 2 * 63.0,             # grid substation 132/33 kV

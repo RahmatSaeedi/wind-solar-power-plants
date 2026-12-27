@@ -1,0 +1,16 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=66mm, xlabel={زمان پس از خطا (ms)}, ylabel={جریان (kA)},
+      xmin=0, xmax=112, ymin=-19, ymax=27, xtick={0,20,...,100}, ytick={-10,0,10,20}]
+    \addplot[cInkB, line width=0.6pt, domain=0:100, samples=2] {0};
+    \addplot[sWind, domain=0:100, samples=400] {12.68*(sin(18*x-86)+sin(86)*exp(-x/45.55))};
+    \addplot[sPV, domain=0:100, samples=100] {12.68*sin(86)*exp(-x/45.55)};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:10.8,22.9) {قله نخست: $22.9\,\text{kA}$};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:62,17.2) {مؤلفه مستقیم میرا};
+    \draw[cInkB, line width=0.4pt] (axis cs:66,15.8) -- (axis cs:55,3.95);
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:75,-13) {دامنه پایا: $12.7\,\text{kA}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

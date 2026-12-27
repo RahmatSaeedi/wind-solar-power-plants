@@ -1,0 +1,24 @@
+% Chapter 50 (rewrite 2026-12) - voltage across the open coupler
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, d/.style={-{Stealth[length=1.8mm]}, line width=0.9pt, draw=cPV, densely dashed}]
+  \foreach \x/\ti in {12.6/{درست}, 8.4/{دو فاز جابه‌جا}, 4.2/{هر سه یک جایگاه جلوتر}, 0/{سی درجه چرخش}} {
+    \begin{scope}[shift={(\x,0)}]
+      \foreach \a in {90,330,210} \draw[-{Stealth[length=2mm]}, line width=1.1pt, draw=cWind] (0,0) -- (\a:1.3);
+      \node[note, text=cWind] at (90:1.55) {\babelsublr{L1}}; \node[note, text=cWind] at (330:1.72) {\babelsublr{L2}}; \node[note, text=cWind] at (210:1.72) {\babelsublr{L3}};
+      \node[font=\small\bfseries] at (0,-1.6) {\ti};
+    \end{scope}}
+  \begin{scope}[shift={(12.6,0)}] \foreach \a in {90,330,210} \draw[d] (0,0) -- (\a:1.15);
+    \node[note] at (0,-2.2) {اختلاف نزدیک صفر}; \end{scope}
+  \begin{scope}[shift={(8.4,0)}] \foreach \a in {90,330,210} \draw[d] (0,0) -- (\a:1.15);
+    \draw[draw=cLoss, line width=1.2pt, <->] (90:1.3) to[bend left=20] (330:1.3); \node[note, text=cLoss] at (1.3,0.95) {\babelsublr{33 kV}};
+    \node[note, text width=38mm] at (0,-2.4) {\babelsublr{L1} و \babelsublr{L2} با هم عوض؛ \babelsublr{L3} صفر}; \end{scope}
+  \begin{scope}[shift={(4.2,0)}] \foreach \a in {90,330,210} \draw[d] (0,0) -- (\a:1.15);
+    \draw[draw=cLoss, line width=1.1pt, ->] (90:1.3) -- (330:1.25); \draw[draw=cLoss, line width=1.1pt, ->] (330:1.3) -- (210:1.25); \draw[draw=cLoss, line width=1.1pt, ->] (210:1.3) -- (90:1.25);
+    \node[note, text=cLoss] at (1.3,0.95) {\babelsublr{33 kV}};
+    \node[note, text width=38mm] at (0,-2.4) {سه اختلاف برابر}; \end{scope}
+  \begin{scope}[shift={(0,0)}] \foreach \a in {120,0,240} \draw[d] (0,0) -- (\a:1.3);
+    \draw[draw=cLoss, line width=1.2pt] (90:1.3) -- (120:1.3); \node[note, text=cLoss] at (-0.95,1.5) {\babelsublr{9.9 kV}};
+    \node[note, text width=38mm] at (0,-2.4) {گروه برداری دو سمت یکی نیست}; \end{scope}
+\end{tikzpicture}}
+\end{document}

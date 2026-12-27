@@ -1,0 +1,18 @@
+% Chapter 33 (rewrite 2026-12): work of the chapter, right to left. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{stp/.style={draw=cInkB, line width=0.8pt, fill=white, rounded corners=2pt, minimum height=13mm, text width=27mm, align=center, text=cInk}}
+  \node[stp] (a) at (12.6,0) {چه اثری به\\چه کسی می‌رسد؟};
+  \node[stp] (b) at (8.9,0) {گفت‌وگو با\\مردم};
+  \node[stp] (c) at (5.2,0) {تغییر طرح و\\کاهش اثر};
+  \node[stp, fill=cWind!10] (d) at (1.5,0) {قول، مسئول،\\بودجه};
+  \node[stp] (e) at (1.5,-2.7) {پایش و\\دفتر شکایت};
+  \node[stp] (f) at (7.0,-2.7) {بیشتر از آستانه؟\\اقدام اصلاحی};
+  \draw[->, cInk, line width=1.1pt] (a) -- (b); \draw[->, cInk, line width=1.1pt] (b) -- (c); \draw[->, cInk, line width=1.1pt] (c) -- (d);
+  \draw[->, cInk, line width=1.1pt] (d) -- (e); \draw[->, cInk, line width=1.1pt] (e) -- (f);
+  \draw[->, cLoss, line width=1.2pt, densely dashed] (f.north) -- (c.south);
+  \draw[->, cLoss, line width=1.2pt, densely dashed] (f.east) -| (a.south);
+  \node[note, text=cInk, anchor=south] at (10.6,-2.65) {یافته تازه};
+\end{tikzpicture}}
+\end{document}

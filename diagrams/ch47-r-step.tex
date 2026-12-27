@@ -1,0 +1,20 @@
+% Chapter 47 (rewrite 2026-12) - step between two plates
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, fill=cWind!9, line width=0.7pt] (0,0) rectangle (5.2,1.8);
+  \draw[cInkB, fill=cWind!9, line width=0.7pt] (5.8,0.6) rectangle (11,2.4);
+  \draw[cInkB, fill=cRule, line width=0.7pt] (5.2,0) -- (5.8,0.6) -- (5.8,2.4) -- (5.2,1.8) -- cycle;
+  \draw[cInkB, dash pattern=on 6pt off 2pt on 1pt off 2pt] (-1.1,0.9) -- (6.6,0.9);
+  \draw[cInkB, dash pattern=on 6pt off 2pt on 1pt off 2pt] (4.4,1.5) -- (12.1,1.5);
+  \draw[flow, line width=1.3pt] (-0.1,0.9) -- (-1.3,0.9); \draw[flow, line width=1.3pt] (11.1,1.5) -- (12.3,1.5);
+  \node[note, text=cInk] at (-1.5,0.45) {$N$}; \node[note, text=cInk] at (12.5,1.05) {$N$};
+  \draw[dimline] (6.45,0.9) -- (6.45,1.5); \node[fill=cWind!9, inner sep=1pt, anchor=west] at (6.55,1.15) {$e$};
+  \draw[dimline] (1.2,0) -- (1.2,1.8); \node[fill=cWind!9, inner sep=1pt] at (1.55,0.45) {$t$};
+  \draw[flow, draw=cLoss, line width=1.1pt] (4.2,2.35) arc[start angle=120, end angle=60, radius=1.3];
+  \node[note, text=cInk] at (4.7,3.0) {گشتاور $Ne$، نیمی سهم هر ورق};
+  \draw[cLoss, line width=2pt] (4.9,1.8) -- (5.2,1.8);
+  \node[note, text=cInk, anchor=east] at (3.7,2.2) {بیشترین تنش};
+  \draw[cInkB, line width=0.5pt] (3.7,2.15) -- (4.9,1.86);
+\end{tikzpicture}}
+\end{document}

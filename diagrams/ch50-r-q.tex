@@ -1,0 +1,16 @@
+% Chapter 50 (rewrite 2026-12) - reactive power over all voltages
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=130mm, height=66mm, xmin=0.895, xmax=1.055, ymin=20, ymax=37, clip=false,
+    xlabel={ولتاژ نقطه اتصال، بر واحد}, ylabel={توان راکتیو (\babelsublr{Mvar})}, xticklabel style={/pgf/number format/.cd, fixed, precision=2}]
+  \draw[sLimit] (axis cs:0.895,32.87) -- (axis cs:1.055,32.87); \node[note, anchor=north west] at (axis cs:0.935,32.75) {الزام};
+  \addplot[sLoss] table[col sep=comma, x=e, y=q] {data/ch50-r-scan.csv};
+  \addplot[sPV] table[col sep=comma, x=e, y=q] {data/ch50-r-scan2.csv};
+  \addplot[only marks, mark=square*, mark size=2pt, color=cInk] coordinates {(0.90,33.06) (0.95,33.14) (1.0,33.21) (1.05,33.29)};
+  \addplot[sWind] table[col sep=comma, x=e, y=none] {data/ch50-r-q.csv};
+  \fill[cWind] (axis cs:1.01,22.6) circle (2.6pt); \node[note, text=cWind, anchor=north] at (axis cs:1.01,22.2) {آزمون امروز};
+  \node[note, text=cWind, anchor=south] at (axis cs:0.97,24.4) {بدون بانک، روز خنک}; \node[note, text=cPV, anchor=south] at (axis cs:0.985,35.2) {دو بانک، هدف \babelsublr{1.045}}; \node[note, text=cLoss, anchor=south] at (axis cs:0.925,29.4) {هدف قدیمی \babelsublr{1.04}};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

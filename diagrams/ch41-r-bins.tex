@@ -1,0 +1,16 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=135mm, height=62mm, xmin=13.7, xmax=14.42, ymin=0, ymax=6.4,
+    xlabel={جریان سلول، A}, ytick=\empty, xtick={13.8,13.9,14.0,14.1,14.2,14.3}, ymajorgrids=false]
+  \foreach \x in {13.8,13.9,14.0,14.1,14.2,14.3}{\edef\t{\noexpand\draw[cRule, line width=0.6pt] (axis cs:\x,0) -- (axis cs:\x,5.4);}\t}
+  \addplot[sWind, domain=13.72:14.28, samples=80] {5*exp(-((x-14.0)/0.08)^2/2)};
+  \addplot[sPV, domain=13.8:14.36, samples=80] {5*exp(-((x-14.07)/0.0825)^2/2)};
+  \node[note, text=cInk, anchor=south] at (axis cs:13.90,5.45) {جریان واقعی};
+  \node[note, text=cInk, anchor=south] at (axis cs:14.17,5.45) {خوانش با خطای $0.5\,\%$};
+  \draw[cInkB, line width=0.4pt] (axis cs:13.90,5.45) -- (axis cs:13.985,4.95);
+  \draw[cInkB, line width=0.4pt] (axis cs:14.17,5.45) -- (axis cs:14.085,4.95);
+\end{axis}
+\end{tikzpicture}}
+\end{document}

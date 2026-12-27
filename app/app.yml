@@ -1,0 +1,45 @@
+# =====================================================================
+#  The Windows app (tools/build_app.py): one app with both books. EDIT THIS FILE
+#  How to publish: docs/WINDOWS-APP.md
+# =====================================================================
+
+# Shown in the Start menu and the Store: exactly a name reserved in Partner Center.
+name: "نیروگاه‌های هیبریدی بادی–خورشیدی"
+description: "دو کتاب در یک برنامه، بدون نیاز به اینترنت: کتاب درسی و کتاب مرجع، با جست‌وجو، نشانک، یادداشت و پیگیری پیشرفت"
+# One sentence on the first page of the app, above the books.
+lead: "دو کتاب درباره یک موضوع، با ۵۹ فصل و شماره‌های یکسان. اگر دو عدد یکی نبود، عدد کتاب درسی تازه‌تر است."
+
+# Three numbers. Raise it for EVERY Store submission; the first may not be 0.
+# (The Store owns the fourth number, so the tool always writes 0 there.)
+version: "1.0.0"
+
+# File name of the program: Latin letters and digits only, unique per app.
+# Never change it after publishing.
+exe: HybridPlantStudyGuide
+
+# From Partner Center: your app > Product management > Product identity. Store ID 9MXTB28K201V.
+# Never change them after publishing: readers would lose their notes.
+identity_name: "RahmatSaeedi.478683C4A4B6C"              # Package/Identity/Name
+publisher: "CN=DD6D7A9D-9557-466C-AB8F-8848F22C32F7"        # Package/Identity/Publisher
+publisher_display_name: "Rahmat Saeedi"                    # Package/Properties/PublisherDisplayName
+
+# Colour of the icon and of the app's own buttons. The icon is app/icon.png
+# (square, at least 512 px).
+background: "#0C3B3A"
+accent: "#1D6B57"
+
+# The books, in the order of the first page. Never change a key after publishing: the
+# readers' notes are stored under it.
+#   project  folder with the sources (only to warn when they are newer than the website)
+#   site     the finished website of the book; its cover is cover/cover.png
+books:
+  - key: learn
+    title: "کتاب درسی"
+    about: "درس‌های کوتاه با یک پرسش آغاز می‌شوند و قدم‌به‌قدم به رابطه و محاسبه می‌رسند. برای یاد گرفتن، از این‌جا آغاز کنید."
+    project: "."
+    site: "_book"
+  - key: reference
+    title: "کتاب مرجع"
+    about: "ویراست نخست، با همان ۵۹ فصل و توضیح گسترده‌تر: حالت‌های بیشتر، محاسبه‌های تکمیلی، فهرست‌های وارسی و مسئله‌های فراوان."
+    project: "editions/reference/source"
+    site: "editions/reference/_book"

@@ -48,17 +48,18 @@ def station_year(seed: int = 41):
 # [start: rate]
 def estimate_rates(d, measured, rain):
     """Soiling rate as the slope of the measured loss in each rain-free
-    spell of at least ten days (least squares per spell)."""
+    spell of at least ten days (least squares per spell), filed under the
+    middle day of the spell."""
     rates, spell = [], []
     for k in range(len(d)):
         if rain[k]:
             if len(spell) >= 10:
-                rates.append((spell[0], np.polyfit(d[spell], measured[spell], 1)[0]))
+                rates.append((spell[len(spell) // 2], np.polyfit(d[spell], measured[spell], 1)[0]))
             spell = []
         else:
             spell.append(k)
     if len(spell) >= 10:
-        rates.append((spell[0], np.polyfit(d[spell], measured[spell], 1)[0]))
+        rates.append((spell[len(spell) // 2], np.polyfit(d[spell], measured[spell], 1)[0]))
     return rates
 # [end: rate]
 
@@ -77,6 +78,7 @@ def soil_data() -> None:
              "(true 0.300)",
              f"  estimated rate, wet season {100 * np.mean(wet):.3f} %/day "
              "(true 0.100)" if wet else "  no wet-season spell long enough",
+             "  single wet spells: " + " ".join(f"{100 * r:.3f}" for r in wet),
              "  the station measures the soiling of its own glass and place:",
              "  dust varies across a large plant, so two or more stations"]
     emit("d_soildata", lines)
@@ -96,14 +98,15 @@ METHODS = {                                     # A-196, teaching values
 def optimum() -> None:
     r = 0.0030
     lines = ["optimal cleaning interval in the dry season,",
-             "  T* = sqrt(2 C / (p E r eta)), eta = share of dirt removed",
+             "  T* = sqrt(2 C / (p E r (2/eta - 1))), eta = share of dirt removed",
              f"  daily energy {E_DAY:.0f} MWh, price {PRICE:.0f} u/MWh, rate "
              "0.30 %/day (A-196):",
              "  method       cost/cleaning u   T* days   cost per day u   water m3"]
     for name, m in METHODS.items():
         c = m["cost"] * N_MODULES
-        t = math.sqrt(2 * c / (PRICE * E_DAY * r * m["removal"]))
-        per_day = c / t + PRICE * E_DAY * r * m["removal"] * t / 2
+        k = 1 / m["removal"] - 0.5         # mean loss = k r T, steady cycle
+        t = math.sqrt(c / (PRICE * E_DAY * r * k))
+        per_day = c / t + PRICE * E_DAY * r * k * t
         lines.append(f"  {name:11s}  {c:15,.0f}   {t:7.1f}   {per_day:14,.0f}"
                      f"   {m['water'] * N_MODULES / 1e3:8.0f}")
     lines += ["  cleaning cost per day and lost energy per day are equal at T*;",
@@ -112,7 +115,7 @@ def optimum() -> None:
     emit("d_optimum", lines)
     rows = []
     c = METHODS["truck wet"]["cost"] * N_MODULES
-    k = PRICE * E_DAY * r * METHODS["truck wet"]["removal"] / 2
+    k = PRICE * E_DAY * r * (1 / METHODS["truck wet"]["removal"] - 0.5)
     for t in range(2, 61, 2):
         rows.append((t, f"{c / t:.0f}", f"{k * t:.0f}"))
     csv("ch10-cleaning.csv", "t,clean,lost", rows)

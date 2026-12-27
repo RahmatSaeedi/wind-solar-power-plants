@@ -1,0 +1,14 @@
+% Chapter 22 (rewrite 2026-12). Numbers: companion/ch22/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=44mm, text width=42mm, minimum height=24mm] (a) at (10.4,0) {\textbf{غربالگری}\\چه کسی زیان می‌بیند؟\\کدام پرسش باز است؟};
+  \node[blkWind, minimum width=44mm, text width=42mm, minimum height=24mm] (b) at (5.2,0) {\textbf{ارزیابی}\\اثر چقدر و برای چه کسی است؟\\چاره چیست؟};
+  \node[blkLoad, minimum width=44mm, text width=42mm, minimum height=24mm] (c) at (0,0) {\textbf{تصمیم}\\پذیرفته، تغییر یا توقف؟};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+  \node[note, text=cInk, text width=42mm] at (10.4,-1.9) {تیم توسعه، همین فصل};
+  \node[note, text=cInk, text width=42mm] at (5.2,-1.9) {متخصصان اجتماعی، همراه مردم};
+  \node[note, text=cInk, text width=42mm] at (0,-1.9) {نهاد مسئول، وام‌دهنده، مردم زیر تأثیر};
+  \draw[flowinfo] (c.north) -- ++(0,0.7) -| node[note, text=cInk, pos=0.25, above] {طرح تغییر می‌کند: غربالگری دوباره} (a.north);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=66mm, xmin=0, xmax=420, ymin=0, ymax=13, xlabel={ساعت کار پیمانکار (هزار ساعت)}, ylabel={حادثه ثبت‌شدنی در هر $200\,000$ ساعت}, ylabel style={text width=50mm, align=center}]
+    \addplot[sLimit, const plot] table[col sep=comma, x=h, y=hi] {data/ch32-r-funnel.csv};
+    \draw[sWind] (axis cs:0,2.10) -- (axis cs:420,2.10);
+    \addplot[only marks, mark=*, cInk, mark size=2.6pt] coordinates {(380,1.05) (210,0.95) (240,0.83) (60,3.33)}; \addplot[only marks, mark=square*, cLoss, mark size=3pt] coordinates {(160,7.5)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:163,7.6) {نصب توربین: $6$ حادثه}; \node[note, text=cInk, anchor=west] at (axis cs:68,3.33) {حمل}; \node[note, text=cInk, anchor=north] at (axis cs:380,0.95) {عمران}; \node[note, text=cInk, anchor=north] at (axis cs:202,0.95) {برق}; \node[note, text=cInk, anchor=north west] at (axis cs:243,0.95) {خورشیدی}; \node[note, text=cInk, anchor=south] at (axis cs:330,2.15) {میانگین}; \node[note, text=cInk, anchor=south west] at (axis cs:300,4.7) {مرز نوسان تصادفی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

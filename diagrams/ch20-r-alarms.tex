@@ -1,0 +1,11 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=62mm, xmin=-0.7, xmax=23.7, ymin=0, ymax=400, xtick={0,3,...,21}, ytick={0,100,...,400}, ybar, bar width=1.5mm,
+      xlabel={ساعت روز}, ylabel={شمار هشدار در سال}, legend image code/.code={\draw[#1] (0,-1mm) rectangle (3mm,1.5mm);}]
+    \addplot[draw=cLoss, fill=cLoss!45, bar shift=-0.8mm] table[x=h, y=ctrl, col sep=comma] {data/ch20-r-alarms.csv}; \addlegendentry{تعهد فقط در کنترل‌گر}
+    \addplot[draw=cInk, fill=cInk!75, bar shift=0.8mm] table[x=h, y=plan, col sep=comma] {data/ch20-r-alarms.csv}; \addlegendentry{تعهد در برنامه هم}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

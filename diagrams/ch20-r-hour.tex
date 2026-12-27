@@ -1,0 +1,16 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=27mm, text width=25mm, minimum height=13mm}}
+  \node[blk, b] (p) at (9,0) {باد و خورشید\\$105.2\,\text{MW}$};
+  \draw[bus] (5,-1.6) -- (5,1.6);
+  \node[blkLoad, b] (g) at (1,0.9) {سقف ۸۰ مگاوات\\$80.0\,\text{MW}$};
+  \node[blkBESS, b] (s) at (5,-3) {باتری\\$20.0\,\text{MW}$};
+  \node[blkWarn, b] (c) at (1,-1.2) {کاهش تولید\\$5.2\,\text{MW}$};
+  \draw[flow, line width=2.6pt] (p) -- (5,0);
+  \draw[flow, line width=2.1pt] (5,0.9) -- (g);
+  \draw[flow, line width=0.8pt, draw=cLoss] (5,-1.2) -- (c);
+  \draw[flow, line width=1.2pt, draw=cBESS] (5,-1.6) -- (s);
+\end{tikzpicture}}
+\end{document}

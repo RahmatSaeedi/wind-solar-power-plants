@@ -1,0 +1,15 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=115mm, height=68mm, xlabel={توان راکتیو تزریقی (Mvar)}, ylabel={تغییر ولتاژ (\%)},
+      xmin=0, xmax=40, ymin=0, ymax=9, xtick={0,10,20,30}, ytick={0,2,4,6,8}]
+    \addplot[sLoss, domain=0:33, samples=2] {0.2*x};
+    \addplot[sWind, domain=0:33, samples=2] {0.1*x};
+    \addplot[sBESS, domain=0:33, samples=2] {x/15};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:33,6.75) {$500\,\text{MVA}$};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:33.3,3.4) {$1000\,\text{MVA}$};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:33.3,2.1) {$1500\,\text{MVA}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

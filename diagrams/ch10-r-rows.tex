@@ -1,0 +1,17 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=68mm, xmin=0.3, xmax=0.66, ymin=0, ymax=1.6, clip=true, xtick={0.3,0.4,0.5,0.6},
+      xlabel={نسبت پوشش زمین}, ylabel={زیان سالانه سایه (درصد)}]
+    \addplot[sLoss] table[x=gcr, y=full, col sep=comma] {data/ch10-r-rows.csv};
+    \addplot[sPV, solid] table[x=gcr, y=half, col sep=comma] {data/ch10-r-rows.csv};
+    \addplot[sInk, dash pattern=on 1.5pt off 1.5pt] table[x=gcr, y=linear, col sep=comma] {data/ch10-r-rows.csv};
+    \draw[cRule] (axis cs:0.4,0) -- (axis cs:0.4,1.6);
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.402,1.35) {نیروگاه $\text{P}$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.585,0.95) {ماژول با سلول کامل};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.612,0.80) {نیم‌سلول};
+    \node[note, text=cInk, anchor=north east] at (axis cs:0.657,0.24) {فقط نور ازدست‌رفته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

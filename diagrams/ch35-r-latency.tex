@@ -1,0 +1,14 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=58mm, xmin=40, xmax=500, ymode=log, log origin=infty, ymin=0.7, ymax=20000, ytick={1,10,100,1000,10000}, yticklabels={$1$,$10$,$100$,$1000$,$10000$}, ybar, bar width=4.1mm, xlabel={زمان رفت و برگشت (ms)}, ylabel={شمار پیام‌ها},
+     xtick={50,100,200,300,400,500}]
+    \addplot[draw=cWind, fill=cWind!45] table[x=ms, y=n, col sep=comma] {data/ch35-r-latency.csv};
+    \draw[sInk] (axis cs:65,0.7) -- (axis cs:65,9000); \node[note, text=cInk, anchor=west] at (axis cs:70,10500) {میانگین $65$};
+    \draw[sLimit] (axis cs:200,0.7) -- (axis cs:200,2200); \node[note, text=cInk, anchor=south] at (axis cs:200,2200) {حد $200$};
+    \draw[sLoss] (axis cs:291,0.7) -- (axis cs:291,300); \node[note, text=cInk, anchor=south] at (axis cs:300,300) {صدک ۹۹: $291$};
+    \node[note, text=cInk, anchor=south] at (axis cs:420,40) {$178$ پیام از $10000$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

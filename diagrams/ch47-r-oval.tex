@@ -1,0 +1,17 @@
+% Chapter 47 (rewrite 2026-12) - turning a can to match its neighbour
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(0,0)}]
+    \draw[sWind] ellipse (2.15 and 1.65); \draw[sPV] ellipse (2.05 and 1.75);
+    \node[text=cInk, align=center, font=\normalsize] at (0,-2.45) {قطرهای بلند روی هم\\پله هندسی: $3\ \text{mm}$};
+  \end{scope}
+  \begin{scope}[shift={(6.4,0)}]
+    \draw[sWind] ellipse (2.15 and 1.65); \draw[sPV] ellipse (1.75 and 2.05);
+    \node[text=cInk, align=center, font=\normalsize] at (0,-2.65) {قطرهای بلند عمود بر هم\\پله هندسی: $14\ \text{mm}$};
+    \draw[cLoss, line width=1.6pt] (1.75,0) -- (2.15,0);
+  \end{scope}
+  \draw[sWind] (9.6,0.5) -- (10.5,0.5); \node[note, anchor=west] at (10.6,0.5) {حلقه با $0.82\,\%$};
+  \draw[sPV] (9.6,-0.3) -- (10.5,-0.3); \node[note, anchor=west] at (10.6,-0.3) {حلقه با $0.50\,\%$};
+\end{tikzpicture}}
+\end{document}

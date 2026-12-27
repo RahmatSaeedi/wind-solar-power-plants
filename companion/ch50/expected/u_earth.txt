@@ -1,8 +1,8 @@
 substation earth grid: measured resistance against the design (ch 26)
-  design 0.5 ohm, measured 0.62 ohm (dry season)
-  rise of potential at 3.0 kA into the grid: 1.50 kV designed,
-  1.86 kV measured
-  against the 1.6 kV the touch and step study allowed (teaching): over
+  design 0.86 ohm, measured 0.93 ohm (dry season)
+  rise of potential at 1.71 kA into the grid: 1.47 kV designed,
+  1.59 kV measured
+  against the 1.74 kV the touch and step study allowed (teaching): inside
   the study is rerun with the measured value (and the wet
   season's), and the remedy - more electrodes, a surface
   layer - designed by the earthing engineer, not chosen on

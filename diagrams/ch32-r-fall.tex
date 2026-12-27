@@ -1,0 +1,13 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=128mm, height=74mm, ybar stacked, bar width=17mm, xmin=0.4, xmax=4.1, ymin=0, ymax=8, xtick={1,2,3}, xticklabels={{طناب بلند با جاذب},{طناب کوتاه با جاذب},{مهار خودجمع‌شو}}, x tick label style={font=\footnotesize, text=cInkB}, ylabel={ارتفاع لازم زیر نقطه اتصال (m)}, legend style={at={(0.5,-0.16)}, legend columns=5}]
+    \addplot[draw=cWind, fill=cWind!45] coordinates {(1,1.8) (2,1.0) (3,0.3)}; \addplot[draw=cPV, fill=cPV!45] coordinates {(1,1.75) (2,1.2) (3,0.6)};
+    \addplot[draw=cInkB, fill=cRule] coordinates {(1,0.3) (2,0.3) (3,0.3)}; \addplot[draw=cLoad, fill=cLoad!35] coordinates {(1,1.5) (2,1.5) (3,1.5)}; \addplot[draw=cBESS, fill=cBESS!35] coordinates {(1,1.0) (2,1.0) (3,1.0)};
+    \legend{طناب,باز شدن جاذب,کشسانی حمایل,از نقطه پشت تا کف پا,حاشیه}
+    \draw[sLimit] (axis cs:0.4,5) -- (axis cs:3.55,5); \draw[sLimit] (axis cs:0.4,7) -- (axis cs:3.55,7);
+    \node[note, text=cInk, anchor=west] at (axis cs:3.55,5) {نقطه اتصال $5\,\text{m}$}; \node[note, text=cInk, anchor=west] at (axis cs:3.55,7) {نقطه اتصال $7\,\text{m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

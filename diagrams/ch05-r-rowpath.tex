@@ -1,0 +1,13 @@
+% Chapter 5 (rewrite) - every row ends in one of two places
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk] (a) at (11.6,0) {یک سطر فایل};
+  \node[blkLoad, minimum width=34mm, minimum height=14mm] (q) at (7.4,0) {خوانده می‌شود؟\\ در بازه است؟};
+  \node[blkBESS, minimum width=36mm] (g) at (2.4,1.1) {به محاسبه می‌رود};
+  \node[blkWarn, minimum width=36mm] (r) at (2.4,-1.1) {فهرست ردشده‌ها\\ شماره و متن سطر};
+  \draw[flow] (a.west) -- (q.east); \draw[flow] (q.west) -- (g.east) node[midway, above, text=cInk, font=\footnotesize] {آری};
+  \draw[flow] (q.west) -- (r.east) node[midway, below, text=cInk, font=\footnotesize] {نه};
+  \node[text=cInk] at (2.4,-2.3) {پذیرفته‌ها + ردشده‌ها = همه سطرها};
+\end{tikzpicture}}
+\end{document}

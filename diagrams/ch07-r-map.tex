@@ -1,0 +1,14 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=35mm, text width=33mm] (a) at (9.6,0) {\textbf{یک فاز}\\مقدار مؤثر، فازور، امپدانس، تشدید};
+  \node[blk, minimum width=35mm, text width=33mm] (b) at (4.8,0) {\textbf{سه فاز}\\ستاره، مثلث، پریونیت، نامتعادلی، خطا};
+  \node[blkLoad, minimum width=35mm, text width=33mm] (c) at (0,0) {\textbf{توان}\\اکتیو، راکتیو، افت ولتاژ فیدر، پخش بار};
+  \node[blkWarn, minimum width=35mm, text width=33mm] (d) at (0,-2.7) {\textbf{موج غیرسینوسی}\\هارمونیک، جریان نول، تشدید شبکه};
+  \node[blk, minimum width=35mm, text width=33mm] (e) at (4.8,-2.7) {\textbf{اندازه‌گیری}\\واتمتر، کنتور، ثبت یک روز};
+  \node[blkBESS, minimum width=35mm, text width=33mm] (f) at (9.6,-2.7) {\textbf{تغذیه کمکی}\\فهرست بار، ترانسفورماتور، برگه پروژه};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+\end{tikzpicture}}
+\end{document}

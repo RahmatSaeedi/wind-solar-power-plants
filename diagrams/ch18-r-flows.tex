@@ -1,0 +1,21 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{f/.style={blk, minimum width=22mm, minimum height=12mm, font=\footnotesize}}
+  \node[f, draw=cWind, fill=cWind!9] (w) at (13,1.1) {باد\\$193.1$};
+  \node[f, draw=cPV, fill=cPV!9] (p) at (13,-1.1) {خورشید\\$108.4$};
+  \draw[bus] (10.6,1.9) -- (10.6,-1.9); \node[note, text=cInk, anchor=south] at (10.6,1.95) {خروجی واحدها در $33\,\text{kV}$: $301.5$};
+  \draw[flow] (w) -- (10.6,1.1); \draw[flow] (p) -- (10.6,-1.1);
+  \node[f] (t) at (7.9,0) {ترانسفورماتور\\و خط};
+  \draw[flow] (10.6,0) -- (t);
+  \draw[bus] (5.2,1.9) -- (5.2,-1.9); \node[note, text=cInk, anchor=south] at (5.2,1.95) {نقطه اتصال: $295.9$};
+  \draw[flow] (t) -- (5.2,0);
+  \node[f, draw=cLoad, fill=cLoad!8] (g) at (1.6,0) {کنتور فروش\\$295.1$};
+  \draw[flow] (5.2,0) -- (g);
+  \draw[flow, draw=cLoss] (8.5,-0.6) -- (8.5,-2.1) node[note, below, text width=18mm] {تلفات برقی\\$3.3$};
+  \draw[flow, draw=cLoss] (6.9,-0.6) -- (6.9,-2.1) node[note, below, text width=18mm] {مصرف خود\\$2.3$};
+  \draw[flow, draw=cLoss] (4.4,0) -- (4.4,-2.1) node[note, below, text width=13mm] {سقف\\$0.2$};
+  \draw[flow, draw=cLoss] (3.0,0) -- (3.0,-2.1) node[note, below, text width=16mm] {قطع شبکه\\$0.5$};
+\end{tikzpicture}}
+\end{document}

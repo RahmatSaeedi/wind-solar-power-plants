@@ -1,0 +1,20 @@
+% Chapter 4 (rewrite) - rotor rhythms and tower frequencies
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=66mm, xlabel={سرعت چرخش روتور (rpm)}, ylabel={بسامد (Hz)},
+      xmin=0, xmax=13, ymin=0, ymax=0.7, xtick={0,2,...,12}, ytick={0,0.2,0.4,0.6}]
+    \addplot[sWind] table[col sep=comma, x=rpm, y=p1] {data/ch04-r-campbell.csv};
+    \addplot[sLoad] table[col sep=comma, x=rpm, y=p3] {data/ch04-r-campbell.csv};
+    \addplot[sBESS, domain=0:13, samples=2] {0.215};
+    \addplot[sLoss, domain=0:13, samples=2] {0.186};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(11.5,0.1917) (11.5,0.575)};
+    \draw[cMuted, dashed] (axis cs:11.5,0) -- (axis cs:11.5,0.66);
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:11.5,0.66) {سرعت نامی};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:9.2,0.47) {گذر هر سه پره $3P$};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:8.0,0.10) {هر دور یک بار $1P$};
+    \node[text=cInk, anchor=south west, font=\footnotesize] at (axis cs:0.2,0.222) {برج دوم $0.215$};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:4.3,0.184) {برج نخست $0.186$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

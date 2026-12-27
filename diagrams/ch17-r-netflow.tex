@@ -1,0 +1,17 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=76mm, xlabel={ساعت‌های سال، مرتب‌شده}, ylabel={جریان خالص (MW)},
+      xmin=0, xmax=8900, ymin=-50, ymax=100, xtick={0,2000,...,8000}, ytick={-40,0,40,80}]
+    \addplot[draw=none, fill=cWind!16, restrict x to domain=0:4640] table[x=h, y=f, col sep=comma] {data/ch17-r-netflow.csv} |- (axis cs:0,0) -- cycle;
+    \addplot[draw=none, fill=cLoad!16, restrict x to domain=4680:8760] table[x=h, y=f, col sep=comma] {data/ch17-r-netflow.csv} |- (axis cs:4680,0) -- cycle;
+    \addplot[sInk] table[x=h, y=f, col sep=comma] {data/ch17-r-netflow.csv};
+    \addplot[cInkB, line width=0.6pt, domain=0:8760, samples=2] {0};
+    \addplot[sLimit, domain=0:8760, samples=2] {90};
+    \node[anchor=south east, text=cInk, font=\footnotesize] at (axis cs:8760,90) {حد شبکه بالادست};
+    \node[text=cInk, font=\footnotesize] at (axis cs:1350,16) {به شبکه: $116\,\text{GWh}$};
+    \node[text=cInk, font=\footnotesize] at (axis cs:7150,-7) {از شبکه: $66\,\text{GWh}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

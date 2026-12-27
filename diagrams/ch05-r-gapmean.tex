@@ -1,0 +1,14 @@
+% Chapter 5 (rewrite) - a mean over the present hours hides a gap
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, hide axis, width=118mm, height=50mm, xmin=0, xmax=12, ymin=0, ymax=40]
+    \fill[cLoss!12] (axis cs:5.5,0) rectangle (axis cs:6.2,40);
+  \end{axis}
+  \begin{axis}[plantp, width=118mm, height=50mm, xlabel={ماه}, ylabel={توان (MW)}, xmin=0, xmax=12, ymin=0, ymax=40, xtick={0,2,...,12}, ytick={0,10,...,40}]
+    \addplot[sWind] coordinates {(0,30) (5.5,30)}; \addplot[sWind] coordinates {(6.2,30) (12,30)};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:7.9,4) {$500$ ساعت بی‌داده};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:3.2,31.5) {میانگین $30$، چه شکاف دیده شود چه نه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

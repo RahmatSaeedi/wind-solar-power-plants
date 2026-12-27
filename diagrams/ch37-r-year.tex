@@ -1,0 +1,13 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=138mm, height=62mm, xlabel={روز سال}, ylabel={باقی‌مانده (\%)}, xmin=0, xmax=366, xtick={1,60,121,182,244,305,365}, ymin=-14, ymax=14, unbounded coords=discard]
+    \addplot[only marks, mark=*, mark size=0.9pt, color=cPV] table[col sep=comma, x=d, y=r] {data/ch37-r-year.csv};
+    \addplot[sLimit] coordinates {(0,0) (366,0)};
+    \node[font=\footnotesize, text=cInk] at (axis cs:92,-9) {غبار آوریل};
+    \node[font=\footnotesize, text=cInk] at (axis cs:200,-11) {توقف یک بلوک};
+    \node[font=\footnotesize, text=cInk] at (axis cs:255,10) {جهش اکتبر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

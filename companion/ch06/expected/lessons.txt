@@ -1,0 +1,83 @@
+== charge, voltage, resistance
+Q in 1 h 47196 C; electrons 2.946e+23; drift 0.241 mm/s; 1 m in 1.15 h
+energy 51.49 MJ = 14.30 kWh
+time between collisions 2.43e-14 s
+100 m 4 mm2: Cu 0.430, Al 0.705 ohm; area ratio 1.640; mass ratio 0.494
+Cu 100 m 4 mm2 at 70 C 0.514
+R_ins 100 m 15.5 GOhm; 10,000 modules: dry 100 kOhm, wet 5 kOhm
+== energy of a day
+sine day 109.2 kWh; mean over 12 h 9.10 kW
+== string curve (72 cells in series, fitted ideality)
+G 1000 T 25: Vmp 1093 V, Imp 13.09 A, P 14.30 kW, Voc 1297.4, Isc 13.98
+G 1000 T 65: Vmp 946 V, Imp 13.08 A, P 12.38 kW, Voc 1157.3, Isc 14.25
+G 500 T 25: Vmp 1093 V, Imp 6.54 A, P 7.15 kW, Voc 1297.4, Isc 6.99
+G 1000 T 70: Vmp 928 V, Imp 13.08 A, P 12.14 kW, Voc 1139.8, Isc 14.28
+G 1000 T -10: Vmp 1225 V, Imp 13.05 A, P 15.98 kW, Voc 1420.0, Isc 13.75
+load 40.0 ohm: 559 V 13.98 A 7.82 kW
+load 80.0 ohm: 1068 V 13.34 A 14.25 kW
+load 83.5 ohm: 1093 V 13.09 A 14.30 kW
+load 160.0 ohm: 1237 V 7.73 A 9.57 kW
+load 83.5 ohm at half sun: 584 V 6.99 A 4.08 kW; possible 7.15 kW
+== feeder
+240: R 0.0474 dV 14.92 V 1.37 % loss 4694 W
+300: R 0.0379 dV 11.93 V 1.09 % loss 3755 W
+400: R 0.0284 dV 8.95 V 0.82 % loss 2816 W
+A_min 328.2
+== year
+factor 0.6384; peak x 1.043; equivalent hours 1947
+box energy 668388 kWh
+240: full 1.37 % year 0.87 % 5835 kWh
+400: full 0.82 % year 0.52 % 3501 kWh
+saving 2334 kWh a box; x175 408 MWh
+string cable 70 m 4 mm2: loop 0.6730 ohm 8.82 V 0.81 % year 0.52 %; 6 mm2 0.54 % 0.34 %
+total 4+240: full 2.18 % year 1.39 %; 4+400: 1.63 % 1.04 %
+bins (mid %, energy %, loss %, h): 5 2.0 0.2 923; 15 3.7 0.9 476; 25 6.3 2.5 485; 35 6.4 3.5 353; 45 11.3 8.1 481; 55 11.1 9.6 394; 65 13.8 14.1 414; 75 13.4 15.9 346; 85 15.7 21.0 360; 95 15.5 22.8 320; 105 0.9 1.4 17
+above half: energy 70.5 %, loss 84.8 %; hours with x >= 1: 17
+== Kelvin
+K 1400470; A* 403; cost at A* 348; 240: 104+292=395, 300: 130+233=363, 400: 173+175=348, 500: 216+140=356, 630: 272+111=383
+== heating
+R20 4.30 mOhm/m R_th 5.31 C_th 59.9 tau 318 s; I_c 105.6 A
+I 14 Ta 30: one step 34.6, solved 34.7 C
+I 40 Ta 30: one step 67.9, solved 74.3 C
+I 60 Ta 30: one step 115.4, solved 156.0 C
+I 60 Ta 50: one step 141.8, solved 185.6 C
+40 A step: final 74.3; tau_eff 371 s; after 1 tau_eff 58.0 C; after 1 min 36.6 C
+== short circuit
+k Al 93.2 Cu 143.0; rack 12.33 kA = 37 boxes; 240 Al 3.29 s; 150 Al 1.29 s; 50 ms needs 30 mm2 Al
+4 mm2 Cu at 13.98 A: 1675 s by the formula (not valid: heat escapes)
+feeder back-feed 15 boxes 5033 A = 15 boxes; 240 Al 20 s
+racks: G 8.850, 8.475, 7.812 sum 25.14 S; dV 11.93 V; I 105.6, 101.1, 93.2
+two boxes in line: V2 15.08 V1 21.37 V, 1.96 %; box 1 alone V2 7.87 V1 14.16
+== string length
+T -20: Voc module 55.96, 26: 1455, 27: 1511, max 26
+T -15: Voc module 55.29, 26: 1438, 27: 1493, max 27
+T -10: Voc module 54.62, 26: 1420, 27: 1475, max 27
+T 25: Voc module 49.90, 26: 1297, 27: 1347, max 30
+T 70: Voc module 43.84, 26: 1140, 27: 1184, max 34
+27 modules reach 1500 V at -17.0 C; 26 at -32.8 C
+Vmp(70): crude 958, model 928; 27: 964
+== faults, fuses, touch
+backfeed 23: 321.5 A = 12.9 x 25 A; 2: 27.96; 1.5 Isc 20.97
+touch dry: 5.4 mA
+touch wet: 90.9 mA
+touch first fault on -: 1091.0 mA
+six boxes: 63 kOhm; without the third 287 kOhm; third share 78 %
+connector 0.5 mOhm 0.086 W, 20 mOhm 3.44 W
+pairs 113292; 113 bad: 388 W
+== control circuit
+2.5: loop 3.575, drop 17.9, coil 75.6
+4.0: loop 2.234, drop 11.2, coil 82.3
+6.0: loop 1.490, drop 7.4, coil 86.1
+== Euler
+dt 10.0: 0.000 V, error -0.448
+dt 5.0: 0.141 V, error -0.307
+dt 2.0: 0.317 V, error -0.131
+dt 1.0: 0.382 V, error -0.067
+dt 0.5: 0.415 V, error -0.033
+== project sheet: box 2, 20 strings, 140 m
+I 262.2 A; P 286.0 kW; A_min 212.7; 240: R 0.0369 dV 9.67 V 0.89 % loss 2535 W; 185: 1.15 %
+year 0.57 %; energy 557 MWh; lost 3152 kWh
+backfeed 265.6 A; half current loss 634 W
+Vmp hot 928 - string 8.8 - feeder 9.7 = 910 V
+== worked example 1: box 1, 24 strings, 4 mm2 + 400 mm2
+at full sun: string drop 8.82 V, feeder 8.95 V, inverter 1073.2 V; loss 24 x 115.7 + 2816 = 5592 W = 1.63 %

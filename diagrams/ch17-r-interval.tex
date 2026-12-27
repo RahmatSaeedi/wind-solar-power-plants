@@ -1,0 +1,17 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=66mm, xlabel={ساعت روز}, ylabel={توان (MW)},
+      xmin=11, xmax=19.9, ymin=42, ymax=56, xtick={11,12,...,18}, ytick={45,50,55}]
+    \addplot[sWind, line width=0.8pt, const plot] table[x=h, y=q, col sep=comma] {data/ch17-r-interval.csv};
+    \addplot[sInk, line width=1.5pt, const plot] table[x=h, y=m, col sep=comma] {data/ch17-r-interval.csv};
+    \draw[cInkB, line width=0.5pt] (axis cs:17.62,53.33) -- (axis cs:17.95,54.6);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:17.3,55.3) {بیشینه ربع‌ساعتی: $53.3$};
+    \draw[cInkB, line width=0.5pt] (axis cs:17.02,51.83) -- (axis cs:16.0,54.0);
+    \node[anchor=east, text=cInk, font=\footnotesize] at (axis cs:16.2,54.5) {بیشینه ساعتی: $51.8$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:18.1,43.3) {ربع‌ساعتی};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:18.1,46.3) {ساعتی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

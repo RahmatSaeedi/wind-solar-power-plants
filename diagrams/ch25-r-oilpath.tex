@@ -1,0 +1,29 @@
+% Chapter 25 (rewrite 2026-12). Path of oil and air: tank, radiator, conservator, breather, gas relay (not to scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt, fill=cPV!15] (0,0) rectangle (4.6,3.6);
+  \draw[cInkB, line width=0.8pt, fill=cFill] (1.2,0.5) rectangle (3.4,2.7);
+  \node[note, text=cInk] at (2.3,1.6) {بخش فعال};
+  \node[note, text=cInk] at (2.3,0.25) {مخزن};
+  \draw[cInkB, line width=0.8pt, fill=cPV!15] (-2.4,0.6) rectangle (-1.2,3.0);
+  \foreach \x in {-2.1,-1.8,-1.5} {\draw[cInkB, line width=0.6pt] (\x,0.6) -- (\x,3.0);}
+  \draw[->, cLoss, line width=1.3pt] (0,2.8) -- (-1.2,2.8);
+  \draw[->, cWind, line width=1.3pt, densely dashed] (-1.2,0.8) -- (0,0.8);
+  \node[note, text=cInk, anchor=south] at (-1.8,3.05) {رادیاتور};
+  \node[note, text=cInk, anchor=north] at (-0.6,2.7) {داغ}; \node[note, text=cInk, anchor=south] at (-0.6,0.9) {خنک};
+  \draw[cInkB, line width=1.6pt] (3.9,3.6) -- (3.9,4.2) -- (6.6,4.7) -- (6.6,5.0);
+  \draw[cInk, line width=0.8pt, fill=cLoss!30] (5.2,4.44) circle (0.24);
+  \node[note, text=cInk, anchor=north west] at (5.2,4.2) {رله گاز};
+  \draw[cInkB, line width=1pt, fill=white] (5.6,5.0) rectangle (9.2,6.4);
+  \fill[cPV!15] (5.63,5.03) rectangle (9.17,5.7); \draw[cPV, line width=0.8pt] (5.6,5.7) -- (9.2,5.7);
+  \node[note, text=cInk] at (7.4,5.35) {روغن}; \node[note, text=cInk] at (7.4,6.05) {هوا};
+  \node[note, text=cInk, anchor=south] at (7.4,6.45) {منبع انبساط};
+  \draw[cInkB, line width=1pt] (9.2,6.1) -- (10.0,6.1) -- (10.0,3.6);
+  \draw[cInkB, line width=0.8pt, fill=cBESS!20] (9.65,2.4) rectangle (10.35,3.6);
+  \draw[<->, cInk, line width=1pt] (10.0,2.3) -- (10.0,1.5);
+  \node[note, text=cInk, anchor=west] at (10.45,3.0) {خشک‌کن}; \node[note, text=cInk, anchor=west] at (10.15,1.8) {هوای بیرون};
+  \draw[cInkB, line width=0.8pt, fill=white] (1.0,3.6) rectangle (1.6,3.95);
+  \node[note, text=cInk, anchor=south] at (1.3,4.0) {شیر اطمینان فشار};
+\end{tikzpicture}}
+\end{document}

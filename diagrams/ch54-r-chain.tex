@@ -1,0 +1,15 @@
+% Chapter 54 (rewrite 2026-12) - seven stages of one requirement
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    n/.style={minimum width=20mm, minimum height=11mm, text width=19mm, align=center},
+    l/.style={font=\footnotesize, text=cInk, text width=22mm, align=center}]
+  \foreach \x/\n/\st/\t/\u in {
+     15/a/blkBESS/{منبع}/{بند $6.2$، تاریخ خواندن}, 12.5/b/blkBESS/{طراحی}/{مطالعه فصل ۲۸}, 10/c/blkPV/{خرید}/{سفارش دو بانک},
+     7.5/d/blkPV/{ساخت}/{برگه نصب}, 5/e/blkPV/{آزمون}/{پیش‌بینی و خوانش}, 2.5/f/blkWarn/{پذیرش}/{امضای بهره‌بردار شبکه}, 0/g/blkWarn/{بایگانی}/{نسخه قابل بازیابی}}
+    { \node[n, \st] (\n) at (\x,0) {\t}; \node[l, anchor=north] at (\x,-0.7) {\u}; }
+  \foreach \x/\y in {a/b,b/c,c/d,d/e,e/f,f/g} \draw[flow] (\x) -- (\y);
+  \draw[decorate, decoration={brace, amplitude=2mm}] (11.4,0.8) -- (16.1,0.8) node[midway, above=2.5mm, font=\footnotesize] {امروز داریم};
+  \draw[decorate, decoration={brace, amplitude=2mm}] (-1.1,0.8) -- (11.1,0.8) node[midway, above=2.5mm, font=\footnotesize] {هنوز نداریم};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+delay of 3 months in   approvals end   land year ends   start of work   left
+nothing                         11.5             18.5            16.5    2.0
+connection study                13.0             18.5            18.0    0.5
+construction permit             14.5             18.5            19.5   -1.0
+
+line for 100 MW        A per circuit   loss MWh a year
+ 63 kV, circuits 1                965              3310
+ 63 kV, circuits 2                482              1655
+132 kV, circuits 1                460               754
+230 kV, circuits 1                264               248

@@ -1,0 +1,23 @@
+% Chapter 23 (rewrite 2026-12). Numbers: companion/ch23/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, ln/.style={draw=cInk, line width=0.8pt}, inkn/.style={note, text=cInk}]
+  \newcommand{\tr}[2]{\draw[ln, fill=white] (#1,#2+0.18) circle (0.27); \draw[ln] (#1,#2-0.18) circle (0.27);}
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13);}
+  \newcommand{\cbo}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13); \draw[cInk, line width=1.1pt] (#1-0.19,#2-0.19) -- (#1+0.19,#2+0.19);}
+  \newcommand{\ds}[2]{\draw[ln] (#1-0.14,#2+0.2) -- (#1+0.14,#2+0.2); \fill[cInk] (#1,#2-0.2) circle (0.055); \draw[ln] (#1,#2-0.2) -- (#1,#2+0.2);}
+  \newcommand{\dso}[2]{\fill[white] (#1-0.08,#2-0.18) rectangle (#1+0.08,#2+0.18); \draw[ln] (#1-0.14,#2+0.2) -- (#1+0.14,#2+0.2); \fill[cInk] (#1,#2-0.2) circle (0.055); \draw[ln] (#1,#2-0.2) -- (#1-0.27,#2+0.14);}
+  \newcommand{\es}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1+0.25,#2); \fill[cInk] (#1+0.25,#2) circle (0.045); \draw[ln] (#1+0.25,#2) -- (#1+0.62,#2+0.24); \draw[ln] (#1+0.66,#2+0.12) -- (#1+0.66,#2-0.12); \draw[ln] (#1+0.66,#2) -- (#1+0.9,#2); \draw[ln] (#1+0.9,#2+0.2) -- (#1+0.9,#2-0.2) (#1+0.98,#2+0.13) -- (#1+0.98,#2-0.13) (#1+1.06,#2+0.06) -- (#1+1.06,#2-0.06);}
+  \newcommand{\gnd}[2]{\draw[ln] (#1-0.22,#2) -- (#1+0.22,#2) (#1-0.14,#2-0.08) -- (#1+0.14,#2-0.08) (#1-0.06,#2-0.16) -- (#1+0.06,#2-0.16);}
+  \newcommand{\etr}[2]{\draw[ln, fill=white] (#1,#2) circle (0.25); \draw[ln] (#1-0.1,#2+0.1) -- (#1+0.1,#2+0.1) -- (#1-0.1,#2-0.1) -- (#1+0.1,#2-0.1); \draw[ln] (#1,#2-0.25) -- (#1,#2-0.42); \draw[ln, fill=white] (#1-0.09,#2-0.42) rectangle (#1+0.09,#2-0.9); \draw[ln] (#1,#2-0.9) -- (#1,#2-1.05); \gnd{#1}{#2-1.05}}
+  \newcommand{\ct}[2]{\draw[ln] (#1,#2) circle (0.17); \draw[ln] (#1+0.17,#2) -- (#1+0.62,#2); \draw[ln] (#1+0.3,#2-0.1) -- (#1+0.38,#2+0.1) (#1+0.42,#2-0.1) -- (#1+0.5,#2+0.1);}
+  \newcommand{\vt}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1+0.25,#2); \draw[ln] (#1+0.4,#2) circle (0.15) (#1+0.6,#2) circle (0.15);}
+  \newcommand{\sa}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1-0.45,#2) -- (#1-0.45,#2-0.12); \draw[ln, fill=white] (#1-0.57,#2-0.12) rectangle (#1-0.33,#2-0.6); \draw[cInk, line width=0.6pt, -{Stealth[length=1.3mm]}] (#1-0.45,#2-0.12) -- (#1-0.45,#2-0.47); \draw[ln] (#1-0.45,#2-0.6) -- (#1-0.45,#2-0.72); \gnd{#1-0.45}{#2-0.72}}
+  \newcommand{\mt}[3]{\node[draw=cInk, circle, fill=white, inner sep=0.6pt, font=\tiny] at (#1,#2) {$\text{#3}$};}
+  \foreach \x/\n in {1.6/1,9.4/2} { \node[inkn] at (\x,4.95) {$400\,\text{V}$، نیمه حیاتی $\n$}; \draw[ln] (\x,4.7) -- (\x,4.15); \node[blk, minimum width=26mm] (c\n) at (\x,3.6) {شارژر $\n$\\ $70\,\text{A}$}; \draw[ln] (c\n) -- (\x,1.9); \cb{\x}{2.4} }
+  \draw[bus] (0,1.9) -- (11,1.9); \node[inkn, anchor=west] at (11.1,1.9) {شینه\\ $110\,\text{V}$};
+  \draw[ln] (5.5,1.9) -- (5.5,3.0); \cb{5.5}{2.4} \draw[ln] (5.05,3.0) -- (5.95,3.0) (5.25,3.13) -- (5.75,3.13) (5.05,3.26) -- (5.95,3.26) (5.25,3.39) -- (5.75,3.39); \node[inkn] at (5.5,3.85) {باتری پست، ۵۵ سلول\\ $250\,\text{Ah}$};
+  \foreach \x/\t in {0.7/{رله‌ها},3.1/{بوبین قطع\\ و وصل},5.5/{کنترل تابلو},7.9/{نشانگر و\\ هشدار}} { \node[blk, minimum width=20mm, text width=19mm, font=\footnotesize] (b) at (\x,-0.1) {\t}; \draw[ln] (\x,1.9) -- (b); \cb{\x}{1.2} }
+  \node[blkWarn, minimum width=22mm, text width=22mm, font=\footnotesize] (b) at (10.3,-0.1) {پایشگر عایق\\ و ولتاژ}; \draw[ln] (10.3,1.9) -- (b);
+\end{tikzpicture}}
+\end{document}

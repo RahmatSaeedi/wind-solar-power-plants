@@ -1,0 +1,15 @@
+% Chapter 13 (rewrite 2026-12) - share of time, share of energy and mean speed by sector.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=60mm, xmin=0, xmax=360, ymin=0, ymax=39, xtick={0,60,...,360},
+      xlabel={جهتی که باد از آن می‌آید (درجه)}, ylabel={سهم هر بخش (\,\%)}]
+    \addplot[ybar, bar width=2.6mm, bar shift=-1.4mm, fill=cInkB!45, draw=none, area legend] table[x=dir, y=time, col sep=comma] {data/ch13r-rose.csv};
+    \addplot[ybar, bar width=2.6mm, bar shift=1.4mm, fill=cWind, draw=none, area legend] table[x=dir, y=energy, col sep=comma] {data/ch13r-rose.csv};
+    \legend{سهم زمان, سهم انرژی}
+    \node[note, text=cInk, anchor=south] at (axis cs:120,9.2) {کم‌تکرار، تندتر};
+    \node[note, text=cInk, anchor=south] at (axis cs:325,21) {پرتکرار، کندتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

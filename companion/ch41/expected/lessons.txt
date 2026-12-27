@@ -1,0 +1,227 @@
+# chapter 41, numbers of the rewritten lessons (teaching values; synthetic lot)
+factors: j=42.2101, v=0.693056, ff=0.788415, cover=0.923116, eta=0.21291
+limit: eta=0.294255, watt=760.135, light=2583.25
+budget: limit=760.135, cover=701.693, light=684.031, volt=622.959, shape=589.844, cell=553.1, label=550
+budget steps: cover=58.4426, light=17.6615, volt=61.0724, shape=33.1142, ohm=36.7444, joints=3.1, total=210.135
+ideal ff: voc_over_vt=26.9749, ff0=0.845531
+curve check: with_r=550.096, without=592.37, step=42.2747, rs_i2=29.5387
+log shares: volt=28.9028, area=24.7238, ohm=19.8777, shape=16.8804, light=7.87818, joints=1.737
+volt last: watt=53.9198, first=67.8672
+shape split: ff1_at_limit=0.855894, auger=0.894122, by_voltage=7.22893, by_type=25.8853
+one mA: watt=16.2054, mA=1.08986, finished=13.03
+light reflection: mA=0.3, watt=4.86161
+light shade: mA=0.6, watt=9.72322
+light escape: mA=0.2, watt=3.24107
+cell: eta=0.231995, half_w=3.84097, full_w=7.68194, tester_sum=553.224, ff=0.792859, area_full=331.2
+ctm: glass=-8.29837, gaps=8.17389, ribbon=-2.5, box=-0.55, mix=-0.05, ctm=0.994171
+ribbon full: watt=9.9, module=542.6
+carriers: one_in=5e+06, holes=1e+16, electrons=9312.25, ratio=1.07385e+12
+light carriers: rate=2.63392e+17, per_s=1.75594e+19
+junction: v_bi=0.889132
+dark and light: dark_cm2=148.996, light_cm3=1.6462e+15, nine_nines=5e+13
+implied: tau_us=444.444, dn=7.31644e+15, v=0.71775, tau_100=74.0741
+extras: rho=1.45151, depletion_um=0.339055
+diffusion 1: um=51.9615
+diffusion 10: um=164.317
+diffusion 50: um=367.423
+diffusion 100: um=519.615
+diffusion 1000: um=1643.17
+metal 1e+10: tau_us=250, one_in=5e+12, um=821.584
+metal 1e+11: tau_us=25, one_in=5e+11, um=259.808
+metal 1e+12: tau_us=2.5, one_in=5e+10, um=82.1584
+j0: total=81.3492, parts=81.9, limit=5.92823
+volt all: v=0.692882
+volt bulk: share=0.10989, mv=2.99088, watt=2.37353
+volt emitter: share=0.26862, mv=8.03722, watt=6.37823
+volt contacts: share=0.3663, mv=11.7204, watt=9.3012
+volt rear: share=0.18315, mv=5.19761, watt=4.12476
+volt none: mv=67.5855
+volt double: mv=17.8087, watt=14.1328
+volt ex: a=0.711166, b=0.693357, c=0.746783
+tempco 0.62: mv=-2.22397, pct=-0.358705
+tempco 0.693: mv=-1.97913, pct=-0.285589
+tempco 0.74: mv=-1.82149, pct=-0.246148
+grid: k=0.681034, s_mm=1.03268, shade=1.45254, ohm=0.726269, total=2.17881, fingers=176, shade_mA=0.628949
+grid wide: total=3.14716, watt=5.32597
+grid at 0.5: shade=3, ohm=0.170259, total=3.17026
+grid at 0.8: shade=1.875, ohm=0.435862, total=2.31086
+grid at 1.0: shade=1.5, ohm=0.681034, total=2.18103
+grid at 1.5: shade=1, ohm=1.53233, total=2.53233
+grid at 2.0: shade=0.75, ohm=2.72414, total=3.47414
+grid light emitter: s_mm=0.902126, total=2.49411
+contact 0.001: part=0.0344225, total=0.64, share=0.0537852, grows=1
+contact 0.01: part=0.344225, total=0.949803, share=0.362418, grows=1.48407
+module rs per cell: ohm_cm2=0.7912
+silver 100: kg=786.24, mg_w=13.0909
+silver 70: kg=550.368, mg_w=9.16364
+silver 40: kg=314.496, mg_w=5.23636
+quarter: nm=75, thick=640
+reflect: bare=35.0271, twice=12.269
+absorb 160x1: share=0.640845
+absorb 160x2: share=0.871007
+absorb 100x1: share=0.472708
+absorb 100x2: share=0.721963
+absorb 100x4: share=0.922695
+ingot 0: iron=1, gallium=1, boron=1
+ingot 0.25: iron=1.33333, gallium=1.33027, boron=1.05922
+ingot 0.5: iron=1.99999, gallium=1.98894, boron=1.1487
+ingot 0.75: iron=3.99994, gallium=3.95588, boron=1.31951
+ingot 0.9: iron=9.99977, gallium=9.81748, boron=1.58489
+ingot 0.95: iron=19.9994, gallium=19.5264, boron=1.82056
+ingot gallium window: share=0.639318, boron=0.993642
+silicon 180: wafer=13.8905, total=23.1509, g_w=3.03066, tonne=182.021, kerf_share=0.4
+silicon 150: wafer=11.5754, total=15.8198, g_w=2.07095, tonne=124.381, kerf_share=0.268293
+silicon 130: wafer=10.032, total=13.5047, g_w=1.76789, tonne=106.179, kerf_share=0.257143
+wafer ppm: ppm=500, modules=0.0353684
+firing 0.54 0.03: cpk=2.22222, out=2.6168e-11
+firing 0.66 0.03: cpk=0.888889, out=0.00383038
+firing 0.54 0.06: cpk=1.11111, out=0.000858121
+sheet: mean=125.969, low=119.01, high=129.932, spread=4.3874
+genealogy: lot=24000, a_module=72, modules=333.333, day=2210, ratio=6.61677, script=companion.ch41.examples_b
+bins clean: moved=0.160095, spread_pct=0.229698, loss_pct=0.00593563
+bins drift: moved=0.693875, spread_pct=0.229707, loss_pct=0.00593611
+bins unsorted: spread_pct=0.571429, loss_pct=0.0367347, loss_w=0.202041
+bins uniform: sd=0.0288675, pct=0.206197
+bom: total=28.34, plant_t=3094.73, glass=0.705716
+module price: u=62.7, plant_ku=6846.84
+half cut: full=9.9, half=2.475, saved=7.425
+shade row: full=275.1, half=412.6, column=360.2
+clamp: a=0.207107, mm=471.789, ends=1765.39, best=302.894, line=2721.6, ratio=5.82843, kn=6.1998
+clamp at 0.043898156277436345: support=13.608, middle=1455.4
+clamp at 0.05: support=17.6539, middle=1412.32
+clamp at 0.1: support=70.6158, middle=1059.24
+clamp at 0.15: support=158.885, middle=706.158
+clamp at 0.207: support=302.582, middle=303.648
+clamp at 0.25: support=441.349, middle=0
+clamp at 0.3: support=635.542, middle=-353.079
+diode 1: amp=17.475, watt=7.86375, tj=140.774
+diode 2: amp=17.475, watt=7.86375, tj=164.365
+diode 3: amp=17.475, watt=7.86375, tj=187.956
+diode dark: rate=4.92458
+insulation: block=10920, dry_k=36.63, wet_k=3.663, dry_ma=14.8921, wet_ma=148.922
+line: a_day=2210.34, days=49.4042, weeks=8.23403, buffer=480, containers=177
+el two gates: cracked=655.2, before=4.2, after=59.1, esc_before=1.6, esc_after=32.8
+gel: centre=83.62, low=80.0296, high=87.2104, first=25, value=79.2, lowest=79.2, days=30, mr=1.35, held=736
+water: g_day=3.87488, hold_g=5.2, days=1.34198
+chain: u=1.40357, U=2.80713, watt=15.4392, lab=0.801561
+stc: p=552.088
+flash classes: before=1.14962, after=0.704329
+chain shares: primary=0.0812183, secondary=0.182741, working=0.324873, tester=0.411168
+chain better tester: U=2.33452
+chain sum: simple=2.7
+flash temp 0.5: watt=0.9625, share=0.1925
+flash temp 1: watt=1.925, share=0.385
+flash temp 2: watt=3.85, share=0.77
+file: good=2997, problems=5, golden=30
+golden: mean=550.95, sd=0.367128, limit=1.10138, after=553.467, shift=2.51667, pct=0.456745, n_after=6
+suspect: certain=599, gap=100, if_stopped=100
+drift range: se=0.16757, two_se=0.33514, low=236, mid=269, high=301
+labels: moved=269, share=0.449082, rule=0.503333
+below label: as_flashed=160, corrected=208
+plant drift: kw=274.321, ku=403.739
+robust: median=552.3, mad=1.1, sigma=1.63084, low=546.592, high=558.008, mean=552.205, sd=4.97204, z_low=2.85706, z_rob=-8.7685
+L-17 counts: bad_rows=5, no_reading=3, certain=599, between=100, other_flags=9, refl=699, chain=0.33514
+flags: n=12, chance=1.39438, low_sum=435.584
+lot mean: corrected=552.205, raw=552.712, sd=1.71187, whole=552.326
+string weak 0: total_w=2.5382e-05, own_w=0, extra_w=2.5382e-05, share=1.77466e-07, with_20=0.00101646, with_210=0.00101646, share_210=7.1069e-06
+string weak 0.01: total_w=6.27474, own_w=5.55938, extra_w=0.715364, share=0.0438717, with_20=6.2758, with_210=6.2758, share_210=0.0438791
+string weak 0.02: total_w=14.5657, own_w=11.1224, extra_w=3.44338, share=0.101841, with_20=14.5824, with_210=14.5827, share_210=0.101959
+string weak 0.03: total_w=26.4271, own_w=16.6889, extra_w=9.73824, share=0.184773, with_20=26.639, with_210=26.6508, share_210=0.186337
+string weak 0.04: total_w=45.1155, own_w=22.259, extra_w=22.8565, share=0.315438, with_20=47.2719, with_210=47.4129, share_210=0.331501
+string weak 0.05: total_w=75.654, own_w=27.8326, extra_w=47.8214, share=0.528957, with_20=92.9509, with_210=94.8782, share_210=0.663369
+string weak 0.07: total_w=181.065, own_w=38.9903, extra_w=142.075, share=1.26597, with_20=291.102, with_210=295.955, share_210=2.06926
+string weak 0.1: total_w=425.081, own_w=55.7525, extra_w=369.328, share=2.97207, with_20=634.609, with_210=638.601, share_210=4.46496
+string weak 0.15: total_w=569.76, own_w=83.7557, extra_w=486.005, share=3.98365, with_20=886.293, with_210=912.654, share_210=6.38109
+string weak 0.2: total_w=569.76, own_w=111.838, extra_w=457.922, share=3.98365, with_20=886.293, with_210=912.654, share_210=6.38109
+string weak 0.3: total_w=569.76, own_w=168.22, extra_w=401.54, share=3.98365, with_20=886.293, with_210=912.654, share_210=6.38109
+string weak 0.5: total_w=569.76, own_w=281.661, extra_w=288.099, share=3.98365, with_20=886.293, with_210=912.654, share_210=6.38109
+string weak 0.8: total_w=569.76, own_w=451.892, extra_w=117.868, share=3.98365, with_20=886.293, with_210=912.654, share_210=6.38109
+cells weak 0.02: total_pct=0.0999238, own_pct=0.0833333, extra_pct=0.0165904
+cells weak 0.05: total_pct=0.37377, own_pct=0.208333, extra_pct=0.165437
+cells weak 0.1: total_pct=1.95643, own_pct=0.416667, extra_pct=1.53977
+cells weak 0.2: total_pct=9.12789, own_pct=0.833333, extra_pct=8.29455
+curve 0: amp=13.1098, kw=14.3025
+curve 0.01: amp=13.103, kw=14.2962
+curve 0.07: amp=12.7125, kw=14.1214
+curve 0.15: amp=13.1098, kw=13.7327
+spread 0.2: loss=0.0045, string_w=0.6435, plant_mwh=4.8762
+spread 0.3: loss=0.010125, string_w=1.44788, plant_mwh=10.9715
+spread 0.7: loss=0.055125, string_w=7.88287, plant_mwh=59.7334
+spread 2: loss=0.45, string_w=64.35, plant_mwh=487.62
+spread 3: loss=1.0125, string_w=144.787, plant_mwh=1097.14
+third: watt=183.333, plant_share=1.28205, with_210=212.252, share_210=1.48402
+mean of 12: u=0.835575, U_w=9.19133
+mean of 48: u=0.809041, U_w=8.89945
+mean of 100: u=0.804352, U_w=8.84787
+mean of 1000: u=0.800436, U_w=8.8048
+claim 5: absolute=2.43311, relative=1.07703
+claim 20: absolute=2.30651, relative=0.748331
+claim 100: absolute=2.27156, relative=0.632456
+claim two labs: u=1.13137, U=2.26274
+smallest shown 100: absolute=3.32443, relative=0.925599
+floor: y10=0.9305, y25=0.848
+damp 0.5 30: heat=13.8571, wet=22.7454, af=315.184, years=35.9799
+damp 0.5 60: heat=13.8571, wet=2.84317, af=39.398, years=4.49749
+damp 0.7 30: heat=39.6588, wet=22.7454, af=902.055, years=102.974
+damp 0.7 60: heat=39.6588, wet=2.84317, af=112.757, years=12.8718
+damp 0.9 30: heat=113.503, wet=22.7454, af=2581.67, years=294.712
+damp 0.9 60: heat=113.503, wet=2.84317, af=322.709, years=36.839
+damp mid m2 t35: years=16.1528
+damp mid m3 t35: years=30.5109
+damp mid m4 t35: years=57.6317
+damp mid m3 t45: years=13.3228
+damp all: low=1.75655, high=835.016
+cycles all: low=1.87741, high=13.2082
+cycles: af=9.76562, years=5.35103
+no failure 2: share=77.6393
+no failure 8: share=31.2344
+no failure 60: share=4.87029
+no failure 299: share=0.996915
+lid 0.003: gwh=0.32508, ku=22.7556, pv=265.184
+lid 0.004: gwh=0.43344, ku=30.3408, pv=353.579
+lid 0.01: gwh=1.0836, ku=75.852, pv=883.948
+lid 0.015: gwh=1.6254, ku=113.778, pv=1325.92
+lid 0.02: gwh=2.1672, ku=151.704, pv=1767.9
+lid pair: gwh=1.19196, pv=972.342, u_per_w=0.0161895, of_price=0.142013
+lid pair aged: pv=930.342, ratio=0.956804, u_per_w=0.0154902
+annuity: a=11.6536, one_watt=1.47177
+ageing: y25_half=0.88, y25_warranty=0.848
+el 0.02: n=149
+el 0.01: n=299
+el 0.005: n=598
+pallet: none_01=0.989442, rough=0.721315
+cold 49.9: s26=1437.52, s27=1492.81
+cold 50.42: s26=1452.5, s27=1508.36
+joint 0.25: watt=0.042968, kelvin=1.0742
+joint 1.5: watt=0.257808, kelvin=6.4452
+joint 10: watt=1.71872, kelvin=42.968
+clamps: outside=20, of=200, crew=19
+loop: near=2712, small=7, ratio=387.429
+ma golden: mean=551.06, sd=0.207364, first=500, after=549.367, shift=-1.69333, pct=-0.30732
+ma lab: mean=548.992, sd=2.56815, sem=0.74136, U=8.90813, low=540.084, high=557.9, diff=-1.00833, diff_pct=-0.183333
+ma el: p2=0.0105582, p_all=0.0516879
+ma lid: ku=618.763, per_w=0.0103024
+ma volt: v=0.70087, base=0.692876, watt=6.34587
+ma peel: cpk=0.813333, ppm=7343.63
+x area: limit=588, real=430
+x doping: one_in=2.5e+07, n=46561.2
+x diff: um=259.808
+x voc: v=0.710858, v2=0.682632
+x grid: s_mm=1.20783, shade=1.65587, ohm=0.827934
+x coat: nm=65.4762
+x ingot: g=0.8, at=5
+x silicon: g=13.5047, per_w=1.67644
+x chain: u=1.1225
+x mismatch: pct=0.253125, w=36.1969
+x cpk: cpk=1.5
+x robust: median=552, mad=1, z=-7.4195
+x peck: heat=8.21275, wet=9.5957, af=78.8071, years=8.99625
+x cycle: af=6.25, years=3.42466
+x clamp: mm=372.78, ratio=5.82881
+x sample: n=99, n2=4.87029
+x lid: ku=530.369
+x takt: a_day=1568, days=69.6429
+x box: n=416.667
+x drift: labels=240, stop=200
+x rel: ab=2.33829, rel=0.848528
+x t: t=0.97725

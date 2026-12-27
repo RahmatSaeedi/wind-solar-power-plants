@@ -1,0 +1,17 @@
+% Chapter 22 (rewrite 2026-12). Numbers: companion/ch22/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=62mm, xlabel={ماه، از امروز؛ هر خط در آغاز بهره‌برداری تمام می‌شود}, ylabel={ارزش (هزار واحد)},
+      xmin=0, xmax=60, ymin=3900, ymax=6200, xtick={0,6,...,60}, ytick={4000,4500,5000,5500,6000}]
+    \addplot[sWind, domain=0:54, samples=30] {5772*1.075^((x-54)/12)};
+    \addplot[sBESS, domain=0:32, samples=20] {5158*1.075^((x-32)/12)};
+    \addplot[only marks, mark=*, mark size=2pt, cWind] coordinates {(0,4169) (54,5772)};
+    \addplot[only marks, mark=square*, mark size=2pt, cBESS] coordinates {(0,4253) (32,5158)};
+    \node[anchor=south east, text=cInk, font=\footnotesize] at (axis cs:32,5200) {P-Central: $5\,158$};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:52,5820) {P-North: $5\,772$};
+    \node[anchor=south west, text=cInk, font=\footnotesize] at (axis cs:0.3,4330) {$4\,253$};
+    \node[anchor=north west, text=cInk, font=\footnotesize] at (axis cs:0.9,4170) {$4\,169$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

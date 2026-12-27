@@ -1,0 +1,15 @@
+% Chapter 33 (rewrite 2026-12): turbine sound at five homes and two teaching rules. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=66mm, ybar, bar width=9mm, xmin=0.4, xmax=5.6, ymin=20, ymax=46, xtick={1,...,5}, ytick={20,25,...,45},
+      xticklabels={اردوگاه, خانه الف, خانه د, خانه ج, روستا}, xticklabel style={text=cInk}, ylabel={تراز صدا، $\mathrm{dB}(\mathrm{A})$}]
+    \addplot[draw=cWind, fill=cWind!45] coordinates {(1,41.4) (2,40.1) (3,36.7) (4,31.9) (5,29.2)};
+    \draw[sLoss, line width=1.3pt] (axis cs:0.4,40) -- (axis cs:5.6,40); \draw[sLimit, line width=1.3pt] (axis cs:0.4,33) -- (axis cs:5.6,33);
+    \node[note, text=cInk, anchor=south east] at (axis cs:5.6,40) {حد ثابت آموزشی، $40$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:5.6,33) {زمینه به اضافه پنج، $33$};
+    \node[note, text=cInk, anchor=south] at (axis cs:1,41.4) {$41.4$}; \node[note, text=cInk, anchor=south] at (axis cs:2,40.4) {$40.1$};
+    \node[note, text=cInk, anchor=south] at (axis cs:3,36.7) {$36.7$}; \node[note, text=cInk, anchor=north] at (axis cs:4,31.7) {$31.9$}; \node[note, text=cInk, anchor=south] at (axis cs:5,29.2) {$29.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

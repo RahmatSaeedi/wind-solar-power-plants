@@ -1,0 +1,326 @@
+A sections t: 148.7, 122.2, 88.7, 57.4; sum 417; first plan 124+96+71+50 =
+    341; section 1 +24.7 t = 20 %
+A axle nacelle: (40 + 0.95 x 160) x 9.81 / 12 = 157.0 kN; tractor axle 93
+A axle nacelle: (42 + 0.95 x 160) x 9.81 / 16 = 118.9 kN; tractor axle 93
+A axle section 1, first plan: (34 + 0.95 x 124) x 9.81 / 14 = 106.4 kN;
+    tractor axle 89
+A axle section 1, now: (34 + 0.95 x 149) x 9.81 / 14 = 122.8 kN; tractor axle
+    92
+A axle section 1, now: (42 + 0.95 x 149) x 9.81 / 16 = 112.4 kN; tractor axle
+    92
+A axle section 2: (34 + 0.95 x 122) x 9.81 / 14 = 105.2 kN; tractor axle 89
+A axle section 1, as ch 47: (42 + 0.95 x 159) x 9.81 / 16 = 118.4 kN; tractor
+    axle 93
+A axle transformer: (25 + 0.95 x 72) x 9.81 / 8 = 114.5 kN; tractor axle 82
+A axle: heaviest payload on 16 axles at 120 kN 161.8 t; on 14 144.5 t
+A bridge nacelle 232 t on river bridge 32 m: M 11,380 kNm, ratio 1.26
+A bridge nacelle 232 t on canal culvert-bridge 12 m: M 1,707 kNm, ratio 0.41
+A bridge nacelle 232 t on district overpass 24 m: M 6,828 kNm, ratio 1.05
+A bridge section 1 221 t on river bridge 32 m: M 10,825 kNm, ratio 1.20
+A bridge section 1 221 t on canal culvert-bridge 12 m: M 1,624 kNm, ratio 0.39
+A bridge section 1 221 t on district overpass 24 m: M 6,495 kNm, ratio 1.00
+A bridge section 1 first plan 188 t on river bridge 32 m: M 9,913 kNm, ratio
+    1.10
+A bridge section 1 first plan 188 t on canal culvert-bridge 12 m: M 1,581 kNm,
+    ratio 0.38
+A bridge section 1 first plan 188 t on district overpass 24 m: M 6,224 kNm,
+    ratio 0.96
+A bridge section 2 186 t on river bridge 32 m: M 9,818 kNm, ratio 1.09
+A bridge section 2 186 t on canal culvert-bridge 12 m: M 1,566 kNm, ratio 0.37
+A bridge section 2 186 t on district overpass 24 m: M 6,165 kNm, ratio 0.95
+A bridge transformer 127 t on river bridge 32 m: M 8,098 kNm, ratio 0.90
+A bridge transformer 127 t on canal culvert-bridge 12 m: M 1,869 kNm, ratio
+    0.44
+A bridge transformer 127 t on district overpass 24 m: M 5,606 kNm, ratio 0.86
+A bridge river, separate axles, nacelle: ratio 1.06-1.08
+A bridge river, separate axles, section 1: ratio 1.00-1.02
+A bridge river, separate axles, section 2: ratio 0.88-0.93
+A bridge river: 8 - a/8 = 3.954 -> group 32.4 m needed for the nacelle; gross
+    allowed at 24 m 183 t
+A bend R 12: blade half 37 m w inf; trailer 6 m 1.6; 12 m inf; tip sweep 22 m
+    13.1
+A bend R 10: blade half 37 m w inf; trailer 6 m 2.0; 12 m inf; tip sweep 22 m
+    14.2
+A bend R 25: blade half 37 m w inf; trailer 6 m 0.7; 12 m 3.1; tip sweep 22 m
+    8.3
+A bend R 40: blade half 37 m w 24.8; trailer 6 m 0.5; 12 m 1.8; tip sweep 22 m
+    5.7
+A bend R 60: blade half 37 m w 12.8; trailer 6 m 0.3; 12 m 1.2; tip sweep 22 m
+    3.9
+A bend R 90: blade half 37 m w 8.0; trailer 6 m 0.2; 12 m 0.8; tip sweep 22 m
+    2.6
+A bend R 120: blade half 37 m w 5.8; trailer 6 m 0.2; 12 m 0.6; tip sweep 22 m
+    2.0
+A bend R 150: blade half 37 m w 4.6; trailer 6 m 0.1; 12 m 0.5; tip sweep 22 m
+    1.6
+A one vehicle R 12: supports 52 m apart have no solution
+A one vehicle R 10: supports 52 m apart have no solution
+A one vehicle R 60: inside 5.9, tip outside 12.3, together 18.2 m
+A one vehicle R 90: inside 3.8, tip outside 8.6, together 12.5 m
+A one vehicle R 114: inside 3.0, tip outside 6.9, together 9.9 m
+A one vehicle R 120: inside 2.9, tip outside 6.6, together 9.5 m
+A one vehicle R 150: inside 2.3, tip outside 5.3, together 7.6 m
+A one vehicle R 200: inside 1.7, tip outside 4.0, together 5.7 m
+A bend radius for l 26, w 3: 114 m
+A bend radius for l 37, w 3: 230 m
+A bend radius for l 37, w 6: 117 m
+A bend radius for l 12.5, w 3: 28 m
+A bend radius for l 6, w 3: 8 m
+A bend radius for l 29, w 3: 142 m
+A grade 0.0 %: pull 46 kN
+A grade 2.0 %: pull 91 kN
+A grade 4.0 %: pull 136 kN
+A grade 5.0 %: pull 159 kN
+A grade 6.4 %: pull 191 kN
+A grade 8.0 %: pull 227 kN
+A grade 10.0 %: pull 272 kN
+A grade 12.0 %: pull 316 kN
+A grip mu 0.6: one tractor on 38 t 224 kN, limit 7.8 %; two 13.6 %
+A grip mu 0.3: one tractor on 38 t 112 kN, limit 2.9 %; two 5.8 %
+A grip, three tractors, wet: 8.1 %
+A grade two tractors 6.4 %: pull 215, grip wet 200
+A route h: port to ring road 0.48, highway 3.60, district road 1.33, village
+    bypass 0.60, site track 0.60; drive 6.6, with 3 h stops 9.6; km 244; first
+    two 4.1
+A convoys 1 sets 1 parking: 1.75 a week; 36 convoys 20.6 weeks = 144 d; 108
+    singles 432 d; days a turbine at 3 convoys 12
+A convoys 2 sets 1 parking: 3.50 a week; 36 convoys 10.3 weeks = 72 d; 108
+    singles 216 d; days a turbine at 3 convoys 6
+A convoys 4 sets 1 parking: 7.00 a week; 36 convoys 5.1 weeks = 36 d; 108
+    singles 108 d; days a turbine at 3 convoys 3
+A convoys 2 sets 2 parking: 3.50 a week; 36 convoys 10.3 weeks = 72 d; 108
+    singles 216 d; days a turbine at 3 convoys 6
+A closure town bypass: 25 min x 36 = 15 h; x 108 = 45 h
+A closure district junctions: 15 min x 36 = 9 h; x 108 = 27 h
+A closure ramp: 10 min x 36 = 6 h; x 108 = 18 h
+A map: house D to the road 150 m; track junction to entrance 1100 m; village
+    to the road 5650 m; farmhouse C to the entrance 949 m
+A crosswind 15: 19.8 kN, ratio 0.10
+A crosswind 20: 35.2 kN, ratio 0.18
+A crosswind 25: 54.9 kN, ratio 0.29
+A crosswind 30: 79.1 kN, ratio 0.41
+A securing: weight 1570; 0.8 g 1256, friction 0.3 471, rest 785; side 0.5 g
+    785, rest 314 kN
+B lift section 1: 149+6 = 155 t at 20.25 m, chart 176.2, use 0.88, critical
+B lift section 2: 122+5 = 127 t at 20.25 m, chart 176.2, use 0.72, complex
+B lift section 3: 89+5 = 94 t at 20.25 m, chart 176.2, use 0.53, routine
+B lift section 4: 57+4 = 61 t at 20.25 m, chart 176.2, use 0.35, routine
+B lift nacelle: 160+8 = 168 t at 20.25 m, chart 176.2, use 0.95, critical
+B lift rotor star: 111+9 = 120 t at 20.25 m, chart 176.2, use 0.68, critical
+B lift single blade: 22+8 = 30 t at 20.25 m, chart 176.2, use 0.17, routine
+B lift transformer: 72+6 = 78 t at 12.00 m, chart 250.0, use 0.31, critical
+B mound: toe 13.5 m from the tower axis, mat outside the track 2.25, crane
+    half width 4.5: smallest radius 20.25 m; first plan 16 m puts the near
+    track edge at 11.5 m, inside 12
+B pit edge at the ground 15.7 m; mats clear of the refilled pit need 22.4 m
+B pad: from 13.5 to 43.5 m, 45 m along; crane centre 6.75 m inside its edge
+B nacelle at 14 m: chart 230, use 0.73, load moment 2,352 t m; chart moment
+    3,220
+B nacelle at 15 m: chart 220, use 0.76, load moment 2,520 t m; chart moment
+    3,300
+B nacelle at 16 m: chart 210, use 0.80, load moment 2,688 t m; chart moment
+    3,360
+B nacelle at 17 m: chart 202, use 0.83, load moment 2,856 t m; chart moment
+    3,434
+B nacelle at 18 m: chart 194, use 0.87, load moment 3,024 t m; chart moment
+    3,492
+B nacelle at 20 m: chart 178, use 0.94, load moment 3,360 t m; chart moment
+    3,560
+B nacelle at 21 m: chart 171, use 0.98, load moment 3,528 t m; chart moment
+    3,591
+B nacelle reaches 0.80 at 16.0 m, 1.00 at 21.4 m
+B tracks: 9987 kN on 36 m2 = 277 kPa, edge twice 555; empty 232 kPa; against
+    the outrigger mat 3.5 times
+B load over the front: radius 19.5 m, chart 182, use 0.92
+B near mat 13.5-19.5 m: 2.2 m on refill, 3.8 m on natural ground
+B edge under the mat with e = L/6: 194 kPa; under 0.5 m of gravel mean 86
+B one track 70 % 6991 kN, width 1.5 m, depth 0.0: 388 kPa
+B one track 70 % 6991 kN, width 1.5 m, depth 0.5: 280 kPa
+B one track 70 % 6991 kN, width 1.5 m, depth 2.5: 121 kPa
+B one track 70 % 6991 kN, width 6.0 m, depth 0.0: 97 kPa
+B one track 70 % 6991 kN, width 6.0 m, depth 0.5: 86 kPa
+B one track 70 % 6991 kN, width 6.0 m, depth 2.5: 57 kPa
+B walking, one track 4169 kN, width 1.5, depth 0.5: 167 kPa
+B walking, one track 4169 kN, width 6.0, depth 0.5: 51 kPa
+B wind nacelle 60 m2, 168 t: 6 m/s 1.4 kN 0.1 %; 8 m/s 2.5 kN 0.2 %; 10 m/s
+    4.0 kN 0.2 %; 12 m/s 5.7 kN 0.3 %
+B wind rotor star 555 m2, 120 t: 6 m/s 13.2 kN 1.1 %; 8 m/s 23.4 kN 2.0 %; 10
+    m/s 36.6 kN 3.1 %; 12 m/s 52.7 kN 4.5 %
+B wind single blade 185 m2, 30 t: 6 m/s 4.4 kN 1.5 %; 8 m/s 7.8 kN 2.7 %; 10
+    m/s 12.2 kN 4.1 %; 12 m/s 17.6 kN 6.0 %
+B wind section 2 103 m2, 127 t: 6 m/s 2.4 kN 0.2 %; 8 m/s 4.4 kN 0.3 %; 10 m/s
+    6.8 kN 0.5 %; 12 m/s 9.8 kN 0.8 %
+B wind section 4 84 m2, 62 t: 6 m/s 2.0 kN 0.3 %; 8 m/s 3.6 kN 0.6 %; 10 m/s
+    5.6 kN 0.9 %; 12 m/s 8.0 kN 1.3 %
+B sway of a blade on 15 m of rope at 8: 0.40 m; nacelle 0.02
+B sway of a blade on 15 m of rope at 10: 0.62 m; nacelle 0.04
+B sway of a blade on 15 m of rope at 12: 0.90 m; nacelle 0.05
+B sling 0 deg: 824 kN, factor 1.00, squeeze 0
+B sling 30 deg: 853 kN, factor 1.04, squeeze 221
+B sling 60 deg: 952 kN, factor 1.15, squeeze 476
+B sling 90 deg: 1165 kN, factor 1.41, squeeze 824
+B sling 120 deg: 1648 kN, factor 2.00, squeeze 1427
+B sling 150 deg: 3184 kN, factor 3.86, squeeze 3075
+B bolting: ch 30 24 h a turbine with two tools; four tools 12 h; five joints,
+    mean 4.8 and 2.4 h
+B bare tower 1 sections: 6.92 Hz, top 4.12 m, critical wind 142.6 m/s, 0.0 %
+    of the hours at its top
+B bare tower 2 sections: 1.83 Hz, top 3.75 m, critical wind 34.3 m/s, 0.0 % of
+    the hours at its top
+B bare tower 3 sections: 0.89 Hz, top 3.38 m, critical wind 15.0 m/s, 4.5 % of
+    the hours at its top
+B bare tower 4 sections: 0.56 Hz, top 3.00 m, critical wind 8.4 m/s, 22.4 % of
+    the hours at its top
+B nights (18-06): band 7.2-9.7 m/s; nights with an hour in it 66 %, with 3 h
+    or more 44 %
+B nights, three sections: band 12.8-17.3; nights with an hour in it 16 %
+B height: shear exponent 60-100 m 0.17; hook at 112 m: factor 1.020
+B days for one section (4 h below 12 in 06-18): 348 = 95 %; longest row of bad
+    days 3; by month [28, 26, 30, 29, 29, 30, 30, 31, 29, 30, 30, 26]
+    hook height x 1.02: 347 days
+    limit read as a gust x 1.3: 298 days
+B days for nacelle (6 h below 10 in 06-18): 294 = 81 %; longest row of bad
+    days 5; by month [24, 19, 26, 25, 23, 30, 25, 30, 21, 28, 25, 18]
+    hook height x 1.02: 292 days
+    limit read as a gust x 1.3: 234 days
+B days for section 4 and nacelle (10 h below 10 in 06-18): 262 = 72 %; longest
+    row of bad days 6; by month [23, 15, 22, 25, 16, 29, 24, 26, 18, 25, 23,
+    16]
+    hook height x 1.02: 255 days
+    limit read as a gust x 1.3: 171 days
+B days for rotor star (8 h below 8 in 06-18): 230 = 63 %; longest row of bad
+    days 13; by month [18, 14, 20, 22, 12, 27, 21, 23, 16, 23, 20, 14]
+    hook height x 1.02: 221 days
+    limit read as a gust x 1.3: 130 days
+B days for single blade (4 h below 10 in 06-18): 316 = 87 %; longest row of
+    bad days 5; by month [25, 23, 29, 28, 24, 30, 25, 31, 23, 30, 29, 19]
+    hook height x 1.02: 311 days
+    limit read as a gust x 1.3: 256 days
+B days for three single blades (12 h below 10 in 06-18): 239 = 65 %; longest
+    row of bad days 12; by month [21, 14, 21, 23, 11, 29, 22, 25, 15, 22, 21,
+    15]
+    hook height x 1.02: 228 days
+    limit read as a gust x 1.3: 146 days
+B windows any hour 6 h < 10: 1050; days in working hours 294
+B windows any hour 8 h < 8: 572; days in working hours 230
+C store: one turbine 1416 m2 bare, 2,265 with aisles; blades 932 m2 = 66 %;
+    pad 1350 m2; boom strip 1920 m2
+C cradle 2 x 0.25: 319 kPa
+C cradle 4 x 0.25: 159 kPa
+C cradle 4 x 1.0: 40 kPa
+C stored blade 20 m/s: lift 24 of 245 kN; side push 35, friction 0.4 with lift
+    88, without 98
+C stored blade 25 m/s: lift 38 of 245 kN; side push 54, friction 0.4 with lift
+    83, without 98
+C stored blade 30 m/s: lift 54 of 245 kN; side push 78, friction 0.4 with lift
+    76, without 98
+C stored blade 35 m/s: lift 74 of 245 kN; side push 107, friction 0.4 with
+    lift 68, without 98
+C stored blade 41 m/s: lift 102 of 245 kN; side push 146, friction 0.4 with
+    lift 57, without 98
+C stored blade slides from 29.7 m/s
+C sampling 0.5 %: accepted 0.97
+C sampling 1 %: accepted 0.91
+C sampling 2 %: accepted 0.74
+C sampling 4 %: accepted 0.40
+C sampling 6 %: accepted 0.19
+C sampling 10 %: accepted 0.03
+C one in 160 bad, none in a sample of 20: 0.875
+C desiccant converter: 9.0 and 27.0 kg
+C desiccant switchgear panel: 4.5 and 13.5 kg
+C desiccant control cabinet: 1.5 and 4.5 kg
+C keeping 4 nacelles 8 weeks: 60 h
+C spares wire rope: mean 0.23, stock 1, P 0.977; with none 0.79
+C spares hoses: mean 1.39, stock 4, P 0.986; with none 0.25
+C spares pumps: mean 0.42, stock 2, P 0.991; with none 0.66
+C spares mats: mean 1.39, stock 4, P 0.986; with none 0.25
+C damage list: 66 k u
+A port 6 sets, 3 a week: last waits 7 d, 0 k u
+A port 12 sets, 2 a week: last waits 35 d, 21 k u
+A port 12 sets, 1 a week: last waits 77 d, 126 k u
+A port at the crane's pace, 13 d a set: last 143 d, paid 318 k u; two ships
+    six sets each 98 k u
+A customs: P50 5.3, P90 12.3, over 21 d 2.6 %, with a 14 d queue 31 %
+D help, min: day 59, day hospital 104, night 95, night hospital 140, two 28,
+    two hospital 100
+D order free: 8.4 km, [6, 5, 4, 1, 2, 3, 7, 8, 9, 10, 11, 12]
+D order T07 last: 11.4 km, [6, 5, 4, 1, 2, 3, 8, 9, 10, 11, 12, 7]
+D crane move 400 m: walk 1.8 h, rebuild 61 h
+D crane move 600 m: walk 2.7 h, rebuild 61 h
+D crane move 900 m: walk 4.0 h, rebuild 62 h
+D crane move 1500 m: walk 6.8 h, rebuild 63 h
+D crane move 3000 m: walk 13.5 h, rebuild 66 h
+D T07 not ready: waiting 29 k u a day; leaving and coming back 180 + 7 x 29 =
+    383 k u; equal at 13.2 days
+D buffer 0 d: late 67.3 %, idle 2.89 d = 83.8 k u, storage 0, sum 83.8; one
+    more day saves 19.5
+D buffer 3 d: late 40.2 %, idle 1.27 d = 37.0 k u, storage 9, sum 46.0; one
+    more day saves 11.7
+D buffer 5 d: late 24.1 %, idle 0.64 d = 18.5 k u, storage 15, sum 33.5; one
+    more day saves 7.0
+D buffer 7 d: late 12.4 %, idle 0.28 d = 8.2 k u, storage 21, sum 29.2; one
+    more day saves 3.6
+D buffer 10 d: late 3.5 %, idle 0.06 d = 1.9 k u, storage 30, sum 31.9; one
+    more day saves 1.0
+D buffer 14 d: late 0.4 %, idle 0.01 d = 0.2 k u, storage 42, sum 42.2; one
+    more day saves 0.1
+D buffer cheapest (7.5, 6.53, 22.5, 29.03)
+D cranes 1: 156 d, 4,704 k u
+D cranes 2: 78 d, 4,884 k u
+D turbine-days: one crane 1014, two 546
+D two cranes: 468 turbine-days earlier x 43.8 MWh x 70 = 1,435 k u, only if
+    each turbine may export at once; zero when the grid date decides
+D cost a turbine: 877 k u; sea 210 (24 %), port 35 (4 %), road 160 (18 %),
+    escort and permits 55 (6 %), receipt and store 25 (3 %), cranes 392 (45 %)
+D diesel: 156 x 1,450 L = 226 m3, 611 t CO2
+D wait for 10 h below 10 at any hour from 06:00: none 68 %, mean 8.2, worst
+    120 h
+D wait in working days: none 72 %, mean 0.52 d = 15 k u, worst 6 d = 174 k u
+D transformer: order month 16, delivery 24 months, on site month 40
+D campaign together: base 156; days min 160, median 174, max 191; best start
+    day 144, worst 318; lost 4-35; bare nights 0-0
+    by month (1st): 183, 179, 177, 172, 170, 165, 162, 173, 175, 175, 184, 188
+D campaign apart: base 156; days min 159, median 174, max 189; best start day
+    142, worst 320; lost 3-33; bare nights 12-21
+    by month (1st): 183, 179, 180, 179, 175, 163, 162, 175, 175, 175, 170,
+    188; bare nights 16, 14, 15, 16, 15, 13, 12, 15, 19, 16, 17, 13
+D campaign together, wind x 1.02: min 161, median 180, max 198
+D campaign together, wind x 1.3: min 176, median 209, max 233
+D nights with three sections, together: 12-27, median 18; in the critical band
+    median 4
+D campaign apart, wind x 1.02: min 159, median 175, max 192
+D campaign apart, wind x 1.3: min 177, median 207, max 235
+D nights with three sections, apart: 12-17, median 13; in the critical band
+    median 2
+D six turbines end on day 75, eleven on day 140; difference 65; June campaign
+    5.4 months, so it starts by month 34.6 to end at month 40
+D campaign with single blades: min 158, median 172, max 188
+D campaign, limits read as gusts: min 176, median 209, max 233
+D mean wind by month: 6.8, 7.7, 7.3, 6.8, 8.2, 5.7, 6.7, 5.8, 8.1, 6.4, 6.4,
+    9.3
+E drums, ch 24: 14 (5 x 1.4 km 630 mm2, 4 x 1.4 km 400 mm2, 5 x 1.5 km 240
+    mm2); storage 175 m2
+E line: conductor 21.8 km -> 9 reels, earth wire 3, of 2.75 t; 5 stringing
+    sections, 10 puller and tensioner sites
+E drum 240: 15 x D = 1.38 m -> barrel 2.67 m
+E drum 400: 15 x D = 1.59 m -> barrel 3.07 m
+E drum 630: 15 x D = 1.81 m -> barrel 3.51 m
+E drum 630, 1.4 km, 2.4 and 3.0 m wide: layers 6 and 5, wound diameter 5.0 and
+    4.7 m
+E drum 400, 1.4 km, 2.4 and 3.0 m wide: layers 6 and 5, wound diameter 4.3 and
+    4.1 m
+E drum 240, 1.5 km, 2.4 and 3.0 m wide: layers 6 and 5, wound diameter 3.8 and
+    3.6 m
+E pull 300 m straight: 7.8 kN of 36
+E pull two bends: 14.9 kN of 36
+E pull four bends: 31.0 kN of 36
+E stringing: days with 8 h below 10 m/s at 20 m in 06-18: 342; mean wind there
+    5.4
+E skid PTFE: 35 kN
+E skid greased steel: 71 kN
+E skid dry steel: 177 kN
+E transformer slope: 1 % of tilt gives 7 kN; slides by itself on PTFE from 5 %
+    = 2.9 deg
+E transformer turned at R 10 m: l 6 2.0, l 12 inf
+E battery, alternative plan: 8 x 38 = 304 t, axle on 6 trailer axles, 12 t
+    trailer 79 kN; six trucks and two more

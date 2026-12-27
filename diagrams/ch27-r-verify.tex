@@ -1,0 +1,19 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0.8, xmax=2.75, ymin=0, ymax=100, width=112mm, height=62mm,
+      xlabel={هارمونیک پنجم ولتاژ، درصد}, ylabel={درصد هفته کمتر از این مقدار}]
+    \addplot[sLoss] table[x=v, y=before, col sep=comma] {data/ch27-r-verify.csv};
+    \addplot[sBESS, solid] table[x=v, y=after, col sep=comma] {data/ch27-r-verify.csv};
+    \draw[cInkB, densely dashed] (axis cs:0.8,95) -- (axis cs:2.75,95);
+    \draw[sLimit] (axis cs:2,0) -- (axis cs:2,100);
+    \node[note, anchor=south west] at (axis cs:2.02,2) {معیار: $2.0$};
+    \node[note, anchor=east, text=cInk] at (axis cs:1.36,45) {پس از اصلاح};
+    \node[note, anchor=west, text=cInk] at (axis cs:2.05,62) {پیش از اصلاح};
+    \fill[cInk] (axis cs:1.91,95) circle (1.5pt) (axis cs:2.29,95) circle (1.5pt);
+    \node[note, anchor=north west] at (axis cs:1.92,94) {$1.91$};
+    \node[note, anchor=north west] at (axis cs:2.3,94) {$2.29$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

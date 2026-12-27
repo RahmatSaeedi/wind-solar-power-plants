@@ -1,0 +1,20 @@
+% Chapter 40 (rewrite 2026-12) - two chains of why
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\normalsize,
+    s/.style={blk, minimum width=60mm, minimum height=10mm, text width=59mm, font=\normalsize}]
+  \node[s, blkWarn] (t) at (6,0) {اتصال ضعیف به ساختگاه رسید};
+  \node[s] (a1) at (9.4,-1.6) {سطح برس نخورد، آچار کم بست};
+  \node[s] (a2) at (9.4,-3.1) {از روز ۱۲ نیروی جانشین کار کرد};
+  \node[s] (a3) at (9.4,-4.6) {\babelsublr{E3} آموزش این گام را نداشت};
+  \node[s, blkLoad] (a4) at (9.4,-6.1) {برنامه شیفت صلاحیت را نمی‌پرسد};
+  \node[s] (b1) at (2.6,-1.6) {۱۹ اتصال از ۲۴ اندازه‌گیری نشد};
+  \node[s] (b2) at (2.6,-3.1) {خانه خالی کسی را متوقف نکرد};
+  \node[s] (b3) at (2.6,-4.6) {مقاومت در \babelsublr{S3} سنجیده نمی‌شد};
+  \node[s, blkLoad] (b4) at (2.6,-6.1) {طرح کنترل واکنش نداشت};
+  \draw[flow] (t) -- (a1); \draw[flow] (a1) -- (a2); \draw[flow] (a2) -- (a3); \draw[flow] (a3) -- (a4);
+  \draw[flow] (t) -- (b1); \draw[flow] (b1) -- (b2); \draw[flow] (b2) -- (b3); \draw[flow] (b3) -- (b4);
+  \node[text=cInk, font=\normalsize\bfseries] at (11.6,-0.65) {چرا پدید آمد؟};
+  \node[text=cInk, font=\normalsize\bfseries] at (0.4,-0.65) {چرا دیده نشد؟};
+\end{tikzpicture}}
+\end{document}

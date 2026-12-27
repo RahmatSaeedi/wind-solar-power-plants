@@ -1,0 +1,148 @@
+## واژگان {#sec-ch08-vocab}
+
+| فارسی | انگلیسی | فارسی | انگلیسی |
+|:-------------------|:-------------------------|:-------------------|:-------------------------|
+| آزمون اتصال کوتاه | [short-circuit test]{.ltr} | شار پیوندی | [flux linkage]{.ltr} |
+| آزمون بی‌باری | [open-circuit test]{.ltr} | شیار | [slot]{.ltr} |
+| آزمون جاری | [routine test]{.ltr} | ضریب پخش | [distribution factor]{.ltr} |
+| آزمون ضربه | [surge test]{.ltr} | ضریب سیم‌پیچ | [winding factor]{.ltr} |
+| آزمون گرمایی | [heat run]{.ltr} | ضریب گام | [pitch factor]{.ltr} |
+| آزمون نوعی | [type test]{.ltr} | طیف پوش | [envelope spectrum]{.ltr} |
+| آغشته‌سازی خلأ–فشار | [vacuum-pressure impregnation]{.ltr}، [VPI]{.ltr} | عایق اصلی | [groundwall insulation]{.ltr} |
+| آهنربای درونی | [interior permanent magnet]{.ltr} | عایق دور | [turn insulation]{.ltr} |
+| اثر میله عمیق | [deep-bar effect]{.ltr} | عبور از خطا | [fault ride-through]{.ltr} |
+| اشباع | [saturation]{.ltr} | عمر پایه | [basic rating life]{.ltr} |
+| باقی‌مانده | [residual]{.ltr} | فاصله هوایی | [air gap]{.ltr} |
+| بسامد خرابی حلقه بیرونی | [ball-pass frequency, outer race]{.ltr} | فولاد الکتریکی | [electrical steel]{.ltr} |
+| پایش وضعیت | [condition monitoring]{.ltr} | فولاد غیردانه‌گرا | [non-oriented steel]{.ltr} |
+| پرتحریک | [over-excited]{.ltr} | قانون‌های تشابه | [affinity laws]{.ltr} |
+| تحریک | [excitation]{.ltr} | قطب | [pole]{.ltr} |
+| تحریک بی‌جاروبک | [brushless excitation]{.ltr} | کاهش توان با دما | [thermal derating]{.ltr} |
+| تحلیل طیف جریان موتور | [motor current signature analysis]{.ltr} | کشش مغناطیسی نامتقارن | [unbalanced magnetic pull]{.ltr} |
+| تضعیف میدان | [field weakening]{.ltr} | کلاس گرمایی | [thermal class]{.ltr} |
+| تلفات بار | [load loss]{.ltr} | کلاف دندانه‌ای | [tooth coil]{.ltr} |
+| تلفات پسماند | [hysteresis loss]{.ltr} | کلاف شکل‌داده | [form-wound coil]{.ltr} |
+| تلفات ثابت | [fixed loss]{.ltr} | کم‌تحریک | [under-excited]{.ltr} |
+| تلفات سرمایه‌ای | [capitalised losses]{.ltr} | گاورنر | [governor]{.ltr} |
+| تلفات گردابی | [eddy-current loss]{.ltr} | گشتاور بیشینه | [pull-out torque]{.ltr} |
+| تنش برشی فاصله هوایی | [air-gap shear stress]{.ltr} | گشتاور دندانه‌ای | [cogging torque]{.ltr} |
+| تنظیم‌کننده خودکار ولتاژ | [automatic voltage regulator]{.ltr}، [AVR]{.ltr} | گشتاور رلوکتانسی | [reluctance torque]{.ltr} |
+| توان فاصله هوایی | [air-gap power]{.ltr} | لغزش | [slip]{.ltr} |
+| جابه‌جایی رشته‌ها | [strand transposition]{.ltr} | ماشین القایی | [induction machine]{.ltr} |
+| جاروبک | [brush]{.ltr} | ماشین همگام | [synchronous machine]{.ltr} |
+| جاروبک زمین محور | [shaft grounding brush]{.ltr} | مبدل بسامد | [variable-frequency drive]{.ltr} |
+| جریان گردشی | [circulating current]{.ltr} | مبدل پشت‌به‌پشت | [back-to-back converter]{.ltr} |
+| جریان یاتاقان | [bearing current]{.ltr} | مبدل تمام‌توان | [full-scale converter]{.ltr} |
+| حلقه لغزان | [slip ring]{.ltr} | مجموع تجمعی | [cumulative sum]{.ltr}، [CUSUM]{.ltr} |
+| خودتحریکی | [self-excitation]{.ltr} | محور عمود | [quadrature axis]{.ltr} |
+| درجه الکتریکی | [electrical degree]{.ltr} | محور مستقیم | [direct axis]{.ltr} |
+| درجه بالانس | [balance quality grade]{.ltr} | معادله نوسان | [swing equation]{.ltr} |
+| دندانه | [tooth]{.ltr} | مغناطیس‌زدایی | [demagnetisation]{.ltr} |
+| راکتانس زیرگذرا | [subtransient reactance]{.ltr} | منحنی [V]{.ltr} | [V-curve]{.ltr} |
+| راکتانس گذرا | [transient reactance]{.ltr} | موج بازتابی | [reflected wave]{.ltr} |
+| راکتانس همگام | [synchronous reactance]{.ltr} | میدان گردان | [rotating magnetic field]{.ltr} |
+| رانه بی‌جعبه‌دنده | [direct drive]{.ltr} | میز آزمون رانه | [drivetrain test bench]{.ltr} |
+| رانه تندگرد | [high-speed drivetrain]{.ltr} | میله‌های میراکننده | [damper bars]{.ltr} |
+| رانه سرعت متوسط | [medium-speed drivetrain]{.ltr} | ناهم‌محوری | [misalignment]{.ltr} |
+| راه‌انداز نرم | [soft starter]{.ltr} | نسبت اتصال کوتاه ماشین | [short-circuit ratio]{.ltr} |
+| راه‌اندازی ستاره–مثلث | [star-delta start]{.ltr} | نقطه توقف | [hold point]{.ltr} |
+| راه‌اندازی مستقیم | [direct-on-line start]{.ltr} | نقطه شاهد | [witness point]{.ltr} |
+| روتور استوانه‌ای | [cylindrical rotor]{.ltr} | نمودار قابلیت | [capability chart]{.ltr} |
+| روتور قطب‌برجسته | [salient-pole rotor]{.ltr} | نوع کار | [duty type]{.ltr} |
+| روتور قفسه‌ای | [squirrel-cage rotor]{.ltr} | نیروی محرکه حرکتی | [motional EMF]{.ltr} |
+| زاویه بار | [load angle]{.ltr} | ولتاژ حالت مشترک | [common-mode voltage]{.ltr} |
+| ژنراتور القایی دوسوتغذیه | [doubly-fed induction generator]{.ltr}، [DFIG]{.ltr} | ولتاژ درونی | [internal voltage]{.ltr} |
+| ژنراتور همگام آهنربای دائم | [permanent-magnet synchronous generator]{.ltr}، [PMSG]{.ltr} | همگام‌ساز | [synchronizer]{.ltr} |
+| سرعت بحرانی | [critical speed]{.ltr} | همگام‌سازی | [synchronizing]{.ltr} |
+| سرعت همگام | [synchronous speed]{.ltr} | یاتاقان عایق | [insulated bearing]{.ltr} |
+| سیم‌پیچ کسری | [fractional-slot winding]{.ltr} | یوغ | [yoke]{.ltr} |
+| شاخص پلاریزاسیون | [polarisation index]{.ltr} |  |  |
+
+: واژه‌های اصلی فصل به ترتیب الفبا؛ ابتدا دو ستون راست، سپس دو ستون چپ. {#tbl-ch08-vocab}
+
+## داده‌ها و منشأ عددها {#sec-ch08-data}
+
+باد ساعتی ساختگی است و از بسته داده مرجع، انتشار [1.0.0]{.ltr}، سناریوی بدون باتری، می‌آید. توان، سرعت و بازده زنجیره همان عددهای فصل‌های ۴ و ۱۱ است. اندازه‌ها، قیمت‌ها، امتیازها و رکوردهای پایش آموزشی‌اند و جای برگه سازنده را نمی‌گیرند.
+
+| شناسه | موضوع | مقدار |
+|:---------------:|:----------------------------------|:----------------------------------------|
+| [A-111]{.ltr}، [A-112]{.ltr} | ژنراتور توربین | شش قطب، [690 V]{.ltr}، [5.4 MVA]{.ltr}، بازده [0.975]{.ltr}، سهم تلفات ثابت [35 %]{.ltr}؛ تنش [40 kPa]{.ltr} |
+| [A-113]{.ltr}، [A-123]{.ltr}، [A-129]{.ltr} | ژنراتور پشتیبان | [200 kVA]{.ltr}؛ راکتانس‌ها، ثابت‌های زمانی، فهرست بار |
+| [A-114]{.ltr}، [A-140]{.ltr}، [A-141]{.ltr} | موتور [30 kW]{.ltr} | مدار معادل، اثر میله عمیق، لختی بارها |
+| [A-124]{.ltr}، [A-135]{.ltr} | فن و موتور کوچک | [15 kW]{.ltr}، ساعت کار، آزمون‌ها |
+| [A-117]{.ltr} | خطا | جریان مبدل [1.1]{.ltr} برابر |
+| [A-115]{.ltr}، [A-126]{.ltr}، [A-134]{.ltr}، [A-137]{.ltr} | روتور و یاتاقان | سه تن، [G 2.5]{.ltr}، بار یاتاقان، کشش مغناطیسی |
+| [A-118]{.ltr}، [A-125]{.ltr}، [A-142]{.ltr} | مواد | ورق، آهنربا، شیار و قطب |
+| [A-120]{.ltr}، [A-121]{.ltr}، [A-132]{.ltr} | گرما | مدل دوگرهی، آزمون گرمایی |
+| [A-122]{.ltr}، [A-128]{.ltr}، [A-136]{.ltr} | مقایسه رانه‌ها | بازده‌ها، وزن‌ها، ضریب‌های اندازه |
+| [A-130]{.ltr}، [A-131]{.ltr}، [A-138]{.ltr}، [A-143]{.ltr} | کنترل و کابل | اندوکتانس‌ها، حد ولتاژ، کابل برج |
+| [A-116]{.ltr}، [A-119]{.ltr}، [A-127]{.ltr}، [A-133]{.ltr}، [A-139]{.ltr} | رکوردهای پایش | لرزش، دما، جریان، عایق؛ همه ساختگی |
+
+: فرض‌های فصل. {#tbl-ch08-assumptions}
+
+حد [G 2.5]{.ltr}، حد افت [15 %]{.ltr} و قاعده نصف شدن در ده درجه، عددهای رایج آموزشی‌اند. حد پروژه را مشخصات و سازنده تعیین می‌کنند.
+
+سه عدد دیگر هم فرض آموزشی‌اند: توان سرعت در تلفات ثابت، [1.5]{.ltr}؛ گشتاور آغازین کمپرسور، [40 N·m]{.ltr}؛ اندوکتانس ژنراتور، [0.10 mH]{.ltr} یا $0.41$ پریونیت.
+
+نادانسته‌های باز: داده واقعی رانه و ژنراتور از سازنده ([U-027]{.ltr}، فصل‌های ۱۱ و ۳۹)؛ فهرست موتورها، روش راه‌اندازی و توان ژنراتور پشتیبان ([U-028]{.ltr}، فصل ۲۳)؛ سامانه پایش و حدهای هشدار ([U-029]{.ltr}، فصل‌های ۳۷ و ۵۲).
+
+تصمیم [D-011]{.ltr}: رانه جعبه‌دنده‌دار با مبدل تمام‌توان مبنای آموزشی است. انتخاب نهایی در خرید توربین و با داده سازنده انجام می‌شود. وزن‌ها، مقیاس‌ها و امتیازها پیش از دیدن نتیجه ثبت می‌شوند و حساسیت آن‌ها گزارش می‌شود. تلفات در چند نقطه بار تضمین می‌شود.
+
+سندهای این فصل: مشخصات مفهومی ژنراتور [PLP-ELE-SPC-0001]{.ltr}، فهرست زیرمجموعه‌ها و برنامه بازرسی [PLP-ELE-LST-0002]{.ltr}، محاسبه تلفات سالانه [PLP-ELE-CAL-0004]{.ltr} و گزارش مقایسه رانه‌ها [PLP-ELE-REP-0002]{.ltr}. هر چهار در بازنگری [A]{.ltr}‌اند.
+
+## برنامه‌ها و اعتبارسنجی {#sec-ch08-tools}
+
+عددهای درس‌ها، مثال‌ها و پاسخ‌ها را این برنامه‌ها می‌سازند:
+
+`companion/ch08/lessons.py`
+
+`companion/ch08/exercises.py`
+
+رکوردهای پایش، آزمون‌های کارخانه و مثال‌هایی که از پیش بودند:
+
+`companion/ch08/examples_a.py`
+
+`companion/ch08/examples_b.py`
+
+`companion/ch08/examples_c.py`
+
+`companion/ch08/examples_more.py`
+
+`companion/ch08/examples_more2.py`
+
+`companion/ch08/examples_more3.py`
+
+`companion/ch08/lab_d.py`
+
+تابع‌های ماشین در `plantp.machines` هستند. تلفات سال فقط چند سطر است:
+
+```{.python include="companion/ch08/lessons.py" function="loss_year"}
+```
+
+آزمون‌ها حالت‌هایی را می‌سنجند که پاسخشان معلوم است. ماشین القایی در لغزش صفر نباید گشتاور داشته باشد. گرمای روتور در راه‌اندازی بی‌بار باید با انرژی جنبشی برابر شود. گشتاور بیشینه رابطه بسته باید با بیشینه عددی مدار کامل یکی باشد.
+
+## ساخت تجهیز {#sec-ch08-mfg}
+
+ساخت ژنراتور در @sec-ch08-c-stages و آزمون کارخانه در @sec-ch08-c-qc آمد. ساخت رانه توربین در فصل ۴۲ و ساخت مبدل در فصل ۴۴ ادامه پیدا می‌کند. فصل ۴۰ روش کلی کنترل فرایند و بازرسی را می‌آورد.
+
+## استاندارد و انطباق {#sec-ch08-std}
+
+عنوان و ویرایش این سندها از دفتر استانداردهای کتاب آمده است. متن بندها نقل نشده و الزامی بودن آن‌ها در هیچ کشوری فرض نشده است.
+
+| سند | موضوع |
+|:-------------------------------------|:-------------------------------------------------------|
+| [IEC 60034-1:2026]{.ltr} | مقدارهای نامی و کارکرد ماشین گردان |
+| [IEC 60034-2-1:2024]{.ltr} | تعیین تلفات و بازده با آزمون |
+| [IEC 60085:2007]{.ltr} | ارزیابی گرمایی و نام‌گذاری عایق |
+| [ISO 21940-11:2016]{.ltr}، [Amd 1:2022]{.ltr} | بالانس روتور صلب |
+| [ISO 20816-1:2026]{.ltr} | اندازه‌گیری و ارزیابی لرزش ماشین |
+
+: سندهای مرجع فصل. {#tbl-ch08-std}
+
+الزام‌های توربین در فصل ۱۱ و رفتار در خطای شبکه در فصل‌های ۱۷ و ۲۸ می‌آید. حد بازده موتورها را قانون هر کشور تعیین می‌کند.
+
+## منابع و دامنه فصل {#sec-ch08-scope}
+
+برای ماشین‌های توربین و رانه‌ها [@manwell2009; @burton2011] و برای اتصال به شبکه [@jenkins2017] را ببینید. برای انتقال گرما [@bergman2011] و برای مواد [@callister2018] مناسب‌اند.
+
+این فصل ماشین را از بیرون و با مدارهای ساده می‌شناساند. درون مبدل در فصل ۹، پره و کنترل توربین در فصل ۱۱، تنظیم حفاظت در فصل ۲۶ و مطالعه شبکه در فصل ۲۸ می‌آید. تحلیل خرابی و نگهداری در فصل‌های ۳۷ و ۵۲ کامل می‌شود. هیچ عدد این فصل مجوز طراحی یا کار روی تجهیز برق‌دار نیست.

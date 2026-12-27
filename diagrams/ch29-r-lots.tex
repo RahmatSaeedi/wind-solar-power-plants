@@ -1,0 +1,20 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=62mm, xmin=0.4, xmax=3.9, ymin=91, ymax=100.5, ylabel={تراکم (\%)},
+      xtick={1,2,3}, xticklabels={کیلومتر یکم, کیلومتر دوم, سکوی $\text{T05}$}, tick label style={font=\footnotesize, text=cInk}, clip=true]
+    \addplot[only marks, mark=*, mark size=1.9pt, color=cWind] coordinates {(0.9,96.9)(0.94,95.5)(0.98,96.5)(1.02,98.1)(1.06,97.4)(1.1,97.6)
+      (1.9,99)(1.94,94)(1.98,97.5)(2.02,92.5)(2.06,98.5)(2.1,96) (2.9,94.2)(2.94,95.3)(2.98,94.0)(3.02,94.4)(3.06,93.8)(3.1,93.2)};
+    \draw[cInk, line width=1.6pt] (axis cs:0.75,97.0) -- (axis cs:1.25,97.0) (axis cs:1.75,96.25) -- (axis cs:2.25,96.25) (axis cs:2.75,94.15) -- (axis cs:3.25,94.15);
+    \draw[cLoss, line width=1.6pt] (axis cs:0.75,96.54) -- (axis cs:1.25,96.54) (axis cs:1.75,94.96) -- (axis cs:2.25,94.96) (axis cs:2.75,93.80) -- (axis cs:3.25,93.80);
+    \draw[sLimit] (axis cs:0.4,95) -- (axis cs:3.9,95);
+    \draw[sLimit, line width=0.5pt] (axis cs:0.4,92) -- (axis cs:3.9,92);
+    \node[note, text=cInk, anchor=south east] at (axis cs:3.88,95) {حد $95$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:3.88,92) {کمترین $92$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.27,96.6) {میانگین};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.2,93.2) {میانگین منهای نیم $s$};
+    \draw[cInkB, line width=0.5pt] (axis cs:2.4,93.5) -- (axis cs:2.22,94.85);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

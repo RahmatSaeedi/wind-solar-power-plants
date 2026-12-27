@@ -1,0 +1,14 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{w/.style={minimum width=28mm, text width=26mm, minimum height=15mm}}
+  \node[blk, w] (a) at (12.9,0) {\textbf{الزام}\\شناسه و متن};
+  \node[blkWind, w] (b) at (8.6,0) {\textbf{مطالعه}\\نسخه مدل و داده};
+  \node[blkPV, w] (c) at (4.3,0) {\textbf{تنظیم}\\مقدار و نسخه};
+  \node[blkBESS, w] (d) at (0,0) {\textbf{آزمون}\\ثبت و پذیرش};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow, cLoss] (d.south) -- ++(0,-0.7) -| (b.south);
+  \node[note, text=cLoss] at (4.3,-1.75) {اختلاف: مدل یا تنظیم اصلاح و زنجیر از همان‌جا تکرار می‌شود};
+\end{tikzpicture}}
+\end{document}

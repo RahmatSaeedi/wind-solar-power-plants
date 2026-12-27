@@ -1,0 +1,19 @@
+% Chapter 11 - relative wind at three radii (tsr 8, optimum angle): the direction turns, so the blade twists.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\p/\t/\w/\lab in {0/21.3/15.3/1.85/{$r=15\ \text{m}$}, 4.6/7.85/1.85/3.0/{$r=45\ \text{m}$}, 9.8/5.1/-0.9/3.7/{$r=70\ \text{m}$}}{
+    \begin{scope}[xshift=\x cm]
+      \draw[cRule, densely dashed] (-0.2,0) -- (4.0,0);
+      \draw[->, cLoad, line width=1.3pt] ({-0.02+3.0-\w*cos(\p)},{\w*sin(\p)}) -- (3.0,0);
+      \begin{scope}[shift={(3.0,0)}, rotate=-\t]
+        \draw[cInkB, line width=0.7pt, fill=cFill] (0,0) .. controls (0.02,0.09) and (0.3,0.08) .. (1.05,0)
+          .. controls (0.6,-0.13) and (0.08,-0.20) .. (0,0) -- cycle;
+      \end{scope}
+      \draw[cInk, line width=0.6pt] (1.75,0) arc[start angle=180, end angle={180-\p}, radius=1.25];
+      \node[note, text=cInk] at (2.2,-0.75) {\lab};
+      \node[note, text=cInk] at (2.2,1.25) {$\phi=\pgfmathprintnumber[fixed,precision=1]{\p}^\circ$};
+    \end{scope}}
+  \node[note, anchor=east, text=cInk] at (-0.3,0) {صفحه روتور};
+\end{tikzpicture}}
+\end{document}

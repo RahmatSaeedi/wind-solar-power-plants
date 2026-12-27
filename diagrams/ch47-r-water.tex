@@ -1,0 +1,16 @@
+% Chapter 47 (rewrite 2026-12) - strength against water-cement ratio
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}\begin{axis}[plantp, width=118mm, height=64mm, xmin=0.42, xmax=0.54, ymin=28, ymax=45, xtick={0.42,0.44,0.46,0.48,0.50,0.52,0.54},
+    xticklabels={$0.42$,$0.44$,$0.46$,$0.48$,$0.50$,$0.52$,$0.54$},
+    xlabel={نسبت آب به سیمان}, ylabel={مقاومت ($\text{MPa}$)}]
+  \addplot[sWind, restrict x to domain=0.42:0.54] table[col sep=comma, x=wc, y=f] {data/ch47-r-water.csv};
+  \addplot[only marks, mark=*, mark size=2.6pt, color=cInk] coordinates {(0.4342,41.7) (0.4474,40.13) (0.5099,33.43)};
+  \addplot[sLimit] coordinates {(0.42,33.43) (0.5099,33.43)};
+  \node[note, text=cInk, anchor=south west] at (axis cs:0.4345,41.9) {مخلوط طرح};
+  \node[note, text=cInk, anchor=west] at (axis cs:0.4495,40.5) {$40\ \text{L}$ در یک کامیون};
+  \node[note, text=cInk, anchor=south west] at (axis cs:0.421,33.5) {میانگین \babelsublr{F05}};
+  \node[note, text=cInk, anchor=west] at (axis cs:0.5115,34.2) {$230\ \text{L}$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

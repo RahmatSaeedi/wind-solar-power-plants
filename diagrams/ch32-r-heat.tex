@@ -1,0 +1,10 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=60mm, ybar, bar width=3mm, xmin=-0.8, xmax=23.8, ymin=0, ymax=54, xtick={0,3,6,9,12,15,18,21}, xlabel={ساعت روز}, ylabel={ساعت‌های سال با هوای $35\,^\circ\text{C}$ یا گرم‌تر}, ylabel style={text width=45mm, align=center}]
+    \addplot[draw=cLoss, fill=cLoss!45] table[col sep=comma, x=h, y=n] {data/ch32-r-heat.csv};
+    \draw[dimline] (axis cs:4.6,43) -- (axis cs:12.4,43); \node[note, text=cInk, anchor=south] at (axis cs:7.4,43) {شیفت ۵ تا ۱۳: ۳۶ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 48 (rewrite 2026-12) - the test bench of the opening scene (synthetic; companion/ch48/lessons.py, scene)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=33mm, minimum height=16mm, text width=31mm}]
+  \node[c, blk] (g) at (10.4,0) {منبع جریان آزمون\\$17.54\ \text{mA}$};
+  \node[c, blkWind] (k) at (5.2,0) {کارت ورودی توان\\گستره؟};
+  \node[c, blkBESS] (s) at (0,0) {صفحه\\\textbf{\babelsublr{100.0 MW}}};
+  \draw[flow] (g) -- (k); \draw[flow] (k) -- (s);
+  \node[note] at (2.5,-1.5) {تابلوی کنترل پست، \babelsublr{CP-1}، در کارگاه یکپارچه‌ساز};
+  \draw[boundary] (-1.95,-1.95) rectangle (7.1,1.15);
+\end{tikzpicture}}
+\end{document}

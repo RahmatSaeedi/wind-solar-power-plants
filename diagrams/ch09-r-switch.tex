@@ -1,0 +1,18 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw (0,0) to[battery1, l={$1000\ \text{V}$}, invert] (0,2.6) -- (0.8,2.6) to[vR, l={$500\ \text{V}$}] (3.0,2.6) -- (4.0,2.6)
+          to[R, l={$500\ \text{V}$}] (4.0,1.1) to[cute inductor] (4.0,0) -- (0,0);
+    \draw[->, cLoss, line width=0.9pt] (0.35,2.85) -- node[note, above, text=cInk] {$100\ \text{A}$} (0.95,2.85);
+    \node[note, text=cInk, text width=46mm] at (1.9,-0.9) {مقاومت سری:\\ $500\times100 = 50\ \text{kW}$ گرما};
+  \end{scope}
+  \begin{axis}[plantp, at={(7.2cm,1.55cm)}, width=78mm, height=36mm, xmin=0, xmax=4, ymin=0, ymax=1250, xtick=\empty,
+      ytick={0,500,1000}, ylabel={ولتاژ بار، $\text{V}$}, ylabel style={yshift=1mm}]
+    \addplot[sPV, solid, const plot] coordinates {(0,1000) (0.5,0) (1,1000) (1.5,0) (2,1000) (2.5,0) (3,1000) (3.5,0) (4,0)};
+    \draw[sInk, densely dashed] (axis cs:0,500) -- (axis cs:4,500);
+  \end{axis}
+  \node[note, text=cInk, text width=70mm] at (10.4,-0.9) {کلید: میانگین $500\ \text{V}$،\\ حدود $0.6\ \text{kW}$ گرما};
+\end{tikzpicture}}
+\end{document}

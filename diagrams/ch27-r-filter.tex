@@ -1,0 +1,17 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ymode=log, xmin=2, xmax=20, ymin=0.8, ymax=3000, width=118mm, height=68mm, xtick={5,7,11,13,17,19},
+      xmajorgrids=true, xlabel={مرتبه هارمونیک}, ylabel={امپدانس شینه، $\Omega$}, ytick={1,10,100,1000}, yticklabels={1,10,100,1000}]
+    \addplot[sLimit] table[x=h, y=none, col sep=comma] {data/ch27-r-filter.csv};
+    \addlegendentry{بدون صافی و خازن}
+    \addplot[sLoss] table[x=h, y=bank, col sep=comma] {data/ch27-r-filter.csv};
+    \addlegendentry{خازن ساده}
+    \addplot[sLoad, solid] table[x=h, y=tuned, col sep=comma] {data/ch27-r-filter.csv};
+    \addlegendentry{صافی پنجم}
+    \addplot[sBESS] table[x=h, y=damped, col sep=comma] {data/ch27-r-filter.csv};
+    \addlegendentry{صافی میرای تنظیم ۷}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

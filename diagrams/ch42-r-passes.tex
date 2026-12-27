@@ -1,0 +1,13 @@
+% Chapter 42 (rewrite 2026-12) - preload after one and two passes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=66mm, xmin=0, xmax=97, ymin=75, ymax=103,
+    xlabel={شماره پیچ به ترتیب سفت‌کردن}, ylabel={پیش‌بار (\babelsublr{\%})}]
+  \addplot[sPV, solid, line width=0.7pt, mark=*, mark size=0.9pt] table[col sep=comma, x=bolt, y=p1] {data/ch42-r-passes.csv};
+  \addplot[sWind, line width=0.7pt, mark=square*, mark size=0.8pt] table[col sep=comma, x=bolt, y=p2] {data/ch42-r-passes.csv};
+  \node[note, text=cInk] at (axis cs:48,87.5) {پس از دور نخست};
+  \node[note, text=cInk] at (axis cs:48,96.8) {پس از دور دوم};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

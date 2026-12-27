@@ -1,0 +1,61 @@
+s bus LL: ka=4.9404
+s fault at PVF3: ka=6.5515
+s CT incomer: v=101.56
+s CT ratio: a=450
+s PV feeder: lo=364.64
+s fifth unit: lo=607.74
+s relay 5 kA: t=0.29706
+s screen backup: mm=72.455
+s unit window: lo=0.35, hi=0.417
+s withstand: t=31.81
+s high impedance: v=87.5
+s three units: a=317.54
+s spill: pu=0.1743
+s half load: ms=6.0466
+s locator: km=3.0891
+s locator sections: first=0.18988, two=0.31948, km=3.0155
+s insulation: mo=19.992, back16=209.7
+s 6 mm2: m=80.1
+s c10: ohm=2.3
+s wenner: rho=179.7
+s grid 300: r=1.7139
+s gpr 25: v=631.81
+s sphere 30: m=28.284
+s arrester 5: kv=363.33
+s hidden: pct=3
+s wires: pct=40.657
+s backup clearing: bf=0.71, standby=1.56
+s env 1 s: pu=0.53519
+trace: z=3.8639, i=4270.3, hv=1232.7, m=8.5406, tf=0.31942, ti=0.8473, th=1.2299, m1=0.52789, m2=0.38262, clear=0.37942, sec=7.1172, lo=0.28622, hi=0.35261, screen=18.394, back=43.272
+PVF2: load=303.87, lo=364.64, hi=3001.7, fmin=4502.5, head=7247.2, t=0.23471, ti=0.59754, margin=0.36284, cap=8.676, t500=0.25487, m500=0.34268
+small site: r=28.209, rg=0.77565, soil=900, gpr=698.08, touch=529.47, pct=75.846
+6: x=0.25629, i3=6826.4, i2=5911.9
+7: one=119.32, five=596.6
+8: ic=134.67, r=47.631, ratio=2.9701
+9: r=38.49, i=83.378, rmax=346.41
+10: rl=2.208, v=252.32
+11: tau=31.831, kappa=1.746, peak=19.754
+12: load=342.54, lo=411.05, hi=2400
+13: t=0.4848, need=0.10368, f=7.5697
+15: t=0.1997
+16: lo=0.33, hi=0.5
+17: cold=39.378, warm=23.566
+18: v=93.333, set=112
+19: n=7.0857
+20: d=0.3936, limit=1.341, flat=2.0325
+21: z=10.5, z1=8.4, pct=19.048
+22: deg=13.5, a=141.04
+23: need=113, all=200
+24: deg=86.4, env=0.28333
+25: a=292.58, need=200
+26: lo=21.75, back=333.5
+27: r=87.404, rg=0.24882
+28: gpr=435.44, touch=733.65
+29: n=3.3929, life=1696.5, d=25.981, at6=7.9808
+30: kv=490, margin=1.3265, lead=5.5
+31: e=2, m=0.5874
+32: q=4.5, w=1.125
+33: n=1.92, p=14.661
+34: inc=0.66768, naive=0.44512, real=0.32822
+synch: deg=4.32, slip05=10.8
+35: relay=0.262, open=0.322

@@ -1,0 +1,17 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=124mm, height=66mm, xlabel={ساعت روز}, ylabel={توان (MW)}, xmin=0, xmax=23, xtick={0,3,...,21}, ymin=0, ymax=112, legend columns=2, const plot, legend style={at={(0.5,-0.24)}, anchor=north}]
+
+    \addplot[draw=none, fill=cLoss!30, forget plot] table[col sep=comma, x=h, y=p] {data/ch51-r-day.csv} \closedcycle;
+    \addplot[draw=none, fill=white, forget plot] table[col sep=comma, x=h, y=n] {data/ch51-r-day.csv} \closedcycle;
+    \addplot[sLoss] table[col sep=comma, x=h, y=p] {data/ch51-r-day.csv}; \addlegendentry{توان موجود}
+    \addplot[sInk] table[col sep=comma, x=h, y=n] {data/ch51-r-day.csv}; \addlegendentry{تحویل}
+    \addplot[sLimit, forget plot] coordinates {(0,100) (23,100)};
+    \draw[cLoad, line width=0.8pt] (axis cs:10,0) -- (axis cs:10,40);
+    \node[note, text=cLoad, anchor=south] at (axis cs:9.6,40) {پیام};
+    \node[note, text=cLoss] at (axis cs:13,107) {محدودشده $52.5\ \text{MWh}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

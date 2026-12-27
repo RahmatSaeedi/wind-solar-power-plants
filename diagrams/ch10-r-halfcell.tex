@@ -1,0 +1,23 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{cel/.style={draw=cInkB, fill=cPV!18, minimum width=9mm, minimum height=9mm, inner sep=0pt},
+           hal/.style={draw=cInkB, fill=cPV!18, minimum width=9mm, minimum height=4.2mm, inner sep=0pt}}
+  \begin{scope}
+    \foreach \i in {0,1,2} \node[cel] (a\i) at (\i*1.5,0) {};
+    \draw[cPV, line width=1.6pt] (-1.2,0) -- (a0.west) (a0.east) -- (a1.west) (a1.east) -- (a2.west) (a2.east) -- (4.2,0);
+    \node[note, text=cInk, anchor=south] at (-1.0,0.1) {$I$};
+    \node[note, text=cInk] at (1.5,-1.05) {سلول کامل: جریان $I$ در هر نوار};
+  \end{scope}
+  \begin{scope}[xshift=7.6cm]
+    \foreach \i in {0,1,2} {\node[hal] (b\i) at (\i*1.5,0.42) {}; \node[hal] (c\i) at (\i*1.5,-0.42) {};}
+    \draw[cPV, line width=0.8pt] (-0.9,0.42) -- (b0.west) (b0.east) -- (b1.west) (b1.east) -- (b2.west) (b2.east) -- (3.9,0.42);
+    \draw[cPV, line width=0.8pt] (-0.9,-0.42) -- (c0.west) (c0.east) -- (c1.west) (c1.east) -- (c2.west) (c2.east) -- (3.9,-0.42);
+    \draw[cPV, line width=1.6pt] (-0.9,0.42) -- (-0.9,-0.42) (-1.5,0) -- (-0.9,0) (3.9,0.42) -- (3.9,-0.42) (3.9,0) -- (4.5,0);
+    \node[note, text=cInk, anchor=south] at (-0.65,0.45) {$I/2$};
+    \node[note, text=cInk, anchor=north] at (-0.65,-0.45) {$I/2$};
+    \node[note, text=cInk] at (1.5,-1.25) {نیم‌سلول: دو نیمه موازی، هر کدام $I/2$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

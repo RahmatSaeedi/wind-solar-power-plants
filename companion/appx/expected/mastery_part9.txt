@@ -1,23 +1,36 @@
-M125: station battery 44 kWh, load 4.6 kW, 20 % kept: 7.7 h on battery; the
-    diesel start is the hidden failure behind it
-M126: reserve held in 113 of 120 window hours: 94.2% against 95 % - short, and
-    each lost hour declared at once, never left to look held
-M127: four posts around the clock, 1,804 h a person a year: 19.4 people, not
-    16 - leave and training are counted before the roster
-M128: 17 of 24 tasks done with the current procedure: 71%, 95 % interval 51%
-    to 85% (Wilson) - a small sample says 'not always'
-M129: MTBF 17,520 h, MTTR 24 h: inherent availability 0.99863; operational
-    availability adds the waits for parts and people
-M130: two of three units needed, each 0.95: 0.99275 (independent units)
-M131: redundant pair, each 0.5 % unavailable, 10 % common cause: 0.000520, 21
-    times the independent 0.000025
-M132: hidden diesel start failure, 0.5 a year, target 1 %: test every 2.1
-    weeks (T = 2U/lambda); a monthly test gives about 2 %
-M133: gearbox run 146,642 h, Weibull k 2.5, c 150,000 h: median remaining life
-    36,096 h - less than a new unit's mean suggests
-M134: decommissioning fund of 4,635 k u in 7 years at 4 %: 587 k u a year -
-    about five times a fund started in year 1
-M135: 1,000 k u over 10 years at 7.5 %: equivalent annual cost 145.7 k u - for
-    options of different lives, valid only if the life is used
-M136: 1,000 t CO2e over 2,000,000 MWh: 0.50 g CO2e/kWh on one boundary;
-    avoided emissions are reported apart and never added
+Part 9: numbers of the mastery test
+Q2 cap: 44 MWh
+Q2 error: 10 MWh
+Q2 claim: 2,728 u
+Q2 own: 64.8 MWh
+Q2 own money: 4,018 u
+Q3 mean vibration 1: 2.0 mm/s
+Q3 mean power 1: 3.4 MW
+Q3 mean vibration 2: 2.0 mm/s
+Q3 mean power 2: 2.0 MW
+Q3 at 4 MW, before: 2.2 mm/s
+Q3 at 4 MW, after: 3.0 mm/s
+Q3 a week: 0.08 mm/s
+Q3 weeks left: 19 weeks
+Q3 weeks left today: 17 weeks
+Q4 failures a year: 2.2
+Q4 no failure: 11 %
+Q4 one unit to its mean: 37 %
+Q5 expected: 0.125
+Q5 chance: 0.03 %
+Q5 any of eight: 0.2 %
+Q6 energy of a week: 294 MWh
+Q6 one failure: 711 k u
+Q6 a year: 57 k u
+Q6 holding: 20 k u
+Q6 break-even rate: 0.35 %
+Q6 upper bound: 19 %
+Q7 interval, slow: 5 weeks
+Q7 interval, quick: 7 weeks
+Q7 cost, slow: 12.5 k u
+Q7 cost, quick: 11.9 k u
+Q8 worth of 3 years: 223 k u
+Q8 worth of 7 years: 458 k u
+Q8 factor needed: 3.76
+Q8 years needed: 4.5 years
+Q9 loss without it: 114 k u

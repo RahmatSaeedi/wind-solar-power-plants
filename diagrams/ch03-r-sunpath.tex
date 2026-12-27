@@ -1,0 +1,15 @@
+% Chapter 3 (rewrite) - sun paths at 34 deg north (solar time)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=124mm, height=68mm, xlabel={سمت خورشید (درجه از شمال)}, ylabel={ارتفاع خورشید (درجه)},
+      xmin=55, xmax=305, ymin=0, ymax=92, xtick={90,180,270}, xticklabels={شرق 90, جنوب 180, غرب 270}, ytick={0,30,60,90}]
+    \addplot[sPV, solid] table[col sep=comma, x=azimuth, y=elevation] {data/ch03-sunpath-172.csv};
+    \addplot[sInk, dash pattern=on 6pt off 2.5pt] table[col sep=comma, x=azimuth, y=elevation] {data/ch03-sunpath-81.csv};
+    \addplot[sWind, dash pattern=on 2pt off 2pt] table[col sep=comma, x=azimuth, y=elevation] {data/ch03-sunpath-355.csv};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:180,80.5) {اول تیر: $79.5^\circ$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:180,57) {روز برابری: $56^\circ$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:180,33.5) {اول دی: $32.6^\circ$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

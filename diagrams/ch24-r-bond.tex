@@ -1,0 +1,11 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\cab}[1]{\draw[cInkB, line width=5pt] (0,#1) -- (9,#1); \draw[cPV!60, line width=2.4pt] (0,#1) -- (9,#1);}
+  \newcommand{\gnd}[2]{\draw[cInk, line width=0.8pt] (#1,#2-0.09) -- (#1,#2-0.5) (#1-0.2,#2-0.5) -- (#1+0.2,#2-0.5) (#1-0.12,#2-0.6) -- (#1+0.12,#2-0.6);}
+  \cab{0} \gnd{0.2}{0} \gnd{8.8}{0} \draw[flow, draw=cLoss] (3,0.35) -- (6,0.35); \node[note, text=cInk, anchor=west, text width=46mm] at (9.4,-0.1) {دو سر زمین: جریان $197\,\text{A}$ در غلاف، گرمای $12\,\text{kW}$};
+  \cab{-1.9} \gnd{0.2}{-1.9} \draw[cInk, line width=0.8pt, fill=white] (8.65,-2.6) rectangle (8.95,-2.15); \draw[cInk, line width=0.8pt] (8.8,-2.15) -- (8.8,-1.99) (8.8,-2.6) -- (8.8,-2.8) (8.6,-2.8) -- (9.0,-2.8); \node[note, text=cInk, anchor=west, text width=46mm] at (9.4,-2.0) {یک سر زمین: ولتاژ $23\,\text{V}$ در سر دیگر، با محدودکننده};
+  \cab{-3.9} \gnd{0.2}{-3.9} \gnd{8.8}{-3.9} \foreach \x in {3,6} { \draw[white, line width=6pt] (\x-0.12,-3.9) -- (\x+0.12,-3.9); \draw[cInk, line width=0.8pt] (\x-0.25,-3.9) -- (\x+0.25,-4.5) (\x-0.25,-4.5) -- (\x+0.25,-3.9); } \node[note, text=cInk, anchor=west, text width=46mm] at (9.4,-4.0) {پیوند متقاطع: سه ولتاژ یکدیگر را خنثی می‌کنند};
+\end{tikzpicture}}
+\end{document}

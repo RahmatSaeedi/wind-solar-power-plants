@@ -1,0 +1,25 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \coordinate (o) at (4.4,2.6);
+  \draw[cLoad, line width=1.4pt] (0,2.6) -- (o) -- ++(-86:3.2);
+  \draw[cInkB, densely dotted] (o) -- ++(2.4,0);
+  \draw[flow, line width=1.6pt] (o) -- ++(180:2.2);
+  \draw[flow, line width=1.6pt] (o) -- ++(-86:2.2);
+  \draw[flow, draw=cLoss, line width=1.8pt] (o) -- ++(227:3.0);
+  \draw[cInkB, densely dotted] ($(o)+(180:2.2)$) -- ($(o)+(227:3.0)$) -- ($(o)+(-86:2.2)$);
+  \fill[cInk] (o) circle (3pt);
+  \draw[cInkB] ($(o)+(0.8,0)$) arc[start angle=0, end angle=-86, radius=0.8];
+  \node[note, text=cInk] at (5.6,2.0) {$86^\circ$};
+  \node[note, text=cInk, anchor=south] at (3.2,2.7) {کشش $T$};
+  \node[note, text=cInk, anchor=west] at (4.65,0.8) {کشش $T$};
+  \node[note, text=cInk, anchor=east] at (2.3,0.7) {جمع $2T\sin 43^\circ$};
+  \begin{axis}[plantp, xshift=88mm, width=66mm, height=58mm, xmin=0, xmax=100, ymin=0, ymax=220, xlabel={زاویه خط، درجه}, ylabel={نیروی پهلو، $\text{kN}$}, xtick={0,45,90}, ytick={0,50,100,150,200}]
+    \addplot[sInk, line width=1.5pt, domain=0:100, samples=50] {262.6*sin(x/2)};
+    \addplot[sWind, domain=0:100, samples=2] {35};
+    \addplot[only marks, mark=*, mark size=2.4pt, cLoss] coordinates {(40,89.9)(44,98.4)(45,100.6)(86,179.2)};
+    \node[note, text=cInk, anchor=north] at (axis cs:70,33) {باد طوفان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,117 @@
+[loop]
+loop slow: wn=0.3162 zeta=1.186 crossover=0.2081 delay_limit_s=7.957
+loop tuned: wn=0.6325 zeta=0.9882 crossover=0.7653 delay_limit_s=2.013
+loop strong: wn=2 zeta=0.875 crossover=3.21 delay_limit_s=0.4149
+tuned gains on the slower plant 2.6 s: zeta=0.8667
+tuned loop, tau 2.0 delay 0.35: over_pct=0.2912
+tuned loop, tau 2.6 delay 0.35: over_pct=4.395
+tuned loop, tau 2.6 delay 0.5: over_pct=6.258
+tuned loop, tau 2.0 delay 0.3: over_pct=0.2193
+tuned loop, tau 2.0 delay 0.5: over_pct=1.128
+cloud passes, no anti-windup: peak=106 s_above_100p5=214.4
+    mwh_above_100=0.3488
+cloud passes, anti-windup: peak=100.5 s_above_100p5=1.38
+    mwh_above_100=0.000649
+[ramp]
+cloud edge 30 MW in 84 s, limit 10: rate=21.43 bat_mw=16 bat_mwh=0.4
+cloud edge 30 MW in 84 s, limit 5: rate=21.43 bat_mw=23 bat_mwh=1.15
+cloud edge 30 MW in 84 s, limit 2: rate=21.43 bat_mw=27.2 bat_mwh=3.4
+edge 40 MW, limit 10: rate=28.57 bat_mw=26 bat_mwh=0.8667
+limit that a 20 MW battery can hold, 30 MW edge: limit=7.143
+[reactive]
+100 MW pf 0.95: q=32.87 main=10.93 below=5.144 units=48.95 each=2.225
+    limit=3.097
+Q at POC, 0 MW: circle=105 share33=37.83 share33_bat=55.45 asked=0
+Q at POC, 60 MW: circle=88.49 share33=33.1 share33_bat=50.93 asked=19.72
+Q at POC, 80 MW: circle=73.63 share33=29.38 share33_bat=47.38 asked=26.3
+Q at POC, 85 MW: circle=68.77 share33=28.28 share33_bat=46.33 asked=27.94
+Q at POC, 90 MW: circle=63.31 share33=27.11 share33_bat=45.21 asked=29.58
+Q at POC, 100 MW: circle=49.99 share33=24.55 share33_bat=42.77 asked=32.87
+Q at POC, 110 MW: circle=31.42 share33=21.69 share33_bat=40.05 asked=36.16
+share cap meets the request up to: mw=85.7
+share 30 Mvar at 100 MW, battery 0: capW=21.78 capPV=18.15 capB=20
+    use=0.5006 W=10.9 PV=9.086 B=10.01
+share 30 Mvar at 100 MW, battery 20: capW=21.78 capPV=18.15 capB=0
+    use=0.7513 W=16.36 PV=13.64 B=0
+[volt]
+grid 900 MVA, X/R 6: r=0.01827 x=0.1096 dv_100mw_pct=1.827
+    dv_33mvar_pct=3.617 q_cancel=-16.67 loop=0.9042 factor=0.5252
+grid 1000 MVA, X/R 10: r=0.00995 x=0.0995 dv_100mw_pct=0.995
+    dv_33mvar_pct=3.284 q_cancel=-10 loop=0.8209 factor=0.5492
+grid 1500 MVA, X/R 8: r=0.008269 x=0.06615 dv_100mw_pct=0.8269
+    dv_33mvar_pct=2.183 q_cancel=-12.5 loop=0.5458 factor=0.6469
+grid 300 MVA, X/R 5: r=0.06537 x=0.3269 dv_100mw_pct=6.537
+    dv_33mvar_pct=10.79 q_cancel=-20 loop=2.697 factor=0.2705
+grid 300 MVA, X/R 2: r=0.1491 x=0.2981 dv_100mw_pct=14.91
+    dv_33mvar_pct=9.839 q_cancel=-50 loop=2.46 factor=0.289
+[room]
+service floor 5 MW 1 h: mwh=9.392 top=31.36
+rooms at 4 MWh, 1.0 h: up=0 down=20
+rooms at 4 MWh, 0.25 h: up=0 down=20
+rooms at 10 MWh, 1.0 h: up=5.564 down=20
+rooms at 10 MWh, 0.25 h: up=20 down=20
+rooms at 20 MWh, 1.0 h: up=14.84 down=17.25
+rooms at 20 MWh, 0.25 h: up=20 down=20
+rooms at 30 MWh, 1.0 h: up=20 down=6.47
+rooms at 30 MWh, 0.25 h: up=20 down=20
+rooms at 36 MWh, 1.0 h: up=20 down=0
+rooms at 36 MWh, 0.25 h: up=20 down=0
+[island]
+island 87 kW from bottom: h=0
+island 87 kW from service floor: h=57.47
+island 87 kW from full: h=341.1
+energy for 24 h of 87 kW: mwh=2.252 floor=6.252
+island 123 kW from bottom: h=0
+island 123 kW from service floor: h=40.65
+island 123 kW from full: h=241.3
+energy for 24 h of 123 kW: mwh=3.183 floor=7.183
+island 170 kW from bottom: h=0
+island 170 kW from service floor: h=29.41
+island 170 kW from full: h=174.6
+energy for 24 h of 170 kW: mwh=4.4 floor=8.4
+island 300 kW from bottom: h=0
+island 300 kW from service floor: h=16.67
+island 300 kW from full: h=98.92
+energy for 24 h of 300 kW: mwh=7.764 floor=11.76
+island 765 kW from bottom: h=0
+island 765 kW from service floor: h=6.536
+island 765 kW from full: h=38.79
+energy for 24 h of 765 kW: mwh=19.8 floor=23.8
+black start hold: mw=0.572 mwh4=2.288 share_pct=7.71
+[floor]
+floor 4.00 MWh, reserve True: cost_ku=57.7 min_soc=4 alarms=104
+no island floor: share of hours that carry 300 kW: h24=0.3366 zero=0.5889
+    h24_87=0.3703
+[plan]
+price levels: low=24.5 high=101 h3=50 h12=31.14 h19=78.27
+battery value, revenue without: ku=1.378e+04
+the day: day=73 curt_without=96.17 value_without=59.29
+battery on deviations: pen0=919.5 pen1=530.6 saved=388.9 energy_value=-87.08
+    lost_mwh=1517
+[reserve]
+evening shortfall train: p50=4.191 p95=48.4 cover=0.8971
+evening shortfall test: p50=3.179 p95=44.52 cover=0.8852
+[service]
+REQ-S01 window: largest output and least export room: out=61.23
+    room_after_15=23.77 hours=1460
+alarms: none=77 controller=1147 plan=104 per_day=3.142 plan_per_week=2
+[refusal]
+refusals none: all=77 charge=59 discharge=18 charge_median=2.157
+    discharge_median=1.855 above_1mw=57 charge_below_1mw=13
+refusals controller: all=1147 charge=391 discharge=756 charge_median=0.4223
+    discharge_median=2.38 above_1mw=571 charge_below_1mw=337
+refusals plan: all=104 charge=70 discharge=34 charge_median=2.157
+    discharge_median=0.666 above_1mw=65 charge_below_1mw=17
+[event]
+droop slope: mw_per_hz=55 full_at_hz=0.3836
+flat part of the event, 49.85 Hz for 10 min: mw=7.15 mwh=1.192
+inertia H 4 s, 1 Hz/s, 20 MVA: mw=3.2 mwh=0.001778
+[frt]
+dip 1.5 s, none: peak=134.6
+dip 1.5 s, freeze: peak=111
+dip 1.5 s, hold: peak=100.7
+[sync]
+slip 0.05 Hz: cycle_s=20 in_window_s=1.111
+slip 0.1 Hz: cycle_s=10 in_window_s=0.5556
+slip 0.2 Hz: cycle_s=5 in_window_s=0.2778
+slip 0.5 Hz: cycle_s=2 in_window_s=0.1111

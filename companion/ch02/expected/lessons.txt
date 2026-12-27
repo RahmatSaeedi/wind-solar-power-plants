@@ -1,0 +1,23 @@
+page of the consultant, one correction at a time (MWh)
+  page                     75,619.3
+  wind in MWh             267,964.3    +192,345.0
+  temperature once        273,641.6      +5,677.3
+  60 MWp                  289,862.4     +16,220.8
+  no early rounding       289,857.5          -4.8
+  inverter limit          289,841.8         -15.7
+rotor at 11.5 rpm: 1.204 rad/s, torque 4.15 MN m
+row of  1: nominal 1,134 mm, worst +-2, rss +-2.0, even spread 99.73 % +-2.0
+row of  4: nominal 4,596 mm, worst +-11, rss +-4.4, even spread 99.73 % +-7.1
+row of 13: nominal 14,982 mm, worst +-38, rss +-8.0, even spread 99.73 % +-13.7
+row of 26: nominal 29,984 mm, worst +-77, rss +-11.4, even spread 99.73 % +-19.5
+metering chain: rss 0.35 %, 1,004 MWh, 70,283 u a year
+efficiency: u = 0.139 points, U = 0.28
+  T1 98.4: chance below 98.5 = 76.4 %
+  T2 98.8: chance below 98.5 = 1.6 %
+  T3 98.1: chance below 98.5 = 99.8 %
+density: from means 1.0546, mean of hours 1.0559 kg/m3
+power curve: 4 m/s 248 kW, 7 m/s 1676, 10 m/s 4442, mean of 4 and 10 2345
+power curve: 11 m/s 4860 kW, 12.5 m/s 4985, 14 m/s 5000, mean of 11 and 14 4930
+wind part: speeds x0.95 176.6, x1 192.5, x1.05 207.7 GWh, slope 1.61
+12 m/s, u 0.6 m/s: u of power by slope 31 kW, Monte Carlo 52, mean shift -17
+chance below 277 GWh: centre 289.7 10 %, centre 273.3 64 %

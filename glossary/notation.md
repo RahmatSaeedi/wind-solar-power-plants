@@ -243,6 +243,7 @@ peaks carry the subscript m.
 | $\sigma$, $V_r$ | air-gap shear stress, rotor volume $T/(2\sigma)$ | Pa, m³ | 8 |
 | $P_0$, $P_k$, $x$ | fixed and load losses at rated load, load in per unit | W, W, – | 8 |
 | $P_\text{cu}$, $P_\text{fe}$ | copper and iron (core) losses | W | 8 |
+| $R_\text{h}$, $R'_{20}$, $C_\text{th}$, $\theta$ | thermal resistance of one metre of cable to air ($R_\text{th}$ is the Thevenin resistance in this chapter); conductor resistance per metre at 20 °C; heat capacity per metre; temperature rise above air | K·m/W; Ω/m; J/(K·m); K | 6 |
 | $R_\text{th}$, $G_{wc}$, $G_{ca}$ | thermal resistance; conductances winding–coolant and coolant–ambient | K/W, W/K | 8 |
 | $C_w$, $C_c$, $T_w$, $T_c$, $T_a$ | heat capacities and temperatures of winding and coolant; ambient (two-node model; $T_a$ is the armature time constant in fault sections) | J/K, °C | 8 |
 | $p_\text{e}$, $\rho_\text{m}$ | classical eddy loss per kilogram, density of the steel (there $\sigma$ is conductivity) | W/kg, kg/m³ | 8 |
@@ -312,7 +313,7 @@ chapter 5 meaning (relative coefficient of power).
 |---|---|---|---|
 | $\omega$, $\lambda$, $\lambda_r$, $\lambda_\text{opt}$ | rotor speed; tip-speed ratio $\omega R/v$; local ratio $\omega r/v$; optimum | rad/s, – | 11 |
 | $A_\text{r}$, $R$, $H$ | rotor swept area, tip radius, hub height | m², m, m | 11 |
-| $C_p$, $C_T$, $F_\text{T}$ | power and thrust coefficients; rotor thrust | –, –, N | 11 |
+| $C_\text{p}$, $C_\text{T}$, $F_\text{T}$ | power and thrust coefficients; rotor thrust | –, –, N | 11 |
 | $a$, $a'$, $\phi$, $\alpha$ | axial and tangential induction; inflow angle; angle of attack | –, –, °, ° | 11 |
 | $\theta_\text{p}$, $\theta_\text{tw}$, $c_\text{b}$, $N_\text{b}$ | pitch angle, twist, chord, number of blades | °, °, m, – | 11 |
 | $\sigma_r$, $F$, $C_L$, $C_D$ | local solidity; Prandtl tip-and-hub loss factor; lift and drag coefficients | – | 11 |
@@ -1275,3 +1276,381 @@ always written out in words there); $T$ in the load-factor formula is the period
 | $r$, $w$, $r_\text{g}$ | contract interest rate; withholding-tax rate; grossed-up rate | – | 54 (ch 21 for $r$) |
 
 - In chapter 54, $\lambda_\text{r}$ is a rate of rule changes (not a failure rate $\lambda$ of ch 37/52).
+
+| Symbol | Meaning | Unit | First chapter |
+|---|---|---|---|
+| $Q_\text{f}$, $D$, $\text{pf}_T$, $E_P$, $E_Q$ | quality factor of a resonance; distortion power; power factor of a period; active and reactive energy | –; VA; –; MWh; Mvarh | 7 |
+| $g_\text{mag}$, $\delta_\text{r}$, $\hat A$ | magnetic gap (air and magnet); rotor offset; peak current per metre of circumference | mm; mm; A/m | 8 |
+| $H_\nu$, $H_T$ | equivalent hours of the speed part and the torque part of the losses | h | 8 |
+| $\omega_c$, $k$ (dip) | bandwidth of the current loop; gain of the reactive current in a voltage dip | rad/s; – | 9 |
+| $\alpha_0$, $\kappa$, $\delta$ (mismatch) | profile angle without row shading; curvature of the relative power curve at its maximum; relative current difference of two modules | °; –; – | 10 |
+| $\phi_1$, $W$, $C_\text{p,ring}$ | inflow angle of the undisturbed wind; relative speed; power coefficient of one ring | °; m/s; – | 11 |
+
+- In the rewritten chapters 7 to 11: $\psi$ is the magnet flux linkage of chapter 8 (first draft $\psi_\text{m}$); $T_\text{cell}$ and $T_\text{air}$ are the cell and
+  air temperatures of chapter 10; $H$ is the plane-of-array irradiation in the performance ratio; $C_\text{p}$, $C_\text{T}$, $C_\text{L}$, $C_\text{D}$ have upright indices.
+
+| Symbol | Meaning | Unit | First chapter |
+|---|---|---|---|
+| $u_\text{s}$, $u_\text{r}$, $u_N$ | systematic part; random part of one day; uncertainty of a sum over $N$ days | % | 12 |
+| $u_1$, $P_{90,1}$ | uncertainty and 90 % exceedance value of one single year | %; kWh/m2 | 12 |
+| $F_\text{sky}$, $\varepsilon$ | sky-view factor of a tilted plane; elevation angle of an obstacle | –; ° | 12 |
+| $S$ (sensor), $s$, $m$, $r$ | sensitivity of a pyranometer; irradiance-weighted loss of the sensor; losses of the dirty and the reference cell | µV per W/m2; – | 12 |
+
+- In chapter 12, $\omega$ is the hour angle (chapter 3 writes $H$) and $H$ is an irradiation.
+
+| Symbol | Meaning | Unit | First chapter |
+|---|---|---|---|
+| $TI$, $TI_\text{rep}$, $\sigma_v$ | turbulence intensity and its representative value; standard deviation in ten minutes | –; –; m/s | 13 |
+| $S$ (wind) | sensitivity of energy to wind speed (apparent power elsewhere) | – | 13 |
+| $G$, $g_\text{p}$, $\ell$ | gust factor; peak factor; distance constant of a cup anemometer | –; –; m | 13 |
+| $r_\text{E}$, $r_\text{W}$, $\varphi$ | speeds along two lidar beams; beam angle from the vertical | m/s; ° | 13 |
+| $\Gamma$, $\Delta\theta$, $Ri$ | dry adiabatic lapse rate; difference of potential temperature; bulk Richardson number | K/m; K; – | 13 |
+| $\lambda$, $\beta$, $v_0$ (extremes) | storm rate, mean excess, threshold | 1/yr; m/s; m/s | 13 |
+
+| Symbol | Meaning | Unit | First chapter |
+|---|---|---|---|
+| $P_\text{cap}$, $P_\text{up,lim}$, $P_\text{load,min}$ | export cap; upstream limit; lowest regional load | MW | 17 |
+| $P_\text{same}$ | supply used in the same hour | MW | 17 |
+| $S_0$, $S_\text{lim}$, $h_\text{FL}$ | apparent power now and limit; hours of use of the peak | MVA; h | 17 |
+| $\text{SOC}_\text{res}$ | charge always kept for the critical load | % | 17 |
+
+Chapter 14 (rewrite):
+
+| Symbol | Meaning | Note |
+|---|---|---|
+| $\Delta S$, $H_\text{r}$, $L_\text{r}$ | relative speed-up; height and half-width of a ridge | chapter 14 |
+| $L_\text{t}$ | length of the PV table along its tilt | chapter 14; chapter 33 uses the same letters for a sound level |
+| $L_\text{c}$ | length of the crane pad along the slope | not $L_\text{p}$: that is the sound level of this chapter and of chapters 32 and 33 |
+| $n=x/D$ | distance in rotor diameters in the added-turbulence formula | $d$ is only the row pitch in metres |
+| $S$, $x_0$, $x_{10}$ | score of a criterion and the values that get 0 and 10 | chapter 14 |
+| $C_1$, $C_2$, $C_\text{min}$, $m$ | accumulated costs from both ends, least cost, corridor margin | chapter 14 |
+| $L_\text{w}$ | weighted cable and line length | chapter 14 |
+
+Chapter 19 (rewrite):
+
+- $i>0$ is discharge in every formula of the chapter (also in the reversible heat).
+- $\eta$ is the one-way efficiency $\sqrt{0.86}=0.927$ including auxiliaries; $\eta_\text{cell}$ is a round trip, $\eta_\text{pcs}$ and $\eta_\text{mv}$ are one way.
+- $c_\text{w}$: wear cost (u/MWh). $U$: unavailability of a detector. $P_\text{acc}$: probability of accepting a lot.
+- $c_P$, $c_E$: cost per MW and per MWh of storage.
+
+Chapter 15 (rewrite):
+
+| Symbol | Meaning | Note |
+|---|---|---|
+| $\ell_i$ | loss of one stage as a share of its own input | chapter 15 |
+| $c_0$, $c_1$, $c_2$ | inverter loss per unit of rating | values of chapter 9 |
+| $\tau^*$, $p$, $p_\text{short}$, $p_\text{sur}$ | best level of the offer; prices of sale, shortage, surplus | chapter 15 only |
+| $\text{SS}$ | skill score against a named baseline | chapter 15 only |
+
+Chapter 13 (rewrite):
+
+- $TI$ turbulence intensity (first draft $I$; $I$ stays current); $TI_\text{rep}$; $\sigma_v$ standard deviation in ten minutes.
+- $S$ sensitivity of energy to wind speed (chapter 13 only; $S$ is apparent power elsewhere).
+- $G$ gust factor, $g_\text{p}$ peak factor ($g$ stays gravity). $\ell$ distance constant of a cup.
+- $\varphi$ beam angle from the vertical; $r_\text{E}$, $r_\text{W}$ beam speeds; $u$, $w$ horizontal and vertical wind.
+- $\Gamma$ dry adiabatic lapse rate 0.0098 K/m; $\Delta\theta$; $Ri$ bulk Richardson number.
+- $\lambda$, $\beta$, $v_0$ storm rate, mean excess, threshold (extreme-wind lesson only).
+
+Chapter 18 (rewrite):
+
+- $\lambda$ failures a year, $t_\text{r}$ time to restore, $\bar P_\text{lost}$ mean power lost, $E_\text{lost}$ expected unserved energy.
+- $r_k$, $\ell_k$, $I_k$ resistance per km, length and current of cable section $k$; $m = n\lambda t_\text{lead}$ expected failures in the lead time.
+
+Chapter 20 (rewrite):
+
+- $s_V$, $s_f$: droop of voltage and of frequency (share of the nominal value for full output).
+- $R$, $r$ (ramp lesson): rate of the cloud and allowed rate, MW/min. $\Delta P$: size of the drop.
+- $E_\text{floor}$, $E_\text{top}$: battery energy that an upward / downward promise needs.
+- $q$: quantile of the promise (chapter 15 writes $\tau$; here $\tau$ is the time constant of the plant).
+
+Chapter 21 (rewrite):
+
+- $A$ level yearly payment; $k$ capital recovery factor; $g$ gearing (debt share of the money needed); chapter 17 uses $g$ for yearly growth.
+- $r_\text{p}$, $r_\text{e}$, $r_\text{d}$ return of the plant, of equity, and loan rate; $r_\text{real}$ real rate.
+- $\text{DSCR}^*$ target ratio; $\tau_\text{tax}$ tax rate; $\Delta\text{WC}$ increase of working capital.
+- Price formula: $a$, $b$, $c$ weights; $S$ steel index; $X$ exchange rate; subscript 0 is the offer day.
+
+Chapter 16 (rewrite):
+
+| Symbol | Meaning | Note |
+|---|---|---|
+| $S$ | relative energy change per relative input change | wind farm 1.82; PV 0.83 (level), 1.05 (year) |
+| $\sigma_\text{lt}$, $\sigma_\text{iav}$, $\sigma_n$ | long-term part, year-to-year part, spread of an n-year mean | GWh |
+| $u_\text{s}$, $u_1$, $u_\text{farm}$ | shared, per-turbine and farm uncertainty of a power curve | % |
+| $u_\text{d}$ | uncertainty of the ageing rate | % a year |
+| $s_i$ | share of variance | – |
+| $D$, $a$, $c$, $E$, $p$, $O$ | loan, annuity factor, cover ratio, energy, price, yearly cost | chapter 16 only |
+
+Chapter 22 (rewrite):
+
+- $S_i$ score of option $i$; $s_{ik}$ score in criterion $k$; $w_k$ weight; $M$ lead of the first over the second.
+- $V_0$ value today; $V_k$ value of going on at gate $k$; $p_k$, $c_k$ chance and cost of stage $k$; $\rho$ newcomers over local people.
+- $x_\text{b}$ break-even share of energy; $z$ its distance from 1 in standard deviations.
+
+Chapter 23 (rewrite):
+
+- $S_\text{start}$, $S_\text{G}$, $x'_\text{d}$: starting power, generator rating, transient reactance (chapters 8, 18, 23).
+- $\lambda T/2$: share of time in a hidden failure, test interval $T$ (short intervals only).
+- $P_\text{ec}$: share of extra winding losses with a sinusoidal load; $K$ as in chapter 7.
+- Voltage change (chapter 23): $\Delta V\approx RP+XQ$ at the regional bus.
+
+Chapter 24 (rewrite):
+
+- $T_\text{c}$, $T_\text{s}$: thermal resistance inside and outside a cable, K m/W; $\rho$ there is thermal resistivity.
+- $k$: adiabatic constant, A s^1/2 / mm2 (94 Al, 143 Cu); $\kappa$: peak factor; $\mu$, $\phi$: friction and bend angle.
+- $w$, $H$, $\ell$: conductor weight, horizontal tension, span.
+
+Chapter 27 (rewrite):
+
+- $h_\text{t}$ tuning order of a filter; $h_\text{r}$ resonance order (as chapter 7); $\alpha$ summation exponent.
+- $c$ flicker coefficient; $k$ gain of the voltage control (Mvar per pu); $k_\text{q}$ gain of the reactive current in a fault (pu per pu).
+- $Q_\text{max}(v)$ reactive limit of the 22 units, $v$ the voltage at their TERMINALS; $X_\text{main}$ reactance of a main transformer.
+- $U_\text{bg}$, $s$: background and plant share in the fit of a week; $\Lambda$ logarithmic decrement.
+
+Chapter 32 (rewrite):
+
+- $L$, $S$, $R=LS$: likelihood, severity, risk score (only in the risk matrix). $f_0$, $p_i$: start frequency and failure on demand of a barrier.
+- $\chi$: radiant share; $q''$: flux. $\alpha$: growth rate of a fire. $R_\text{f}$: spread speed of a grass fire. $L_8$, $A(8)$: daily noise and vibration.
+- $\sigma_y,\sigma_z$: plume widths (smoke plume, chapter 32). $G$: smoke rate in g/s.
+
+Chapter 29 (rewrite):
+
+The rows of chapter 29 stay, with these changes: curve widening $w$ (was $\Delta b$) and rigid length $\ell$; headwater $h_\text{w}$ (was $H_\text{w}$);
+levelling loop length $K$ in km; slope ratio $m$ (horizontal for 1 vertical) and slope angle $\beta$; brine and feed salinity $c_\text{b}$, $c_\text{f}$,
+recovery $r$; check-dam spacing $L_\text{d}$; angle-tower pull $F$, conductor tension $H$, line angle $\theta$; soil loss $A_\text{s}$;
+tank stock $V_k$ with inflow $I_k$ and use $O_k$; $s$ is settlement, drawdown and standard deviation in separate lessons, each defined where used.
+
+Chapter 26 (rewrite):
+
+- $I_\text{s}$, TMS of the inverse-time relay curve (chapter 26): pickup and time multiplier. $\kappa$: peak factor. $\beta$: common-cause share (chapter 18).
+- $I_\text{G}$: only the part of the earth-fault current that returns through the soil. $R_\text{g}$: grid resistance.
+- $q=\lambda T/2$: hidden failure, as in chapter 23.
+
+Chapter 25 (rewrite):
+
+- $K$: ratio of copper resistance at two temperatures (load loss at the reference temperature).
+- $k$: load factor; $\overline{k^2}$ its mean square over a year; $A$, $B$: value of 1 kW of no-load and load loss (thousand units).
+- $v$: relative ageing rate of the insulation.
+- $a$ in the seismic paragraph: horizontal force over weight; $\delta$: relative air density in the altitude correction, winding gap in the leakage reactance.
+
+Chapter 33 (rewrite):
+
+- Birds: passages $N$, chance of being struck $p$, avoidance $a$, collisions a year $C$; single transit: blade depth $d$, bird length $\ell$.
+- Carcasses: found $n$, searcher efficiency $e$, share left $s$, searched share $f$, mean persistence $T$, interval $I$, estimate $\hat C$.
+- Sound: $L_\text{tot}$, $L_\text{bg}$, $L_\text{t}$, change $\Delta L$. Permit months $M_\text{need}$, $M_\text{apply}$, duration $L$.
+- Drawdown as chapter 29. Survey: daily mean $\lambda$, ratio after/before $\rho$.
+- Dropped from the lessons: $e_\text{kWh}$, $p_\text{av}$ (no formula uses them now).
+
+Chapter 30 (rewrite):
+
+$S_\text{k}$, $R_\text{k}$, $\gamma_\text{F}$, $\gamma_\text{M}$: characteristic load and resistance, factors. $K_\varphi$: rotational stiffness. $f_\text{fix}$, $f_\text{rot}$: tower
+frequency on a fixed foot, rocking frequency. $L_\text{w}$: weight span; $\ell$: span; $H$: horizontal wire tension; $d$: height difference to the neighbours
+(in `sec-ch30-e-broken` only; elsewhere $d$ is a diameter). $\alpha$: line angle (chapter 29 writes $\theta$). $w_\text{v}$: wind force per metre of wire.
+
+Chapter 31 (rewrite):
+
+- $R$ axle load; also the radius of the blade-tip sweep; $m_\text{t}$, $m_\text{b}$ trailer and payload, $s$ tractor share, $n$ axles.
+- $a$ length of the axle group; $L$ span. $\ell$ half the distance of the two supports, $w$ width swept inside. $p$ grade, $c$ rolling resistance.
+- $U$ lift utilisation, $C(r)$ chart; $e$ eccentricity, $L_\text{t}$ track length; $\beta$ angle between two sling legs; $\varphi$ sway angle.
+
+Chapter 34 (rewrite):
+
+- $T_\text{d} = 0.265 + 1.5\,\Delta t$: loop delay, output written in the next cycle; $\Delta t$ controller cycle, s.
+- $e_\text{t}$, $e_0$, $r$: tolerance, error after adjustment, drift per year (chapter 34 only; $e_\text{t}$ is volts per turn in chapter 43).
+- $D(t) = N(1-e^{-bt})$: defects found, defects in total, daily fraction (chapter 34); here $b$ is a daily rate.
+- $g = Q_\text{max}/(s_V S_\text{sc})$: voltage gain of one reading of the droop loop; $\lambda$: share of the way taken at each reading.
+
+Chapter 35 (rewrite):
+
+- $A$ optical loss, dB; $L$ km; $n_\text{s}$, $n_\text{c}$ splices and connectors (chapter 35 only).
+- $u$ unavailability of one fibre span (the switch is counted apart); $k$ values per frame, or place in the ring (chapter 35 only).
+- $h$ host bits of an address; $\rho$ load of a link; $W$ mean wait; $t$ mean time of a frame.
+- $\sigma$ scatter of a clock; $g$ true interval of two events.
+
+Chapter 28 (rewrite):
+
+- $x_\text{g}$ grid reactance in per unit; on 121 MVA in the ride-through lesson (0.133 at 900 MVA), on 100 MVA elsewhere.
+- $i_\text{q}$ reactive current of the units, $k$ its gain in a fault; chapter 27 writes the same gain $k_\text{q}$.
+- $k_\text{i}$ integral gain of the voltage loop (Mvar per pu and second); $\omega_\text{c}$ loop speed.
+- $t_\text{d}$ delay, $s$ ramp of the power (MW/s).
+
+Chapter 38 (rewrite):
+
+Replace the table of chapter 38:
+
+- $N$ mean number of review rounds, $p$ chance that a round is returned; $N=1/(1-p)$. The old $N_\text{s}$ and $p_\text{C}$ go.
+- $L=\lambda W$: items on the way, arrivals a week, weeks on the way. $q_k$, $a_k$, $c$: queue at the end of week $k$, arrivals in it, capacity a week.
+- $EV$, $PV$, $AC$, $BAC$, $CPI$, $SPI$, $TCPI$: hours or ratios. $PV$ is planned value in this chapter only.
+- $F=t_\text{L}-t_\text{E}$: float, latest and earliest start, weeks.
+- $P_0$: chance that a sample of $m$ drawings shows none of the $k$ bad ones among $n$. The old $P_\text{find}$ is $1-P_0$.
+- $S$: weighted handover score.
+
+Chapter 36 (rewrite):
+
+- $R = L\times C$: chapter 36 has its own scale of $C$ (1 to 5, 5 = control can no longer be trusted). In chapter 32, 5 = death.
+- $S=(p_0-p_1)D-K$: yearly saving of a control (chapter 36 only).
+- $H=n\log_2 A$: entropy of a random secret, bits.
+- $T_i=t_i+\max T_j$: earliest time at which system $i$ is back.
+- Local limits: loss of an hour $\max(W-27.3,0)+\max(S-22.7,0)$, in MW.
+- $\bar p\approx\lambda T/2$: mean chance that a stored copy cannot be used; $T$ months between two restore tests.
+- $t_\text{n}+a+W/2$: mean open time of a known fault (notice, own test, window).
+- $8760u^2+0.175\,\beta\,t_\text{c}$: hours a year without the pair of firewalls; $t_\text{c}$ time to cure a shared fault.
+
+Chapter 39 (rewrite):
+
+- Evaluated price: deviations $C_\text{d}$, foreign share $s_\text{fx}$, currency allowance $m_\text{fx}$, price of energy $p_\text{e}$ (replace $D$, $f$, $\varphi$, $p$).
+- Contract price $C_0$, damages rate $r$ a week, weeks late $w$, cap $c$. Lead time: quoted median $T_{50}$, spread $\sigma$, week $t$.
+- Interfaces $N=n(n-1)/2$; queue: service time $s$, load $\rho$; hours of outage $h=fT$.
+- Site visits: share with a problem $p$, visits $n$. Footprint of an offer $x$, its uncertainty $u$.
+
+Chapter 40 (rewrite):
+
+Local to chapter 40: $k_1$, $k_2$ (cost of one inspection, loss of one missed defect), $d_2$, $\kappa$ (kappa; chapter 37 uses it for the CUSUM allowance), $T_\text{b}$ (time of the limiting station), $M_0$ (target MTBF), $L$ (load in the stress-strength lesson), $D$, $K$, $h$ (order quantity).
+
+Chapter 37 (rewrite):
+
+- $r$ energy ratio (meter over expected) and nothing else; $d_i$ daily residual; $n$ number of failures; $T$ exposure in hours; $N_\text{y}$ number of years.
+- $S_i$, $\kappa$, $h$ CUSUM sum, allowance, limit; $p_0$, $p_1$ daily chance of an alarm in a healthy and a faulty plant.
+- $k$, $c$ Weibull shape and scale; $\beta_\text{g}$ growth slope; $\sigma_b$ standard error of a yearly slope.
+
+Chapter 42 (rewrite):
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| $m$ (in `eq-ch42-sidebands`) | depth of the once-per-turn change of the mesh amplitude; two sidebands of $m/2$ | 1 |
+| $K_\gamma$ | load sharing factor of the planets | 1 |
+| $b$, $p_0$ (in `eq-ch42-hertz`) | half width and peak pressure of the tooth contact | mm, MPa |
+| $e$ (in `eq-ch42-gap`) | shift of the rotor in the air gap | mm |
+| $S$, $K$, $k$, $m$, $e$, $b$ | two uses each in the chapter; separated in `tbl-ch42-letters` | |
+
+Chapter 41 (rewrite):
+
+- Recombination current density $J_{0}$ per place, in fA/cm²; light current $J_\text{L}$; diffusion length $L=\sqrt{D\tau}$ ; module length $L_\text{m}$.
+- Finger spacing $s$, effective width $w$, $b=\rho_\text{s}J/(12V)$, relative loss $\ell$. Ingot: frozen share $g$, segregation $k_\text{s}$.
+- Bulk and effective lifetime $\tau_\text{b}$, $\tau_\text{eff}$; surface velocity $S$; loop area $A_\text{loop}$.
+
+Chapter 43 (rewrite):
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| $S_\text{w}$ | power of one wound limb (one third of the unit) | VA |
+| $k_\text{f}$, $k_\text{st}$, $k_\text{b}$ | registered already for chapter 43: fill, stacking and building factor, used unchanged | 1 |
+| $\varepsilon_\text{N}$ (in `eq-ch43-ratio`) | ratio error | 1 |
+| $B_\text{g}$ | peak leakage flux density in the main gap | T |
+| $\sigma_\text{cr}$ | critical buckling stress | MPa |
+| $\delta$ (in `eq-ch43-joint`) | equivalent air gap of a core joint | mm |
+| $q$, $m$, $\tau$ (in `eq-ch43-drying`) | water extraction rate, water left, time constant | L/h, L, h |
+| $H$ | hot-spot factor (as chapter 25) | 1 |
+| $a_1$, $a_{12}$, $a_2$, $D_\text{m}$ | widths of LV winding, gap and HV winding; mean diameter of the gap | mm, m |
+| $\theta_\text{h}$, $\theta_\text{a}$ (in `eq-ch43-site`) | hot spot, air temperature; $k$ is load over rating | °C |
+
+Chapter 44 (rewrite):
+
+Block "Chapter 44" can be replaced by this one. Symbols not listed were dropped.
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| $T_\text{j}$, $R_\text{TIM}$, $d$, $\lambda$, $A$ | junction temperature; resistance, thickness, conductivity and effective area of the paste | °C; K/W, m, W/(m K), m² |
+| $L_0/L$, $\Delta T$, $\Delta T_0$ | ratio of lives; daily junction swing, and that of a sound module | 1; K |
+| $\dot m_3$ | coolant flow of plate 3 | kg/s |
+| $L$, $g$ (in `eq-ch44-loop`) | loop inductance; layer gap | nH; mm |
+| $\gamma$, $l$, $\Delta\alpha$, $h$ | shear strain of a solder joint; distance of the joint from the centre of the part; difference of expansion; joint height | 1; mm; 1/K; mm |
+| $N$, $\varepsilon_\text{f}$, $c$ (in `eq-ch44-coffin`) | cycles to failure; two constants of the solder | 1 |
+| $D$, $d_i$, $E$ (in `eq-ch44-escape`) | defects made; share caught by station $i$; defects that escape | ppm; 1; ppm |
+| $m$, $\rho$ | paste mass and density | g; g/cm³ |
+| $N$, $m$, $n$ (in `eq-ch44-audit`) | bolts, forgotten bolts, bolts checked | 1 |
+| $z$ | distance from the median of the peers in robust spreads (MAD × 1.4826) | 1 |
+| $r$, $n$, $d$ (in `eq-ch44-pilot`) | extra trips a day per machine; machines; days | 1/day; 1; day |
+
+Chapter 45 (rewrite):
+
+- $K$: fall of open-circuit voltage per day in the rest test (mV a day), chapter 45 only.
+- $I_\text{b}$, $h$: balancing current and hours a day; $I_\text{x}$: extra leakage that stays hidden; $e_V$: error of the voltmeter.
+
+Chapter 46 (rewrite):
+
+Local to chapter 46: $r_1$, $r_2$ (inner and outer radius of the insulation), $E_\text{gas}$ (field in a void), $a$ (radius of a contact spot), $n$ (number of spots), $H$ (hardness), $z$ with the robust limit 3.5 as in chapter 41.
+
+Chapter 47 (rewrite):
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| $n$ (in `eq-ch47-line`) | force on one millimetre of the girth weld | N/mm |
+| $k_\text{e}$, $e$ | stress factor of a step; step | 1, mm |
+| $k_\text{f}$, $g$ | force that closes one millimetre of flange waviness; waviness | kN/mm, mm |
+| $P_\text{a}$ | probability of acceptance | 1 |
+| $T_\text{lead}$ | start of fabrication before the first erection | day |
+| $n$, $w$, $m$, $c$, $W$ | two uses each; separated in `tbl-ch47-letters` | |
+
+Chapter 48 (rewrite):
+
+- $P_\text{s}$: power shown by a card with range $a$ to $b$; $I_1$: rated current of one power supply; $t_\text{ready}$, $t_\text{own}$: minutes after the return of power. Chapter 48 only.
+- $T$: calibration interval, as in chapter 34; here the laboratory's uncertainty is taken off the tolerance.
+
+Chapter 49 (rewrite):
+
+Local to chapter 49: $t_\text{ask}=t_\text{need}-t_\text{prep}-t_\text{office}$; $T\ge\max(T_\text{c},D/n)$ (D crew days, n crews); $r=q/H$; $t=6+60d/25$ (response of chapter 32).
+
+Chapter 50 (rewrite):
+
+The block "Chapter 50" can be replaced by this one.
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| $s_1, e_1, s_2, e_2$ | start and end of two permits | h |
+| $x$, $L$, $U$ (in `eq-ch50-guard`) | reading, limit, expanded uncertainty | as the reading |
+| $V_1$, $V_2$ | module voltage after temperature, after irradiance | V |
+| $P_\text{STC}$, $G$, $T$, $\gamma$ | string power at standard conditions; irradiance; cell temperature; power coefficient | W; W/m²; °C; 1/K |
+| $R$, $\ell$, $r_{20}$ | insulation reading, cable length, value for 1 km at 20 °C | MΩ; km; MΩ·km |
+| $k$ (relay lesson) | time multiplier | 1 |
+| $x$, $I_\text{d}$ (in `eq-ch50-diff`) | transformer load; differential current | pu |
+| $\Delta T$, $\Delta T_\text{full}$ | rise of a joint above the bar at the load of the day, at full load | K |
+| $S_{xx}$, $S_{xy}$, $b$ | sums of deviations, slope of the response line | Hz²; MW·Hz; MW/Hz |
+| $P$, $P_\text{s}$ (in `eq-ch50-scale`) | true and displayed power | MW |
+| $u_\text{c}$, $s$, $n$, $m$ | common error, scatter of days, days, margin | %; %; 1; % |
+| $t_1, P_1, t_2, P_2$ | running time of a UPS at two loads | h; kW |
+
+Chapter 51 (rewrite):
+
+- $h_\text{p}$: hours a person sits in the seat in a year; $N$, $n$: people, seats.
+- $E_\text{cut}$, $E_\text{room}$: curtailed energy; room in the cells.
+- $c_\text{u}$, $c_\text{o}$, $\tau$: loss for one unit of missing and of unused room; critical ratio.
+- $t_\text{harm}$, $t_\text{silence}$, $t_\text{fix}$: time to harm, allowed silence, time to repair.
+- $\hat P_\text{av}$: estimate of the available power; $b$, $s$: bias and scatter of a forecast; $\hat p$: share in a sample.
+
+Chapter 54 (rewrite):
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| $Q_\text{req}$, $P_\text{cap}$ | reactive power for a power factor; largest power for a given reactive capability | Mvar; MW |
+| $L_i$, $U_j$ | lower and upper limits of several rules for one quantity | as the quantity |
+| $\lambda_\text{r}$, $t$ | rate of rule changes; time | 1/yr; yr |
+| $p$ (waiting lesson) | chance of the answer "yes" | 1 |
+| $r$, $w$, $r_\text{g}$ | loan rate, withholding rate, grossed-up rate | %; 1; % |
+
+Chapter 52 (rewrite):
+
+Local to chapter 52: $x$, $s$ (shortfall of a block, under-reading of its sensor); $r_\text{own}$, $r_\text{peer}$; $\Delta$ (distance of two predictions); $K(a)$ cost a year with replacement at age $a$, $c_\text{p}$, $c_\text{f}$; $t_\text{PF}$, $t_\text{act}$, $\tau$, $P_\text{miss}$; $v_0$, $v_\text{s}$, $g$; $U$ is only the probability of failure on demand (`eq-ch52-hidden`); the up time in `eq-ch52-avail` is $t_\text{up}$; $V$ yearly energy value of a spare (`eq-ch52-spare`); $Q_\text{pair}$, $\beta_\text{c}$; $\lambda_\text{max}=3/H$.
+
+Chapter 58 (rewrite):
+
+- $L$, $U$, $A$: limit, expanded uncertainty, acceptance limit, as in chapter 2. $p$, $n$: share and number of items; chapter 58 only.
+- $t$: years, in $0.72^{t/5}$.
+- $\Delta\theta_\text{oil}$, $g$: mean oil rise and winding gradient (check against the symbols of chapter 25).
+
+Chapter 53 (rewrite):
+
+Local to chapter 53: $R(x\mid a)$ probability of x more years at age a (`eq-ch53-cond`); $n_1,n_2$ years before and after a sensor step $s$. The rest as in `glossary/notation.md`.
+
+Chapter 56 (rewrite):
+
+$S$ in `eq-ch56-nadir`: synchronous rating in operation, MW, as $S$ of `eq-ch28-rocof`. $a$, $w$, $t$ in `eq-ch56-index`: share of the price that
+follows the rate, yearly loss of value, years; local to `sec-ch56-f-index`.
+
+Chapter 59 (rewrite):
+
+Chapter 59 only, unless a chapter is named.
+
+- $m=(C-D)/C$: interface margin. $F$: float of a chain. $d_t$, $d_m$: distance to the turning point and likely movement; $r=d_t/d_m$.
+- $R_{10}$: income of year 1 that gives owners 10 % (19.78 million u in the committee case). $b$: weight of a prior, device-years.
+- $C_\text{imb}$: imbalance cost. $\Delta\text{NPV}=-651\,\Delta E-0.896\,\Delta K-10.36\,\Delta O$: valid near the plant without battery (chapter 22 has 656 and 903 for its own case; both are right).

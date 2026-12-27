@@ -1,0 +1,15 @@
+% Chapter 14 - wake loss of two rows of six against their distance; data ch14r-spacing.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=62mm, xmin=3, xmax=12.6, ymin=0, ymax=13, xtick={3,4,5,6,8,10,12}, ytick={0,4,8,12},
+      xlabel={فاصله دو ردیف، چند برابر قطر روتور}, ylabel={زیان دنباله، درصد}]
+    \addplot[sWind, line width=1.4pt] table[x=k, y=loss, col sep=comma] {data/ch14r-spacing.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(4,8.61) (8,6.17) (10,5.27) (12,4.68)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.1,8.7) {$8.6$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:8.05,6.3) {$6.2$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:10.05,5.4) {$5.3$};
+    \node[note, text=cInk, anchor=south] at (axis cs:12,4.8) {$4.7$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

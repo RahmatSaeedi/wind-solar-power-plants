@@ -1,0 +1,16 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=110mm, height=60mm, xmode=log, xmin=1, xmax=365, ymin=0, ymax=2.5, clip=true,
+      xtick={1,3,10,30,100,365}, xticklabels={$1$,$3$,$10$,$30$,$100$,$365$},
+      xlabel={تعداد روزهایی که جمع می‌شوند}, ylabel={عدم قطعیت جمع (درصد)}]
+    \addplot[sPV, solid] table[x=n, y=total, col sep=comma] {data/ch12r-average.csv};
+    \addplot[sWind] table[x=n, y=rand, col sep=comma] {data/ch12r-average.csv};
+    \draw[sLimit] (axis cs:1,1) -- (axis cs:365,1);
+    \node[note, text=cInk, anchor=south west] at (axis cs:22,1.25) {تصادفی و سامانمند با هم};
+    \node[note, text=cInk, anchor=west] at (axis cs:22,0.55) {فقط بخش تصادفی};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.1,0.55) {بخش سامانمند: $1$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

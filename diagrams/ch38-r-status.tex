@@ -1,0 +1,26 @@
+% Chapter 38 (rewrite 2026-12) - allowed status changes (plantp.docctl.ALLOWED) and the two forbidden steps of the example
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={blk, minimum width=17mm, minimum height=11mm, text width=16mm, font=\footnotesize}]
+  \node[s, blk] (wip) at (13.0,0) {WIP\\در دست کار};
+  \node[s, blkLoad] (ifr) at (10.4,0) {IFR\\برای بازبینی};
+  \node[s, blkLoad] (ifa) at (7.8,0) {IFA\\برای تأیید};
+  \node[s, blkWind] (app) at (5.2,0) {APP\\تأییدشده};
+  \node[s, blkWind] (ifc) at (2.6,0) {IFC\\برای اجرا};
+  \node[s, blkBESS] (asb) at (0,0) {ASB\\چون‌ساخت};
+  \node[s, blk] (ifi) at (10.4,-2.4) {IFI\\برای اطلاع};
+  \draw[flow] (wip) -- (ifr); \draw[flow] (ifr) -- (ifa); \draw[flow] (ifa) -- (app);
+  \draw[flow] (app) -- (ifc); \draw[flow] (ifc) -- (asb);
+  \draw[flow] (wip.south) |- (ifi.east);
+  \draw[flow, <->] (ifi.north) -- (ifr.south);
+  \draw[flowinfo] (ifc.north) -- ++(0,0.75) -| (wip.north);
+  \draw[flowinfo, -] (ifr.north) -- ++(0,0.75);
+  \draw[flowinfo, -] (ifa.north) -- ++(0,0.75);
+  \draw[flowinfo, -] (app.north) -- ++(0,0.75);
+  \node[note, anchor=south] at (7.8,1.35) {برگشت به کار، با بازنگری تازه};
+  \draw[-{Stealth[length=2.2mm]}, cLoss, line width=1pt, dash pattern=on 3pt off 2pt] (ifi.west) -| (ifc.south);
+  \node[note, text=cInk, anchor=north] at (6.0,-2.55) {ممنوع: از بازبینی یا اطلاع، مستقیم به اجرا};
+  \draw[cLoss, line width=1pt, dash pattern=on 3pt off 2pt] (ifr.south west) -- ++(0,-0.75) -| (ifc.south);
+\end{tikzpicture}}
+\end{document}

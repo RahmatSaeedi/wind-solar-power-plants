@@ -1,0 +1,18 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (-20.56:6.46);
+  \coordinate (Q) at ($(P)+(-140.56:3.23)$);
+  \coordinate (R) at ($(Q)+(120:1.725)$);
+  \draw[cWind, line width=1.5pt, -{Stealth[length=2.4mm]}] (O) -- (P);
+  \draw[cPV, line width=1.5pt, dash pattern=on 6pt off 2.5pt, -{Stealth[length=2.4mm]}] (P) -- (Q);
+  \draw[cBESS, line width=1.5pt, dash pattern=on 6pt off 2pt on 1.2pt off 2pt, -{Stealth[length=2.4mm]}] (Q) -- (R);
+  \draw[cInk, line width=1.9pt, -{Stealth[length=2.6mm]}] (O) -- (R);
+  \node[text=cInk, anchor=south west] at (3.2,-1.1) {$\mathbf I_\text{a}:\ 53.8\,\text{A}$};
+  \node[text=cInk, anchor=west] at (5.1,-3.4) {$\mathbf I_\text{b}:\ 26.9\,\text{A}$};
+  \node[text=cInk, anchor=east] at (3.0,-3.8) {$\mathbf I_\text{c}:\ 14.4\,\text{A}$};
+  \node[text=cInk, anchor=east] at (1.2,-1.6) {$\mathbf I_\text{N}:\ 32.5\,\text{A}$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,40 @@
+% Chapter 14 - twelve cells with their cost per cell; the straight way costs 9, the way round 3.83 (rows from south to north: cost 1 1 1 1, 1 4 4 1, 1 9 1 1).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (0.0,0.0) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (0.03,1.57) {$1$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (1.6,0.0) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (1.63,1.57) {$1$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (3.2,0.0) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (3.23,1.57) {$1$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (4.8,0.0) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (4.83,1.57) {$1$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (0.0,1.6) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (0.03,3.17) {$1$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=cPV!22] (1.6,1.6) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (1.63,3.17) {$4$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=cPV!22] (3.2,1.6) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (3.23,3.17) {$4$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (4.8,1.6) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (4.83,3.17) {$1$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (0.0,3.2) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (0.03,4.77) {$1$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=cLoss!25] (1.6,3.2) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (1.63,4.77) {$9$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (3.2,3.2) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (3.23,4.77) {$1$};
+  \filldraw[draw=cRule, line width=0.7pt, fill=white] (4.8,3.2) rectangle ++(1.6,1.6);
+  \node[note, text=cInkB, anchor=north west] at (4.83,4.77) {$1$};
+
+  \draw[sLimit, line width=1.3pt, ->] (0.8,2.4) -- (5.4,2.4);
+  \draw[sInk, line width=1.7pt, ->] (0.8,2.4) -- (2.4,0.8) -- (4.0,0.8) -- (5.5,2.3);
+  \fill[cInk] (0.8,2.4) circle (2.6pt) (5.6,2.4) circle (2.6pt);
+  \node[note, text=cInk, anchor=east] at (-0.15,2.4) {آغاز};
+  \node[note, text=cInk, anchor=west] at (6.55,2.4) {پایان};
+  \node[note, text=cInk, anchor=west] at (7.7,3.6) {راست از زمین کشاورزی: هزینه $9.0$};
+  \draw[sLimit, line width=1.3pt] (12.8,3.6) -- (13.8,3.6);
+  \node[note, text=cInk, anchor=west] at (7.7,1.0) {از کنار آن: هزینه $3.8$};
+  \draw[sInk, line width=1.7pt] (12.8,1.0) -- (13.8,1.0);
+\end{tikzpicture}}
+\end{document}

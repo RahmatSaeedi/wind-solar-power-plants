@@ -1,0 +1,15 @@
+% Chapter 42 (rewrite 2026-12) - opening: two blades with one frequency
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\n in {2.4/B-20, 0/B-27}{
+    \draw[cInkB, line width=1.4pt] (-0.5,\y-0.75) -- (-0.5,\y+0.75);
+    \draw[cWind, fill=cWind!9, line width=0.8pt] (-0.5,\y+0.22) .. controls (1.6,\y+0.55) and (3.0,\y+0.45) .. (10.2,\y+0.04)
+       .. controls (5,\y-0.12) and (2,\y-0.32) .. (-0.5,\y-0.22) -- cycle;
+    \node[font=\small\bfseries] at (2.0,\y+0.05) {\babelsublr{\n}};
+    \draw[cInkB, dash pattern=on 2pt off 2pt] (3.2,\y+0.25) .. controls (6,\y+0.35) and (8,\y+0.55) .. (10.3,\y+0.95);
+    \draw[dimline] (10.5,\y+0.03) -- (10.5,\y+0.95);
+    \node[anchor=west] at (10.75,\y+0.45) {$0.953\ \text{Hz}$};}
+  \node[anchor=west] at (10.75,3.6) {پره آزمون‌شده: $0.981\ \text{Hz}$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 50 (rewrite 2026-12) - droop test and fitted line
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=128mm, height=60mm, xmin=0, xmax=0.36, ymin=-19, ymax=1, clip=false,
+    xlabel={بسامد بالاتر از پنجاه هرتز (\babelsublr{Hz})}, ylabel={تغییر توان (\babelsublr{MW})}, xticklabel style={/pgf/number format/fixed}]
+  \addplot[only marks, mark=*, mark size=1.9pt, color=cWind] table[col sep=comma, x=df, y=dp] {data/ch50-r-droop.csv};
+  \addplot[sInk, domain=0.0185:0.35] {0.982-53.036*x};
+  \addplot[sLoss, domain=0:0.35] {-39*x};
+  \node[note, anchor=north east] at (axis cs:0.2,-11.4) {خط هشت نقطه}; \node[note, text=cLoss, anchor=south west] at (axis cs:0.26,-9.3) {خط یک نقطه از صفر};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

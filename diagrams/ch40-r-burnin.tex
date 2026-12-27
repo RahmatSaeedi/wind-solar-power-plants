@@ -1,0 +1,15 @@
+% Chapter 40 (rewrite 2026-12) - cost of a burn-in against its length
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=118mm, height=68mm, ymin=0, ymax=54, xmin=0, xmax=520,
+    ylabel={هزینه ۶۰ برد، هزار واحد پول}, xlabel={ساعت پیش‌کارکرد}]
+  \addplot[sWind] table[col sep=comma, x=h, y=swap] {data/ch40-r-burnin.csv};
+  \addplot[sPV] table[col sep=comma, x=h, y=trip] {data/ch40-r-burnin.csv};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(200,34.61)};
+  \node[note, anchor=south, text=cInk] at (axis cs:320,41) {هر خرابی در ساختگاه: $40$};
+  \node[note, anchor=north west, text=cInk] at (axis cs:270,17) {هر خرابی در ساختگاه: $6$};
+  \node[note, anchor=north, text=cInk] at (axis cs:200,33.5) {کمینه، ۲۰۰ ساعت};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

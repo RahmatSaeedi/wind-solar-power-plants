@@ -1,0 +1,18 @@
+% Chapter 29 (rewrite 2026-12). Dupuit flow to a trench, not to scale
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cPV!14] (0,0) rectangle (11,-3.6);
+  \fill[cWind!22] (0,-1.1) .. controls (2.6,-1.15) and (4.0,-1.4) .. (4.8,-2.1) -- (6.2,-2.1) .. controls (7.0,-1.4) and (8.4,-1.15) .. (11,-1.1) -- (11,-3.6) -- (0,-3.6) -- cycle;
+  \fill[cInkB!55] (0,-3.6) rectangle (11,-3.95);
+  \fill[white] (4.8,0.02) rectangle (6.2,-2.1);
+  \draw[cInk, line width=1.1pt] (0,0) -- (4.8,0) -- (4.8,-2.1) -- (6.2,-2.1) -- (6.2,0) -- (11,0);
+  \draw[flow, draw=cWind] (3.5,-2.45) -- (4.7,-2.2);
+  \draw[flow, draw=cWind] (7.5,-2.45) -- (6.3,-2.2);
+  \draw[dimline] (0.8,-1.12) -- node[note, right, text=cInk] {$h_1$} (0.8,-3.6);
+  \draw[dimline] (5.5,-2.1) -- node[note, right, text=cInk] {$h_2$} (5.5,-3.6);
+  \node[note, text=cInk, anchor=south] at (5.5,0.05) {ترانشه};
+  \node[note, text=cInk, anchor=south] at (9.3,-1.1) {تراز آب زیرزمینی};
+  \node[note, text=cInk, anchor=north] at (5.5,-3.98) {لایه نفوذناپذیر};
+\end{tikzpicture}}
+\end{document}

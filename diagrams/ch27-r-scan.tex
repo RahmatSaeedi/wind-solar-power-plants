@@ -1,0 +1,17 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ymode=log, xmin=2, xmax=20, ymin=4, ymax=3000, width=118mm, height=68mm, xtick={5,7,11,13,17,19},
+      xmajorgrids=true, xlabel={مرتبه هارمونیک}, ylabel={امپدانس شینه، $\Omega$}, ytick={10,100,1000}, yticklabels={10,100,1000}]
+    \addplot[sLimit] table[x=h, y=n0, col sep=comma] {data/ch27-r-scan.csv};
+    \addlegendentry{هیچ واحد}
+    \addplot[sWind, dash pattern=on 3pt off 2pt] table[x=h, y=n4, col sep=comma] {data/ch27-r-scan.csv};
+    \addlegendentry{۴ واحد}
+    \addplot[sLoss, solid] table[x=h, y=n8, col sep=comma] {data/ch27-r-scan.csv};
+    \addlegendentry{۸ واحد}
+    \addplot[sBESS] table[x=h, y=n11, col sep=comma] {data/ch27-r-scan.csv};
+    \addlegendentry{همه ۱۱ واحد}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

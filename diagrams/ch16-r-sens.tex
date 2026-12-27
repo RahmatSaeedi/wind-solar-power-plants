@@ -1,0 +1,14 @@
+% Chapter 16 (rewrite 2026-12). Numbers: companion/ch16/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=66mm, xmin=-10, xmax=10, ymin=-30, ymax=35, xtick={-10,-5,0,5,10}, ytick={-30,-20,-10,0,10,20,30},
+      xlabel={تغییر همه تندی‌های سال (٪)}, ylabel={تغییر انرژی سال (٪)}]
+    \addplot[sLoss] table[x=s, y=cube, col sep=comma] {data/ch16r-sens.csv};
+    \addplot[sWind, line width=1.5pt] table[x=s, y=farm, col sep=comma] {data/ch16r-sens.csv};
+    \node[note, text=cInk, anchor=east] at (axis cs:7.2,27) {توان سوم تندی};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.2,3.2) {مزرعه ما، شیب $1.82$};
+    \draw[cRule] (axis cs:0,-30) -- (axis cs:0,35);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

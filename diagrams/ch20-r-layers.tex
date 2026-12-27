@@ -1,0 +1,20 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lay/.style={minimum width=46mm, text width=44mm, minimum height=10mm}}
+  \foreach \k/\nm/\qn/\sp in {0/زمان‌بندی/{فردا چه بفروشیم؟}/ساعت‌ها,
+      1/مدیریت انرژی/باتری حالا چه کند؟/۱ تا ۱۵ دقیقه,
+      2/کنترل‌گر نیروگاه/فرمان هر بخش چقدر؟/۱ تا چند ثانیه,
+      3/کنترل‌گر زیرسامانه/فرمان هر دستگاه چقدر؟/چند ده میلی‌ثانیه,
+      4/دستگاه/چه جریانی بدهم؟/میلی‌ثانیه‌ها}
+    {\node[blk, lay] (l\k) at (0,-1.75*\k) {\nm};
+     \node[note, anchor=east, text width=40mm, align=right] at (-3.0,-1.75*\k) {\qn};
+     \node[note, anchor=west, text width=26mm, align=left] at (3.0,-1.75*\k) {\sp};}
+  \foreach \a/\b in {0/1,1/2,2/3,3/4}
+    {\draw[flow] ([xshift=9mm]l\a.south) -- ([xshift=9mm]l\b.north);
+     \draw[flowinfo] ([xshift=-9mm]l\b.north) -- ([xshift=-9mm]l\a.south);}
+  \node[note, anchor=west] at (1.0,-0.88) {فرمان};
+  \node[note, anchor=east] at (-1.0,-0.88) {گزارش توانایی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=104mm, height=66mm, xmin=520, xmax=690, ymin=6, ymax=12, xlabel={جریان، $\text{A}$}, ylabel={سرعت جوش، $\text{mm/s}$}, xtick={550,600,650}, ytick={6,8,10,12}]
+    \fill[cBESS!16] (axis cs:550,8) rectangle (axis cs:650,11);
+    \addplot[sInk, line width=1.1pt, domain=523:690, samples=20] {0.8*32*x/2200};
+    \addplot[only marks, mark=*, mark size=2.6pt, cInk] coordinates {(600,9.5)(620,9.0)(590,10.5)(560,10.0)};
+    \addplot[only marks, mark=square*, mark size=2.8pt, cLoss] coordinates {(660,9.2)(610,7.0)};
+    \node[note, text=cInk, anchor=west] at (axis cs:663,9.2) {پاس ۴};
+    \node[note, text=cInk, anchor=north] at (axis cs:612,6.85) {پاس ۵};
+    \node[note, text=cInk, anchor=south] at (axis cs:600,11.0) {بازه دستورالعمل};
+    \node[note, text=cInk, anchor=north west] at (axis cs:640,7.35) {گرمای $2.2\ \text{kJ/mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

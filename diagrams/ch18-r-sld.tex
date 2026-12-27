@@ -1,0 +1,25 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\tr}[2]{\draw[cInk, line width=0.8pt] (#1,#2+0.18) circle (0.27); \draw[cInk, line width=0.8pt] (#1,#2-0.18) circle (0.27);}
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13);}
+
+  \draw[bus] (3.4,8.3) -- (8.6,8.3); \node[note, text=cInk, anchor=south] at (6,8.35) {پست برق منطقه، $132\,\text{kV}$};
+  \draw[line width=1pt] (6,8.3) -- (6,6.3); \cb{6}{7.9} \cb{6}{6.7}
+  \node[note, anchor=west] at (6.2,7.3) {خط $7.06\,\text{km}$؛ کنتورهای $\text{M01}$ تا $\text{M03}$ در سر شبکه};
+  \draw[bus] (2.4,6.3) -- (9.6,6.3); \node[note, text=cInk, anchor=west] at (9.7,6.3) {$132\,\text{kV}$};
+  \foreach \x/\n in {3.2/T1,8.8/T2} {
+    \draw[line width=0.8pt] (\x,6.3) -- (\x,5.05); \cb{\x}{5.8} \tr{\x}{4.6} \draw[line width=0.8pt] (\x,4.15) -- (\x,3.1); \cb{\x}{3.6}
+    \node[note, anchor=west] at (\x+0.4,4.6) {$\text{\n}$: $63\,\text{MVA}$}; }
+  \draw[bus] (0,3.1) -- (5.5,3.1); \draw[bus] (6.5,3.1) -- (12.4,3.1);
+  \node[note, text=cInk, anchor=south west] at (0,3.15) {بخش A}; \node[note, text=cInk, anchor=south east] at (12.4,3.15) {بخش B};
+  \draw[line width=0.8pt] (5.5,3.1) -- (5.75,3.1); \draw[line width=0.8pt] (6.25,3.1) -- (6.5,3.1); \draw[line width=0.8pt] (5.75,3.1) -- (6.2,3.4);
+  \node[note, text width=30mm] at (6,3.8) {کلید میان‌بخش، باز};
+  \foreach \x/\c/\t/\p in {0.6/cWind/WS1/20,1.8/cWind/WS2/20,3.0/cPV/PVF3/15,4.2/cBESS/BESS-A/10,7.9/cWind/WS3/20,9.1/cPV/PVF1/20,10.3/cPV/PVF2/15,11.5/cBESS/BESS-B/10} {
+    \draw[\c, line width=1.2pt] (\x,3.1) -- (\x,0.9); \cb{\x}{2.0}
+    \node[note, text=cInk] at (\x,0.6) {$\text{\t}$}; \node[note] at (\x,0.2) {$\p$}; }
+  \foreach \x in {5.1,7.0} { \draw[line width=0.7pt] (\x,3.1) -- (\x,1.75); \cb{\x}{2.55} \tr{\x}{1.3} \node[note] at (\x,0.6) {کمکی}; }
+  \node[note] at (6.4,-0.35) {عدد زیر هر فیدر: توان نامی، $\text{MW}$. آبی: باد؛ نارنجی: خورشید؛ سبز: باتری. هر کمکی $400\,\text{kVA}$};
+\end{tikzpicture}}
+\end{document}

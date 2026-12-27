@@ -13,6 +13,8 @@ from plantp import operations
 
 
 def by_hand() -> dict:
+    """First edition only: the rewrite takes the battery time (4.3 h) from
+    chapter 34, see lessons.py. Not printed in the new chapter."""
     eta = s20.LIMITS["eta"]
     floor = s20.LIMITS["e_min"] + 5.0 / eta
     room = (s20.LIMITS["e_max"] - 30.0) / eta
@@ -27,6 +29,7 @@ def by_hand() -> dict:
 
 
 def review() -> dict:
+    """First edition only: the rewrite prints no year review."""
     items = {
         "roles covered on every shift": False,
         "handovers complete": False,
@@ -53,27 +56,56 @@ def review() -> dict:
 
 
 def basis() -> None:
-    lines = ["D-055 operating basis",
-             "  1 every role covered on every shift, checked role by role;",
-             "    handovers by checklist; an hourly log round",
-             "  2 the day planned from the forecast with its version; plans",
-             "    changed on updates and notices, decisions logged with who",
-             "    was told; learning recorded the next day",
-             "  3 lost energy recorded by cause; abnormal events by procedure",
-             "    (reviewed yearly), permits checked by isolation point",
-             "  4 settlement data validated and flagged before submission;",
-             "    schedules and reserves by written rules, not hour by hour",
-             "  5 services only within approved capability; suspended and",
-             "    reported when not deliverable",
-             "  6 auxiliaries, fire tests, water and export assets run on",
-             "    their intervals, with impairments and notices",
-             "  7 commitments with owners, reported; asset register updated",
-             "    by every change; work orders closed only with asset, code",
-             "    and test record",
-             "  8 exercises as planned; incidents and near misses closed with",
-             "    lessons",
-             "  open: the operator's procedures and the grid operator's",
-             "    operating instructions; market or contract rules (U-132)"]
+    """D-055 as printed in chapter 51, section sec-ch51-data (chapter 59 prints
+    this file): every line at most 78 characters."""
+    lines = ["D-055 operating basis (paper rehearsal; the plant is not built yet)",
+             "  1 plant manager: checks each role on each shift with the end date of",
+             "    its certificate; limits nights in a row and hours a week; a shift",
+             "    without an authorised person has a named one on call with boundary",
+             "    and arrival time, and nothing is reclosed until then",
+             "  2 shift lead: stays responsible until the next lead signs; handover",
+             "    by eight questions, and 'none' is written down",
+             "  3 shift lead: reads the limit register each morning; a limit without",
+             "    source or end stays until the owner's engineer finds its owner",
+             "  4 operator: reads each instruction back digit by digit; carries out",
+             "    a reduction at the POC and at the time the instruction names; a cap",
+             "    ends only with a message from the network control centre",
+             "  5 programme lead: sends the programme with its forecast version and",
+             "    corrects it when the error leaves its normal band; the fallback",
+             "    programme is written in advance",
+             "  6 plan S1 only: the shift lead looks at the next day before filling",
+             "    the battery; the service floor comes before sales; the operator",
+             "    reads the balancing log monthly and corrects the charge count",
+             "    weekly at the top or bottom of the window",
+             "  7 shift lead: shelving plus repair time stays below the time to harm;",
+             "    five groups are never shelved by anyone: fire; personal safety;",
+             "    protection; station DC and trip circuits; transformer gas and heat",
+             "  8 operator: does not repair and never calls a circuit dead; that is",
+             "    for the authorised person; nobody re-energises after a trip of",
+             "    unknown cause, not even once; restoration begins with permission",
+             "    from the network control centre",
+             "  9 performance analyst: sums lost energy with its sign each week and",
+             "    writes the error of the sum, unexplained energy and missing data",
+             " 10 owner's representative: signs claims and invoice objections, with",
+             "    their error and evidence",
+             " 11 safety lead: night drill, numbers tried within 90 days and two",
+             "    separate roads; until then no night work in a nacelle without the",
+             "    rescue and medical team on site",
+             " 12 maintenance lead: closes a work order only with the asset, the",
+             "    failure code and the test result",
+             " 13 grid-study engineer: writes the tap-changer target and the reactive",
+             "    power answer; 1.04 pu until both banks are in service; the operator",
+             "    changes neither",
+             " 14 shift lead: after a lost link holds the cap until a new message and",
+             "    takes the programme to its fallback after one hour",
+             " 15 meter lead: reads a missing interval first from the meter's memory;",
+             "    nobody counts missing data as zero",
+             " 16 water lead: decides each wash by its value, the month's permit and",
+             "    the level of the well",
+             " 17 maintenance lead: renews the list of jobs ready for a cap weekly",
+             "  open: procedures, network instructions, contract rules (U-132);",
+             "    noise survey; night drill; reactive power answer"]
+    assert max(map(len, lines)) <= 78
     emit("int_basis", lines)
 
 

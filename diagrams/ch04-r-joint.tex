@@ -1,0 +1,19 @@
+% Chapter 4 (rewrite) - largest temperature of each year for four starting resistances
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=68mm, xlabel={سال کار}, ylabel={بیشترین دمای سال (درجه سلسیوس)},
+      xmin=0, xmax=25.5, ymin=50, ymax=118, xtick={0,5,...,25}, ytick={60,70,...,110}, unbounded coords=jump]
+    \addplot[sWind, mark=*, mark size=1.1pt] table[col sep=comma, x=y, y=a] {data/ch04-r-joint.csv};
+    \addplot[sBESS, mark=*, mark size=1.1pt] table[col sep=comma, x=y, y=b] {data/ch04-r-joint.csv};
+    \addplot[sPV, mark=*, mark size=1.1pt] table[col sep=comma, x=y, y=c] {data/ch04-r-joint.csv};
+    \addplot[sLoss, mark=*, mark size=1.4pt] table[col sep=comma, x=y, y=d] {data/ch04-r-joint.csv};
+    \addplot[sLimit, domain=0:25.5, samples=2] {105};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:16,105.5) {حد دمای مدل $105\,^\circ\text{C}$};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:2.2,114) {$60\,\mu\Omega$};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:4.2,90.5) {$30\,\mu\Omega$};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:9.5,88) {$20\,\mu\Omega$};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:18,84) {$10\,\mu\Omega$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

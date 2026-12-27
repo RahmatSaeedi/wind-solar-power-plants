@@ -1,0 +1,13 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xmin=4, xmax=20, ymin=0, ymax=900, clip=true, xtick={6,9,12,15,18},
+      xlabel={ساعت روز}, ylabel={میانگین سال ($\text{W/m}^2$)}]
+    \addplot[sPV, solid] table[x=hour, y=south, col sep=comma] {data/ch12-eastwest.csv};
+    \addplot[sInk, densely dashed] table[x=hour, y=ew, col sep=comma] {data/ch12-eastwest.csv};
+    \node[note, text=cInk, anchor=south] at (axis cs:11.7,800) {رو به جنوب، $25$ درجه};
+    \node[note, text=cInk, anchor=north] at (axis cs:11.7,560) {شرقی–غربی، $10$ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

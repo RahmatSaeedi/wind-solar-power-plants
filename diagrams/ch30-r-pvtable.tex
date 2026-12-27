@@ -1,0 +1,23 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=0.9pt] (-1.2,0) -- (8.2,0);
+  \draw[cPV, line width=3pt] (0.6,1.3) -- (6.4,4.0);
+  \draw[cInk, line width=1.6pt] (2.0,1.95) -- (2.0,-1.5) (5.0,3.35) -- (5.0,-1.5);
+  \foreach \t in {0.12,0.3,0.7,0.88} {\draw[flow, draw=cWind] ($(0.6,1.3)!\t!(6.4,4.0)+(0.42,-0.9)$) -- ($(0.6,1.3)!\t!(6.4,4.0)+(0.05,-0.1)$);}
+  \coordinate (c) at (3.5,2.65);
+  \draw[flow, draw=cLoss, line width=1.8pt] (c) -- ++(-1.18,2.53);
+  \draw[flow, line width=1.2pt] (c) -- ++(0,2.53);
+  \draw[flow, line width=1.2pt] (c) -- ++(-1.18,0);
+  \draw[densely dotted, cInkB] ($(c)+(-1.18,2.53)$) -- ($(c)+(0,2.53)$) ($(c)+(-1.18,2.53)$) -- ($(c)+(-1.18,0)$);
+  \node[note, text=cInk, anchor=east] at (2.2,5.0) {$104\ \text{kN}$};
+  \node[note, text=cInk, anchor=west] at (3.6,4.8) {بالا $94\ \text{kN}$};
+  \node[note, text=cInk, anchor=east] at (2.25,2.85) {پهلو $44\ \text{kN}$};
+  \draw[flow, draw=cInkB, line width=1.2pt] (6.4,3.9) -- (6.4,2.9);
+  \node[note, text=cInk, anchor=west] at (6.55,3.3) {وزن $29\ \text{kN}$};
+  \draw (0.6,1.3) -- ++(1.1,0); \node[note, text=cInk] at (1.75,1.52) {$25^\circ$};
+  \node[note, text=cInk] at (7.6,1.75) {باد از پشت};
+  \draw[flow, draw=cWind, line width=1.4pt] (8.4,1.4) -- (6.8,1.4);
+\end{tikzpicture}}
+\end{document}

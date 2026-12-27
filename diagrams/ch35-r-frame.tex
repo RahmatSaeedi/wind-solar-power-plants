@@ -1,0 +1,15 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xbar stacked, width=112mm, height=58mm, xmin=0, xmax=100, ymin=0.4, ymax=3.6, bar width=6.5mm, ytick={1,2,3},
+     yticklabels={{۵۰ مقدار در قاب}, {۵ مقدار در قاب}, {یک مقدار در قاب}}, yticklabel style={text=cInk},
+     xlabel={بایت برای هر مقدار}, xmajorgrids=true, ymajorgrids=false]
+    \addplot[draw=cWind, fill=cWind!45] coordinates {(20,1) (20,2) (20,3)}; \addlegendentry{خود مقدار}
+    \addplot[draw=cLoss, fill=cLoss!35] coordinates {(1.32,1) (13.2,2) (66,3)}; \addlegendentry{سرباری قاب}
+    \node[note, text=cInk, anchor=west] at (axis cs:87,3) {$86$};
+    \node[note, text=cInk, anchor=west] at (axis cs:34,2) {$33.2$};
+    \node[note, text=cInk, anchor=west] at (axis cs:22,1) {$21.3$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

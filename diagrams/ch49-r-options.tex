@@ -1,0 +1,12 @@
+% Chapter 49 (rewrite 2026-12) - end of the field for four choices (recovery)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=9mm, y=9mm, b/.style={draw=cPV, fill=cPV!30, line width=0.7pt}]
+  \foreach \w in {50,52,...,60} {\draw[cGridline] (\w-48,-0.1) -- (\w-48,4.3); \node[text=cInkB, font=\footnotesize] at (\w-48,-0.45) {\w};}
+  \node[note] at (6,-1.0) {هفته پایان میدان};
+  \foreach \x/\y in {9.83/3.65, 9.83/2.65, 6.83/1.65, 4.33/0.65} {\draw[cPV, line width=2pt] (4.33,\y) -- (\x,\y); \fill[cPV] (\x,\y) circle (3.2pt);}
+  \node[anchor=west, text=cInk] at (12.4,3.65) {هیچ تغییری}; \node[anchor=west, text=cInk] at (12.4,2.65) {دو گروه ماژول}; \node[anchor=west, text=cInk] at (12.4,1.65) {یک گروه برق}; \node[anchor=west, text=cInk] at (12.4,0.65) {هر دو};
+  \node[text=cInk] at (10.55,3.65) {$57.8$}; \node[text=cInk] at (10.55,2.65) {$57.8$}; \node[text=cInk] at (7.55,1.65) {$54.8$}; \node[text=cInk] at (5.05,0.65) {$52.3$};
+  \draw[sLimit, cInk] (4.33,-0.1) -- (4.33,4.4); \node[note, text=cInk] at (4.33,4.7) {برنامه: $52.3$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,193 @@
+-- A: order of the questions
+  grid letter  cost   10, stop 0.20, cost per stop     50
+  social walk  cost   60, stop 0.40, cost per stop    150
+  bird survey  cost  120, stop 0.50, cost per stop    240
+  mast year    cost  600, stop 0.10, cost per stop   6000
+  expected spend: by cost per stop 260 (['grid letter', 'social walk', 'bird survey', 'mast year']); reverse 738; all paid 790
+  two questions: survey first 420, mast first 708
+  P-South: energy lost by the limit 13 GWh = 4.7 %
+-- A: cost of P-Central as a range
+  wind         base   77,927  -10/+20 %  mean   80,525  sd  4,860
+  PV           base   36,058  -10/+15 %  mean   36,659  sd  1,852
+  substation   base   15,049  -15/+30 %  mean   15,801  sd  1,408
+  battery      base   12,963  -15/+20 %  mean   13,179  sd    929
+  development  base    7,003  -5/+25 %  mean    7,470  sd    460
+  base 149,000; mean 153,634 (+3.1 %); sd 5,487; normal P80 158,251
+  independent      P50 153,294 P80 158,462 (6.4 %) P90 161,149; chance that 156,450 is enough 70 %, that the base is 21 %
+  moving together  P50 152,733 P80 162,308 (8.9 %) P90 167,172; chance that 156,450 is enough 63 %, that the base is 35 %
+  model with the P80 cost 158,443: NPV 3,360, equity IRR 9.90 %
+  model with the P80 'together' 162,329: NPV -147, equity IRR 9.33 %
+-- B: scores, corrected sheet, a herding family = one household
+  energy            raw     330.00     295.14     262.00   score 1.000 0.487 0.000
+  cost incl. grid   raw  181000.00  156450.00  146500.00   score 0.000 0.712 1.000
+  time to COD       raw      54.00      32.00      42.00   score 0.000 1.000 0.545
+  grid readiness    raw     -45.00      92.94      67.00   score 0.000 1.000 0.812
+  environment       raw      -0.45      -0.20      -0.40   score 0.000 1.000 0.200
+  social            raw     -68.00     -14.00     -42.00   score 0.000 1.000 0.481
+  constructability  raw     -14.40      -5.20      -2.60   score 0.000 0.780 1.000
+  developer: 0.300 0.752 0.547   first in 0.1 % 99.1 % 0.7 %
+  lender: 0.200 0.818 0.572   first in 0.0 % 99.8 % 0.2 %
+  community: 0.100 0.923 0.420   first in 0.0 % 100.0 % 0.0 %
+  dominated: []
+  P-North terms developer: 0.300 + 0.000 + 0.000 + 0.000 + 0.000 + 0.000 + 0.000
+  P-North terms lender: 0.200 + 0.000 + 0.000 + 0.000 + 0.000 + 0.000 + 0.000
+  P-Central terms developer: 0.146 + 0.178 + 0.150 + 0.100 + 0.050 + 0.050 + 0.078
+  P-Central terms lender: 0.097 + 0.142 + 0.150 + 0.150 + 0.100 + 0.100 + 0.078
+  P-South terms developer: 0.000 + 0.250 + 0.082 + 0.081 + 0.010 + 0.024 + 0.100
+  P-South terms lender: 0.000 + 0.200 + 0.082 + 0.122 + 0.020 + 0.048 + 0.100
+  herding family = half a household (social 0.00 1.00 0.81): developer 0.30 0.75 0.56; lender 0.20 0.82 0.61; community 0.10 0.92 0.55
+  nest counted like 20 % overlap: developer 0.30 0.75 0.59; lender 0.20 0.82 0.65; community 0.10 0.92 0.66
+  without environment and social, developer: 0.33 0.72 0.57
+  without environment and social, lender: 0.25 0.77 0.63
+  without environment and social, community: 0.33 0.74 0.56
+  set of two, developer: central 0.65, south 0.35
+  set of two, lender: central 0.70, south 0.30
+  swing weights [0.299 0.239 0.149 0.104 0.06  0.06  0.09 ]: 0.30 0.76 0.54
+  energy score times quality (0.40 0.44 0.00): 0.12 0.74 0.55
+  energy score towards 0.5 (0.70 0.49 0.15): 0.21 0.75 0.59
+  other criteria together: north -0.000, central 0.866, south 0.782; flip weight 62.8 %
+  random energy weights of the developer: middle two thirds 0.20 to 0.40
+-- D: money
+  P-North: energy 330.0, cost 181,000, debt 130,294, equity 65,482, equity IRR 9.85, NPV at operation 5,772, months 54, factor 0.7222, today 4,169, min DSCR 1.28
+  P-Central: energy 295.14, cost 156,450, debt 120,933, equity 49,244, equity IRR 10.21, NPV at operation 5,158, months 32, factor 0.8246, today 4,253, min DSCR 1.20
+  P-South: energy 262.0, cost 146,500, debt 100,167, equity 57,733, equity IRR 8.03, NPV at operation -7,610, months 42, factor 0.7764, today -5,908, min DSCR 1.25
+  difference today 84 = 0.054 % of the building cost; in energy 0.16 GWh a year
+  hidden error, debt on 295 GWh: P-North debt 112,344, min DSCR 1.45, equity IRR 9.33
+  hidden error, debt on 295 GWh: P-Central debt 120,933, min DSCR 1.20, equity IRR 10.21
+  hidden error, debt on 295 GWh: P-South debt 116,468, min DSCR 1.09, equity IRR 8.46
+  restoration budgets: P-North 5,760, P-Central 1,576, P-South 992
+  with the restoration budget: P-North NPV at operation 573, today 414, equity IRR 9.17
+  with the restoration budget: P-Central NPV at operation 3,735, today 3,080, equity IRR 9.96
+  with the restoration budget: P-South NPV at operation -8,506, today -6,604, equity IRR 7.91
+  cost at its own P50 (187,039): P-North NPV at operation 321, today 232, equity IRR 9.14
+  cost at its own P50 (153,249): P-Central NPV at operation 8,047, today 6,635, equity IRR 10.77
+  cost at its own P50 (143,503): P-South NPV at operation -4,905, today -3,808, equity IRR 8.43
+  cost at its own P80 (199,335): P-North NPV at operation -10,776, today -7,783, equity IRR 7.92
+  cost at its own P80 (158,443): P-Central NPV at operation 3,359, today 2,770, equity IRR 9.90
+  cost at its own P80 (148,314): P-South NPV at operation -9,247, today -7,179, equity IRR 7.81
+  without battery: P-North cost 167,350, NPV at operation 20,304, today 14,663, equity IRR 12.31
+  without battery: P-Central cost 142,800, NPV at operation 19,610, today 16,170, equity IRR 12.76
+  without battery: P-South cost 132,850, NPV at operation 6,921, today 5,373, equity IRR 10.62
+  tariff 62.5: NPV today -11,237, -11,485, -19,060
+  tariff 65: NPV today -6,102, -6,239, -14,676
+  tariff 70: NPV today 4,169, 4,253, -5,908
+  tariff 75: NPV today 14,439, 14,690, 2,860
+  tariff 80: NPV today 24,645, 25,102, 11,604
+  +1 % energy +1,935; +1 % cost -1,412; per GWh 656; per 1,000 of cost -903
+  North minus Central by rates: 22,853 -22,158; sum 695; model 614
+  waiting, central today 4,254: one month 26, two 51; 22 months on North's 717
+  P-North with sigma 5.1 %: equity IRR 10.20
+  dated cash flow from today: P-North 4,169, P-Central 4,253, P-South -5,908
+-- C: network by hand
+  wind campaign (12 mo)        start    0 end   12 latest end   12 float   0
+  grid study and offer         start    0 end    9 latest end   16 float   7
+  ESIA baseline and report     start    0 end   14 latest end   14 float   0
+  land options and access      start    0 end    4 latest end   12 float   8
+  land agreements              start    4 end   13 latest end   22 float   9
+  geotechnical survey          start    4 end    8 latest end   16 float   8
+  energy yield report          start   12 end   14 latest end   14 float   0
+  permits                      start   14 end   22 latest end   22 float   0
+  front-end design             start   14 end   20 latest end   22 float   2
+  PPA negotiation              start   14 end   22 latest end   22 float   0
+  financing and close          start   22 end   28 latest end   28 float   0
+-- C: dates
+  wind campaign (12 mo)        mean 12.33 (plan 12)
+  grid study and offer         mean 10.33 (plan 9)
+  ESIA baseline and report     mean 15.33 (plan 14)
+  land options and access      mean  4.67 (plan 4)
+  land agreements              mean 10.33 (plan 9)
+  geotechnical survey          mean  4.33 (plan 4)
+  energy yield report          mean  2.00 (plan 2)
+  permits                      mean  9.33 (plan 8)
+  front-end design             mean  6.33 (plan 6)
+  PPA negotiation              mean  9.33 (plan 8)
+  financing and close          mean  6.33 (plan 6)
+  two chains, each on time in half of the cases: both 0.25; three 0.125
+  month 0, 40000 draws: P50 31.7 P80 33.6, <= 28: 3.5 %
+    chance that each chain alone meets month 22: wind/PPA 19 %, ESIA/permits 14 %, both 3 %, financing within 6: 40 %
+  month 14: P50 30.9 P80 32.3, <= 28: 3.7 %
+    last to arrive: grid+design 25 %, permits 37 %, PPA 37 %, land 0.0 %
+  grid offer four months from the review: licence month 23, close month 30
+-- C: budget, risks, information
+  register 5,700 = 3.8 % of the base cost
+  chance that none happens 21 %; all happen 24,200
+  register P50 4,500, P80 10,000, P90 12,500
+  survey that finds 80 % of the stops: 480; break-even chance 0.08
+-- C: tree; end value from a run without the development line
+  P-Central battery True, corrected False: end value 6,598; gate 3 (money of stage 4) 2,778; today (money of stage 3) -116; break-even chance of stage 3 0.79
+  P-Central battery True, corrected True: end value 5,172; gate 3 (money of stage 4) 1,638; today (money of stage 3) -972; break-even chance of stage 3 1.34
+  P-Central battery False, corrected False: end value 18,497; gate 3 (money of stage 4) 12,298; today (money of stage 3) 7,023; break-even chance of stage 3 0.18
+  P-Central battery False, corrected True: end value 17,082; gate 3 (money of stage 4) 11,166; today (money of stage 3) 6,174; break-even chance of stage 3 0.20
+  spend expected 4,075, receipts 11,098; model at operation 5,158 -> 8,001; without battery 19,610 -> 22,432
+  without battery, corrected and with the livelihood budget: end value 15,918, tree 5,476
+  the same with the P80 cost: tree 4,592
+  end value that stops: 6,792; extra building cost that stops 12,262 = 9 % of 142,800
+  partner on the plan without battery, corrected 6,174: partner 2,425, developer 3,749, fair premium 3,025; own spend 2,078
+  P-North battery True: tree 0; with its livelihood budget 0; end value 6,222
+  P-South lifted, battery True: at operation 911, today 707, tree 0; study first -250
+  P-North battery False: tree 5; with its livelihood budget 0; end value 16,706
+  P-South lifted, battery False: at operation 15,413, today 11,966, tree 2,033; study first 563
+-- G: people
+  P-North: households 2,280 + displaced 2,400 + grazing 1,080 + seasonal 0 = 5,760
+  P-Central: households 540 + displaced 0 + grazing 936 + seasonal 100 = 1,576
+  P-South: households 120 + displaced 0 + grazing 72 + seasonal 800 = 992
+  P-South influx with 60 % local: 12 %; central 7.7 %
+  workers mean 252; camp water with the curve 8,161 m3 (peak all the time 14,580)
+  water: dust 2 m3/km a day, camp peak: demand 32,640, short 11,040
+  water: dust 2 m3/km a day, camp curve: demand 26,221, short 4,621
+  water: dust 5 m3/km a day, camp peak: demand 55,140, short 33,540
+  water: dust 5 m3/km a day, camp curve: demand 48,721, short 27,121
+  water: dust 8 m3/km a day, camp peak: demand 77,640, short 56,040
+  water: dust 8 m3/km a day, camp curve: demand 71,221, short 49,621
+-- E: route options, line of 7.06 km (teaching)
+  A chapter 14 route    7.06 km    3,357 k u  10 months
+  B along the road     10.00 km    4,560 k u  6 months
+  C cable on route A    7.06 km   11,476 k u  8 months
+  B - A 1,203; C / A 3.4; B - A in NPV about 1,086
+  a refusal of six months costs 9,162; route B pays above a chance of 0.131; (B - A) is 24 days of delay
+-- F: supply
+  transformers: order at month 16; reservation 400
+  turbines: order at month 20; reservation 5,200
+  switchgear: order at month 23; reservation 250
+  inverters: order at month 24; reservation 300
+  close at 33.6 and order at month 16: transformer stands ready at month 40, needed month 45.6
+  start of building 28: site need month 40; order only at close: delivery month 52, 12 months late
+  window days in the year 291; 36 days: 1.2 to 2.0 months
+-- F: downside
+  P-North: DSCR 1 at 81.2, NPV 0 at 97.3, P90 88.5, P99 79.1; sigmas to DSCR 1: 2.084; exact boundary 81.241
+  P-Central: DSCR 1 at 86.0, NPV 0 at 97.3, P90 93.5, P99 88.1; sigmas to DSCR 1: 2.741; exact boundary 86.019
+  P-South: DSCR 1 at 84.9, NPV 0 at 104.5, P90 91.7, P99 84.9; sigmas to DSCR 1: 2.329; exact boundary 84.863
+  cost x 1.05: NPV -1,902, equity IRR 9.06, debt 121,025, min DSCR 1.21
+  cost x 1.10: NPV -8,962, equity IRR 8.10, debt 121,025, min DSCR 1.22
+  cost x 1.20: NPV -23,083, equity IRR 6.58, debt 121,025, min DSCR 1.22
+  cost x 1.30: NPV -37,204, equity IRR 5.41, debt 121,025, min DSCR 1.22
+  classes of 156,450: -30/+50 109,515 234,675; -20/+30 125,160 203,385; -10/+15 140,805 179,918
+  cost rise that takes all the NPV: 3.7 %
+-- loans by a second route, plan without battery, corrected energy
+  P-North battery True: own loan 130,294 (P90), model 130,294; equity IRR 9.85, at operation 5,772, today 4,169, min DSCR 1.28
+  P-Central battery True: own loan 120,933 (P90), model 120,933; equity IRR 10.21, at operation 5,158, today 4,253, min DSCR 1.20
+  P-South battery True: own loan 100,167 (P90), model 100,167; equity IRR 8.03, at operation -7,610, today -5,908, min DSCR 1.25
+  P-North battery False: own loan 132,336 (P90), model 132,336; equity IRR 12.31, at operation 20,304, today 14,663, min DSCR 1.26
+  P-Central battery False: own loan 113,526 (cap), model 113,526; equity IRR 12.76, at operation 19,610, today 16,170, min DSCR 1.27
+  P-South battery False: own loan 102,209 (P90), model 102,209; equity IRR 10.62, at operation 6,921, today 5,373, min DSCR 1.23
+  corrected 294.0/295.14 and washing +94, P-North battery True: equity IRR 9.61, at operation 3,956, today 2,857, debt 128,814, min DSCR 1.280; and with the livelihood budget today -898
+  corrected 294.0/295.14 and washing +94, P-Central battery True: equity IRR 9.92, at operation 3,429, today 2,828, debt 119,490, min DSCR 1.204; and with the livelihood budget today 1,655
+  corrected 294.0/295.14 and washing +94, P-South battery True: equity IRR 7.79, at operation -9,255, today -7,185, debt 98,804, min DSCR 1.248; and with the livelihood budget today -7,880
+  corrected 294.0/295.14 and washing +94, P-North battery False: equity IRR 11.98, at operation 18,487, today 13,352, debt 130,856, min DSCR 1.265; and with the livelihood budget today 9,597
+  corrected 294.0/295.14 and washing +94, P-Central battery False: equity IRR 12.49, at operation 17,894, today 14,755, debt 113,526, min DSCR 1.263; and with the livelihood budget today 13,591
+  corrected 294.0/295.14 and washing +94, P-South battery False: equity IRR 10.28, at operation 5,277, today 4,097, debt 100,845, min DSCR 1.229; and with the livelihood budget today 3,402
+-- studio: dossier Q
+  annuity factor 6 %/15 9.712
+  cap claimed 62 MW, with the lowest load 48 MW
+  sigma one year 8.01 %; P90 claimed 166.2; P50 175.0; P90 1 yr 157.1
+  margin claimed 10,750; loan claimed 80,313 at 1.30 on P50; share asked 80 % of 94,500 = 75,600, service 7,784, claimed cover 1.38
+  margin P50 9,850, P90 8,594; loans 73,589, 69,553
+  the asked loan 75,600 in the true P50 1.27, P90 1.10
+  battery: 20 MWh, 10-90 % 16 MWh, x sqrt eff .93 = 14.9; after fade 0.8 12.8, delivered 11.9; at 10 MW 89 min, 71 min
+  one transformer out for 8 months: lost sales 8,167; cash of that year 1,683 against the service 7,161; 1 % a year = 82 a year; two units, 3 % of the energy lost 245
+  cost claimed 94,500; future base 88,000; with 9 % 95,920
+  own money needed: claimed 18,900; review 26,367
+  dates: claimed 26; from month 10: birds 30, grid 25; transformer order month 18, permits month 25
+  tree claimed: 2,700, 960
+  tree review: 1,950, -30; with the evidence first 300
+  score: claimed Q 0.3*1+0.3*.6+0.2*.7+.2*.8 = 0.78

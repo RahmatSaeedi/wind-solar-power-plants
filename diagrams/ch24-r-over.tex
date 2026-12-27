@@ -1,0 +1,14 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=60mm, xlabel={ساعت پس از اضافه‌بار}, ylabel={دمای هادی $(^\circ\text{C})$}, xmin=0, xmax=6, ymin=70, ymax=120, restrict x to domain=0:6, clip=false, restrict y to domain=0:120]
+    \addplot[sBESS] table[x=h, y=t, col sep=comma] {data/ch24-r-over100.csv};
+    \addplot[sWind] table[x=h, y=t, col sep=comma] {data/ch24-r-over120.csv};
+    \addplot[sPV] table[x=h, y=t, col sep=comma] {data/ch24-r-over130.csv};
+    \addplot[sLoss] table[x=h, y=t, col sep=comma] {data/ch24-r-over150.csv};
+    \draw[sLimit] (axis cs:0,90) -- (axis cs:6,90); \node[note, anchor=north east] at (axis cs:6,89.5) {حد دائم عایق};
+    \node[note, text=cInk, anchor=south east] at (axis cs:2.9,111) {$1.5$ برابر}; \node[note, text=cInk, anchor=west] at (axis cs:6,102) {$1.3$}; \node[note, text=cInk, anchor=west] at (axis cs:6,95.5) {$1.2$}; \node[note, text=cInk, anchor=west] at (axis cs:6,82.5) {$1.0$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

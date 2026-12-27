@@ -1,0 +1,18 @@
+% Chapter 6 (rewrite 2026-12). Numbers: companion/ch06/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm,
+      xlabel={ساعت روز}, ylabel={توان رشته (kW)},
+      xmin=5, xmax=19, ymin=0, ymax=16.5, xtick={6,8,...,18}, ytick={0,5,10,14.3}]
+    \addplot[fill=cPV!12, draw=none, domain=6:18, samples=80] {14.3*sin(deg(pi*(x-6)/12))} \closedcycle;
+    \addplot[draw=cInkB, line width=0.4pt, fill=cPV!30] coordinates {(9,0) (9,10.11) (9.5,11.35) (9.5,0)} \closedcycle;
+    \addplot[sPV, solid] table[x=t, y=p, col sep=comma] {data/ch06-sine-day.csv};
+    \draw[sLimit] (axis cs:6,9.10) -- (axis cs:18,9.10);
+    \node[note, text=cInk, anchor=south] at (axis cs:12.2,9.2) {میانگین روز: $9.1\,\text{kW}$};
+    \node[note, text=cInk] at (axis cs:12.4,5) {سطح زیر منحنی: انرژی روز};
+    \node[note, text=cInk, anchor=east] at (axis cs:8.6,12.6) {باریکه: $P\,\mathrm{d}t$};
+    \draw[cInkB, line width=0.4pt] (axis cs:8.65,12.4) -- (axis cs:9.2,9.8);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

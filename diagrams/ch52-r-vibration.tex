@@ -1,0 +1,14 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=66mm, xmin=0, xmax=56, ymin=0, ymax=6.2, xlabel={هفته}, ylabel={سرعت ارتعاش (mm/s)}]
+    \addplot[only marks, mark=*, mark size=1.5pt, color=cWind] table[col sep=comma, x=w, y=v] {data/ch52-r-vibration.csv};
+    \addplot[sLoad, restrict x to domain=26:52] table[col sep=comma, x=w, y=line] {data/ch52-r-vibfit.csv};
+    \addplot[sLoss, restrict x to domain=26:52] table[col sep=comma, x=w, y=curve] {data/ch52-r-vibfit.csv};
+    \addplot[sLimit] coordinates {(0,4.5) (56,4.5)}; \addplot[sLimit] coordinates {(0,2.8) (56,2.8)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1,4.5) {حد توقف}; \node[note, text=cInk, anchor=south west] at (axis cs:1,2.8) {حد هشدار};
+    \node[note, text=cInk, anchor=east] at (axis cs:50.5,5.75) {منحنی نمایی}; \node[note, text=cInk, anchor=north west] at (axis cs:48,4.3) {خط راست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

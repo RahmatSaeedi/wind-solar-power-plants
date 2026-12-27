@@ -1,0 +1,15 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, xmin=-35, xmax=35, ymin=0.95, ymax=1.05, xtick={-33,-16.5,0,16.5,33}, xticklabels={$-33$,$-16.5$,$0$,$16.5$,$33$},
+      ytick={0.96,0.98,1.00,1.02,1.04}, yticklabels={$0.96$,$0.98$,$1.00$,$1.02$,$1.04$}, xlabel={توان راکتیو نیروگاه، $\text{Mvar}$}, ylabel={ولتاژ نقطه اتصال}]
+    \addplot[sLoad, domain=-33:27, samples=2] {1.02+0.001096*x}; \addlegendentry{شبکه}
+    \addplot[sWind, domain=-33:33, samples=2] {1-0.04*x/33}; \addlegendentry{قاعده افت مشخصه}
+    \fill[cInk] (axis cs:-8.66,1.0105) circle[radius=2pt];
+    \fill[cLoss] (axis cs:0,1.02) circle[radius=2pt];
+    \node[note, anchor=north west] at (axis cs:1.5,1.0185) {بدون نیروگاه: $1.020$};
+    \node[note, anchor=east] at (axis cs:-13,1.0095) {نقطه کار: $1.0105$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

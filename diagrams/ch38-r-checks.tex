@@ -1,0 +1,17 @@
+% Chapter 38 (rewrite 2026-12) - chance that a sample of 200 drawings with 6 faulty ones holds at least one (lessons.py, checks)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xmin=0, xmax=200, ymin=0, ymax=105,
+      xlabel={تعداد نقشه وارسی‌شده از ۲۰۰}, ylabel={احتمال، درصد}]
+    \addplot[sWind] table[x=m, y=p, col sep=comma] {data/ch38-r-checks.csv};
+    \addplot[sPV, domain=0:200] {x/2};
+    \node[note, text=cInk, anchor=west] at (axis cs:62,83) {دست‌کم یک خطا پیدا شود};
+    \node[note, text=cInk, anchor=west] at (axis cs:118,50) {سهم خطاهای پیداشده};
+    \fill[cWind] (axis cs:20,47.3) circle (1.6pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:21,49) {$47$};
+    \fill[cPV] (axis cs:20,10) circle (1.6pt);
+    \node[note, text=cInk, anchor=north west] at (axis cs:20,9.5) {$10$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{q/.style={minimum width=40mm, minimum height=16mm, text width=38mm}}
+  \node[q, blkWarn] (a) at (11.4,0) {\textbf{علت نخست}\\ترمینال خروجی شل};
+  \node[q, blk] (b) at (5.7,0) {\textbf{علت فرار عیب}\\ستون گشتاور خالی،\\گرمانگاری در بار کم};
+  \node[q, blkLoad] (c) at (0,0) {\textbf{علت پنهان ماندن}\\جریان‌ها ذخیره شد،\\قاعده هشدار روشن نبود};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c);
+  \node[note, text=cInk, text width=38mm] at (11.4,-1.75) {درمان همین جعبه};
+  \node[note, text=cInk, text width=38mm] at (5.7,-1.75) {درمان جعبه‌های مشابه};
+  \node[note, text=cInk, text width=38mm] at (0,-1.75) {درمان عیب بعدی، هر چه باشد};
+\end{tikzpicture}}
+\end{document}

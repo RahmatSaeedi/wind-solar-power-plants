@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import re
 
-from companion.ch38 import sources as src
+from companion.ch38 import sources_first as src
 from companion.ch38.common import emit
 from plantp import docctl as dc
 

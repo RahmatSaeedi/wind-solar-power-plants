@@ -1,0 +1,19 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+% Night point drawn enlarged (0.2 MW import, 1.1 Mvar export); see the label.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cWind!7] (0,0) rectangle (4.6,3);
+  \fill[cBESS!8] (-4.6,0) rectangle (0,3);
+  \draw[->, line width=0.9pt, cInk] (-4.6,0) -- (5.0,0) node[anchor=west] {$P$};
+  \draw[->, line width=0.9pt, cInk] (0,-3) -- (0,3.4) node[anchor=south] {$Q$};
+  \node[note, text=cInk, anchor=north east, align=center] at (4.5,2.9) {$P>0,\;Q>0$\\ هر دو را می‌دهد};
+  \node[note, text=cInk, anchor=north west, align=center] at (-4.5,2.9) {$P<0,\;Q>0$\\ اکتیو می‌گیرد، راکتیو می‌دهد};
+  \node[note, text=cInk, anchor=south west, align=center] at (-4.5,-2.9) {$P<0,\;Q<0$\\ هر دو را می‌گیرد};
+  \node[note, text=cInk, anchor=south east, align=center] at (4.5,-2.9) {$P>0,\;Q<0$\\ اکتیو می‌دهد، راکتیو می‌گیرد};
+  \draw[cWind, line width=1.4pt, -{Stealth[length=2.5mm]}] (0,0) -- (3.6,1.18);
+  \node[note, text=cInk, anchor=south] at (2.55,1.25) {روز: $100\,\text{MW}$، $32.9\,\text{Mvar}$};
+  \draw[cBESS, line width=1.4pt, dash pattern=on 6pt off 2pt on 1.2pt off 2pt, -{Stealth[length=2.5mm]}] (0,0) -- (-0.45,1.3);
+  \node[note, text=cInk, anchor=east, align=center] at (-0.6,1.0) {شب بی‌باد: $1.1\,\text{Mvar}$\\ (بزرگ‌تر از مقیاس)};
+\end{tikzpicture}}
+\end{document}

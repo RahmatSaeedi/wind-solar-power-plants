@@ -1,0 +1,20 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, scale=1.15]
+  \coordinate (O) at (0,0); \coordinate (A) at (0:2.3); \coordinate (B) at (-120:2.3); \coordinate (C) at (120:2.3);
+  \draw[cMuted, line width=0.6pt] (A) -- (B) -- (C) -- cycle;
+  \draw[cWind, line width=1.5pt, -{Stealth[length=2.4mm]}] (O) -- (A);
+  \draw[cPV, line width=1.5pt, dash pattern=on 6pt off 2.5pt, -{Stealth[length=2.4mm]}] (O) -- (B);
+  \draw[cBESS, line width=1.2pt, dash pattern=on 6pt off 2pt on 1.2pt off 2pt, -{Stealth[length=2.4mm]}] (O) -- (C);
+  \draw[cInk, line width=1.8pt, -{Stealth[length=2.6mm]}] (B) -- (A);
+  \coordinate (M) at ($(A)!0.5!(B)$);
+  \draw[cInkB, line width=0.7pt, densely dashed] (O) -- (M);
+  \node[text=cInk, anchor=south] at (1.2,0.05) {$\mathbf V_\text{a}$};
+  \node[text=cInk, anchor=east] at (-0.55,-0.75) {$\mathbf V_\text{b}$};
+  \node[text=cInk, anchor=west] at (-0.55,1.1) {$\mathbf V_\text{c}$};
+  \node[text=cInk, anchor=west] at (0.95,-1.2) {$\mathbf V_\text{ab}=\mathbf V_\text{a}-\mathbf V_\text{b}$};
+  \node[note, text=cInk] at (1.35,-0.2) {$30^\circ$};
+  \node[note, text=cInk, anchor=west] at (3.2,0.9) {نیمه قاعده برابر است با\\ $V_\text{ph}\cos30^\circ=\tfrac{\sqrt3}{2}V_\text{ph}$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xmin=8, xmax=22, ymin=0, ymax=145, xtick={8,10,...,22}, ytick={0,20,...,140},
+      xlabel={زمان، ثانیه}, ylabel style={yshift=2mm}, ylabel={توان، درصد خواسته}]
+    \addplot[sLoss] table[x=t, y=none, col sep=comma] {data/ch20-r-frt.csv}; \addlegendentry{بدون توقف حلقه}
+    \addplot[sPV] table[x=t, y=freeze, col sep=comma] {data/ch20-r-frt.csv}; \addlegendentry{توقف در افت ولتاژ}
+    \addplot[sInk] table[x=t, y=hold, col sep=comma] {data/ch20-r-frt.csv}; \addlegendentry{توقف تا بازگشت توان}
+    \draw[sLimit] (axis cs:8,100) -- (axis cs:22,100);
+    \node[note, anchor=west] at (axis cs:14.6,136) {$135$};
+    \node[note, anchor=west] at (axis cs:14.9,106) {$111$};
+    \node[note, anchor=north] at (axis cs:10.75,18) {افت ولتاژ};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

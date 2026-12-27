@@ -1,0 +1,292 @@
+# grid
+thevenin 900: z=0.111111, r=0.0182666, x=0.109599, ohm=19.36, ka=3.93648, scr=9
+thevenin 1000: z=0.1, r=0.00995037, x=0.0995037, ohm=17.424, ka=4.37387, scr=10
+thevenin 1500: z=0.0666667, r=0.00826898, x=0.0661519, ohm=11.616, ka=6.5608, scr=15
+wrong base: x_wrong=0.247319, x_right=0.317795, s_wrong=404.337, s_right=314.668, ka_wrong=7.07406, ka_right=5.50527, q_right=9.52381, q_wrong=6
+# aggregate
+equivalent WS1: r_total=0.398336, r_eq=0.197196, share=0.495049, x_eq=0.28453, one_r1=3.49946, km=4.28
+equivalent PVF1: r_total=0.1206, r_eq=0.070563, share=0.585098, x_eq=0.112642, one_r1=1.25222, km=1.462
+string losses: detail=72.4318, all_at_end=146.312, half=73.1562
+# newton
+newton 0: v=1, g=-0.0241874, dg=1.92693, step=0.0125523, err=0.0121672
+newton 1: v=1.01255, g=0.000789979, dg=2.05344, step=-0.000384711, err=0.00038508
+newton 2: v=1.01217, g=7.56807e-07, dg=2.0495, step=-3.69263e-07, err=3.69264e-07
+newton 3: v=1.01217, g=6.96722e-13, dg=2.0495, step=-3.39947e-13, err=3.3995e-13
+newton 4: v=1.01217, g=1.68268e-16, dg=2.0495, step=-8.2102e-17, err=0
+two bus: b=1.03653, c=0.0123457, exact=1.01217, linear=1.01827
+low solution: v=0.109775
+fixed point: n=8, v=1.01217
+whole network: nodes=49, newton=4, gauss=8146, poc_p=99.8561, poc_q=-16.9451, gauss_v=0.983348, newton_v=0.983316, diff=4.14451e-05
+# cases
+case idle, low source, tap 0: tap=0, poc=0.950443, a=0.950915, b=0.950693, u_lo=0.950681, u_hi=0.950916, p=-0.192521, q=0.416598, loss=0.192521, t1=0.229395, t2=0.121952, cur=0
+case idle, low source, auto: tap=-5, poc=0.950482, a=1.00101, b=1.00078, u_lo=1.00076, u_hi=1.00101, p=-0.205141, q=0.452293, loss=0.205141, t1=0.254201, t2=0.135139, cur=0
+case idle, high source, tap 0: tap=0, poc=1.05049, a=1.05101, b=1.05077, u_lo=1.05075, u_hi=1.05101, p=-0.235185, q=0.508919, loss=0.235185, t1=0.280231, t2=0.148977, cur=0
+case idle, high source, auto: tap=5, poc=1.05045, a=1.00092, b=1.00069, u_lo=1.00068, u_hi=1.00092, p=-0.22192, q=0.4714, loss=0.22192, t1=0.254157, t2=0.135116, cur=0
+case full, low source, tap 0: tap=0, poc=0.939777, a=0.933496, b=0.934654, u_lo=0.940646, u_hi=0.946285, p=99.6675, q=-18.8634, loss=2.33247, t1=52.4556, t2=49.2945, cur=0.964937
+case full, low source, auto: tap=-6.25, poc=0.942602, a=1.00191, b=1.00275, u_lo=1.00866, u_hi=1.01388, p=99.8608, q=-16.5364, loss=2.1392, t1=52.3591, t2=49.2152, cur=0.899912
+case full, high source, tap 0: tap=0, poc=1.04628, a=1.04361, b=1.04431, u_lo=1.05006, u_hi=1.05513, p=100.045, q=-14.9631, loss=1.95532, t1=52.3191, t2=49.182, cur=0.864399
+case full, high source, auto: tap=3.75, poc=1.04503, a=1.0033, b=1.00415, u_lo=1.01005, u_hi=1.01526, p=99.9514, q=-16.1266, loss=2.04861, t1=52.3576, t2=49.2139, cur=0.898674
+case evening wind, nominal, tap 0: tap=0, poc=1.00054, a=0.998276, b=1.00098, u_lo=0.998266, u_hi=1.01211, p=58.7854, q=-7.3343, loss=1.21456, t1=39.6817, t2=19.7656, cur=0.903141
+case evening wind, nominal, auto: tap=0, poc=1.00054, a=0.998276, b=1.00098, u_lo=0.998266, u_hi=1.01211, p=58.7854, q=-7.3343, loss=1.21456, t1=39.6817, t2=19.7656, cur=0.903141
+case calm noon, nominal, tap 0: tap=0, poc=1.00152, a=1.00259, b=0.999904, u_lo=0.999906, u_hi=1.01079, p=49.1115, q=-5.42616, loss=0.888453, t1=14.8052, t2=34.7883, cur=0.903045
+case calm noon, nominal, auto: tap=0, poc=1.00152, a=1.00259, b=0.999904, u_lo=0.999906, u_hi=1.01079, p=49.1115, q=-5.42616, loss=0.888453, t1=14.8052, t2=34.7883, cur=0.903045
+# reactive
+most current 0.9 derate 1.0: tap=-6.25, q=58.0457, p=100, lam=1, u_lo=1.08309, u_hi=1.09894, bus=1.04039, pv=4.29476
+most current 0.9 derate 0.9: tap=-8.75, q=34.5579, p=99.9999, lam=1, u_lo=1.06046, u_hi=1.09092, bus=1.03487, pv=4.24415
+most maker 0.9 derate 1.0: tap=-10, q=22.6569, p=100, lam=1, u_lo=1.06706, u_hi=1.07353, bus=1.04148, pv=4.22566
+most maker 0.9 derate 0.9: tap=-10, q=21.8301, p=100, lam=1, u_lo=1.06632, u_hi=1.07262, bus=1.04018, pv=4.22493
+most absorbed maker 0.9: tap=-10, q=-56.9362, u_lo=0.934771, u_hi=0.945884
+most current 0.95 derate 1.0: tap=-1.25, q=58.5088, p=100, lam=1, u_lo=1.08363, u_hi=1.09958, bus=1.04089, pv=4.28761
+most current 0.95 derate 0.9: tap=-5, q=34.8319, p=100, lam=0.936279, u_lo=1.07435, u_hi=1.09999, bus=1.048, pv=4.23408
+most maker 0.95 derate 1.0: tap=-7.5, q=23.639, p=100, lam=1, u_lo=1.09252, u_hi=1.09888, bus=1.06757, pv=4.2142
+most maker 0.95 derate 0.9: tap=-7.5, q=23.639, p=100, lam=1, u_lo=1.09252, u_hi=1.09888, bus=1.06757, pv=4.2142
+most absorbed maker 0.95: tap=-8.75, q=-60.785, u_lo=0.975217, u_hi=0.97905
+most current 1.0 derate 1.0: tap=3.75, q=58.793, p=100, lam=0.998535, u_lo=1.08398, u_hi=1.1, bus=1.04127, pv=4.28133
+most current 1.0 derate 0.9: tap=0, q=35.5235, p=100, lam=0.946777, u_lo=1.07383, u_hi=1.09999, bus=1.04734, pv=4.22995
+most maker 1.0 derate 1.0: tap=-2.5, q=23.7784, p=100, lam=1, u_lo=1.09024, u_hi=1.09661, bus=1.06523, pv=4.20992
+most maker 1.0 derate 0.9: tap=-2.5, q=23.7784, p=100, lam=1, u_lo=1.09024, u_hi=1.09661, bus=1.06523, pv=4.20992
+most absorbed maker 1.0: tap=-3.75, q=-60.581, u_lo=0.97349, u_hi=0.977349
+most current 1.05 derate 1.0: tap=8.75, q=58.7826, p=100, lam=0.994263, u_lo=1.08395, u_hi=1.1, bus=1.04138, pv=4.27547
+most current 1.05 derate 0.9: tap=5, q=36.1299, p=100, lam=0.956055, u_lo=1.07337, u_hi=1.1, bus=1.04676, pv=4.22653
+most maker 1.05 derate 1.0: tap=2.5, q=23.8982, p=100, lam=1, u_lo=1.08821, u_hi=1.0946, bus=1.06316, pv=4.20641
+most maker 1.05 derate 0.9: tap=2.5, q=23.8982, p=100, lam=1, u_lo=1.08821, u_hi=1.0946, bus=1.06316, pv=4.20641
+most absorbed maker 1.05: tap=1.25, q=-60.4093, u_lo=0.971904, u_hi=0.975785
+most current 1.1 derate 1.0: tap=10, q=41.6534, p=100, lam=0.723999, u_lo=1.08847, u_hi=1.09999, bus=1.05509, pv=4.22934
+most current 1.1 derate 0.9: tap=10, q=36.6602, p=100, lam=0.964233, u_lo=1.07296, u_hi=1.1, bus=1.04624, pv=4.22371
+most maker 1.1 derate 1.0: tap=7.5, q=24.0019, p=100, lam=1, u_lo=1.08641, u_hi=1.09281, bus=1.06132, pv=4.20354
+most maker 1.1 derate 0.9: tap=7.5, q=24.0019, p=100, lam=1, u_lo=1.08641, u_hi=1.09281, bus=1.06132, pv=4.20354
+most absorbed maker 1.1: tap=6.25, q=-60.2636, u_lo=0.970442, u_hi=0.974343
+tap 0 at 0.9: q=40.397, lam=1, u_hi=1.02066, u_lo=0.994977
+tap 0 at 1.0: q=40.2902, lam=0.709717, u_hi=1.1, u_lo=1.08884
+tap 0 at 1.05: q=12.0901, lam=0.319336, u_hi=1.09999, u_lo=1.09379
+tap -5 at 0.9: q=54.7918, lam=1, u_hi=1.08303, u_lo=1.06581
+tap -5 at 1.0: q=9.90741, lam=0.293579, u_hi=1.1, u_lo=1.09407
+tap -5 at 1.05: q=-13.3852, lam=0, u_hi=1.11515, u_lo=1.11027
+tap 5 at 0.9: q=-23.1373, lam=0, u_hi=0.859964, u_lo=0.853756
+tap 5 at 1.0: q=56.0127, lam=1, u_hi=1.08596, u_lo=1.06873
+tap 5 at 1.05: q=41.014, lam=0.717285, u_hi=1.09999, u_lo=1.08864
+deliver 32.9 at 1.0 tap 0.00: q_units=50.6823, lam=0.626855, wind=2.01993, pv=2.64431, cur=0.909559, u_lo=1.07797, u_hi=1.08742, bus=1.04822, bus_b=1.05309, p=102.256, t1=54.1535, t2=52.3122
+deliver 32.9 at 0.9 tap 0.00: q_units=55.1232, lam=0.918457, wind=1.93321, pv=3.19247, cur=0.990652, u_lo=0.983873, u_hi=1.006, bus=0.952575, bus_b=0.962753, p=102.676, t1=53.8461, t2=52.9435
+deliver 32.9 at 0.9 tap -6.25: q_units=52.545, lam=0.71416, wind=2.03686, pv=2.81027, cur=0.941416, u_lo=1.04272, u_hi=1.05516, bus=1.01186, bus_b=1.018, p=102.481, t1=54.1423, t2=52.5845
+budget of Q: units=39.93, unit_tx=5.26141, cables=-1.3668, mains=10.043, line=1.35465, poc=23.0396, magnetising=1.59807
+budget of Q: units=50.6823, unit_tx=5.55396, cables=-1.39017, mains=10.5723, line=1.44267, poc=32.8766, magnetising=1.62696
+power for pf 0.9: mw=83.3789, q=27.4053, hours=353, mwh=3503.05
+power for pf 0.95: mw=84.6094, q=27.8098, hours=334, mwh=3078.81
+power for pf 1.0: mw=84.8047, q=27.874, hours=333, mwh=3013.67
+# q_curves
+q at 0.9: cur0=40.397, cur=58.0457, maker0=19.2107, maker=22.6569
+q at 0.92: cur0=47.0084, cur=56.9739, maker0=20.0689, maker=23.3851
+q at 0.94: cur0=52.7671, cur=57.5291, maker0=20.8769, maker=23.2964
+q at 0.96: cur0=57.9927, cur=57.9927, maker0=21.6389, maker=23.5925
+q at 0.98: cur0=50.3335, cur=56.9864, maker0=22.3588, maker=23.5008
+q at 1.0: cur0=40.2902, cur=58.793, maker0=23.0396, maker=23.7784
+q at 1.02: cur0=29.7716, cur=57.9472, maker0=23.6846, maker=23.6846
+q at 1.04: cur0=18.118, cur=57.6704, maker0=17.8863, maker=23.946
+q at 1.06: cur0=5.94364, cur=58.8319, maker0=5.78402, maker=23.8508
+q at 1.08: cur0=-6.74545, cur=50.9507, maker0=-6.80215, maker=24.0978
+q at 1.1: cur0=-13.3679, cur=41.6534, maker0=-13.3679, maker=24.0019
+grid returns to 1.0, tap -6.25: bus=1.11604, bus_b=1.12142, unit=1.15547
+# losses
+year losses q0: all=5511.54, line=764.74, mains=612.105, cables=588.848, units=1675.05, idle=1870.8
+at full power q0: mw=2.10098
+constant share q0: share=0.640298, all=4822.62
+loss of the mean q0: mwh=3798.85, w=22.0189, pv=12.3696
+year losses pf95: all=5763.69, line=832.285, mains=663.276, cables=609.68, units=1747.15, idle=1911.3
+at full power pf95: mw=2.24751
+constant share pf95: share=0.640298, all=5104.8
+loss of the mean pf95: mwh=4009.95, w=22.0189, pv=12.3696
+by hand: ch25=5608.74, model=3292.64
+# nose
+nose 900: mw=194.563, v=0.847613, at100=0.993421
+ten Mvar 900: poc=1.06869, bus=2.10612, unit=2.55392
+nose 300: mw=112.452, v=0.827617, at100=0.916294
+ten Mvar 300: poc=3.60255, bus=4.61596, unit=5.01126
+# one_out
+one transformer pf 0.95: mw=59.5172, q=19.5623, s132=63.0007, s33=66.0097, units_q=29.1048, bus=1.05413
+one transformer, 33 kV side, pf 0.95: mw=56.9464, units=57.912, bus=1.0515, tap=0, hours=1872, year=226.741
+one transformer pf 1.0: mw=62.7641, q=3.48948e-09, s132=62.9993, s33=63.7803, units_q=9.64009, bus=1.01551
+one transformer, 33 kV side, pf 1.0: mw=62.0139, units=63.0276, bus=1.01522, tap=0, hours=909, year=158.7
+line out: mean=33.7651, faults=17.1635, day_mean=810.362, calm=75.7311, calm_day=325, median=708.205
+feeder out: ws3=24.3375
+# short_circuit
+33 kV 900 c 1.0 open: grid=5.50527, conv=1.16432, total=6.66959
+33 kV 900 c 1.0 closed: grid=7.86112, conv=2.32865, total=10.1898
+33 kV 900 c 1.1 open: grid=6.0558, conv=1.16432, total=7.22012
+33 kV 900 c 1.1 closed: grid=8.64724, conv=2.32865, total=10.9759
+132 kV 900: grid=3.93648, duty=4.91229
+33 kV 1500 c 1.0 open: grid=6.40038, conv=1.16432, total=7.5647
+33 kV 1500 c 1.0 closed: grid=9.82271, conv=2.32865, total=12.1514
+33 kV 1500 c 1.1 open: grid=7.04042, conv=1.16432, total=8.20474
+33 kV 1500 c 1.1 closed: grid=10.805, conv=2.32865, total=13.1336
+132 kV 1500: grid=6.5608, duty=7.79904
+peak: xr=13.3514, kappa=1.80278, ip=20.9182, x=0.27335
+growth 0: s=1500, ka132=7.79904, ka33=8.20474
+growth 10: s=1828.49, ka132=9.3795, ka33=8.52735
+growth 25: s=2460.91, ka132=12.4222, ka33=8.94577
+# earth_fault
+earth fault 900 with 0 stars: ka=2.84121, three=3.41935, neutral=0
+earth fault 900 with 1 stars: ka=3.69619, three=3.41935, neutral=1.92978
+earth fault 900 with 2 stars: ka=4.08955, three=3.41935, neutral=2.80834
+earth fault 1500 with 0 stars: ka=4.22715, three=5.24448, neutral=0
+earth fault 1500 with 1 stars: ka=5.2709, three=5.24448, neutral=2.27534
+earth fault 1500 with 2 stars: ka=5.85414, three=5.24448, neutral=3.53433
+# distance
+relay 900 at 0.5: grid=3584.5, own=582.162, ratio=6.15723, r_seen=14.3145, z_seen=14.8054, z_true=1.47414, z_line=2.94829, other=3.08982
+relay 900 at 0.8: grid=3740.04, own=582.162, ratio=6.4244, r_seen=14.8488, z_seen=15.6899, z_true=2.35863, z_line=2.94829, other=2.5442
+relay 1500 at 0.5: grid=5643.93, own=582.162, ratio=9.69478, r_seen=21.3896, z_seen=21.8587, z_true=1.47414, z_line=2.94829, other=2.98489
+relay 1500 at 0.8: grid=6039.53, own=582.162, ratio=10.3743, r_seen=22.7487, z_seen=23.5349, z_true=2.35863, z_line=2.94829, other=2.42877
+plant current of load: ratio=1.33096
+# ride_through
+ride 1500 dip 0.2 k 0.0: u=0.190618, q=0, p=25.3425, peak=1.00712, back=0
+ride 1500 dip 0.2 k 2.0: u=0.28741, q=38.2757, p=0.125326, peak=1.08795, back=0.391
+ride 1500 dip 0.2 k 2.5: u=0.28741, q=38.2757, p=0.125326, peak=1.08795, back=0.391
+ride 1500 dip 0.5 k 0.0: u=0.503198, q=0, p=66.8995, peak=1.00712, back=0
+ride 1500 dip 0.5 k 2.0: u=0.572937, q=59.1992, p=47.9211, peak=1.07417, back=0
+ride 1500 dip 0.5 k 2.5: u=0.585986, q=73.3738, p=25.8554, peak=1.08635, back=0.282
+ride 900 dip 0.2 k 0.0: u=0.161285, q=0, p=21.4422, peak=1.01362, back=0
+ride 900 dip 0.2 k 2.0: u=0.343898, q=45.8097, p=0.149029, peak=1.14552, back=0.391
+ride 900 dip 0.2 k 2.5: u=0.343898, q=45.8097, p=0.149029, peak=1.14552, back=0.391
+ride 900 dip 0.5 k 0.0: u=0.502583, q=0, p=66.8165, peak=1.01362, back=0
+ride 900 dip 0.5 k 2.0: u=0.612394, q=57.4329, p=57.6513, peak=1.11628, back=0
+ride 900 dip 0.5 k 2.5: u=0.631707, q=70.3676, p=45.5886, peak=1.13359, back=0.201
+envelope: least=0.16115
+# frequency
+freq small plant trips none: nadir=49.0441, rocof=-0.405842, hand=-0.416667
+freq small loses generation none: nadir=48.5661, rocof=-0.608763, hand=-0.625
+freq small loses generation plant full: nadir=48.5661, rocof=-0.608763, hand=-0.625
+freq small loses generation held 10: nadir=48.649, rocof=-0.608513, hand=-0.625
+freq small loses generation battery 20: nadir=48.7433, rocof=-0.608282, hand=-0.625
+freq small loses load none: top=51.4339, mw=0
+freq small loses load plant full: top=51.135, mw=-48.1208
+freq large plant trips none: nadir=49.9123, rocof=-0.0307897, hand=-0.03125
+freq large loses generation none: nadir=49.1233, rocof=-0.307897, hand=-0.3125
+freq large loses generation plant full: nadir=49.1233, rocof=-0.307897, hand=-0.3125
+freq large loses generation held 10: nadir=49.1308, rocof=-0.307897, hand=-0.3125
+freq large loses generation battery 20: nadir=49.1389, rocof=-0.307897, hand=-0.3125
+freq large loses load none: top=50.8767, mw=0
+freq large loses load plant full: top=50.8564, mw=-34.9097
+droop at 50.1: mw=0
+droop at 50.3: mw=5.5
+droop at 50.5: mw=16.5
+# voltage_loop
+v loop 900 tuned: gain=1, overshoot=0, settle=1.836, final=-2.1733e-05, q=2.1733e-07
+v loop 300 same: gain=3, overshoot=25.7925, settle=1.356, final=-4.11914e-05, q=4.11914e-07
+v loop 300 retuned: gain=1, overshoot=0, settle=1.836, final=-2.1733e-05, q=2.1733e-07
+v loop 200 same: gain=4.5, overshoot=49.8507, settle=2.344, final=-0.00204704, q=2.04704e-05
+v loop 120 same: gain=7.5, overshoot=92.4017, settle=6.996, final=-0.191126, q=0.00191126
+margin gain 1.0: w=0.987991, deg=73.0813
+margin gain 3.0: w=2.74782, deg=44.033
+margin gain 4.5: w=3.83178, deg=27.3108
+margin gain 7.5: w=5.55279, deg=2.87653
+slope 0.02 on 900: u=0.982353, q=29.1176
+slope 0.02 on 1500: u=0.972, q=33
+slope 0.04 on 900: u=0.973913, q=21.5217
+slope 0.04 on 1500: u=0.967742, q=26.6129
+slope 0.08 on 900: u=0.965714, q=14.1429
+slope 0.08 on 1500: u=0.960784, q=16.1765
+# islanding
+load window: lo=-0.173554, hi=0.384083, load_lo=16.3862, load_hi=51.8316, load_mean=27.9884
+blind hours: hours=1482, share=16.9178, within5=291
+reactive window qf 1: at49=0.0412328, at51=-0.0388312
+channel 0.99: out=87.6, blind=14.82
+channel 0.999: out=8.76, blind=1.482
+channel 0.999999: out=0.00876, blind=0.001482
+drift: deg03=32.4, deg05=90, deg1=360
+# dispatch
+dispatch: inside2=112, ramp_only=108
+return: ramp_min=8, wait=1, lost=6.66667
+gust 0.35 set 100: peak=100.346, over=1.8, hand=100.525
+gust 0.35 set 99: peak=99.345, over=0, hand=99.525
+gust 0.35 set 98: peak=98.344, over=0, hand=98.525
+gust 2.00 set 100: peak=101.96, over=2.74, hand=103
+gust 2.00 set 99: peak=100.96, over=0.76, hand=102
+gust 2.00 set 98: peak=99.96, over=0, hand=101
+margin 99.5: mwh=41.2756, hours=85
+margin 99.0: mwh=85.8174, hours=91
+margin 98.0: mwh=189.986, hours=115
+latency: total=2
+signals: values=431.6, day_gb=0.298322
+# predictions
+predict low +1: p=20, q=37.478, u_lo=1.06391, u_hi=1.06654
+predict low -1: p=20, q=-43.2727, u_lo=0.932516, u_hi=0.93354
+predict half +1: p=55, q=33.6028, u_lo=1.06633, u_hi=1.07022
+predict half -1: p=55, q=-48.3688, u_lo=0.934981, u_hi=0.935942
+predict full +1: p=100, q=23.0396, u_lo=1.06513, u_hi=1.07162
+predict full -1: p=100.002, q=-56.5372, u_lo=0.935732, u_hi=0.946506
+tap two steps: bus=0.983316, wrong=0.957329, diff=2.59868, poc=0.0906152
+model against record, before: me=0.00110149, mae=0.00755809, mxe=0.023848
+model against record, during: me=-0.0267786, mae=0.0292055, mxe=0.109986
+model against record, after: me=0.0125259, mae=0.0194881, mxe=0.254051
+# strength
+wscr 900: alone=9, together=3.49688, with50=2.93008, escr=8.944
+wscr 1500: alone=15, together=5.82812, with50=4.88347, escr=14.944
+places 900: poc=8.9958, bus=5.71999, bus_mva=314.6, unit=13.6247, unit_mva=68.1233
+units together 900: mva=234.535, ratio=4.26427
+places 1500: poc=14.9957, bus=6.64427, bus_mva=365.435, unit=14.0511, unit_mva=70.2556
+units together 1500: mva=261.778, ratio=4.75961
+# forming
+jump 10: x15=1.16208, x30=0.581038
+jump 20: x15=2.31531, x30=1.15765
+jump 40: x15=4.56027, x30=2.28013
+low fault: grid=9.6225, island=0.216506
+slip 0.05: deg_s=18, window=1.11111, travel=1.44
+slip 0.1: deg_s=36, window=0.555556, travel=2.88
+slip 0.2: deg_s=72, window=0.277778, travel=5.76
+close at 5: pu=0.435779, mw=8.71557
+close at 10: pu=0.868241, mw=17.3648
+close at 20: pu=1.7101, mw=34.202
+# envelope
+envelope 0: current=60.1304, maker=38.0689, absorb=-42.4992, battery=43.8643, need=0
+envelope 20: current=57.5813, maker=37.478, absorb=-43.2727, battery=43.281, need=6.574
+envelope 40: current=54.4263, maker=35.7108, absorb=-45.5914, battery=41.5396, need=13.148
+envelope 60: current=50.628, maker=32.7488, absorb=-49.4977, battery=38.6225, need=19.722
+envelope 80: current=46.1571, maker=28.5602, absorb=-55.0661, battery=34.4993, need=26.296
+envelope 100: current=40.2902, maker=23.0396, absorb=-56.5372, battery=29.0689, need=32.87
+battery share 0: q=19.3649
+battery share 5: q=17.3205
+battery share 10: q=13.2288
+battery share 15: q=0
+battery share 20: q=0
+# fight
+two controllers follow: plant=4.5, units=0, v=1, u=1.0195
+two controllers slope: plant=6.45, units=-1.95, v=1, u=1.0195
+two controllers integral: plant=33, units=-33, v=0.995, u=1.01
+# night
+night all on: q=0.461605, p=-0.21332, bus=1.00096
+night cost: hours=710, kw=363, mwh=257.73
+night most: q=38.0689, u=1.06318
+night charging: p=-20.4508, q=-1.42291, bus=0.991343
+# locus
+locus 13th, 4 units: least=8.81177, at_s=900, most=33.5429, most_s=1250, most_xr=12, nominal=12.9765
+# money
+charge shallow: capex=4380, yearly=463.45, per_mwh=1.57048
+charge deep: capex=6780, yearly=717.395, per_mwh=2.43102
+way 132 radial: amps=437.387, full=0.486226, year=755.085
+way three 33 kV: amps=583.182, full=2.20386, year=3422.48
+squared hours: f=1552.95, i=437.387
+schedule: months=12.5, critical=request > network model > steady studies > RMS studies > EMT studies > report > review, emt_slack=2.5, late=13
+# studio
+studio today derate 1.0: q0.9=22.6569, q0.95=23.639, q1.0=23.7784, q1.05=23.8982, tap0.9=-10, tap0.95=-7.5, tap1.0=-2.5, tap1.05=2.5, least=22.6569, s1=53.2839
+studio today derate 0.9: q0.9=21.8307, q0.95=23.639, q1.0=23.7784, q1.05=23.8982, tap0.9=-10, tap0.95=-7.5, tap1.0=-2.5, tap1.05=2.5, least=21.8307, s1=53.2839
+studio written 0.45 derate 1.0: q0.9=35.8979, q0.95=36.1098, q1.0=36.2923, q1.05=36.4511, tap0.9=-10, tap0.95=-5, tap1.0=0, tap1.05=5, least=35.8979, s1=55.0912
+studio written 0.45 derate 0.9: q0.9=29.3495, q0.95=32.056, q1.0=32.3375, q1.05=32.1705, tap0.9=-10, tap0.95=-6.25, tap1.0=-1.25, tap1.05=3.75, least=29.3495, s1=54.1825
+studio written 0.50 derate 1.0: q0.9=40.8271, q0.95=41.0652, q1.0=41.2713, q1.05=41.4513, tap0.9=-8.75, tap0.95=-3.75, tap1.0=1.25, tap1.05=6.25, least=40.8271, s1=55.9778
+studio written 0.50 derate 0.9: q0.9=32.3695, q0.95=32.3, q1.0=33.0945, q1.05=34.0737, tap0.9=-10, tap0.95=-5, tap1.0=-1.25, tap1.05=3.75, least=32.3, s1=54.2201
+studio written 0.55 derate 1.0: q0.9=46.0981, q0.95=46.3415, q1.0=46.5523, q1.05=46.7364, tap0.9=-8.75, tap0.95=-3.75, tap1.0=1.25, tap1.05=6.25, least=46.0981, s1=57.0471
+studio written 0.55 derate 0.9: q0.9=35.3315, q0.95=35.2627, q1.0=35.2017, q1.05=35.1479, tap0.9=-10, tap0.95=-5, tap1.0=0, tap1.05=5, least=35.1479, s1=54.3058
+studio bank 2x4 derate 1.0: q0.9=31.0818, q0.95=31.8778, q1.0=32.0112, q1.05=32.1261, tap0.9=-10, tap0.95=-6.25, tap1.0=-1.25, tap1.05=3.75, least=31.0818, s1=54.401
+studio bank 2x4 derate 0.9: q0.9=31.0818, q0.95=31.8778, q1.0=32.0112, q1.05=32.1261, tap0.9=-10, tap0.95=-6.25, tap1.0=-1.25, tap1.05=3.75, least=31.0818, s1=54.401
+studio bank 2x5 derate 1.0: q0.9=33.2113, q0.95=34.0577, q1.0=34.1844, q1.05=34.2937, tap0.9=-10, tap0.95=-6.25, tap1.0=-1.25, tap1.05=3.75, least=33.2113, s1=54.7491
+studio bank 2x5 derate 0.9: q0.9=33.2113, q0.95=34.0577, q1.0=34.1844, q1.05=34.2937, tap0.9=-10, tap0.95=-6.25, tap1.0=-1.25, tap1.05=3.75, least=33.2113, s1=54.7491
+studio bank 2x5, one out derate 1.0: q0.9=27.9373, q0.95=28.6586, q1.0=28.8015, q1.05=28.9248, tap0.9=-10, tap0.95=-6.25, tap1.0=-1.25, tap1.05=3.75, least=27.9373, s1=54.7347
+studio bank 2x5, one out derate 0.9: q0.9=27.804, q0.95=28.6586, q1.0=28.8015, q1.05=28.9248, tap0.9=-10, tap0.95=-6.25, tap1.0=-1.25, tap1.05=3.75, least=27.804, s1=54.7347
+one bank out, power for pf 0.95: mw=92.1094, q=30.2749
+bank 2.0 damped: a5=1.9@11/900, a7=1.9@11/1000, a11=1.8@9/1500, a13=1.8@5/1500
+bank 2.0 plain: a5=1.7@11/900, a7=5.3@11/900, a11=35.9@1/1500, a13=3.4@0/1500
+bank 5.0 damped: a5=3.4@11/900, a7=1.0@8/1500, a11=0.8@10/1500, a13=0.8@6/1500
+bank 5.0 plain: a5=2.8@11/900, a7=35.1@4/1000, a11=1.1@0/1500, a13=0.6@0/1500
+bank step: poc=0.555556, bus=1.58932, amps=87.4773
+banks on at night, 1.05: bus=1.06236, without=1.05052, q=11.6661
+always at most 83.4: mwh=3495.6, ku=244.692
+always at most 84.6: mwh=3081.94, ku=215.736
+yearly cost: bank=52.9053, limit=58.1958

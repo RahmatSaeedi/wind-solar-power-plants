@@ -1,0 +1,11 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, ln/.style={draw=cInk, line width=0.9pt}]
+  \node[blk, minimum width=26mm, minimum height=15mm] (s) at (8.4,0) {پست نیروگاه}; \node[blkLoad, minimum width=26mm, minimum height=15mm] (g) at (-1.6,0) {نقطه اتصال};
+  \draw[ln] (s.west) -- (g.east); \draw[ln, fill=white] (2.6,-0.17) rectangle (4.2,0.17);
+  \node[note, text=cInk, anchor=south] at (3.4,0.25) {خط $7.06\,\text{km}$}; \node[note, text=cInk, anchor=north] at (3.4,-0.3) {تلفات $0.49\,\text{MW}$\\مصرف راکتیو $1.27\,\text{Mvar}$};
+  \draw[flow] (7.0,1.15) -- (0.0,1.15); \node[note, text=cInk, anchor=south] at (3.5,1.2) {جهت توان};
+  \node[note, text=cInk, anchor=north] at (8.4,-0.85) {$100.00\,\text{MW}$}; \node[note, text=cInk, anchor=north] at (-1.6,-0.85) {$99.51\,\text{MW}$};
+\end{tikzpicture}}
+\end{document}

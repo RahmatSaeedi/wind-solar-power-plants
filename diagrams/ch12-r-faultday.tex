@@ -1,0 +1,19 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=68mm, xmin=4, xmax=21, ymin=-40, ymax=1250, clip=true, unbounded coords=jump,
+      xtick={6,9,...,21}, xlabel={ساعت ثبت‌کننده}, ylabel={تابش افقی ($\text{W/m}^2$)}]
+    \addplot[sLimit] table[x=h, y=clear, col sep=comma] {data/ch12-faultday.csv};
+    \addplot[sPV, solid] table[x=h, y=meas, col sep=comma] {data/ch12-faultday.csv};
+    \draw[<->, cInk, line width=0.7pt] (axis cs:7.0,400) -- (axis cs:8.05,400);
+    \node[note, text=cInk, anchor=east] at (axis cs:6.95,430) {یک ساعت};
+    \node[note, text=cInk, anchor=west] at (axis cs:11.9,1190) {پرش};
+    \node[note, text=cInk, anchor=west] at (axis cs:15.3,880) {شکاف};
+    \node[note, text=cInk, anchor=west] at (axis cs:7.6,150) {سایه دکل};
+    \draw[cInkB, line width=0.4pt] (axis cs:7.65,140) -- (axis cs:6.22,45);
+    \node[note, text=cInk, anchor=north] at (axis cs:12.4,700) {پس از غبار: $3$ درصد کمتر};
+    \draw[cInkB, line width=0.4pt] (axis cs:13.2,700) -- (axis cs:14.0,930);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

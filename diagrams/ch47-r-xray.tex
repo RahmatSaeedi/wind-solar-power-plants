@@ -1,0 +1,20 @@
+% Chapter 47 (rewrite 2026-12) - a tight crack in a radiograph and in ultrasound
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\a in {0/0,7.6/22}{
+    \draw[cInkB, fill=cFill, line width=0.7pt] (\x,0) rectangle (\x+5.4,2.2);
+    \foreach \k in {0.6,1.3,...,5.0} \draw[flow, draw=cMuted, line width=0.5pt] (\x+\k,3.3) -- (\x+\k,2.3);
+    \draw[cInk, line width=2pt] (\x,-0.55) -- (\x+5.4,-0.55);
+    \begin{scope}[shift={(\x+2.7,1.1)}, rotate=-\a]\fill[cLoss] (-0.05,-0.75) rectangle (0.05,0.75);\end{scope}}
+  \fill[white] (2.58,-0.65) rectangle (2.82,-0.45);
+  \begin{scope}[note/.append style={font=\normalsize}]
+  \node[note, text=cInk] at (2.7,4.15) {ترک هم‌راستا با پرتو\\راه در ترک: $5\ \text{mm}$، $10\,\%$ ورق};
+  \node[note, text=cInk] at (10.3,4.15) {ترک کج، $10^\circ$\\راه در ترک: $0.29\ \text{mm}$، $0.6\,\%$ ورق};
+  \node[note] at (2.7,-1.0) {سایه‌ای باریک روی فیلم}; \node[note] at (10.3,-1.0) {روی فیلم چیزی دیده نمی‌شود};
+  \end{scope}
+  \draw[flow, draw=cWind] (12.7,2.35) -- (10.65,1.35);
+  \draw[flow, draw=cWind, dash pattern=on 3pt off 2pt] (10.62,1.2) -- (12.85,2.2);
+  \node[note, text=cWind, anchor=west] at (12.85,2.75) {فراصوت\\برمی‌گردد};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+% Chapter 11 - opening: the rotor from the front (blades to scale, 5 % of the disc) and the same
+% blade area gathered in one small disc.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cWind!10] (0,0) circle (3);
+  \draw[cWind, line width=0.7pt] (0,0) circle (3);
+  \foreach \ang in {90,210,330}{
+    \begin{scope}[rotate=\ang]
+      \fill[cInkB] (0.1,-0.05) -- (0.25,-0.05) -- (0.55,-0.06) -- (1.5,-0.05) -- (2.4,-0.03) -- (3,-0.012)
+        -- (3,0.030) -- (2.4,0.092) -- (1.5,0.142) -- (0.55,0.132) -- (0.25,0.05) -- (0.1,0.05) -- cycle;
+    \end{scope}}
+  \fill[cInkB] (0,0) circle (0.13);
+  \draw[cInkB, line width=1.6pt] (0,-0.1) -- (0,-4);
+  \draw[cRule, line width=0.8pt] (-3.4,-4) -- (10.4,-4);
+  \draw[dimline] (3.35,-3) -- node[note, fill=white, inner sep=1pt, rotate=90] {$150\ \text{m}$} (3.35,3);
+  \node[note, text=cInk] at (0,3.45) {روتور از روبه‌رو};
+  \begin{scope}[xshift=7.3cm]
+    \draw[cWind, line width=0.7pt, fill=cWind!10] (0,0) circle (3);
+    \fill[cInkB] (0,0) circle (0.67);
+    \node[note, text=cInk] at (0,3.45) {همان دایره؛ سطح سه پره یکجا};
+    \node[note, text=cInk] at (0,1.35) {پره‌ها: ۵ درصد سطح};
+    \node[note, text=cInk] at (0,-1.7) {بقیه خالی است};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

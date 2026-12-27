@@ -1,0 +1,14 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=60mm, xlabel={آنچه رخ داد منهای پیش‌بینی (MW)}, ylabel={جریمه (MW)}, xmin=-20, xmax=20, ymin=0, ymax=19,
+      xtick={-20,-10,0,10,20}, ytick={0,5,10,15}]
+    \addplot[sWind, domain=-20:0, samples=2] {-0.1*x}; \addplot[sWind, domain=0:20, samples=2] {0.9*x};
+    \addplot[sLoad, domain=-20:0, samples=2] {-0.5*x}; \addplot[sLoad, domain=0:20, samples=2] {0.5*x};
+    \node[text=cInk, anchor=east, font=\footnotesize] at (axis cs:15,15) {سطح $0.9$: شیب $0.9$};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:13.5,5.2) {سطح $0.5$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:-13,2.0) {سطح $0.9$: شیب $0.1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

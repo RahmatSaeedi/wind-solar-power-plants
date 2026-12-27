@@ -1,0 +1,11 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=60mm, xmin=0, xmax=480, ymin=-8, ymax=150, xtick={0,60,...,480}, ytick={0,20,...,140}, xlabel={زمان (s)}, ylabel={سقف صادرات (MW)}]
+    \addplot[sLoss, const plot] coordinates {(0,100) (60,80) (120,140) (180,40) (240,95) (300,60) (360,80) (420,0) (480,0)}; \addlegendentry{پیام رسیده}
+    \addplot[sInk, const plot] coordinates {(0,100) (60,80) (120,80) (180,40) (240,40) (300,60) (360,60) (420,60) (480,60)}; \addlegendentry{سقف برقرار}
+    \node[note, text=cInk, anchor=south] at (axis cs:150,140) {بیرون از گستره}; \node[note, text=cInk, fill=white, inner sep=1pt] at (axis cs:210,30) {کاهش: اجرا}; \node[note, text=cInk, anchor=south] at (axis cs:270,95) {منتظر تأیید}; \node[note, text=cInk, anchor=south] at (axis cs:390,80) {جمع از حد گذشت}; \node[note, text=cInk, anchor=south] at (axis cs:450,1) {پیام کهنه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

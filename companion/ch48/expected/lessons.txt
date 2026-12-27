@@ -1,0 +1,142 @@
+# scene
+scene: ma=17.538, first=101.54, hi=118.18, now=100
+night: ma=5.1692, shown=8.6364
+line: slope=0.90909, zero=9.0909
+year: mean=33.692, mean_shown=39.72, gwh=347.95, over=17.892
+# stations
+fault ct: shown=33.333
+fault transducer: shown=100.65
+fault cable: ma=14.118, shown=72.206
+fault card: shown=100
+fault unit: shown=1e+05
+fault tag: shown=99.51
+# scale
+card 4 mA: right=-10, scene=0, studio=-10
+card 12 mA: right=55, scene=59.091, studio=50
+card 20 mA: right=120, scene=118.18, studio=110
+card limit: mw=0.17062
+# points
+points: turbines=576, inverters=360, panels=222, all=1158, seen=1129, left=29, share=97.496, inv=94.444, pan=95.946
+three points: injections=162, hours=4.5, base_with_battery=319
+# budgets
+coins: mean_square=2
+pyranometer: accuracy=15, temperature=10, drift=10, linearity=4, rss=21, worst=39
+power chain: card=0.17062, rss=0.38615, worst=0.77063, expanded=0.44589, no_card=0.4
+same sign: four=40, rss=20
+# interval
+family: worst=0.09, years=1.4444
+own: slope=0.04, e0=0.02, years=3.25
+bare: years=4.5
+# asfound
+as found: days=730, out=391.07, left=338.93, date=2026-06-28, mean=2.15
+step: days=730
+pr: end=0.79767, mean=0.80274, need=0.8224
+lab chain: u=0.5244, expanded=1.0488, ratio=1.4302
+# metering
+chain: rss=0.34641, worst=0.6, gwh=1.0224, ku=71.568, worst_ku=123.96
+one better: meter=0.3, all=0.17321
+meter at 5 %: err=0.46, limit=0.4, ok=False
+meter at 20 %: err=0.18, limit=0.2, ok=True
+meter at 100 %: err=0.12, limit=0.2, ok=True
+# checkmeter
+pair shared: usual=0.28284, proof=0.4, limit_day=65.714
+pair separate: usual=0.4899, proof=1.2, limit_day=137.14
+pair shared voltage: usual=0.4, proof=0.8, limit_day=101.43
+week: mean7=0.018898, base=0.0091287, three=0.062963, day=38.622
+false alarm: share_of_years=0.329
+simulated: hit=37, base_mean=-0.0037785
+# ct
+reversed: ratio=0.33333
+swapped: ratio=1.9478e-16
+cyclic: ratio=-0.78465, other=-0.21535
+day: mwh=808.6, shown=269.53, lost=539.07, ku=37.735
+# profile
+profile: gap=65.9, share=0.27384, each=10.983, mw=43.933, full=99.798, mean=8.0805
+top: quarter=25
+# power
+supply: amps=19.375
+units 2x10: all=20, one_lost=10, ok=False
+units 3x10: all=30, one_lost=20, ok=True
+units 2x20: all=40, one_lost=20, ok=True
+silent: alarmed=4.1096e-05, inspected=0.0025, ratio=60.833
+# cabinet
+cabinet: own=8.0808, day=58.081
+hours bare: peak=59.977, over50=425, over55=52
+hours shade: peak=51.205, over50=5, over55=0
+# bonding
+bond slow: bolt=2, limit=10, high=21
+bond fast: wire=100, braid=10
+# ports
+ports: missing=1, extra=2, changed=2, names=P7 P8 P9
+views: only_wired=HMI-3, only_drawn=HIST-2
+copper: fail=C2 C4, all=5
+# fibre
+link: e1310=1.4485, e1550=1.3562, over1310=0.1715, over1550=1.5038, v1310=ok, v1550=suspect
+light: left=70.795, db3=50.119, db10=10
+other link: e=1.708, m=1.78
+# start
+poe: total=77.1, port=91.6, four_cameras=61.6
+poe order: ptz_last=PTZ, ptz_first=AP CAM4, one=48, two=72, all=120
+start: core=3, clock=15, server=7, ring=7, gateway=9, historian=17, early=9
+wrong stamps: minutes=6
+# clocks
+order: relay=0, stop=10, stamp_late=24.8, stamp_early=-4.8
+utc: sun=15
+# tags
+tags: rows=6, found=4, names=POC.Q T05.WS MET1.POA TX1.OIL, scene_passes=True
+# registers
+known value: raw=1324, kv=132.4, wrong=13.24
+wind: kmh=28.8, shown_low=2.2222, selftest=11.88
+data flow: s=9
+deadband: share=18
+int16: top=32.767
+# pairs
+pairs: firmware=3, driver=2, all=6, tested=4
+three parts: all=12
+# digests
+digest: approved=28b51cfc, swapped=2fba87f9, swapped_sorted=28b51cfc, changed=4ed695df
+# backups
+backup: behind=95, today=12
+# cover
+cover: tests=5, ways=2, first=certificates + three points at the panel + comparison with the inverters' meters + clock comparison + count of intervals in the historian
+FAT: simulated=1158, real=39, share=96.742
+without three points: missed=card
+# extra
+loop L-102: cable=85.44, before=16.62, after=12.62
+loop L-104: cable=170.88, before=14.741, after=10.741
+loop top: ma=19.008
+dew: point=18.447, wall=15, inside_needed=22.894, wall_at_dew_inside=16.223
+balance: expected=295.15, gap=1.75, u=2.3271
+gust: chance1=0.05, chance2=0.0033333, stops1=0.2, stops2=0.4
+rotation: share=0.051282, away=0.41026, spares=2, yearly=1.2308
+tilt: one=0.014492
+antenna: plain=10.75, low=21.25
+# worked
+w level: i6=13.6, wrong=4.8, at4=0, at12=4, at20=8
+w second: right=3, i=12, shown=3, low=1, high=5
+# project
+HW inject 0: ma=4, shown=0
+HW inject 800: ma=12, shown=750
+HW inject 1600: ma=20, shown=1500
+HW noon: ma=14, shown=937.5, share=-6.25
+HW pr: shown=0.84267
+HW cert: sum=1.6, room=0.8, years=1.3333
+HW supply: amps=6.25, sum=10, one=5
+HW heat: own=9.0909, bare=59.091, shade=51.091, design=56.091
+HW fibre: e1310=2.655, e1550=2.486, o1310=0.145, o1550=0.614
+HW backup: behind=8
+# exercises
+x cross: x=0.75, mw=87.5
+x zero: at100=101.54, at0=9.2308
+x rss: two=0.5, three=0.5099
+x interval: y=3.5
+x found: day=400, left=200
+x chain: rss=0.86603, worst=1.5, mwh=346.41
+x heat: t=58.273, area=3.6364, shade=51.273
+x class: now=0.73485, meter=0.71414, both=0.34641
+x strap: wire=100, braid=10
+x fibre: e=3, over=1.1
+x low: need=15
+x pt: at4=-50, i=10
+x pair: four=16
+x meter: day=320

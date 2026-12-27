@@ -1,0 +1,14 @@
+% Chapter 2 (rewrite): one mean power, two reference powers. Mean = 97,304 MWh / 8760 h = 11.1 MW.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1.5mm, y=1mm]
+  \foreach \y/\r/\lab/\cf in {13/60/{مبنای ماژول: $60\,\text{MW}$}/0.185, 0/50/{مبنای اینورتر: $50\,\text{MW}$}/0.222} {
+    \draw[draw=cInkB, fill=cInk!6, line width=0.6pt] (0,\y) rectangle (\r,\y+8);
+    \draw[draw=cPV, fill=cPV!35, line width=0.8pt] (0,\y) rectangle (11.1,\y+8);
+    \node[text=cInk] at ({(\r+11.1)/2},\y+4) {\lab};
+    \node[text=cInk, anchor=west] at (\r+1.5,\y+4) {$CF=\cf$};
+  }
+  \draw[cPV, dashed, line width=0.8pt] (11.1,-3) -- (11.1,24);
+  \node[note, text=cInk, anchor=south] at (11.1,24) {توان میانگین سال، $11.1\,\text{MW}$، در هر دو یکی است};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ybar, bar width=6.5mm, width=118mm, height=62mm, ymin=0, ymax=1.18,
+      xtick={1,2,3}, xmin=0.4, xmax=3.6,
+      xticklabels={{نقطه اتصال، $132\ \text{kV}$},{شینه، $33\ \text{kV}$},{واحد، $0.6\ \text{kV}$}},
+      ylabel={ولتاژ باقی‌مانده، $\text{pu}$}, xtick style={draw=none},
+      nodes near coords, every node near coord/.append style={font=\footnotesize, text=cInk,
+      /pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill}]
+    \addplot[draw=cLoss, fill=cLoss!25] coordinates {(1,0.30) (2,0.68) (3,0.91)};
+    \addlegendentry{فاز $a$}
+    \addplot[draw=cLoad, fill=cLoad!25] coordinates {(1,1.00) (2,1.00) (3,0.91)};
+    \addlegendentry{فاز $b$}
+    \addplot[draw=cWind, fill=cWind!25] coordinates {(1,1.00) (2,0.68) (3,0.53)};
+    \addlegendentry{فاز $c$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

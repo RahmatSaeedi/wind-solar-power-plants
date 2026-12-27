@@ -1,39 +1,36 @@
-M77: road cut 20 m at 15 %: LS 2.07; bare 187 t/ha/yr, reinstated 37; proves
-    where sediment control goes; data: rain R, soil K; evidence: inspections
-    after storms
-M78: six friction-angle tests (test): mean 31.2 deg, characteristic 26.5 deg;
-    the design uses the cautious value; approved by the geotechnical engineer
-M79: construction water 87,460 m3 against 30,300 m3 from the wells (ch 29):
-    57,130 m3 from outside; one year of W-1 lowers the village well 0.38 m (ch
-    33); evidence: pumping test, meters
-M80: lock-in speed of the erected tower with nacelle, f 0.215 Hz, top 3.0 m:
-    3.2 m/s; without nacelle (0.45 Hz) 6.8 m/s - the bare tower is the risk;
-    evidence: erection sequence, dampers
-M81: zinc 85 um in moist silty sand at 3 um/yr: 28 years, short of 30;
-    evidence: soil tests and coating thickness records
-M82: wind on a blade's side (133 m2, Cd 1.2) at 15 m/s: 22.0 kN; the lift
-    plan's wind limit comes from the maker; evidence: anemometer at hook
-    height, signed lift plan
-M83: turbine campaign 159-177 days depending on the start month (ch 31); route
-    capacity sets the pace; evidence: route survey, permits, convoy log
-M84: 11 recordable injuries in 1,050,000 h: 2.10 per 200,000 h (90 % 1.18 -
-    3.47); a small sample ranks, it does not prove
-M85: clearance below the anchor with a 1.8 m lanyard: 6.35 m; evidence: anchor
-    certificate, rescue plan
-M86: oil fire 250 MW (test), radiant fraction 0.3: 12.5 kW/m2 at 22 m - why
-    spacings are tens of metres; values from the fire strategy and the
-    authority (U-105, U-110)
-M87: 180 m3 at 3,000 L/min: 60 min; about 31 % of simulated arrivals come
-    later (ch 32) - a placeholder the fire strategy decides
-M88: night noise at the camp 38.5 dB(A) against a placeholder 40 and a
-    background of 28: under the limit, clearly audible; evidence: compliance
-    survey with the background subtracted
-M89: raptor collisions about 4.8 a year; the layout waits for the survey
-    (U-113); evidence: survey, carcass search with searcher and persistence
-    trials
-M90: aquifer recharge 72,000 m3: operation takes 31 %, construction 112 % -
-    construction water comes from outside the aquifer
-M91: S0 footprint 12.2 g/kWh by hand (12.5 median of the Monte Carlo), S1
-    13.3: ranges overlap - reported with the boundary, not ranked
-M92: avoided at 0.5 t/MWh: 147,550 t a year - a claim with its counterfactual,
-    never added to the inventory, never guaranteed
+Part 6: numbers of the mastery test
+Q1 uplift: 4.6 MN
+Q1 weight dry: 34.0 MN
+Q1 e dry: 4.7 m
+Q1 area dry: 133 m2
+Q1 pressure dry: 255 kPa
+Q1 weight wet: 29.4 MN
+Q1 e wet: 5.4 m
+Q1 area wet: 108 m2
+Q1 pressure wet: 273 kPa
+Q2 rate: 48 m3/h
+Q2 hours: 10.4 h
+Q2 sound: 45.0 dB(A)
+Q2 three trucks: 30 min
+Q3 hours: 40000 h
+Q3 upper rate: 15
+Q4 hook load: 134 t
+Q4 use at 22 m: 84 %
+Q4 chart at 28 m: 117.5 t
+Q4 use at 28 m: 114 %
+Q6 duration: 56 min
+Q6 missing time: 14 min
+Q6 missing water: 26 m3
+Q6 runoff: 110 m3
+Q6 runoff 70: 131 m3
+Q7 wells: 23,328 m3
+Q7 missing: 21,672 m3
+Q7 with half the dust water: 7,672 m3
+Q7 a day: 26 m3
+Q7 share mean year: 114 %
+Q7 share dry year: 228 %
+Q8 more carbon: 152 t
+Q8 more energy: 30 GWh
+Q8 of the addition: 5.1 g/kWh
+Q8 plant before: 11.6 g/kWh
+Q8 plant after: 11.3 g/kWh

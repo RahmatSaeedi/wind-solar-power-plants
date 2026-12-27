@@ -1,0 +1,14 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=115mm, height=62mm, xmin=-12, xmax=57, ymin=0, ymax=23, xtick={-10,0,10,25,45,55}, ytick={0,5,10,15,20},
+      xlabel={دمای سلول، $^\circ\text{C}$}, ylabel={توان مجاز باتری، $\text{MW}$}]
+    \addplot[sLoad, mark=*, mark size=1.4pt] table[x=t, y=d, col sep=comma] {data/ch19-r-power.csv};
+    \addlegendentry{تخلیه}
+    \addplot[sBESS, mark=square*, mark size=1.4pt, mark options={solid}] table[x=t, y=c, col sep=comma] {data/ch19-r-power.csv};
+    \addlegendentry{شارژ}
+    \node[note, text=cInk] at (axis cs:27,21.6) {حد مبدل: $20\ \text{MW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

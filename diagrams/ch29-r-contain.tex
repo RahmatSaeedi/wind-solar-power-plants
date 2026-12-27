@@ -1,0 +1,18 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=1.1pt, fill=cFill] (0,0) -- (0,1.5) -- (0.2,1.5) -- (0.2,0.2) -- (4.0,0.2) -- (4.0,1.5) -- (4.2,1.5) -- (4.2,0) -- cycle;
+  \fill[cLoss!22] (0.2,0.2) rectangle (4.0,0.9);
+  \node[blkWarn, minimum width=17mm, minimum height=9mm] at (2.1,1.55) {ترانسفورماتور};
+  \node[note, text=cInk] at (2.1,0.55) {روغن، باران، آب آتش‌نشانی};
+    \node[blk, minimum height=11mm, text width=19mm, align=center] (s) at (7.0,0.5) {جداکننده روغن};
+  \draw[flow] (4.2,0.5) -- node[note, above, text=cInk] {دریچه} (s.west);
+  \draw[flow] (s.east) -- (9.3,0.5);
+  \draw[cInk, line width=1.1pt] (9.3,1.1) -- (9.3,0) -- (12.0,0) -- (12.0,1.1);
+  \fill[cWind!22] (9.32,0.02) rectangle (11.98,0.75);
+  \node[note, text=cInk] at (10.65,0.38) {حوضچه آب‌بند};
+  \draw[flowinfo] (10.65,1.0) -- (10.65,1.9);
+  \node[note, text=cInk, anchor=south] at (10.65,1.9) {آزمایش، سپس رها یا حمل};
+\end{tikzpicture}}
+\end{document}

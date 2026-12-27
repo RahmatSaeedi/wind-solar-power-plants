@@ -1,0 +1,16 @@
+% Chapter 40 (rewrite 2026-12) - failures of the pilot against hours
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=118mm, height=68mm, ymin=0, ymax=10.5, xmin=0, xmax=2150,
+    ylabel={تعداد خرابی تا این لحظه}, xlabel={ساعت کار آزمایشی}]
+  \addplot[sWind, const plot, mark=*, mark size=1.6pt] table[col sep=comma, x=t, y=n] {data/ch40-r-growth.csv};
+  \addplot[sPV] table[col sep=comma, x=t, y=n] {data/ch40-r-growthfit.csv};
+  \addplot[sLimit, domain=0:2000] {9*x/2000};
+  \node[note, anchor=west, text=cInk] at (axis cs:900,3.0) {اگر نرخ ثابت بود};
+  \node[note, anchor=east, text=cInk] at (axis cs:900,8.2) {شمارش واقعی};
+  \draw[flowinfo] (axis cs:1420,4.9) -- (axis cs:1060,6.15);
+  \node[note, anchor=west, text=cInk] at (axis cs:1300,4.4) {مدل، نمای $0.58$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Chapter 11 - ice-throw rule distance and what stands near one turbine (teaching distances).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cLoss!10] (0,0) rectangle (6,1.9);
+  \draw[cInk, line width=0.9pt] (0,0) -- (10.6,0);
+  \draw[cInk, line width=2pt] (0,0) -- (0,1.6);
+  \draw[cWind, line width=2.2pt] (0,1.6) -- (0,2.8) (0,1.6) -- (1.03,1.0) (0,1.6) -- (-1.03,1.0);
+  \draw[cLoss, dashed, line width=1.1pt] (6,0) -- (6,2.1);
+  \draw[->, cLoss, line width=1pt] (0.15,2.7) .. controls (2.5,3.0) and (4.0,1.8) .. (4.6,0.1);
+  \node[note, text=cInk, anchor=south west] at (3.5,2.1) {تکه یخ};
+  \fill[cPV] (4.8,0) rectangle (5.0,0.35) (5.2,0) rectangle (5.4,0.35) (5.6,0) rectangle (5.8,0.35);
+  \node[note, text=cInk, anchor=south] at (5.3,0.4) {ردیف ماژول};
+  \draw[cInkB, line width=4pt] (2.0,0.03) -- (2.7,0.03);
+  \node[note, text=cInk, anchor=south] at (2.35,0.15) {جاده};
+  \draw[fill=cInkB!30, draw=cInk] (9.4,0) rectangle (9.9,0.5);
+  \draw[fill=cInkB!50, draw=cInk] (9.3,0.5) -- (9.65,0.9) -- (10.0,0.5) -- cycle;
+  \node[note, text=cInk, anchor=south] at (9.65,0.95) {خانه};
+  \draw[dimline] (0,-0.5) -- node[note, fill=white, inner sep=2pt] {$375\ \text{m}$} (6,-0.5);
+  \draw[dimline] (0,-1.1) -- node[note, fill=white, inner sep=2pt] {$600\ \text{m}$} (9.65,-1.1);
+\end{tikzpicture}}
+\end{document}

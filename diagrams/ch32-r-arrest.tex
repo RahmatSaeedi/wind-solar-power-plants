@@ -1,0 +1,21 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ps/.style={line width=1.4pt, cInk, line cap=round}, rp/.style={line width=1.3pt, cWind}}
+  % left picture: arrest; right picture: restraint (read from the right)
+  \foreach \x in {0,8.2} {\draw[draw=cInkB, fill=cRule!60] (\x,0) rectangle (\x+3.6,-0.35); \draw[draw=cInkB, fill=cRule!60] (\x+0.1,-0.35) rectangle (\x+0.35,-4.2); \draw[line width=1.2pt, cInkB] (\x-1.9,-4.2) -- (\x+3.9,-4.2);}
+  % restraint: person on the platform, short lanyard
+  \fill[cInk] (11.6,0.9) circle (2.4pt); \node[note, text=cInk, anchor=south] at (11.4,1.35) {نقطه اتصال};
+  \draw[ps] (9.6,0) -- (9.75,0.5) -- (9.9,0) (9.75,0.5) -- (9.75,1.05) (9.5,0.65) -- (9.75,0.9) -- (10.0,0.65); \draw[ps, fill=white] (9.75,1.22) circle (0.15);
+  \draw[rp] (9.78,0.85) -- (11.6,0.9);
+  \draw[dimline] (8.2,-0.65) -- (9.6,-0.65); \node[note, text=cInk, anchor=west, text width=26mm] at (8.75,-1.2) {فرد به لبه نمی‌رسد};
+  % arrest: person hanging below the edge
+  \fill[cInk] (3.2,0.9) circle (2.4pt); \node[note, text=cInk, anchor=south] at (3.0,1.35) {نقطه اتصال};
+  \draw[rp] (3.2,0.9) -- (0,0.02) -- (-0.55,-1.35);
+  \draw[ps] (-0.75,-2.35) -- (-0.6,-1.85) -- (-0.45,-2.35) (-0.6,-1.85) -- (-0.55,-1.35) (-0.85,-1.75) -- (-0.57,-1.5) -- (-0.28,-1.75); \draw[ps, fill=white] (-0.55,-1.15) circle (0.15);
+  \draw[dimline] (-1.4,-2.4) -- (-1.4,-4.2); \node[note, text=cInk, anchor=west, text width=30mm] at (0.6,-3.2) {فاصله‌ای که باید تا زمین بماند};
+  \draw[flowinfo] (0.55,-3.2) -- (-1.3,-3.2);
+  \node[note, text=cInk, font=\small\bfseries] at (10,-4.75) {بازداشتن از سقوط}; \node[note, text=cInk, font=\small\bfseries] at (1.2,-4.75) {مهار سقوط};
+\end{tikzpicture}}
+\end{document}

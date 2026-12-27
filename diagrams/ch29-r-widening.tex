@@ -1,0 +1,27 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=88mm]
+    \draw[cInkB, line width=1pt] (30:5) arc[start angle=30, end angle=150, radius=5];
+    \draw[cInk, line width=2.6pt] (-2.8,4.142) -- (2.8,4.142);
+    \draw[cInk, densely dashed, line width=0.7pt] (0,0) -- (2.8,4.142) node[pos=0.45, right, note, text=cInk] {$R$};
+    \draw[cInk, densely dashed, line width=0.7pt] (0,0) -- (0,4.142) node[pos=0.45, left, note, text=cInk] {$R-w$};
+    \draw[cLoss, line width=2pt] (0,4.142) -- (0,5);
+    \node[note, text=cInk, anchor=west] at (0.05,4.62) {$w$};
+    \node[note, text=cInk, anchor=north] at (1.35,4.05) {$\ell/2$};
+    \fill[cInk] (0,0) circle[radius=2pt];
+    \node[note, text=cInk, anchor=north] at (0,-0.2) {چرخ عقب فرمان‌پذیر};
+  \end{scope}
+  \draw[cInkB, line width=1pt] (15:5) arc[start angle=15, end angle=125, radius=5];
+  \draw[cWind, densely dashed, line width=1pt] (5:3) arc[start angle=5, end angle=150, radius=3];
+  \draw[cInk, line width=2.6pt] (0,3) -- (4,3);
+  \draw[cInk, densely dashed, line width=0.7pt] (0,0) -- (4,3) node[pos=0.5, below right, note, text=cInk] {$R$};
+  \draw[cInk, densely dashed, line width=0.7pt] (0,0) -- (0,3) node[pos=0.45, left, note, text=cInk] {$R-w$};
+  \draw[cLoss, line width=2pt] (0,3) -- (0,5);
+  \node[note, text=cInk, anchor=west] at (0.05,4.1) {$w$};
+  \node[note, text=cInk, anchor=south] at (2.2,3.05) {$\ell$};
+  \fill[cInk] (0,0) circle[radius=2pt];
+  \node[note, text=cInk, anchor=north] at (0.6,-0.2) {چرخ عقب ثابت};
+\end{tikzpicture}}
+\end{document}

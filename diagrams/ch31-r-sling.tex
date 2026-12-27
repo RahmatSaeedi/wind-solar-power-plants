@@ -1,0 +1,13 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, note/.append style={font=\small}]
+  \foreach \dx/\h/\w/\t/\a in {0/3.03/1.75/952/60, 5.0/1.75/1.75/1165/90, 10.0/1.01/1.75/1648/120} {
+    \begin{scope}[xshift=\dx cm]
+      \draw[cInk, line width=1.3pt] (-\w,0)--(0,\h)--(\w,0); \draw[cInk, fill=cWind!15, line width=0.8pt] (-1.95,-0.75) rectangle (1.95,0);
+      \draw[-{Stealth[length=2.2mm]}, cInk, line width=1pt] (0,\h)--(0,\h+0.75);
+      \draw[-{Stealth[length=2mm]}, cLoss, line width=1.2pt] (-1.75,0.14)--(-0.75,0.14); \draw[-{Stealth[length=2mm]}, cLoss, line width=1.2pt] (1.75,0.14)--(0.75,0.14);
+      \node[note, text=cInk] at (0,-0.37) {ناسل}; \node[note, text=cInk, anchor=north] at (0,-0.9) {زاویه $\a^\circ$: هر شاخه $\t\,\text{kN}$};
+    \end{scope}}
+\end{tikzpicture}}
+\end{document}

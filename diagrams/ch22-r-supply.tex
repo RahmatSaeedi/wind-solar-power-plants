@@ -1,0 +1,19 @@
+% Chapter 22 (rewrite 2026-12). Numbers: companion/ch22/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xbar stacked, bar width=4mm, ymin=0.4, ymax=6.6,
+      xmin=12, xmax=42, y dir=reverse, ytick={1,...,6}, ymajorgrids=false, xmajorgrids=true, xlabel={ماه از آغاز توسعه},
+      xtick={12,16,...,40}, area legend, legend style={at={(0.5,-0.24)}, anchor=north},
+      yticklabels={ترانسفورماتور اصلی, توربین, کلیدخانه فشار قوی, اینورتر, باتری, ماژول}]
+    \addplot[draw=none, fill=none, forget plot] coordinates {(16,1) (20,2) (23,3) (24,4) (30,5) (28,6)};
+    \addplot[draw=cLoss, fill=cLoss!45] coordinates {(12,1) (8,2) (5,3) (4,4) (0,5) (0,6)};
+    \addplot[draw=cInkB, fill=cInkB!18] coordinates {(12,1) (10,2) (10,3) (5,4) (10,5) (6,6)};
+    \legend{پیش از نهایی شدن تأمین مالی, پس از آن}
+    \draw[cInk, line width=0.9pt] (axis cs:28,0.4) -- (axis cs:28,6.6);
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:28,0.4) {نهایی شدن تأمین مالی};
+    \draw[sLimit] (axis cs:14,0.4) -- (axis cs:14,6.6);
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:14,0.4) {امروز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

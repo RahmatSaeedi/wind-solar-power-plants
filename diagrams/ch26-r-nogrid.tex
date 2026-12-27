@@ -1,0 +1,12 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=126mm, height=58mm, xmode=log, xmin=100, xmax=12000, ymin=0, ymax=4, ytick={1,2,3}, yticklabels={شب کم‌باد، بدون شبکه,بدون شبکه,با شبکه}, xlabel={جریان رله فیدر رشته یک (A)}, xtick={100,200,500,1000,2000,5000,10000}, xticklabels={$100$,$200$,$500$,$1000$,$2000$,$5000$,$10000$}, ymajorgrids=false]
+    \fill[cPV, fill opacity=0.18] (axis cs:385,0) rectangle (axis cs:405,3.45);
+    \draw[sLimit] (axis cs:500,0) -- (axis cs:500,3.45); \node[note, text=cInk, anchor=south west] at (axis cs:490,3.42) {حد رله $500$}; \node[note, text=cInk, anchor=south east] at (axis cs:420,3.42) {بار $385$ تا $405$};
+    \addplot[only marks, mark=triangle*, cLoss, mark size=4pt] coordinates {(6446,3) (741,2) (212,1)};
+    \node[note, text=cInk, anchor=east] at (axis cs:5600,3) {خطا: $6450$}; \node[note, text=cInk, anchor=west] at (axis cs:840,2) {خطا: $741$، پس از $1.8\,\text{s}$ قطع}; \node[note, text=cInk, anchor=west] at (axis cs:560,1) {خطا: $212$، هرگز قطع نمی‌کند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

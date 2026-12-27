@@ -1,0 +1,24 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, fill=cRule!60, line width=0.9pt] (1.2,0) -- (8.8,0) -- (8.8,0.55) -- (6.0,1.15) -- (6.0,2.75) -- (4.0,2.75) -- (4.0,1.15) -- (1.2,0.55) -- cycle;
+  \draw[pattern=dots, pattern color=cMuted, draw=none] (1.2,0.55) -- (4.0,1.15) -- (4.0,2.65) -- (1.2,2.65) -- cycle (8.8,0.55) -- (6.0,1.15) -- (6.0,2.65) -- (8.8,2.65) -- cycle;
+  \draw[cInk, line width=0.9pt] (-0.4,2.05) -- (0.2,2.05) -- (1.2,2.65) -- (4.0,2.65) (6.0,2.65) -- (8.8,2.65) -- (9.8,2.05) -- (10.4,2.05);
+  \draw[cInkB, densely dotted] (0.2,2.05) -- (4.0,2.05) (6.0,2.05) -- (9.8,2.05);
+  \draw[cInk, fill=cFill, line width=0.9pt] (4.45,2.75) -- (5.55,2.75) -- (5.4,5.0) -- (4.6,5.0) -- cycle;
+  \draw[cInk, dashed] (4.6,5.0) -- (4.62,5.4) (5.4,5.0) -- (5.38,5.4);
+  \draw[flow, line width=1.4pt] (5,6.5) -- (5,5.5);
+  \node[note, text=cInk, anchor=west] at (5.15,6.2) {روتور و ناسل $2.7\ \text{MN}$};
+  \draw[flow, line width=1.4pt] (5,4.7) -- (5,3.9);
+  \node[note, text=cInk, anchor=west] at (5.6,4.3) {برج $4.1\ \text{MN}$};
+  \node[note, text=cInk] at (5,0.45) {بتن $21.4\ \text{MN}$};
+  \node[note, text=cInk, fill=white, inner sep=1pt] at (7.55,1.5) {خاک $20.7\ \text{MN}$};
+  \draw[flow, draw=cWind, line width=1.6pt] (1.6,4.4) -- (4.3,4.4);
+  \node[note, text=cInk, anchor=south] at (2.7,4.45) {نیروی افقی $H$};
+  \draw[flow, draw=cLoss, line width=1.6pt] (3.6,3.15) arc[start angle=200, end angle=-20, x radius=1.5, y radius=0.55];
+  \node[note, text=cInk, anchor=west] at (6.6,3.2) {گشتاور $M$};
+  \foreach \x/\h in {5.6/0.35,6.2/0.55,6.8/0.75,7.4/0.95,8.0/1.15,8.6/1.35} {\draw[flow, draw=cLoad] (\x,-\h) -- (\x,-0.04);}
+  \node[note, text=cInk, anchor=east] at (5.3,-0.7) {پاسخ خاک، در یک سو بیشتر};
+\end{tikzpicture}}
+\end{document}

@@ -1,7 +1,6 @@
 """Appendix D - a filled calculation sheet with an independent check: the
-voltage drop of one 33 kV collector feeder computed by the chapter 24
-approximation and checked by an exact phasor solution, with a units check
-and a reasonableness range. Teaching values, stated in the sheet.
+voltage rise of the last section of string WS1 by the chapter 24 approximation,
+checked by an exact phasor solution. The cable data come from chapter 24.
 
 Run from the project root:   python -m companion.appx.appendix_d
 Writes companion/appx/expected/appd_sheet.txt.
@@ -12,14 +11,17 @@ import cmath
 import math
 
 from companion.appx.common import emit
+from companion.ch24.lessons import r90
+from companion.ch24.sources import MV_CABLES
 
-# inputs (teaching values; status in the sheet)
+# inputs: the last section of string WS1, example exm-ch24-rise of chapter 24
+_C = MV_CABLES[630]
 P_MW = 20.0          # four 5 MW turbines at full output
-PF = 0.95            # lagging, at the receiving end
+PF = 0.95            # lagging, at the substation end
 U_KV = 33.0          # nominal line-to-line
-L_KM = 6.0           # route length
-R_KM = 0.100         # ohm/km, 400 mm2 Al at 90 C (teaching)
-X_KM = 0.110         # ohm/km (teaching)
+L_KM = 1.88          # straight-line route, chapter 23 circuit list
+R_KM = r90(630)      # ohm/km, 630 mm2 Al at 90 C, with skin effect
+X_KM = _C["x"]       # ohm/km
 
 
 def method_a() -> float:
@@ -44,25 +46,14 @@ def main() -> None:
     a, b = method_a(), method_b()
     i = P_MW * 1e6 / (math.sqrt(3) * U_KV * 1e3 * PF)
     diff = abs(a - b) / b * 100
-    lines = ["CALCULATION SHEET (teaching example)",
-             "  title:     voltage difference along collector feeder WS-x at full",
-             "             output (turbine end above the 33 kV bus)",
-             "  inputs:    P 20 MW (four 5 MW units, design value)",
-             "             pf 0.95 at the bus, units exporting Q (assumed)",
-             "             U 33 kV nominal (verified, one-line)",
-             "             L 6.0 km (route drawing, project-dependent)",
-             "             R 0.100, X 0.110 ohm/km at 90 C (maker's data, assumed)",
-             f"  current:   I = P / (sqrt3 U pf) = {i:.1f} A",
-             f"  method A:  chapter 24 approximation      dU = {a:.3f} %",
-             f"  method B:  exact phasor, bus at 33 kV     dU = {b:.3f} %",
-             f"  agreement: {diff:.2f} % apart (approximation drops the",
-             "             quadrature term; acceptable below 1 %)",
-             "  units:     A x km x ohm/km = V; V / V = 1 (checked)",
-             "  range:     a few per cent on a 33 kV feeder of a few km is",
-             "             normal; above 5 % would call for a larger cable",
-             f"  result:    dU = {b:.2f} % at full output (within a 3 % design",
-             "             limit - the limit is the project's, not universal)",
-             "  checker:   independent method, units and range - signed"]
+    loss = 3 * R_KM * L_KM * i ** 2 / 1000
+    lines = [f"inputs: P={P_MW:g} MW, pf={PF}, U={U_KV:g} kV, L={L_KM} km, "
+             f"r90={R_KM:.4f}, x={X_KM} ohm/km",
+             f"current: {i:.1f} A",
+             f"approximation: {a:.4f} % = {a / 100 * U_KV * 1e3:.1f} V",
+             f"exact phasor: {b:.4f} % = {b / 100 * U_KV * 1e3:.1f} V",
+             f"difference: {diff:.2f} % of the exact value",
+             f"loss: {loss:.1f} kW"]
     emit("appd_sheet", lines)
 
 

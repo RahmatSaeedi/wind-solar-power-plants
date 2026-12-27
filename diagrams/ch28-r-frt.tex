@@ -1,0 +1,15 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=1500, ymin=0, ymax=1.3, width=118mm, height=66mm, xlabel={زمان، $\text{ms}$}, ylabel={ولتاژ نقطه اتصال، $\text{pu}$}]
+    \addplot[draw=none, fill=cInkB!14] table[x=t, y=env, col sep=comma] {data/ch28-r-frt.csv} \closedcycle;
+    \addplot[sLoss] table[x=t, y=u0, col sep=comma] {data/ch28-r-frt.csv};
+    \addplot[sWind] table[x=t, y=u2, col sep=comma] {data/ch28-r-frt.csv};
+    \node[note, anchor=west, text=cWind] at (axis cs:260,0.45) {با جریان راکتیو: $0.34$};
+    \node[note, anchor=west, text=cLoss] at (axis cs:260,0.17) {بدون آن: $0.16$};
+    \node[note, anchor=south west, text=cWind] at (axis cs:300,1.13) {بیشترین: $1.15$};
+    \node[note] at (axis cs:1150,0.25) {زیر منحنی: قطع مجاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

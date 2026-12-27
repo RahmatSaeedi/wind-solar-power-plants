@@ -1,0 +1,15 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=64mm, xlabel={امپدانس (درصد)}, ylabel={نسبت به طرح ۱۲ درصد}, xmin=8, xmax=16, ymin=0.4, ymax=2.4,
+      xtick={8,10,12,14,16}, ytick={0.5,1,1.5,2}]
+    \addplot[sLoss] coordinates {(8,2.25) (9,1.778) (10,1.44) (11,1.19) (12,1) (13,0.852) (14,0.735) (15,0.64) (16,0.5625)};
+    \addplot[sWind] coordinates {(8,1.217) (10,1.098) (12,1) (14,0.918) (16,0.849)};
+    \addplot[sPV] coordinates {(8,0.667) (10,0.833) (12,1) (14,1.167) (16,1.333)};
+    \node[note, text=cInk, anchor=west] at (axis cs:8.5,2.1) {نیرو در سیم‌پیچ};
+    \node[note, text=cInk, anchor=west] at (axis cs:15.0,1.42) {توان راکتیو}; \node[note, text=cInk, anchor=south] at (axis cs:15.2,0.9) {جریان خطا};
+    \legend{نیرو, جریان خطا با کلید بسته, توان راکتیو}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

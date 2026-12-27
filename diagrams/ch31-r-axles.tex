@@ -1,0 +1,17 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt] (-0.4,0) -- (13.4,0);
+  \draw[cInk, fill=cWind!15, line width=0.8pt] (0.4,1.15) rectangle (8.8,2.35); \node[note, text=cInk] at (4.6,1.75) {بخش ۱ برج: $149\,\text{t}$};
+  \draw[cInk, fill=cFill, line width=0.8pt] (0,0.62) rectangle (9.2,1.05);
+  \foreach \x in {0.35,0.91,...,8.76} \draw[cInk, fill=white, line width=0.8pt] (\x,0.29) circle (0.25);
+  \draw[cInk, fill=cLoad!15, line width=0.8pt] (10.1,0.62) rectangle (12.2,1.05) (11.6,1.05) rectangle (12.9,2.05) (12.2,0.62) rectangle (12.9,1.05);
+  \draw[cInk, line width=1.4pt] (9.2,0.82)--(10.1,0.82);
+  \foreach \x in {10.4,11.05,11.85,12.5} \draw[cInk, fill=white, line width=0.8pt] (\x,0.29) circle (0.25);
+  \foreach \x in {0.35,0.91,...,8.76} \draw[-{Stealth[length=1.8mm]}, cLoss, line width=0.8pt] (\x,-0.05)--(\x,-0.65);
+  \foreach \x in {10.4,11.05,11.85,12.5} \draw[-{Stealth[length=1.8mm]}, cLoad, line width=0.8pt] (\x,-0.05)--(\x,-0.55);
+  \node[note, text=cInk, anchor=north] at (4.6,-0.75) {هر محور تریلی: سهم مساوی از تریلی و $95\,\%$ بار};
+  \node[note, text=cInk, anchor=north] at (11.5,-0.65) {کشنده: $5\,\%$ بار};
+\end{tikzpicture}}
+\end{document}

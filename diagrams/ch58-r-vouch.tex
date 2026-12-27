@@ -1,0 +1,21 @@
+% Chapter 58 (rewrite 2026-12) - what each body examined, and the gap between the papers and the delivered unit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=38mm, minimum height=10mm, text width=36mm},
+    g/.style={minimum width=30mm, minimum height=10mm, text width=28mm}]
+  \node[c, blkWind] (lab) at (11.2,3.9) {آزمایشگاه};
+  \node[c, blkWind] (ins) at (11.2,2.6) {نهاد بازرسی};
+  \node[c, blkWind] (cer) at (11.2,1.3) {نهاد گواهی محصول};
+  \node[c, blkWind] (sys) at (11.2,0) {نهاد گواهی نظام کیفیت};
+  \node[g, blk] (a) at (6.6,3.9) {یک نمونه};
+  \node[g, blk] (b) at (6.6,2.6) {یک قلم، یک روز};
+  \node[g, blk] (d) at (6.6,1.3) {یک مدل};
+  \node[g, blk] (e) at (6.6,0) {روش کار شرکت};
+  \node[blkPV, minimum width=24mm, minimum height=20mm, text width=22mm] (u) at (0.6,1.95) {\textbf{دستگاهی که تحویل می‌گیرید}};
+  \foreach \p/\q in {lab/a, ins/b, cer/d, sys/e} \draw[flow] (\p) -- (\q);
+  \draw[flowinfo] (a.west) -- (2.05,2.7); \draw[flowinfo] (b.west) -- (2.05,2.2); \draw[flowinfo] (d.west) -- (2.05,1.7); \draw[flowinfo] (e.west) -- (2.05,1.2);
+  \node[note, fill=white, inner sep=2pt, text width=17mm] at (3.55,1.95) {سریال؟\\مدل؟\\تغییر؟\\تاریخ؟};
+  \node[c, blkWarn, minimum width=66mm, text width=64mm] (ab) at (9.0,5.5) {نهاد اعتباردهی: فقط صلاحیت این نهادها را می‌سنجد};
+  \draw[flowinfo] (ab.south -| lab.north) -- (lab.north);
+\end{tikzpicture}}
+\end{document}

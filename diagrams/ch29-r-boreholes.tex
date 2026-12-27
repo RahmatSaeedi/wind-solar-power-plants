@@ -1,0 +1,31 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=124mm, height=112mm, xmin=3, xmax=8.6, ymin=0.4, ymax=6.1, axis equal image,
+      xlabel={شرق، $\text{km}$}, ylabel={شمال، $\text{km}$}, xtick={3,4,...,8}, ytick={1,2,...,6}, ymajorgrids=false, clip=true]
+    \draw[cPV, fill=cPV!12] (axis cs:6.9,2.3) rectangle (axis cs:7.57,3.15);
+    \draw[cPV, fill=cPV!12] (axis cs:7.63,2.3) rectangle (axis cs:8.3,3.15);
+    \draw[cLoss, line width=1pt, densely dashed] (axis cs:7.6,0.6) -- (axis cs:7.6,6.1);
+    \draw[cInk, line width=1.6pt] (axis cs:3,0.6) -- (axis cs:8.6,0.6);
+    \draw[cLoad, line width=1.1pt, densely dotted] (axis cs:3,1.104) -- (axis cs:8.6,1.298);
+    \pgfplotsinvokeforeach{0,...,5}{\draw[cWind, line width=0.9pt] (axis cs:3.6,{1.5+0.6*#1}) circle[radius=3.4pt]; \draw[cWind, line width=0.9pt] (axis cs:4.8,{2.7+0.6*#1}) circle[radius=3.4pt];}
+    \pgfplotsinvokeforeach{0,1,2}{\fill[cInk] (axis cs:3.6,{1.5+1.2*#1}) circle[radius=2pt];}
+    \pgfplotsinvokeforeach{1,2}{\fill[cInk] (axis cs:4.8,{2.7+1.2*#1}) circle[radius=2pt];}
+    \fill[cInk] (axis cs:4.8,5.7) circle[radius=2pt];
+    \fill[cInk] (axis cs:6.5,3.5) circle[radius=2pt];
+    \fill[cInk] (axis cs:7.25,3.0) circle[radius=2pt];
+    \fill[cInk] (axis cs:7.95,2.4) circle[radius=2pt];
+    \draw[cLoss, densely dashed, line width=1.1pt] (axis cs:4.8,2.7) circle[radius=6.4pt];
+    \draw[cLoss, line width=1.8pt] (axis cs:7.5,2.9) -- (axis cs:7.7,3.1) (axis cs:7.5,3.1) -- (axis cs:7.7,2.9);
+    \draw[cLoss, line width=1.8pt] (axis cs:7.5,2.3) -- (axis cs:7.7,2.5) (axis cs:7.5,2.5) -- (axis cs:7.7,2.3);
+    \node[note, text=cInk, anchor=west] at (axis cs:4.95,2.7) {$\text{T07}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.95,3.9) {$\text{T09}$};
+    \node[note, text=cInk, anchor=east] at (axis cs:3.5,2.7) {$\text{T03}$};
+    \node[note, text=cInk, anchor=south] at (axis cs:6.4,3.58) {پست};
+    \node[note, text=cInk, anchor=east] at (axis cs:7.52,4.7) {خط $20\,\text{kV}$ و راه روستا};
+    \node[note, text=cInk, anchor=north] at (axis cs:7.0,2.25) {بلوک خورشیدی};
+    \node[note, text=cInk, anchor=south] at (axis cs:6.0,1.24) {وادی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

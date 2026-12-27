@@ -1,0 +1,13 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmode=log, width=116mm, height=48mm, xmin=0.008, xmax=100, ymin=0, ymax=3.2, axis y line=none, ymajorgrids=false, xlabel={زمان (s)}, xtick={0.01,0.1,1,10,100}, xticklabels={$0.01$,$0.1$,$1$,$10$,$100$}]
+    \draw[sLimit] (axis cs:0.5,0) -- (axis cs:0.5,2.2); \draw[sLoss] (axis cs:3,0) -- (axis cs:3,2.2);
+    \node[note, text=cInk, anchor=south] at (axis cs:0.42,2.2) {حد تأخیر\\حلقه کنترل}; \node[note, text=cInk, anchor=south] at (axis cs:4.2,2.2) {نگهبان\\زمانی};
+    \addplot[only marks, mark=*, mark size=2.6pt, cWind] coordinates {(0.02,0.9) (2,0.9) (30,0.9)};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.02,1.0) {پروتکل ویژه حلقه\\$0.02$}; \node[note, text=cInk, anchor=south] at (axis cs:1.2,1.0) {درخت پوشای\\تند $2$};
+    \node[note, text=cInk, anchor=south] at (axis cs:30,1.0) {درخت پوشای\\قدیمی $30$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

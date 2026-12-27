@@ -1,0 +1,11 @@
+% Chapter 53 (rewrite 2026-12) - three roads for one old gearbox
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=66mm, ybar, bar width=7.5mm, ymin=0, ymax=950, xmin=0.4, xmax=3.6, xtick={1,2,3}, xticklabel style={text=cInk, font=\small}, xticklabels={۷ سال, ۱۲ سال, ۱۷ سال}, xlabel={سال‌های مانده تا پایان نیروگاه}, ylabel={ارزش امروز هزینه (هزار u)}, legend columns=3, nodes near coords, every node near coord/.append style={font=\scriptsize, text=cInk}]
+    \addplot[draw=cInkB, fill=cWind!55] coordinates {(1,299) (2,424) (3,508)}; \addlegendentry{تعمیر پس از خرابی}
+    \addplot[draw=cInkB, fill=cPV!40] coordinates {(1,391) (2,512) (3,582)}; \addlegendentry{تعویض پس از خرابی}
+    \addplot[draw=cInkB, fill=cInkB!18] coordinates {(1,674) (2,743) (3,818)}; \addlegendentry{تعویض امروز}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

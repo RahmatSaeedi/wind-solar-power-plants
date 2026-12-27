@@ -1,0 +1,37 @@
+% Chapter 11 (from the approved pilot lesson) - one ring of the rotor: front view and the air that passes through it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % --- front view
+  \fill[cWind!18, even odd rule] (0,0) circle (1.75) (0,0) circle (1.4);
+  \draw[cWind, line width=0.5pt] (0,0) circle (1.75) (0,0) circle (1.4);
+  \draw[cRule, densely dashed] (0,0) circle (2.6);
+  \foreach \ang in {90,210,330}{
+    \begin{scope}[rotate=\ang]
+      \draw[cInkB, line width=0.7pt, fill=white] (0.18,0.10) -- (0.7,0.20) -- (2.6,0.03) -- (2.6,-0.03) -- (0.7,-0.12) -- (0.18,-0.10) -- cycle;
+      \fill[cLoss] (1.4,0.137) -- (1.75,0.106) -- (1.75,-0.075) -- (1.4,-0.087) -- cycle;
+    \end{scope}}
+  \fill[cInkB] (0,0) circle (0.2);
+  \draw[->, cInk, line width=0.8pt] (0,0) -- (30:1.4);
+  \node[note, text=cInk, anchor=south] at (0.55,0.42) {$r$};
+  \draw[dimline] (12:1.4) -- (12:1.75) node[right=1pt, text=cInk] {$\mathrm{d}r$};
+  \draw[->, cInk, line width=0.8pt] (55:2.95) arc[start angle=55, end angle=20, radius=2.95];
+  \node[note, text=cInk, anchor=south west] at (38:2.95) {$\omega$};
+  \node[note, text=cInk] at (0,-3.2) {روتور از روبه‌رو};
+  % --- side view of the stream tube
+  \begin{scope}[xshift=5.4cm]
+    \fill[cWind!14] (0,0.95) .. controls (1.6,0.98) and (2.4,1.03) .. (3.2,1.163) .. controls (4.0,1.30) and (4.6,1.61) .. (6.6,1.645)
+      -- (6.6,-1.645) .. controls (4.6,-1.61) and (4.0,-1.30) .. (3.2,-1.163) .. controls (2.4,-1.03) and (1.6,-0.98) .. (0,-0.95) -- cycle;
+    \draw[cWind] (0,0.95) .. controls (1.6,0.98) and (2.4,1.03) .. (3.2,1.163) .. controls (4.0,1.30) and (4.6,1.61) .. (6.6,1.645);
+    \draw[cWind] (0,-0.95) .. controls (1.6,-0.98) and (2.4,-1.03) .. (3.2,-1.163) .. controls (4.0,-1.30) and (4.6,-1.61) .. (6.6,-1.645);
+    \draw[cLoss, line width=2pt] (3.2,-1.163) -- (3.2,1.163);
+    \draw[->, cInk, line width=1.1pt] (0.1,0) -- (1.6,0) node[midway, above] {$v$};
+    \draw[->, cInk, line width=1.1pt] (3.35,0) -- (4.35,0) node[midway, above] {$v(1-a)$};
+    \draw[->, cInk, line width=1.1pt] (5.6,0) -- (6.1,0) node[midway, above] {$v(1-2a)$};
+    \node[note, text=cInk] at (0.8,2.15) {پیش از روتور};
+    \node[note, text=cInk] at (3.2,2.15) {صفحه روتور};
+    \node[note, text=cInk] at (5.9,2.15) {دنباله};
+    \node[note, text=cInk] at (3.2,-3.2) {هوایی که از روتور می‌گذرد، از پهلو};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

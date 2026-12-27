@@ -1,0 +1,143 @@
+P  means 60 m 6.268, 80 m 6.483, 100 m 7.065; 80 m true 6.703
+P  pair 60/80: shear 0.1173; 120 m 7.218 m/s; farm 193.51 GWh
+P  pair 60/100: shear 0.2345; 120 m 7.374 m/s; farm 200.49 GWh
+P  pair 80/100: shear 0.3856; 120 m 7.580 m/s; farm 209.50 GWh
+A1 energy for speed x1.01: +1.60 %; x0.95 -8.25 %
+A1 0-3 m/s: time 11.9 %, energy 0.1 %, gain of +1 % 10.84 %
+A1 3-6 m/s: time 29.6 %, energy 6.7 %, gain of +1 % 3.51 %
+A1 6-10 m/s: time 37.7 %, energy 44.3 %, gain of +1 % 2.72 %
+A1 10-15 m/s: time 18.5 %, energy 43.5 %, gain of +1 % 0.36 %
+A1 15-40 m/s: time 2.3 %, energy 5.4 %, gain of +1 % -0.06 %
+A2 night    v60 6.42 v80 7.04 v100 7.57 shear 0.322; to 150 m 8.62; TI 0.142 (6-8 m/s)
+A2 morning  v60 6.37 v80 6.79 v100 7.13 shear 0.221; to 150 m 7.80; TI 0.190 (6-8 m/s)
+A2 day      v60 6.21 v80 6.43 v100 6.61 shear 0.122; to 150 m 6.94; TI 0.192 (6-8 m/s)
+A2 evening  v60 6.07 v80 6.47 v100 6.80 shear 0.223; to 150 m 7.45; TI 0.189 (6-8 m/s)
+A2 all v60 6.30 v100 7.10 shear 0.233
+A3 night    v10 3.61 v92 7.37 dtheta +2.40 K Ri +0.488
+A3 morning  v10 4.30 v92 7.00 dtheta +0.10 K Ri +0.040
+A3 noon     v10 4.99 v92 6.54 dtheta -0.60 K Ri -0.686
+A3 evening  v10 4.10 v92 6.68 dtheta +0.10 K Ri +0.044
+A4 veer 60-100: night +10.0, day +2.0 deg
+A4 arithmetic mean wrong by > 10 deg in 44 of 8760 hours
+A4 (350.0, 10.0, 30.0): arithmetic 130.0, vector 10.0; sum sin 0.500 cos 2.836
+A4 (350.0, 355.0, 2.0, 8.0, 12.0, 358.0): arithmetic 180.8, vector 0.8; sum sin 0.086 cos 5.948
+A5 shear 0.122: cube ratio 0.9816; expansion 0.9837
+A5 shear 0.167: cube ratio 0.9805; expansion 0.9824
+A5 shear 0.233: cube ratio 0.9839; expansion 0.9852
+A5 shear 0.322: cube ratio 0.9976; expansion 0.9977
+A5 shear 0.333: cube ratio 1.0000; expansion 1.0000
+A5 night + veer 0.25 deg/m: 0.9588
+A5 jet, nose at 130 m: 0.8959; at 175 m 7.35 against 9.57 m/s
+A6 4-5 m/s: TI 0.238, sd 1.07 m/s
+A6 6-7 m/s: TI 0.179, sd 1.16 m/s
+A6 8-9 m/s: TI 0.149, sd 1.26 m/s
+A6 10-11 m/s: TI 0.129, sd 1.35 m/s
+A6 14-15 m/s: TI 0.103, sd 1.48 m/s
+A6 record: mean 10.00 sd 1.30 max 3 s 13.79 at 205 s, G 1.379, g 2.91
+A7 density 2 m 1.0559, hub 1.0460 (-0.93 %); energy -0.54 %; Jan 1.103 Jul 1.009; mean p 877.7 hPa, t 16.8 C
+A7 hand: 890 hPa 15 C -> 879.70 hPa, 14.36 C; rho 1.0760 -> 1.0659
+B1 gust box 10.4/5.6: mean wind 8.000, cup 8.148 (+1.85 %), TI 0.300, upper bound TI^2 9.0 %; end of high 10.40, end of low 5.60; tau 0.29 and 0.54 s
+B1 mast year, 0.15 TI^2: mean of readings +0.52 %, energy +0.70 %; tilt 5 deg -0.38 %
+B2 4 m/s: f 77.5 Hz, logger 4.034 (+0.85 %)
+B2 8 m/s: f 159.1 Hz, logger 8.077 (+0.97 %)
+B2 14 m/s: f 281.7 Hz, logger 14.142 (+1.02 %)
+B2 mean +0.95 %, energy +1.53 %
+B3 Jan-Jun 80/100: in 300-340 0.8800, outside 0.9509; quotient 0.9255; share of time 22.6 %
+B4 half angle 28: sin 0.4695 cos 0.8829; circle at 100 m 106 m
+B4 u 7.5 w 0.2: west beam -3.344, east 3.698
+B4 up- and downflow difference 0.1: error -1.25 %
+B4 up- and downflow difference 0.2: error -2.51 %
+B4 up- and downflow difference 0.3: error -3.76 %
+B4 lidar on cup: slope 1.0051, r2 0.9966, records 37565, recovery 92.0 %
+B4 150 m: lidar 7.865, one shear 7.816; without its bias 7.826
+C2 outage 576 records, mean wind then 9.92 m/s; valid mean 7.065 against 7.097
+C2 icing planted 288; cold and still 147, still alone 288 (false 0); recovery 100 m 98.6 with the cold rule, 98.4 % with still alone
+C2 recovery 60 m 98.9, 80 m 36.9 %
+C2 lidar 150 m: true 7.814, night 8.622, rest 7.238; kept 87.8 %, mean 7.725 (-1.15 %), hour by hour 7.808
+C3 weekly 80/100: mean 0.9517 sd 0.0051, limit 0.9416; two low weeks first complete in week 31; wear starts in week 27; last eight weeks 0.9105
+C3 mean 80 m by week: 3.4 .. 9.7 m/s, sd 1.55
+C3 clock: 0 min 0.9698, 20 min 0.9885, 30 min 0.9990, 40 min 0.9883
+C3 stuck vane: sd of the difference 4.4 -> 19.9 deg; flagged 432 of 432
+C4 veer noon +2.0 night +10.0; with +20: +22.0 +30.0
+D1 100 -> 110: ln 0.095; u(alpha) 0.03 -> speed 0.29 %, energy 0.46 %
+D1 100 -> 120: ln 0.182; u(alpha) 0.03 -> speed 0.55 %, energy 0.88 %
+D1 100 -> 130: ln 0.262; u(alpha) 0.03 -> speed 0.79 %, energy 1.26 %
+D1 100 -> 150: ln 0.405; u(alpha) 0.03 -> speed 1.22 %, energy 1.95 %
+D1 100 -> 175: ln 0.560; u(alpha) 0.03 -> speed 1.68 %, energy 2.69 %
+D1 60 -> 150: ln 0.916 -> 2.75 %, energy 4.40 %
+D1 lidar 0.8 % pays above 131 m
+D1 1 % between two cups: 80/100 0.045, 60/100 0.020, 40/100 0.011
+D1 120 m: one shear 19,410 MWh, row by row 19,393 (-0.09 %)
+D1 150 m: one shear 20,922 MWh, row by row 20,875 (-0.23 %)
+D1 fill 80 m, shear by hour: bias +0.09 %, rms 0.068 m/s, 27361 rows
+D1 fill 80 m, line on clean rows: bias +0.28 %, rms 0.168 m/s, 27361 rows
+D2 240-330: time 73.8 %, energy 70.8 %, mean 6.94; 90-120: time 6.73, energy 8.07, mean 7.89; 300-330 time 19.79, energy 16.51, mean 6.44
+D2 Weibull moments: k 2.10 c 8.01, energy 18,103 against 18,166 MWh (-0.35 %)
+D2 Weibull likelihood: k 2.10 c 8.01, energy 18,095 against 18,166 MWh (-0.39 %)
+D3 month means / year: 0.96 1.10 1.04 0.96 1.16 0.82 0.91 0.81 1.17 0.90 0.89 1.29
+D3  1 months alone: -23.9 .. +33.9 %, rms 14.73 %
+D3  2 months alone: -19.2 .. +16.0 %, rms 8.76 %
+D3  3 months alone: -20.2 .. +15.3 %, rms 6.99 %
+D3  4 months alone: -12.8 .. +13.1 %, rms 6.33 %
+D3  6 months alone: -13.6 .. +12.1 %, rms 5.11 %
+D3  9 months alone: -9.1 .. +8.5 %, rms 3.04 %
+D3 12 months alone: -5.5 .. +3.8 %, rms 1.89 %
+D3 18 months alone: -6.8 .. +5.8 %, rms 2.22 %
+D3 24 months alone: -3.7 .. +3.1 %, rms 1.43 %
+D3 36 months alone: -2.2 .. +2.2 %, rms 1.30 %
+D3 n 8611, r 0.9512; x mean 6.494 sd 3.248; y mean 7.066 sd 3.528; long reference mean 6.662, sd 3.336
+D3 least squares y = 0.356 + 1.0332 x; variance ratio 0.012 + 1.0862 x
+D4 truth: mean 7.242 sd 3.611, 18,764 MWh a turbine
+D4 least squares   mean 7.239 sd 3.446 energy 18,569 (-1.0 %); hours 9-12: 18.7 %, above 12: 9.8 %
+D4 variance ratio  mean 7.248 sd 3.623 energy 18,640 (-0.7 %); hours 9-12: 18.5 %, above 12: 10.8 %
+D4 matrix          mean 7.256 sd 3.508 energy 18,955 (+1.0 %); hours 9-12: 20.4 %, above 12: 9.7 %
+D4 truth hours 9-12: 18.9 %, above 12: 10.7 %
+D4 overlap  3 months: long-term mean off by -1.4 .. +1.3 %
+D4 overlap  6 months: long-term mean off by -1.0 .. +1.0 %
+D4 overlap 12 months: long-term mean off by -0.0 .. -0.0 %
+D4 step: ratio 1.006 -> 1.036; factor clean 1.0204, with the step 1.0055; own series 2004-13 6.68, 2014-23 6.84; sd of years 2.55 %
+D5 chapter 11 188.16; hub density 187.13; ten-minute means 186.69; long term 191.87 GWh; truth 193.19 (-0.68 %)
+D5 steps: -0.55, -0.24, +2.77 %; wake factor 0.9350; long-term mean 7.248; pack mean 7.103, mast 7.097
+D5 with the iced rows left in: 191.12 GWh (-0.39 %)
+D6 S at 100 m: one turbine 1.61, in site air 1.75; layout A 1.71, in site air 1.85; used for the farm 1.82
+D6 S at 120 m: one turbine 1.49, in site air 1.62; layout A 1.59, in site air 1.72; used for the farm 1.69
+D6 S at 150 m: one turbine 1.36, in site air 1.48; layout A 1.46, in site air 1.58; used for the farm 1.55
+D6 spread of the twenty years 2.55 %, 95 % interval 1.9 .. 3.7 %
+D6 base 2.6 %: period 0.58; u(v) 2.52 %; u(E) 4.6 %; one year alone 4.7 %; P90 long term 180.6 GWh
+D6 base P90  1 yr: u 6.6 %, 175.7 GWh
+D6 base P90  5 yr: u 5.1 %, 179.4 GWh
+D6 base P90 10 yr: u 4.8 %, 180.0 GWh
+D6 base P90 20 yr: u 4.7 %, 180.3 GWh
+D6 cautious 3.5 %: period 0.78; u(v) 2.57 %; u(E) 4.7 %; one year alone 6.4 %; P90 long term 180.3 GWh
+D6 cautious P90  1 yr: u 7.9 %, 172.3 GWh
+D6 cautious P90  5 yr: u 5.5 %, 178.3 GWh
+D6 cautious P90 10 yr: u 5.1 %, 179.3 GWh
+D6 cautious P90 20 yr: u 4.9 %, 179.8 GWh
+D6 squares 6.34, share of the relation 63 %; the other three halved: 2.14 %; plain sum 4.6 %; relation 1.0: 1.83 %
+D6 120 m hub: healthy pair 4.4 %, suspect pair 5.1 %
+D7 storms 83 in 20 years above 25.3; mean excess 1.041; POT v50 30.85; hand 30.85
+D7 Gumbel mu 26.64 beta 1.56 v50 32.73; truth 30.59
+D7 storms that are not their year's largest but beat the median annual maximum (26.9): 3
+D7 yearly maxima of the reference: 21.8 .. 24.0; divided by the year's factor, spread 0.000 m/s
+D8 5 m/s: n 5287, mean 0.219 sd 0.045 rep 0.276 design 0.340
+D8 7 m/s: n 5851, mean 0.170 sd 0.035 rep 0.215 design 0.277
+D8 9 m/s: n 4174, mean 0.144 sd 0.030 rep 0.182 design 0.240
+D8 11 m/s: n 2969, mean 0.126 sd 0.026 rep 0.159 design 0.215
+D8 13 m/s: n 1468, mean 0.110 sd 0.023 rep 0.140 design 0.197
+D8 15 m/s: n 607, mean 0.103 sd 0.022 rep 0.132 design 0.184
+D8 17 m/s: n 230, mean 0.101 sd 0.019 rep 0.126 design 0.173
+D8 19 m/s: n 77, mean 0.091 sd 0.019 rep 0.114 design 0.165
+E1 80 m true         6.703 m/s (+0.00 %); 80/100 shear 0.236
+E1 80 m shadow only  6.607 m/s (-1.43 %); 80/100 shear 0.300
+E1 80 m wear only    6.577 m/s (-1.88 %); 80/100 shear 0.321
+E1 80 m both         6.483 m/s (-3.29 %); 80/100 shear 0.386
+E1 clean rows (36.4 %): 6.389 6.818 7.174; pairs 0.226 0.227 0.228
+E1 Oct-Dec outside the shadow: ratio below 5.5 m/s 0.901, above 8 0.916; Jan-Jun 0.956, 0.950
+E1 60/100 by month: 0.884 .. 0.896
+E2 100 m: mean 7.248, P50 191.87, S 1.82, u mast 4.6 lidar 4.6 %, P90 lidar 180.6, mast only 180.6
+E2 110 m: mean 7.414, P50 199.02, S 1.76, u mast 4.5 lidar 4.6 %, P90 lidar 187.3, mast only 187.5; +6.98 GWh, 47 k u today per m and turbine
+E2 120 m: mean 7.569, P50 205.52, S 1.69, u mast 4.4 lidar 4.5 %, P90 lidar 193.7, mast only 193.9; +13.37 GWh, 45 k u today per m and turbine
+E2 130 m: mean 7.714, P50 211.49, S 1.62, u mast 4.3 lidar 4.3 %, P90 lidar 199.8, mast only 199.8; +19.27 GWh, 44 k u today per m and turbine
+E2 140 m: mean 7.852, P50 217.00, S 1.59, u mast 4.3 lidar 4.2 %, P90 lidar 205.3, mast only 205.0; +24.77 GWh, 42 k u today per m and turbine
+E2 150 m: mean 7.983, P50 222.11, S 1.55, u mast 4.3 lidar 4.1 %, P90 lidar 210.4, mast only 209.9; +29.89 GWh, 41 k u today per m and turbine
+E2 shear by hour: 0 h 0.323, 12 h 0.124, mean 0.232; lidar/mast 120 1.0000 150 1.0000

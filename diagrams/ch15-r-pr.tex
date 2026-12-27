@@ -1,0 +1,11 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xlabel={ماه}, ylabel={نسبت عملکرد}, xmin=0.7, xmax=12.3, ymin=0.78, ymax=0.92,
+      xtick={1,...,12}, ytick={0.78,0.82,0.86,0.90}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill}, legend style={at={(0.5,-0.24)}}]
+    \addplot[sPV, solid, mark=*, mark size=1.6pt] table[col sep=comma, x=month, y=pr] {data/ch15-pr.csv}; \addlegendentry{نسبت عملکرد}
+    \addplot[sInk, densely dashed, mark=square*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=month, y=pr25] {data/ch15-pr.csv}; \addlegendentry{همان، تصحیح‌شده به ۲۵ درجه}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

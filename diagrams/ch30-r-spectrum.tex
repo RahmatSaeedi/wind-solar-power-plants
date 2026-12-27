@@ -1,0 +1,17 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=0, xmax=5.2, ymin=0, ymax=0.75, xlabel={دوره نوسان سازه، $\text{s}$}, ylabel={شتاب سازه، $\text{g}$},
+     xtick={0,1,2,3,4,5}, ytick={0,0.25,0.5}]
+    \addplot[sInk, line width=1.4pt] coordinates {(0,0.25)(0.03,0.25)(0.1,0.625)(0.6,0.625)};
+    \addplot[sInk, line width=1.4pt, domain=0.6:5.2, samples=60] {0.375/x};
+    \addplot[only marks, mark=*, mark size=2.8pt, cLoad] coordinates {(0.15,0.625)};
+    \addplot[only marks, mark=*, mark size=2.8pt, cWind] coordinates {(4.35,0.0862)};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.75,0.66) {ترانسفورماتور روی پایه};
+    \draw[flowinfo] (axis cs:0.75,0.66) -- (axis cs:0.22,0.635);
+    \node[note, text=cInk, anchor=south] at (axis cs:4.35,0.13) {توربین};
+    \node[note, text=cInk, anchor=north west] at (axis cs:0.12,0.24) {شتاب زمین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

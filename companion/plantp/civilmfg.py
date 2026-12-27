@@ -162,3 +162,39 @@ def ageing(ncrs: list[dict], on: date) -> dict:
         d = (on - n["raised"]).days
         bands["<30" if d < 30 else "30-90" if d <= 90 else ">90"] += 1
     return bands
+
+
+# ------------------------------------------------------------ rewrite, 2026-12
+# [start: impact]
+def impact(cert: dict, order: dict) -> str:
+    """Judge three impact values by the written rule: 'ok', 'fail', or
+    'unknown' when the test was warmer than the order asks."""
+    if cert["impact_c"] > order["impact_c"]:
+        return "unknown"
+    j, need = cert["impact_j"], order["impact_j"]
+    good = sum(j) / len(j) >= need and min(j) >= 0.7 * need
+    return "ok" if good else "fail"
+# [end: impact]
+
+
+def seam_offset(cut_a_mm: float, cut_b_mm: float) -> float:
+    """Step between two cans whose plates differ in length: dL / (2 pi)."""
+    import math
+    return abs(cut_a_mm - cut_b_mm) / (2 * math.pi)
+
+
+def offset_factor(e_mm: float, t_mm: float) -> float:
+    """Stress in the skin over the mean stress at a step e: 1 + 3 e/t."""
+    return 1 + 3 * e_mm / t_mm
+
+
+def opening_load(preload_kn: float, closing_kn: float, phi: float) -> float:
+    """Outside pull that opens a bolted flange when part of the preload is
+    used up in bending a wavy flange shut."""
+    return (preload_kn - closing_kn) / (1 - phi)
+
+
+def pass_probability(mu: float, s: float, n: int, limit: float) -> float:
+    """Chance that the mean of n results is at or above the limit."""
+    from statistics import NormalDist
+    return 1 - NormalDist(mu, s / n ** 0.5).cdf(limit)

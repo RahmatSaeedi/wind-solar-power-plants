@@ -1,0 +1,11 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt] (-1.2,0)--(12.4,0);
+  \foreach \x/\n/\t/\v/\s in {0/1/0.49/143/0, 3.6/2/0.47/34/0, 7.2/3/0.45/15.0/4.5, 10.8/4/0.42/8.4/22} {
+    \draw[cInk, fill=cWind!18, line width=0.8pt] (\x-0.5,0)--(\x-0.5+0.04*\n,1.25*\n)--(\x+0.5-0.04*\n,1.25*\n)--(\x+0.5,0)--cycle;
+    \foreach \j in {1,...,\n} \draw[cInk, line width=0.5pt] (\x-0.5+0.04*\j,1.25*\j)--(\x+0.5-0.04*\j,1.25*\j);
+    \node[note, text=cInk, anchor=south] at (\x,1.25*\n+0.1) {$\v\,\text{m}/\text{s}$}; \node[note, text=cInk, anchor=north] at (\x,-0.15) {$\s\,\%$ ساعت‌ها};}
+\end{tikzpicture}}
+\end{document}

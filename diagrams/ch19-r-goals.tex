@@ -1,0 +1,18 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{c/.style={draw=cBESS, fill=cBESS!10, minimum width=26mm, minimum height=15mm, align=center}}
+  \node[c, draw=cLoss, fill=cLoss!12] (a) at (0,0) {کانتینر ۵};
+  \node[c] (b) at (4.6,0) {کانتینر ۶};
+  \node[blkLoad, minimum height=15mm] (d) at (4.6,-3) {مبدل و ترانسفورماتور};
+  \node[blk, minimum height=15mm] (e) at (0,-3) {مردم و راه دسترسی};
+  \node[circle, draw=cLoss, fill=cLoss, inner sep=2pt] (x) at (-0.9,0.5) {};
+  \draw[boundary] (-1.7,-1.05) rectangle (1.7,1.05);
+  \draw[flow, draw=cLoss] (1.35,0.25) -- node[above, note] {گرما} (3.25,0.25);
+  \draw[flow, draw=cLoss] (-0.4,-0.8) -- node[left, note] {گاز، دود} (-0.4,-2.2);
+  \node[note, text=cInk, anchor=east, text width=38mm, align=right] at (-2.1,1.1) {هدف $1$: پایان دادن به رویداد در همان سلول};
+  \node[note, text=cInk, anchor=east, text width=38mm, align=right] at (-2.1,-0.35) {هدف $2$: ماندن رویداد در همین محفظه};
+  \node[note, text=cInk, anchor=east, text width=38mm, align=right] at (-2.1,-3) {هدف $3$: حفاظت از مردم و مجاورها};
+\end{tikzpicture}}
+\end{document}

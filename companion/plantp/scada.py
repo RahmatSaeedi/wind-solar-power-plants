@@ -32,6 +32,14 @@ def polling_cycle_s(devices: int, request_b: int, reply_b: int,
 # [end: link]
 
 
+def polling_cycle_serial_s(devices: int, request_b: int, reply_b: int, bit_rate: float,
+                           turnaround_ms: float, bits: int = 11) -> float:
+    """Polling cycle on an asynchronous serial line: each byte takes a start
+    bit, eight data bits, a parity bit and a stop bit (bits = 11)."""
+    per = (request_b + reply_b) * bits / bit_rate + turnaround_ms / 1000
+    return devices * per
+
+
 def rbe_rate(points: int, changes_per_hour: float) -> float:
     """Messages a second when each point reports only on change."""
     return points * changes_per_hour / 3600

@@ -1,0 +1,14 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{p/.style={minimum width=52mm, text width=50mm, minimum height=9.5mm}}
+  \foreach \k/\s/\n/\e in {0/blkWarn/۱. ایمنی و حدهای باتری/باتری در کف؛ تخلیه نمی‌شود,
+      1/blkLoad/۲. فرمان بهره‌بردار شبکه/سقف ۸۰ مگاوات رعایت می‌شود,
+      2/blkBESS/۳. تعهد خدمت/۵ مگاوات کنار می‌ماند,
+      3/blk/۴. برنامه باتری/با آنچه مانده اجرا می‌شود,
+      4/blk/۵. جذب مازاد تولید/اگر باتری هنوز جا دارد}
+    {\node[\s, p] (p\k) at (0,-1.5*\k) {\n}; \node[note, anchor=east, text width=48mm, align=right] at (-3.1,-1.5*\k) {\e};}
+  \foreach \a/\b in {0/1,1/2,2/3,3/4} {\draw[flow] (p\a) -- (p\b);}
+\end{tikzpicture}}
+\end{document}

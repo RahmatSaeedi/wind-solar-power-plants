@@ -1,0 +1,13 @@
+% Chapter 33 (rewrite 2026-12): system boundary of the footprint. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{bx/.style={blk, minimum width=0pt, text width=22mm, minimum height=13mm}}
+  \draw[boundary, line width=1pt] (2.1,-1.2) rectangle (13.4,1.75); \node[note, text=cInk, anchor=north] at (7.8,1.7) {مرز سامانه: ۲۵ سال، بدون برچیدن};
+  \node[bx] (a) at (12.0,0) {مواد و\\کارخانه}; \node[bx] (b) at (9.2,0) {حمل و\\ساخت}; \node[bx] (c) at (6.4,0) {بهره‌برداری}; \node[bx] (d) at (3.6,0) {قطعه‌های\\جایگزین}; \node[bx, dashed] (e) at (0.55,0) {برچیدن};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \node[blkBESS, text width=40mm] (f) at (6.4,-3.0) {$1\,\text{kWh}$ در نقطه اتصال}; \draw[flow, cBESS, line width=1.4pt] (c) -- (f);
+  \node[blk, dashed, text width=30mm] (g) at (11.7,-3.0) {انتشار پرهیزشده\\نیروگاه‌های دیگر}; \node[blk, dashed, text width=30mm] (h) at (1.2,-3.0) {اعتبار بازیافت\\فلز}; \draw[flowinfo] (e.south) -- (h.north -| e.south);
+  \node[note, text=cInk] at (6.4,-4.3) {کادرهای خط‌چین بیرون از مرزند و جدا گزارش می‌شوند};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 13 (rewrite 2026-12) - error of campaigns against their length, 300 synthetic climates.
+% Numbers: companion/ch13/expected/lessons_more.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xmin=0, xmax=37, ymin=-30, ymax=32, xtick={1,3,6,12,18,24,36}, ytick={-20,-10,0,10,20,30},
+      xlabel={تعداد ماه‌های پیاپی اندازه‌گیری}, ylabel={خطای میانگین نسبت به بیست سال (\,\%)}]
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0) -- (axis cs:37,0);
+    \draw[cInkB, line width=0.5pt, dash pattern=on 2pt off 2pt] (axis cs:12,-30) -- (axis cs:12,32);
+    \addplot[cWind, line width=1pt, mark=*, mark size=1.5pt] table[x=n, y=hi, col sep=comma] {data/ch13r-months.csv};
+    \addplot[cWind, line width=1pt, mark=*, mark size=1.5pt] table[x=n, y=lo, col sep=comma] {data/ch13r-months.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:13,20) {پنج درصد کمپین‌ها بالاتر از این خط‌اند};
+    \node[note, text=cInk, anchor=west] at (axis cs:13,-20) {پنج درصد کمپین‌ها پایین‌تر از این خط‌اند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

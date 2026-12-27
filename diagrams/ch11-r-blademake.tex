@@ -1,0 +1,22 @@
+% Chapter 11 - making a blade: each check stands before the step that hides its object. Right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={blk, minimum width=26mm, minimum height=12mm, text width=24mm, font=\footnotesize},
+           gt/.style={blkWarn, minimum width=26mm, minimum height=10mm, text width=24mm, font=\footnotesize}}
+  \node[st] (a) at (12.4,0) {چیدن پارچه و هسته در دو نیمه قالب};
+  \node[st] (b) at (8.3,0) {تزریق رزین زیر خلأ};
+  \node[st] (c) at (4.2,0) {پخت};
+  \node[st] (d) at (0,0) {چسباندن جان‌ها و بستن دو نیمه};
+  \node[st] (e) at (0,-4.0) {رنگ و محافظ لبه};
+  \node[st] (f) at (4.2,-4.0) {توزین و جفت کردن سه پره};
+  \node[gt] (g1) at (12.4,-2.0) {جهت الیاف و چین};
+  \node[gt] (g2) at (8.3,-2.0) {نشتی خلأ};
+  \node[gt] (g3) at (4.2,-2.0) {دما و زمان، حفره هوا};
+  \node[gt] (g4) at (0,-2.0) {فراصوت خط چسب};
+  \node[gt] (g5) at (8.3,-4.0) {مقاومت مسیر صاعقه};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (d) -- (g4); \draw[flow] (g4) -- (e); \draw[flow] (e) -- (f); \draw[flow] (f) -- (g5);
+  \draw[flowinfo] (a) -- (g1); \draw[flowinfo] (b) -- (g2); \draw[flowinfo] (c) -- (g3);
+\end{tikzpicture}}
+\end{document}

@@ -4,13 +4,12 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=118mm, height=62mm,
-      xlabel={زمان (s)}, ylabel={افزایشِ دما (K)},
-      xmin=0, xmax=36000, ymin=-1500, ymax=1500, xtick={0,9000,...,36000},
-      ytick={-1500,-1000,...,1500}, scaled x ticks=false]
-    \addplot[sLoss, mark=square*, mark size=1.6pt, mark options={solid}] table[x=t, y=euler, col sep=comma] {data/ch03-euler-unstable.csv};
-    \addlegendentry{اویلر، $\Delta t = 4500\ \text{s} > 2\tau$}
-    \addplot[sInk, domain=0:36000, samples=100] {40*(1-exp(-x/1800))};
-    \addlegendentry{پاسخِ دقیق}
+      xlabel={زمان (ساعت)}, ylabel={افزایش دما (K)},
+      xmin=0, xmax=42, ymin=-220, ymax=240, xtick={0,7,...,42}, ytick={-200,-100,0,100,200}]
+    \addplot[sLoss, mark=square*, mark size=1.6pt, mark options={solid}] coordinates {(0,0) (7,93.3) (14,-31.1) (21,134.8) (28,-86.4) (35,208.6) (42,-184.7)};
+    \addlegendentry{اویلر، گام ۷ ساعت}
+    \addplot[sInk, domain=0:42, samples=100] {40*(1-exp(-x/3))};
+    \addlegendentry{پاسخ دقیق}
   \end{axis}
 \end{tikzpicture}}
 \end{document}

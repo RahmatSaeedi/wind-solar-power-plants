@@ -1,0 +1,16 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=10, ymin=-3.2, ymax=3.4, width=116mm, height=62mm,
+      xlabel={زمان، $\text{s}$}, ylabel={نوسان توان، $\text{MW}$}]
+    \addplot[sLoss, solid] table[x=t, y=z6, col sep=comma] {data/ch27-r-ring.csv};
+    \addlegendentry{ضریب میرایی $0.06$}
+    \addplot[sBESS] table[x=t, y=z16, col sep=comma] {data/ch27-r-ring.csv};
+    \addlegendentry{ضریب میرایی $0.16$}
+    \fill[cInk] (axis cs:1.25,2.06) circle (1.5pt) (axis cs:2.51,1.41) circle (1.5pt);
+    \node[note, anchor=south west, text=cInk] at (axis cs:1.25,2.06) {$2.06$};
+    \node[note, anchor=south west, text=cInk] at (axis cs:2.51,1.41) {$1.41$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,138 @@
+staffing: person=1804, per_chair=4.85588, shifts_only=4.01099, four=19.4235, have=15, load=2336, over=532, over_pct=29.49, weeks=42.9524, extra_week=12.3858
+staffing sick: chance_all=0.885293, short_nights=41.8681
+missing line: whole=12.3296, found14=10.214, u=714.981, u_whole=863.07, peak=4.45973, hours=7, after9=0
+hour 6: da=52.4307, up=nan, p=59.4281, pv=0, w=60.3039
+hour 7: da=44.0606, up=nan, p=63.0526, pv=5.28132, w=58.7322
+hour 8: da=60.086, up=nan, p=69.5159, pv=22.0292, w=48.6321
+hour 9: da=57.8182, up=nan, p=69.2639, pv=34.0995, w=36.3414
+hour 10: da=58.0517, up=67.8308, p=77.8165, pv=41.1172, w=38.0942
+hour 11: da=66.081, up=87.1438, p=87.283, pv=46.3265, w=42.6124
+hour 12: da=76.2743, up=87.7302, p=98.4945, pv=44.6709, w=55.8023
+hour 13: da=74.7292, up=100.374, p=97.6867, pv=43.1349, w=56.5006
+hour 14: da=70.6576, up=92.7256, p=89.0474, pv=38.0992, w=52.6277
+hour 15: da=42.1052, up=83.2603, p=83.5514, pv=28.1696, w=56.8818
+hour 16: da=30.6154, up=69.3678, p=63.2215, pv=13.212, w=50.998
+hour 17: da=9.51674, up=56.204, p=50.2775, pv=0, w=50.998
+hour 18: da=11.6677, up=56.4486, p=57.3896, pv=0, w=58.2286
+hour 19: da=20.4473, up=59.4187, p=58.7954, pv=0, w=59.6597
+hour 20: da=25.7457, up=59.6102, p=58.3581, pv=0, w=59.2145
+hour 21: da=29.6541, up=59.563, p=58.7954, pv=0, w=59.6597
+commitment 24 h: h18=57.4, h19=58.8, h20=58.4, h21=58.8
+band da: n=257, q10=-22.094, q50=-5.57345, q90=13.2755, above80=0.167315
+band up: n=181, q10=-12.3869, q50=-0.781943, q90=5.93402, above80=0.900552
+cap: possible=372.512, spill=52.5117, u=3675.82, forecast=47.5996, h11=7.28303, h12=18.4945, h13=17.6867, h14=9.04743, heard70=40, u70=2800, share=0.140967
+average trick: mean=80, mean_loss=6
+shift K: absorbed=3.23498, cut=49.2767, u=3449.37, e15=36
+shift L: dis=20, e11=11.4334, room=24.5666, absorb_max=26.4908, absorbed=26.4908, cut=26.0209, u=1821.46, e15=36
+shift L gain: less_cut=23.2558, sold=20, u=1400
+empty at ten: room=26.6084, absorbed=28.6925, cut=23.8191, floor=9.39164
+room before: now=3, takes=3.23498, delivered_out=21.5666, headroom=22.1835
+one day 11: e0=9.47809, e1=7.03403, e2=5.81095, e3=-0.71255, x0=96.6219, x1=94.7643, x2=100, x3=92.013, over90=23.3992
+one day 50: e0=4.78483, e1=6.43365, e2=5.60764, e3=0.68066, x0=91.9286, x1=94.1639, x2=100, x3=93.4062, over90=19.4987
+one day 81: e0=2.6677, e1=2.90234, e2=6.09374, e3=8.04674, x0=89.8115, x1=90.6326, x2=100, x3=100, over90=20.6326
+one day 112: e0=0.87939, e1=-2.27984, e2=0.288724, e3=4.03354, x0=88.0232, x1=85.4504, x2=100, x3=96.7591, over90=16.7591
+one day 131: e0=-5.81319, e1=-6.52203, e2=-9.38761, e3=-11.6324, x0=81.3306, x1=81.2082, x2=90.9866, x3=81.0932, over90=0.986605
+one day 195: e0=-5.50105, e1=3.13927, e2=-10.2858, e3=0.733035, x0=81.6427, x1=90.8695, x2=90.0884, x3=93.4586, over90=4.41652
+one day 231: e0=-8.59932, e1=-0.512478, e2=-9.38283, e3=-6.51154, x0=78.5445, x1=87.2178, x2=90.9914, x3=86.214, over90=0.991389
+one day 268: e0=4.88035, e1=-1.97665, e2=2.52801, e3=1.26096, x0=92.0241, x1=85.7536, x2=100, x3=93.9865, over90=16.0107
+one day 298: e0=0.39585, e1=-7.4496, e2=-6.30119, e3=-8.61396, x0=87.5396, x1=80.2806, x2=94.073, x3=84.1116, over90=4.07303
+one day 341: e0=-3.50158, e1=-1.46133, e2=-3.44429, e3=-0.0685426, x0=83.6422, x1=86.2689, x2=96.9299, x3=92.657, over90=9.58696
+one day 357: e0=-17.1905, e1=-4.13749, e2=-2.92333, e3=-5.74344, x0=69.9533, x1=83.5927, x2=97.4509, x3=86.9821, over90=7.45088
+today moved: f0=87.1438, f1=87.7302, f2=100.374, f3=92.7256
+ratio: used=64.9153, unused=10.5676, ratio=0.86, days=62
+room 80: mean=41.733, q10=16.1424, median=45.5531, q=61.9059, q90=64.2715, cells=57.4092, none=0, fc=47.5996, real=52.5117, more=54.4092, dis=50.457
+room 90: mean=12.3128, q10=0.362782, median=10.7317, q=23.845, q90=24.9588, cells=22.1129, none=0.0806452, fc=12.7256, real=16.1812, more=19.1129, dis=17.7246
+room 95: mean=4.41166, q10=0, median=5, q=9.80439, q90=10, cells=9.09222, none=0.306452, fc=5, real=6.18122, more=6.09222, dis=5.64969
+room cost 90: best=22.5, cost=152.836, at_mean=274.434, at3=583.515, mean_cells=11.4184
+second game: room=22.1129, lost=201.978
+judge: days=62, mean=420.376, worse=19, worse_pct=30.6452, worst=-209.219, best=1285.2, room_even=22.7982, room_odd=18.9236, room_k=3, real=15.0058
+programme old: surplus=278.975, short=0, penalty=2789.75, net=278.975
+programme new: surplus=1.23208, short=14.7159, penalty=453.798, net=-13.4838
+programme at 15: old=42.1052, new=83.2603, real=83.5514
+wait 10 min: mwh=0.5919, u=41.433
+wait 20 min: mwh=1.1838, u=82.866
+wait 45 min: mwh=2.66355, u=186.448
+rise: step=3.5514, from60=38, minutes_10=3.8, over_4min=0.233333
+screen 7: points=2.914, mwh=1.1656, low=31.8344, high=34.1656
+screen 11: points=4.442, mwh=1.7768, low=31.2232, high=34.7768
+screen 20: points=7.88, mwh=3.152, low=29.848, high=36.152
+silent charger: usable=192.392, hours=4.33741, new=6.71141, half=2.16871, end=2.33741
+room 30 C outside: minutes=184.816, end=50
+room 40.7 C outside: minutes=119.712, end=60.7
+room 44 C outside: minutes=108.052, end=64
+room 40.7 C, 6 kW: hours=2.55425, end=54.0333
+cable pit: harm=12, silence=8, rain=2
+inhibits: n=6, no_end=2, past=2
+block stop: mwh=8.74437, u=612.106, a_day=31.614, a_day_u=2212.98
+week: possible=5952.56, est=5960.94, meter=5479.87, real=5796.16, net=481.071, plus=532.995, minus=-51.925, cap=53.4232, T09=53.1627, block4=11.031, T02=38.7831, gap=316.287, known=472.687, noise=8.38386
+week error: good=5636.27, random=16.3087, one_pct=56.3627, three_pct=169.088
+week block4: first_day=0.81696, second=10.214
+week noise: plus=82.578, minus=-74.1941, year_plus=4294.05
+week causes: logged=106.586, after_gap=164.784, silent=58.1979, found=49.8141, rest=8.38386
+block4 hour 9: could=3.18064, got=2
+block4 hour 10: could=4.19436, got=2
+block4 hour 11: could=4.27634, got=2
+block4 hour 12: could=4.45973, got=2
+block4 hour 13: could=4.10294, got=2
+T02 hours: w_min=1.69668, w_max=4.90999, other=3.52573
+claim corrected: block4=4.12341, b13=2.31349, b14=1.80992, b15=0.81696, late=0.91148, late_naive=1.1838, mwh=49.2997, u=3450.98, could=395.966, err=11.879, pct=24.0954
+claim: mwh=52.5117, u=3675.82, common=11.1754, common_pct=21.2816, indep=5.59575, turbine=17.2953, left=35.2164, u_left=2465.15, hours4=17.2953
+invoice: ours=24975.9, gap=316.287, bill=24659.6, pct=1.26637, u=22140.1, hours=672, got=668, meter=124.879, gap_mean=79.0717
+service: avail=94.1667, need_h=114, factor=0.916667, full=4800, pay=4400, less=400, per_hour=400, plain_hour=40, told=0.965812
+activation: drawn=1.34791, minutes=21.8023, three=5.34791, left_h=0.25
+seller A: rmse=10.706, bias=0.251274, sd=10.7031, ku=433.851
+seller B: rmse=11.127, bias=6.616, sd=8.9465, ku=696.195
+seller A corrected: rmse=10.7031, bias=-0.0274157, sd=10.7031, ku=427.726
+seller B corrected: rmse=8.95082, bias=0.278307, sd=8.9465, ku=361.062
+seller shift: a=0.27869, b=6.33769
+equal rmse: high=3600, low=1200
+see a bias: sd_day=5.49585, days2=30.2044, days4=7.5511, r1=0.244446
+offer q0.5: offset=0, ku=1288.4
+offer q0.25: offset=-4.43526, ku=1098.69
+offer q0.1: offset=-12.7741, ku=1195.34
+offer q0.02: offset=-27.1024, ku=1736.84
+offer mean: ku=1286.14
+fallback: mean=19670.6, median=18344.9, q90=38351.4, cheaper=0.0470914
+skill 1 h: rmse=7.41906
+skill 3 h: rmse=7.78285
+skill 24 h: rmse=10.5589
+reserve: q05=11.2913
+reactive: q83=27.2808, q57=18.735, q51=16.7629
+import: hours=457, mwh=150.749
+stop choice: mean=319.437, pick=250.615, best=212.906, saved=68.8221, u=4817.55, weeks=72, right=33
+stop by month: m1=275.379, m2=334.615, m3=332.715, m4=323.218, m5=383.954, m6=295.931, m7=344.826, m8=279.194, m9=360.714, m10=314.204, m11=277.735, m12=316.398, low=1, high=5
+stop at night: mean=152.898, day=319.846
+five days: d1=187/172, d2=235/120, d3=191/208, d4=212/164, d5=92/150
+joined: mw=48.8728, two_jobs=195.491, tap=36.6889, saved=232.18, u=16252.6, tap_free=0.493151
+job under the cap: mwh=17.2953, u=1210.67, normal=6.14146
+eight stops: hours=226, wait=138, pct=61.0619, mean=28.25, faster=44, stock=72
+three names: none=0.027, some=0.973
+one mast: none=0.07565
+two roads: none=0.001513
+call time: expected=4.72662, worst=18
+drills: first=68, last=52, plan=57, gain=16
+heat: hours=213, days=45, days4=31, max=40.7, morning=36, afternoon=208, before11=3
+hottest day: day=189, h5=27.7, h6=28.3, h7=30.2, h8=31.3, h9=33.1, h10=35.5, h11=37.6, h12=39.4, h13=40.2, h14=40.3, h15=40.7, h16=40.7, h17=40, h18=38.9, h19=37.3
+audit 17/24: share=70.8333, lo=50.8319, hi=85.0855
+audit 68/96: share=70.8333, lo=61.0799, hi=78.9835
+audit 24/24: share=100, lo=86.2019, hi=100
+containers: hours=566, avail=99.1924, worst=72.4382
+diesel: low_pct=14, loaded=65, litre24=518.4, tank=622
+filters: per_week=5.2, weeks=9.42308
+room battery: years=5
+wash: mwh=300, value=21000, cost=16400, net=4600, need=234.286, raw=156, year=2184
+ro: drop=11, trigger=9, recovery=109.2
+well: a_month=0.572727, months=13.0952, last3=0.366667
+line faults: hours=8.41667, mean=4.20833
+speeds: over=53, passes=160, pct=33.125, new=18, new_all=20, rest=35, rest_pct=25
+orders: n=8, bad=4
+protection: right=14, faults=15, dep=93.3333, sec=3
+local: all=33.0579, no_spares=63.7288
+hours silent: overall=1.78177
+project h10: up=95.151, p=99.4917, w1=4.89435, f_cut=20.151, cut=24.4917
+project h11: up=87.865, p=87.168, w1=3.55104, f_cut=12.865, cut=12.168
+project h12: up=92.6388, p=87.1683, w1=3.55104, f_cut=17.6388, cut=12.1683
+project h13: up=80.5602, p=70.1989, w1=2.53142, f_cut=5.5602, cut=0
+project h14: up=77.0439, p=73.5399, w1=3.55104, f_cut=2.04388, cut=0
+project: f_cut=58.2589, cut=48.8281, u=3417.96, one=11.9964, left=36.8316, u_left=2578.22, err=8.21484, pct=22.3038, late=2.53142
+restore: total=128, parallel=113

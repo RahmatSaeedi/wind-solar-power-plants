@@ -8,11 +8,11 @@
       xlabel={زمان (ms)}, ylabel={مؤلفه (پریونیت)},
       xmin=0, xmax=40, ymin=-0.6, ymax=1.2, xtick={0,10,...,40}, ytick={-0.4,0,0.4,0.8,1.2}]
     \addplot[sWind] table[x=ms, y=d, col sep=comma] {data/ch03-q-park.csv};
-    \addlegendentry{مؤلفهٔ $d$}
+    \addlegendentry{مؤلفه $d$}
     \addplot[sPV] table[x=ms, y=q, col sep=comma] {data/ch03-q-park.csv};
-    \addlegendentry{مؤلفهٔ $q$}
+    \addlegendentry{مؤلفه $q$}
     \addplot[sLimit, domain=0:40, samples=2] {0.940};
-    \addlegendentry{مقدارهای متوازن}
+    \addlegendentry{بدون توالی منفی}
     \addplot[sLimit, domain=0:40, samples=2, forget plot] {-0.342};
   \end{axis}
 \end{tikzpicture}}

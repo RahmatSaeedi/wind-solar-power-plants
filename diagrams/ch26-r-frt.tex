@@ -1,0 +1,12 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=64mm, xmin=0, xmax=2.5, ymin=0, ymax=1.05, xlabel={زمان از آغاز افت (s)}, ylabel={ولتاژ (pu)}, xtick={0,0.5,1,1.5,2,2.5}, xticklabels={$0$,$0.5$,$1$,$1.5$,$2$,$2.5$}, ytick={0,0.3,0.6,0.85,1}, yticklabels={$0$,$0.3$,$0.6$,$0.85$,$1$}]
+    \addplot[draw=none, fill=cBESS, fill opacity=0.14] coordinates {(0,0) (0.15,0) (1.5,0.85) (2.5,0.85) (2.5,1.05) (0,1.05)} \closedcycle;
+    \addplot[sBESS] coordinates {(0,0) (0.15,0) (1.5,0.85) (2.5,0.85)};
+    \addplot[only marks, mark=square*, cLoss, mark size=2.4pt] coordinates {(0.2,0.8) (0.3,0.2)}; \addplot[only marks, mark=*, cInk, mark size=2.4pt] coordinates {(2.0,0.8) (1.0,0.3)};
+    \node[note, text=cInk] at (axis cs:0.75,0.94) {نیروگاه باید وصل بماند}; \node[note, text=cInk] at (axis cs:1.75,0.45) {قطع مجاز است}; \node[note, text=cInk, anchor=west] at (axis cs:0.24,0.8) {پذیرفته نیست}; \node[note, text=cInk, anchor=south] at (axis cs:0.34,0.25) {پذیرفته نیست}; \node[note, text=cInk, anchor=west] at (axis cs:2.04,0.77) {پذیرفته}; \node[note, text=cInk, anchor=west] at (axis cs:1.04,0.27) {پذیرفته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

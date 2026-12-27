@@ -1,5 +1,5 @@
 commissioning and first-year spares: listed against received
-  inverter power stack        2 listed,    2 received
+  inverter power module       2 listed,    2 received
   string fuses              200 listed,  200 received
   RMU spares kit              1 listed,    0 received
   SCADA switch RS-8           2 listed,    2 received

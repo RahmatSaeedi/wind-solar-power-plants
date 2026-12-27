@@ -40,12 +40,13 @@ def completeness(rows: list[dict], fields=REQUIRED) -> dict:
 
 
 def open_items(rows: list[dict], words=("confirm",)) -> list[str]:
-    """Rows whose edition, status or note still asks for a check."""
+    """Rows whose edition, status or note still asks for a check. Whole words
+    only: 'reviewed and confirmed 2022' is an answer, not an open question."""
     out = []
     for r in rows:
         text = " ".join((r.get(k) or "") for k in
                         ("edition", "adoption_or_legal_status", "note")).lower()
-        if any(w in text for w in words):
+        if any(re.search(rf"\b{re.escape(w)}\b", text) for w in words):
             out.append(r["id"])
     return out
 

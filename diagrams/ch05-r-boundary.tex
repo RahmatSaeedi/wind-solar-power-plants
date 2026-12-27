@@ -1,0 +1,16 @@
+% Chapter 5 (rewrite) - branches of the power curve on a number line
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.7pt, -{Stealth[length=2mm]}] (-0.3,0) -- (13.9,0);
+  \node[note, anchor=west] at (13.9,0) {m/s};
+  \draw[cMuted, line width=3pt] (0,0) -- (1.2,0); \draw[cWind, line width=3pt] (1.5,0) -- (6.2,0);
+  \draw[cMuted, line width=3pt] (11.8,0) -- (13.4,0);
+  \draw[cBESS, line width=3pt] (6.5,0) -- (11.5,0);
+  \foreach \x/\t in {1.5/{3},6.5/{13},11.5/{25}} {\fill[cInk] (\x,0) circle (0.1); \node[text=cInk, anchor=north] at (\x,-0.15) {$\t$};}
+  \draw[cMuted, fill=white, line width=1pt] (1.28,0) circle (0.09); \draw[cWind, fill=white, line width=1pt] (6.28,0) circle (0.09);
+  \draw[cMuted, fill=white, line width=1pt] (11.72,0) circle (0.09);
+  \node[text=cInk, font=\footnotesize] at (0.6,0.9) {خاموش}; \node[text=cInk, font=\footnotesize] at (4,0.9) {روی منحنی};
+  \node[text=cInk, font=\footnotesize] at (9,0.9) {توان نامی}; \node[text=cInk, font=\footnotesize] at (12.7,0.9) {خاموش};
+\end{tikzpicture}}
+\end{document}

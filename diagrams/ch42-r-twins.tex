@@ -1,0 +1,21 @@
+% Chapter 42 (rewrite 2026-12) - frequency change against moment change
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=126mm, height=78mm, xmin=-17, xmax=12, ymin=-3.6, ymax=0.6,
+    xlabel={تغییر گشتاور اول جرم (\babelsublr{t\,m})}, ylabel={تغییر بسامد (\babelsublr{\%})}]
+  \addplot[sLimit] coordinates {(0,-3.6) (0,0.6)};
+  \addplot[sLimit] coordinates {(-17,0) (12,0)};
+  \addplot[only marks, mark=*, mark size=2.6pt, color=cInk] coordinates {(0,0)};
+  \addplot[only marks, mark=square*, mark size=2.6pt, color=cPV] coordinates {(4.84,-0.50)};
+  \addplot[only marks, mark=square*, mark size=2.6pt, color=cBESS] coordinates {(-12.5,-1.16)};
+  \addplot[only marks, mark=triangle*, mark size=3.4pt, color=cWind] coordinates {(4.2,-2.80)};
+  \addplot[only marks, mark=triangle*, mark size=3.4pt, color=cLoss] coordinates {(0,-2.83)};
+  \node[note, anchor=south east, text=cInk] at (axis cs:-0.4,0.05) {پره آزمون‌شده};
+  \node[note, anchor=west, text=cInk] at (axis cs:5.4,-0.50) {رزین بیشتر};
+  \node[note, anchor=north, text=cInk] at (axis cs:-12.5,-1.32) {لایه گذاشته‌نشده};
+  \node[note, anchor=west, text=cInk] at (axis cs:4.9,-2.80) {\babelsublr{B-27}: جرم نزدیک نوک};
+  \node[note, anchor=east, text=cInk] at (axis cs:-0.7,-2.83) {\babelsublr{B-20}: سختی کمتر};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

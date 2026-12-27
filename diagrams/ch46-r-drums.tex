@@ -1,0 +1,18 @@
+% Chapter 46 (rewrite 2026-12) - reading as taken and corrected to 20 C
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=66mm, xmin=0.4, xmax=5.6, ymin=0.0745, ymax=0.0838, xtick={1,2,3,4},
+    xticklabels={\babelsublr{D401},\babelsublr{D402},\babelsublr{D403},\babelsublr{D404}}, ytick={0.075,0.077,0.079,0.081,0.083},
+    yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=3}, ylabel={مقاومت (\babelsublr{$\Omega$/km})}]
+  \draw[sLimit] (axis cs:0.5,0.0778) -- (axis cs:4.6,0.0778);
+  \draw[flowinfo] (axis cs:1,0.0789) -- (axis cs:1,0.07795); \draw[flowinfo] (axis cs:2,0.0780) -- (axis cs:2,0.07765);
+  \draw[flowinfo] (axis cs:3,0.0757) -- (axis cs:3,0.0779); \draw[flowinfo] (axis cs:4,0.0825) -- (axis cs:4,0.0812);
+  \addplot[only marks, mark=o, mark size=2.6pt, line width=1pt, cInkB] table[x=k, y=raw, col sep=comma] {data/ch46-r-drums.csv};
+  \addplot[only marks, mark=*, mark size=2.8pt, cPV] table[x=k, y=r20, col sep=comma] {data/ch46-r-drums.csv};
+  \node[note, text=cInk, anchor=west] at (axis cs:4.62,0.0778) {حد: $0.0778$};
+  \node[note, text=cInk, anchor=west] at (axis cs:4.12,0.0826) {خوانش}; \node[note, text=cInk, anchor=west] at (axis cs:4.12,0.08085) {در $20\,^\circ\text{C}$};
+  \node[note, anchor=north] at (axis cs:3,0.0754) {سالن $12\,^\circ\text{C}$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

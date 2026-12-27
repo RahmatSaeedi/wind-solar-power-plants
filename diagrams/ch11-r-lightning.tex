@@ -1,0 +1,21 @@
+% Chapter 11 - path of the lightning current from the tip to the ground, with the two bypasses.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, lab/.style={text=cInk, inner sep=1pt}]
+  \draw[cInkB, line width=0.8pt, fill=cFill] (-0.35,-2.2) -- (0.35,-2.2) -- (0.25,0) -- (-0.25,0) -- cycle;
+  \draw[cInkB, line width=0.8pt, fill=cFill, rounded corners=3pt] (-0.9,0) rectangle (2.2,0.8);
+  \draw[cInkB, line width=0.8pt, fill=white] (-1.25,0.4) circle (0.34);
+  \draw[cInkB!45, line width=6pt] (-1.25,0.7) -- (-1.25,2.6);
+  \draw[cLoss, line width=1.6pt] (-1.25,2.6) -- (-1.25,0.5) -- (-0.6,0.4) -- (0,0.3) -- (0,-2.7);
+  \draw[cLoss, line width=1.6pt] (-0.9,-2.7) -- (0.9,-2.7) (-0.6,-2.88) -- (0.6,-2.88) (-0.3,-3.06) -- (0.3,-3.06);
+  \draw[cPV, line width=1.8pt] (-1.1,3.6) -- (-1.4,3.15) -- (-1.1,3.1) -- (-1.25,2.65);
+  \draw[cRule] (-5,-2.2) -- (5.4,-2.2);
+  \fill[cInk] (-1.25,2.6) circle (3pt) (-1.25,0.62) circle (3pt) (0,0.02) circle (3pt);
+  \node[lab, anchor=west] at (-0.9,2.6) {گیرنده در نوک};
+  \node[lab, anchor=west] at (-0.9,1.6) {رسانای درون پره};
+  \node[lab, anchor=east] at (-1.75,0.6) {گذر از یاتاقان گام};
+  \node[lab, anchor=west] at (0.6,-0.35) {گذر از یاتاقان چرخش ناسل};
+  \node[lab, anchor=west] at (0.6,-1.3) {بدنه فولادی برج};
+  \node[lab, anchor=west] at (1.1,-2.8) {زمین کردن در فونداسیون};
+\end{tikzpicture}}
+\end{document}

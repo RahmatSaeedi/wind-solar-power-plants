@@ -1,0 +1,14 @@
+% Chapter 53 (rewrite 2026-12) - the six groups
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{c/.style={minimum width=46mm, minimum height=13mm, text width=45mm}}
+  \node[c, blk] (a) at (11.6,0) {\textbf{الف. انرژی کجا رفت؟}\\هفت سطر، یک پله، سه توربین};
+  \node[c, blkPV] (b) at (5.8,0) {\textbf{ب. نامه سازنده}\\زمان انتظار، هزینه سالانه، دو از ده};
+  \node[c, blkWind] (d) at (0,0) {\textbf{پ. نامه بیمه‌گر}\\عمر باقی‌مانده، سه راه، بوروسکوپی};
+  \node[c, blkLoad] (e) at (11.6,-2.3) {\textbf{ت. پس از سال ۲۵}\\عمر برج، ۹ توربین نو، زمان لازم};
+  \node[c, blkBESS] (g) at (5.8,-2.3) {\textbf{ث. نامه صاحب زمین}\\مواد، بتن، صندوق، ردپا};
+  \node[c, blkWarn] (h) at (0,-2.3) {\textbf{ج. روز آخر}\\تعهدها، سابقه‌ها، یک تقویم};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d); \draw[flow] (d.south) -- ++(0,-0.5) -| (e.north); \draw[flow] (e) -- (g); \draw[flow] (g) -- (h);
+\end{tikzpicture}}
+\end{document}

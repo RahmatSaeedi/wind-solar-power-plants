@@ -1,0 +1,15 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=104mm, height=58mm, xmin=0, xmax=6.4, ymin=0, ymax=3.4, xlabel={شیب کف کانال (\%)}, ylabel={سرعت آب (m/s)}, clip=true]
+    \addplot[sWind, domain=0.05:6.2, samples=80] {1.2411*sqrt(x)};
+    \draw[sLoss] (axis cs:0,0.6) -- (axis cs:6.4,0.6);
+    \draw[sLimit] (axis cs:0,1.2) -- (axis cs:6.4,1.2);
+    \draw[cInkB, densely dotted, line width=1pt] (axis cs:0,2.5) -- (axis cs:6.4,2.5);
+    \node[note, text=cInk, anchor=south east] at (axis cs:6.35,0.6) {حد خاک ریزدانه};
+    \node[note, text=cInk, anchor=south east] at (axis cs:6.35,1.2) {حد خاک محکم یا علف};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.15,2.5) {حد سنگ‌چین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

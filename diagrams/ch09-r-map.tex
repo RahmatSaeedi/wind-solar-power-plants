@@ -1,0 +1,16 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{m/.style={minimum width=36mm, text width=34mm, minimum height=15mm}}
+  \node[blk, m] (a) at (9.6,0) {\textbf{کلید}\\میانگین، قطعه، یکسوساز};
+  \node[blk, m] (b) at (4.8,0) {\textbf{موج سینوسی}\\پهنای پالس، ولتاژ کمینه، صافی};
+  \node[blkWarn, m] (c) at (0,0) {\textbf{گرما و اجزا}\\تلفات، دما، بازده، خازن};
+  \node[blkPV, m] (d) at (0,-2.6) {\textbf{منبع}\\بیشترین توان، توربین، باتری};
+  \node[blkLoad, m] (e) at (4.8,-2.6) {\textbf{شبکه}\\زاویه، توان، افت ولتاژ، خطا};
+  \node[blk, m] (f) at (9.6,-2.6) {\textbf{محصول}\\ساخت، آزمون، خرابی};
+  \node[blk, m] (g) at (9.6,-5.2) {\textbf{پروژه}\\برگه اینورتر بلوک ۲};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (d) -- (e); \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+\end{tikzpicture}}
+\end{document}

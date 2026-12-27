@@ -1,0 +1,25 @@
+% Chapter 47 (rewrite 2026-12) - tilt of the cage seen at the hub
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt] (-2.6,0) -- (3.4,0);
+  \begin{scope}[rotate=-4]
+    \draw[cInkB, fill=cWind!9, line width=0.7pt] (-0.42,0.35) -- (-0.26,5.2) -- (0.26,5.2) -- (0.42,0.35) -- cycle;
+    \draw[cInkB, fill=cRule] (-0.8,0.15) rectangle (0.8,0.35); \end{scope}
+  \draw[cInkB, dash pattern=on 5pt off 2pt] (0,0) -- (0,5.7);
+  \draw[dimline] (0,5.45) -- (0.38,5.45); \node[note, text=cInk, anchor=west] at (0.55,5.5) {$92\ \text{mm}$ در سر برج};
+  \draw[dimline] (-1.5,0) -- (-1.5,5.2); \node[note, fill=white, inner sep=1pt] at (-1.5,2.7) {$100\ \text{m}$};
+  \node[note, anchor=west] at (1.0,2.7) {کجی بزرگ‌نمایی شده است};
+  \draw[cInkB, fill=cFill] (7.0,0.8) -- (12.6,0.8) -- (12.6,1.43) -- (7.0,1.87) -- cycle;
+  \draw[cInkB, fill=cRule] (7.4,1.84) -- (12.2,1.46) -- (12.2,2.3) -- (7.4,2.3) -- cycle;
+  \draw[cInkB, fill=cWind!9] (7.4,2.3) rectangle (12.2,2.8);
+  \node[note, text=cInk] at (9.8,1.97) {گروت}; \node[note, text=cInk] at (9.8,2.55) {فلنج، تراز شده};
+  \node[note, text=cInk] at (9.8,1.15) {بتن، با قفسه مهار کج};
+  \draw[dimline] (6.75,1.84) -- (6.75,2.3); \node[note, text=cInk, anchor=east] at (6.7,2.07) {$40\ \text{mm}$};
+  \draw[dimline] (12.85,1.46) -- (12.85,2.3); \node[note, text=cInk, anchor=west] at (12.9,1.88) {$44\ \text{mm}$};
+  \foreach \x/\y in {7.4/1.84,7.4/2.3} \draw[cInkB, dash pattern=on 3pt off 2pt] (6.6,\y) -- (\x,\y);
+  \foreach \y in {1.46,2.3} \draw[cInkB, dash pattern=on 3pt off 2pt] (12.2,\y) -- (13.0,\y);
+  \draw[dimline] (7.4,0.5) -- (12.2,0.5); \node[note] at (9.8,0.15) {$4.3\ \text{m}$};
+  \node[note] at (9.8,3.4) {گروت نابرابر، کجی را جبران می‌کند};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=23mm, text width=21mm, minimum height=12mm}}
+  \node[note] (r) at (12.6,0) {خواسته\\$r$};
+  \node[draw=cInk, circle, inner sep=3pt, line width=0.7pt] (sum) at (10.9,0) {};
+  \node[blk, b] (c) at (8.4,0) {کنترل‌گر\\$k_\text{p},\,k_\text{i}$};
+  \node[blkWarn, b] (l) at (5.2,0) {حد توان\\موجود};
+  \node[blkWind, b] (g) at (2.0,0) {نیروگاه\\$\tau$};
+  \node[note] (y) at (-0.6,0) {توان\\$y$};
+  \node[blk, b] (m) at (5.2,-2.1) {اندازه‌گیری\\و تأخیر};
+  \draw[flow] (r) -- (sum); \draw[flow] (sum) -- node[above, note] {$e$} (c);
+  \draw[flow] (c) -- node[above, note] {$u$} (l); \draw[flow] (l) -- (g); \draw[flow] (g) -- (y);
+  \draw[flow] (0.35,0) |- (m.west);
+  \draw[flow] (m.east) -| node[pos=0.92, right, note] {$-$} (sum.south);
+\end{tikzpicture}}
+\end{document}

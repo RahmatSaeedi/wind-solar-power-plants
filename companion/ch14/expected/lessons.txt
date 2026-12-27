@@ -1,0 +1,201 @@
+A layers: window 13 x 7 km = 9100 ha; project land 9 x 7 km = 6300 ha
+A wt: buildable 4304 ha; sum of single exclusions 2831 ha; union 1996 ha
+   dwelling 678; 20 kV line 660; road 582; slope 318; raptor nest 316; wadi 180; channel 32; wetland 28; spring 28; cemetery 8
+A pv: buildable 4828 ha; sum of single exclusions 1716 ha; union 1472 ha
+   slope 764; wadi 270; private farm 1 168; road 146; 20 kV line 130; private farm 2 100; dwelling 45; raptor nest 28; wetland 28; channel 22; spring 13; cemetery 3
+A wt also without private farms and village lands: 4072 ha
+A wt patches: 7; largest [np.float64(3210.25), np.float64(437.5), np.float64(343.5), np.float64(45.5)]
+A setbacks broken by W1: {7: ['raptor nest 782<1000'], 8: ['raptor nest 363<1000'], 9: ['raptor nest 78<1000'], 10: ['raptor nest 483<1000'], 11: ['raptor nest 901<1000']}
+A setbacks broken by W2: {5: ['dwelling 412<600']}
+A setbacks broken by W2b: {}
+A slope between two cells 4 m apart in height, 50 m: 8 %; crest height 1257, plain x 3600 1194
+A cell 50 m: steepest 15.3 %, over 10 %: 5.0 %
+A cell 100 m: steepest 14.9 %, over 10 %: 4.6 %
+A cell 200 m: steepest 13.1 %, over 10 %: 3.9 %
+A cell 400 m: steepest 9.4 %, over 10 %: 0.0 %
+A ridge: steepest flank of the smooth shape 14.3 %; half width at half height 350 m
+A one degree: north-south 111.2 km, east-west at 34 deg 92.2 km; cos 0.829; 0.01 deg cell 102.5 ha, as a square 123.6 ha
+A 600 m in longitude 0.00651 deg, in latitude 0.00540 deg; radius read in one degree scale: 497 m east-west; check R 6371000
+A5 ridge H 70, L 350: 2H/L 40 % at the ground; at 100 m x exp(-3z/L) = 0.424 -> 17.0 %; program (800 m window) 9.3 % (5.6 .. 10.6)
+A5 W1 with speed-up none: free 205.7, waked 204.7 GWh (+0.0 %)
+A5 W1 with speed-up program: free 238.1, waked 236.9 GWh (+15.7 %)
+A5 W1 with speed-up rule at the hub: free 262.3, waked 261.0 GWh (+27.5 %)
+A5 W1: speed-up +9.35 %, free 238.08, waked 236.89, loss 0.50 %; per turbine 19.74
+A5 W2: speed-up -0.17 %, free 205.06, waked 193.06, loss 5.85 %; per turbine 16.09
+A5 W2b: speed-up -0.16 %, free 205.10, waked 196.88, loss 4.01 %; per turbine 16.41
+A5 cross W1: km 2.84, dz 57.2; u added 7.64 %, in quadrature 5.93 %; energy u 11.7 %; P90 of this part 201.4 GWh
+A5 cross W2b: km 1.22, dz 2.5; u added 1.35 %, in quadrature 0.85 %; energy u 2.5 %; P90 of this part 190.6 GWh
+A6 mean flow 3.67, mean use 2.54, mean spare +1.12 L/s; months short [6, 7, 8, 9]
+A6 concrete water 12 x 893 m3 x 0.18 = 1929 m3; dust 40 m3/day = 0.46 L/s; chapter 29 total 87460 m3 = 7.2 x the first estimate (12,204)
+A6 summer deficit 15854 m3; yearly spare 35078 m3
+B1 west row at x 2400: broken [['raptor nest 890<1000']]; slope [3.3, 6.1, 5.7, 5.3, 5.5, 6.0]
+B1 west row at x 2600: broken []; slope [0.2, 2.0, 1.7, 1.1, 1.3, 1.8]
+B1 west row at x 2700: broken []; slope [0.6, 1.2, 0.9, 0.2, 0.7, 1.0]
+B1 west row at x 2800: broken []; slope [0.9, 0.7, 0.5, 0.2, 0.6, 0.7]
+B1 west row at x 3000: broken []; slope [1.1, 0.3, 0.2, 0.4, 0.4, 0.5]
+B1 west row at x 3600: broken []; slope [0.5, 1.2, 0.9, 0.8, 0.3, 0.7]
+B1 east row at x 4800: broken [], on farm 1 0
+B1 east row at x 5000: broken [], on farm 1 1
+B1 east row at x 5400: broken [(np.float64(2700.0), ['dwelling 539<600'])], on farm 1 1
+B1 east row at x 5700: broken [(np.float64(2700.0), ['dwelling 510<600']), (np.float64(3900.0), ['channel 33<50']), (np.float64(4500.0), ['channel 25<50'])], on farm 1 1
+B1 W2b, west row 0 m further west: 197.44 GWh, camp 41.4 dB(A), nearest 806 m, nest 1885 m
+B1 W2b, west row 150 m further west: 197.57 GWh, camp 41.9 dB(A), nearest 743 m, nest 1746 m
+B1 W2b, west row 300 m further west: 197.87 GWh, camp 42.2 dB(A), nearest 707 m, nest 1610 m
+B1 W2b, west row 600 m further west: 198.63 GWh, camp 42.0 dB(A), nearest 728 m, nest 1346 m
+B1 W2b, west row 900 m further west: 200.27 GWh, camp 41.1 dB(A), nearest 860 m, nest 1101 m
+B1 rule for the camp: T06 at least 600 m away needs a shift of 947 m
+B2 shift 0: flat 193.64 GWh, gain +0.00, loss 5.85 %, camp 47.3 dB(A), T1 y 2700, broken [['dwelling 412<600']]
+B2 shift 300: flat 193.90 GWh, gain +0.25, loss 5.73 %, camp 46.9 dB(A), T1 y 2400, broken [['dwelling 566<600'], ['dwelling 447<600']]
+B2 shift 600: flat 195.29 GWh, gain +1.65, loss 5.05 %, camp 46.3 dB(A), T1 y 2100, broken [['dwelling 412<600']]
+B2 shift 900: flat 195.92 GWh, gain +2.28, loss 4.74 %, camp 43.8 dB(A), T1 y 1800, broken [['dwelling 566<600']]
+B2 shift 1200: flat 197.44 GWh, gain +3.80, loss 4.00 %, camp 41.4 dB(A), T1 y 1500, broken []
+B2 shift 1500: flat 198.21 GWh, gain +4.56, loss 3.63 %, camp 39.7 dB(A), T1 y 1200, broken [['wadi 75<100']]
+B2 shift 1800: flat 199.67 GWh, gain +6.02, loss 2.92 %, camp 38.6 dB(A), T1 y 900, broken [['20 kV line 200<262']]
+B2 best shift up to the wadi buffer (1475 m): 1445 m, 197.87 GWh
+B2 shift 0: loss 12.03 GWh, of it from 240-330 deg 8.68; from 265-275 3.37
+B2 shift 300: loss 11.78 GWh, of it from 240-330 deg 8.31; from 265-275 0.00
+B2 shift 600: loss 10.38 GWh, of it from 240-330 deg 7.30; from 265-275 2.81
+B2 shift 1200: loss 8.24 GWh, of it from 240-330 deg 5.58; from 265-275 2.25
+B2 W2b turned -20: 195.17 GWh, broken 1, camp 40.5
+B2 W2b turned -10: 196.26 GWh, broken 0, camp 41.1
+B2 W2b turned +0: 197.44 GWh, broken 0, camp 41.4
+B2 W2b turned +10: 197.19 GWh, broken 1, camp 41.6
+B2 W2b turned +20: 197.28 GWh, broken 1, camp 42.3
+B2 at 285 deg the turbine 1200 m behind sits 311 m aside; half width of the wake there 133 m; the wake is hit within +/- 6.4 deg of the line
+B3 3 D at 15 m/s: added 0.182, together 0.225
+B3 4 D at 15 m/s: added 0.146, together 0.197
+B3 5 D at 15 m/s: added 0.122, together 0.180
+B3 6 D at 15 m/s: added 0.105, together 0.169
+B3 8 D at 15 m/s: added 0.082, together 0.155
+B3 10 D at 15 m/s: added 0.067, together 0.148
+B3 allowed added 0.128 -> x/D = 4.73
+B4 W1: tree 9.32, strings 18.21 km [[3, 2, 1, 0], [4, 5, 6, 7], [8, 9, 10, 11]]
+B4 W2: tree 8.91, strings 12.63 km [[7, 6, 0, 1], [8, 2, 3, 4], [9, 10, 11, 5]]
+B4 W2b: tree 8.91, strings 13.26 km [[6, 2, 1, 0], [7, 8, 4, 3], [9, 10, 11, 5]]
+B4 W2b tree edges at the substation: 1
+B4 current of four turbines at 33 kV, pf 1: 350 A; three 262 A; twelve 1050 A
+B5 glass 28.2 ha, rows 70.5 ha, with roads x1.25 88.2 ha
+B5 block 1400 x 850 = 119 ha; strip 60 x 850 = 5.1 ha; left 670 x 850 = 56.95 ha, right 56.95 ha; together 113.9 ha
+B5 combiners of the first draft inside the 60 m strip: 14 of 210
+B6 limiting angle 14.85 deg, flat pitch 11.39 m
+B6 slope -8 % (falls north): pitch 8.75 m, GCR 0.521, land -23.2 %
+B6 slope -5 % (falls north): pitch 9.58 m, GCR 0.475, land -15.9 %
+B6 slope -3 % (falls north): pitch 10.23 m, GCR 0.445, land -10.2 %
+B6 slope -0 % (falls north): pitch 11.39 m, GCR 0.400, land -0.0 %
+B6 slope +3 % (falls north): pitch 12.84 m, GCR 0.355, land +12.8 %
+B6 slope +5 % (falls north): pitch 14.04 m, GCR 0.325, land +23.2 %
+B6 slope +8 % (falls north): pitch 16.31 m, GCR 0.279, land +43.2 %
+B6 numerator 3.020 m, tan a0 0.2652
+B7 tip shadow at 4.8 deg: 2084 m
+B7 tip shadow at 10 deg: 992 m
+B7 tip shadow at 20 deg: 481 m
+B7 tip shadow at 32.56 deg: 274 m
+B7 nearest turbine to the block 2100 m: sun below 4.8 deg
+B7 hours a year with the sun up and below that: 301 (all directions)
+C1 W1: roads 9.50 + 0.04 km, steepest 12.4 %, wadi 1; pad slopes max 7.2 %, cut 2521 m3
+C1 W2: roads 9.90 + 0.00 km, steepest 6.4 %, wadi 1; pad slopes max 0.9 %, cut 507 m3
+C1 W2b: roads 9.90 + 0.00 km, steepest 6.4 %, wadi 1; pad slopes max 1.2 %, cut 521 m3
+C1 climb 65 m at 10 %: 650 m; 900 m straight at a mean 7.2 %
+C1 first road 2702 m straight through farm 1 (0.90 ha), 2958 m around its corner (+256 m)
+C1 footprint W2b 10.0 ha, grazing 3.1 ha; sweep area: temporary 12 x 0.30 + 2 + 1 + 1.5 = 8.1 ha
+C2 pad on 7 %: 532 m3; on 1 %: 76; short side downhill 7 %: 354; edge height 45 x 0.07 / 2 = 1.58 m
+C3 W1 camp: nearest 1401 m, 39.9 dB(A) (5 dB/km: 34.9); nearest alone 32.3
+C3 W1 farm A: nearest 3802 m, 27.5 dB(A) (5 dB/km: 15.2); nearest alone 18.8
+C3 W1 farm C: nearest 5016 m, 22.5 dB(A) (5 dB/km: 6.1); nearest alone 14.0
+C3 W1 road D: nearest 1401 m, 36.0 dB(A) (5 dB/km: 30.5); nearest alone 32.3
+C3 W1 village: nearest 5802 m, 20.5 dB(A) (5 dB/km: 2.2); nearest alone 11.1
+C3 W2 camp: nearest 412 m, 47.3 dB(A) (5 dB/km: 45.4); nearest alone 44.6
+C3 W2 farm A: nearest 943 m, 39.7 dB(A) (5 dB/km: 35.7); nearest alone 36.6
+C3 W2 farm C: nearest 2332 m, 31.3 dB(A) (5 dB/km: 22.4); nearest alone 26.0
+C3 W2 road D: nearest 2191 m, 31.6 dB(A) (5 dB/km: 23.2); nearest alone 26.8
+C3 W2 village: nearest 2854 m, 29.7 dB(A) (5 dB/km: 19.4); nearest alone 23.2
+C3 W2b camp: nearest 806 m, 41.4 dB(A) (5 dB/km: 37.7); nearest alone 38.2
+C3 W2b farm A: nearest 943 m, 40.1 dB(A) (5 dB/km: 36.0); nearest alone 36.6
+C3 W2b farm C: nearest 2332 m, 31.9 dB(A) (5 dB/km: 23.0); nearest alone 26.0
+C3 W2b road D: nearest 1250 m, 36.7 dB(A) (5 dB/km: 31.7); nearest alone 33.5
+C3 W2b village: nearest 2854 m, 29.2 dB(A) (5 dB/km: 19.1); nearest alone 23.2
+C3 W2b loudest village house 30.8 dB(A)
+C3 W2 0 turbines in night mode: camp 47.31, farm A 39.70
+C3 W2 1 turbines in night mode: camp 46.34, farm A 39.68
+C3 W2 2 turbines in night mode: camp 45.91, farm A 39.67
+C3 W2 3 turbines in night mode: camp 45.63, farm A 39.64
+C3 W2 4 turbines in night mode: camp 45.55, farm A 39.60
+C3 W2 5 turbines in night mode: camp 45.49, farm A 39.57
+C3 W2 6 turbines in night mode: camp 45.45, farm A 39.55
+C3 W2 7 turbines in night mode: camp 45.40, farm A 39.49
+C3 W2 8 turbines in night mode: camp 45.37, farm A 39.41
+C3 W2 9 turbines in night mode: camp 45.34, farm A 39.27
+C3 W2 10 turbines in night mode: camp 45.33, farm A 38.91
+C3 W2 11 turbines in night mode: camp 45.31, farm A 38.79
+C3 W2 12 turbines in night mode: camp 45.31, farm A 37.70
+C3 W2b 0 turbines in night mode: camp 41.42, farm A 40.14
+C3 W2b 1 turbines in night mode: camp 40.58, farm A 40.12
+C3 W2b 2 turbines in night mode: camp 40.32, farm A 40.07
+C3 W2b 3 turbines in night mode: camp 40.14, farm A 40.04
+C3 W2b 4 turbines in night mode: camp 39.98, farm A 40.03
+C3 W2b 5 turbines in night mode: camp 39.82, farm A 39.97
+C3 W2b 6 turbines in night mode: camp 39.71, farm A 39.91
+C3 W2b 7 turbines in night mode: camp 39.61, farm A 39.78
+C3 W2b 8 turbines in night mode: camp 39.55, farm A 39.46
+C3 W2b 9 turbines in night mode: camp 39.50, farm A 39.36
+C3 W2b 10 turbines in night mode: camp 39.46, farm A 38.42
+C3 W2b 11 turbines in night mode: camp 39.44, farm A 38.27
+C3 W2b 12 turbines in night mode: camp 39.42, farm A 38.14
+C3 W2b fewest turbines for both homes at 40: 4 [5, 6, 10, 11] camp 39.99 farm A 39.99; energy 0.60 % all year, 0.35 % in Apr-Oct nights = 0.69 GWh
+C3 40 dB(A) line west of the west row at y 3.0 km: x 2380 m, that is 1220 m out; one turbine alone 673 m
+C3 land inside the 40 dB(A) line 1606 ha
+C4 W1 at the camp: 36.6 h a year, in season 31.3 h, days 116, worst day 26 min; day numbers [ 53 291]
+C4   W1 T08: 1446 m, bearing 256 deg, hub seen 4.0 deg up, 9.6 h
+C4   W1 T09: 1401 m, bearing 272 deg, hub seen 4.1 deg up, 10.0 h
+C4   W1 T10: 1480 m, bearing 289 deg, hub seen 3.9 deg up, 17.0 h
+C4 W2 at the camp: 111.9 h a year, in season 60.8 h, days 106, worst day 82 min; day numbers [ 45 299]
+C4   W2 T03: 1360 m, bearing 163 deg, hub seen 4.2 deg up, 0.0 h
+C4   W2 T04: 806 m, bearing 150 deg, hub seen 7.1 deg up, 0.0 h
+C4   W2 T05: 412 m, bearing 104 deg, hub seen 13.6 deg up, 111.9 h
+C4   W2 T06: 640 m, bearing 39 deg, hub seen 8.9 deg up, 0.0 h
+C4 W2b at the camp: 0.0 h a year, in season 0.0 h, days 0, worst day 0 min; day numbers -
+C4   W2b T05: 1360 m, bearing 163 deg, hub seen 4.2 deg up, 0.0 h
+C4   W2b T06: 806 m, bearing 150 deg, hub seen 7.1 deg up, 0.0 h
+C4 sun over bearing 150 deg: from 26.0 to 78.1 deg over the year
+C4 rotors in the camp's sky (bearing, hub elevation, radius): [('W2 T05', 104, 13.6, 10.2), ('W2 T04', 150, 7.1, 5.3), ('W2b T06', 150, 7.1, 5.3)]
+C5 W1: nest 78 m, within 1 km 5, within 2 km 8; west of the ridge sees 12 tips
+C5 W2: nest 1753 m, within 1 km 0, within 2 km 3; west of the ridge sees 4 tips
+C5 W2b: nest 1885 m, within 1 km 0, within 2 km 1; west of the ridge sees 6 tips
+C5 W1 without the turbines inside 1 km: 7 turbines, 137.3 GWh
+C6 tip angle at 3 km 3.3 deg; at 10 km 1.0; thumb 2 deg at arm's length -> 5.0 km
+C6 ice radius 375 m: nearest home 806 m, track 2800 m; camp-spring route nearest turbine 233 m; camp-pasture 32 m
+D W1: 236.9 GWh, strings 18.21, road 9.54, grade 12.4 %, nest 5, grazing 0.0 ha, private 0.0, fp 9.7, noise 39.9
+D W2: 193.1 GWh, strings 12.63, road 9.90, grade 6.4 %, nest 0, grazing 4.4 ha, private 0.9, fp 10.0, noise 47.3
+D W2b: 196.9 GWh, strings 13.26, road 9.90, grade 6.4 %, nest 0, grazing 3.1 ha, private 0.9, fp 10.0, noise 41.4
+D W1 - W2b 40.0 GWh = 2801 k u a year; 20 %
+D matrix W1: energy 9.5, strings 1.8, road 6.2, noise 5.1, flicker 0.0, grazing 10.0; total 6.41
+D matrix W2: energy 2.2, strings 7.4, road 5.2, noise 0.0, flicker 0.0, grazing 1.2; total 2.14
+D matrix W2b: energy 2.8, strings 6.7, road 5.2, noise 3.6, flicker 10.0, grazing 3.8; total 4.83
+D energy weight where W1 and W2b tie: 0.083; others' part 5.09 and 5.70
+E1 least cost 7.06 km, ruin 426 m, homes near 0, cost 7061; crosses the track 1 time; max y 3925
+E1 straight: farmland 3.50 km, ruin 226 m
+E1 farmland weight 1.0: 6.41 km, 3.42 km on farmland
+E1 farmland weight 1.05: 6.41 km, 3.40 km on farmland
+E1 farmland weight 1.1: 6.41 km, 3.40 km on farmland
+E1 farmland weight 1.2: 6.74 km, 0.78 km on farmland
+E1 farmland weight 1.3: 6.74 km, 0.78 km on farmland
+E1 farmland weight 1.5: 7.06 km, 0.00 km on farmland
+E1 farmland weight 2.0: 7.06 km, 0.00 km on farmland
+E1 farmland weight 4.0: 7.06 km, 0.00 km on farmland
+E2 5 % band 784 ha, of it farmland 3 %; nearest to the ruin 376 m; 5 % of the best = 353 m
+E1 small raster: path [(1, 0), (0, 1), (0, 2), (1, 3)], cost 3.828; straight through 9.0; over the top 3.828
+E3 2 PV feeders: chosen [27.2, 13.26, 2.69, 7.03], best [25.07, 13.55, 1.2, 6.45] at (np.float64(7000.0), np.float64(2750.0)); 23 places within 5 %
+E3   best outside the PV block: [25.31, 12.84, 1.7, 6.73] at (np.float64(6750.0), np.float64(2750.0))
+E3 3 PV feeders: chosen [28.54, 13.26, 4.04, 7.03], best [25.35, 15.16, 0.74, 5.9] at (np.float64(7500.0), np.float64(2500.0)); 13 places within 5 %
+E3   best outside the PV block: [26.16, 12.84, 2.55, 6.73] at (np.float64(6750.0), np.float64(2750.0))
+F1 grazing 3.12 ha of 780 = 0.40 %; farm 1 0.90 of 168
+F2 camp to spring 2.41 km; turbines on customary grazing 6 (W2: 8)
+F2 grazing land within the 375 m ice radius: 24 % (185 ha)
+F2 grazing land above 40 dB(A): 66 %
+E4 between the rows: 504 ha, outside the ice radius 288, outside grazing too 154 (first draft, unchanged)
+P camp 300 m south: T06 at 566 m, noise all 43.9, T06 alone 41.7; second T05 1077 m
+P without T06: 182.6 GWh (-14.8), camp 39.9, farm A 40.1
+P P1 (3600.0, 900.0): broken ['20 kV line 200<262']; dwelling 1011, road 300, 20 kV line 200, raptor nest 4642, wetland 695, cemetery 4579, spring 4924, channel 2441, wadi 224; next turbines [ 600. 1200.]; land state; slope 0.7 %; farm 199.7 GWh (+2.2); alt camp 39.9 (4020 m), farm A 40.2 (2385 m), alone at A 25.7, old camp 38.6
+P P2 (4800.0, 2100.0): broken []; dwelling 806, road 1500, 20 kV line 1400, raptor nest 4279, wetland 1040, cemetery 2955, spring 3396, channel 825, wadi 933; next turbines [ 600. 1200.]; land state; slope 0.5 %; farm 197.5 GWh (+0.1); alt camp 39.9 (3225 m), farm A 42.2 (806 m), alone at A 38.2, old camp 38.7
+P P3 (4800.0, 6300.0): broken []; dwelling 1942, road 2802, 20 kV line 2807, raptor nest 3148, wetland 5086, cemetery 1921, spring 1204, channel 1204, wadi 5131; next turbines [ 600. 1200.]; land ['customary grazing (Apr-Oct)']; slope 0.6 %; farm 199.7 GWh (+2.2); alt camp 40.1 (2126 m), farm A 40.1 (4177 m), alone at A 17.2, old camp 39.0
+P eleven turbines at farm A 40.07, at the moved camp 39.86

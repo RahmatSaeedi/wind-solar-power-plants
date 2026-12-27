@@ -1,0 +1,17 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=top, width=130mm, height=50mm, ylabel={با حس‌گر خودش (\%)}, xmin=135, xmax=235, xtick={151,181,212}, xticklabels={,,}, ymin=94, ymax=103]
+    \addplot[sPV, solid, restrict x to domain=135:235] table[col sep=comma, x=d, y=own] {data/ch52-r-ratio.csv};
+    \addplot[sLimit] coordinates {(135,100) (235,100)};
+    \foreach \d/\t in {152/۱, 174/۲, 180/۳, 196/۴, 224/۵} {\edef\w{\noexpand\draw[cInkB, line width=0.4pt, densely dashed] (axis cs:\d,94) -- (axis cs:\d,102.2);}\w}
+    \node[note, text=cInk] at (axis cs:152,102.7) {۱}; \node[note, text=cInk] at (axis cs:174,102.7) {۲}; \node[note, text=cInk] at (axis cs:180,102.7) {۳}; \node[note, text=cInk] at (axis cs:196,102.7) {۴}; \node[note, text=cInk] at (axis cs:224,102.7) {۵};
+  \end{axis}
+  \begin{axis}[plantp, at={(top.below south west)}, anchor=above north west, yshift=-2mm, width=130mm, height=50mm, xlabel={تاریخ}, ylabel={با میانه همسایه‌ها (\%)}, xmin=135, xmax=235, xtick={151,181,212}, xticklabels={{یکم ژوئن},{یکم ژوئیه},{یکم اوت}}, ymin=94, ymax=103]
+    \addplot[sInk, restrict x to domain=135:235] table[col sep=comma, x=d, y=peer] {data/ch52-r-ratio.csv};
+    \addplot[sLimit] coordinates {(135,100) (235,100)};
+    \foreach \d in {152,174,180,196,224} {\edef\w{\noexpand\draw[cInkB, line width=0.4pt, densely dashed] (axis cs:\d,94) -- (axis cs:\d,103);}\w}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

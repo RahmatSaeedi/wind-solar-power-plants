@@ -1,0 +1,13 @@
+% Chapter 36 (rewrite 2026-12). Numbers: companion/ch36/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=100mm, height=68mm, xmin=0, xmax=25, ymin=0.4, ymax=7.1, ytick={1,...,6}, yticklabels={حساب مشترک, سامانه بدون پشتیبانی سازنده, پرونده روی حافظه همراه, پشتیبان نیازموده, راه همیشه‌باز سازنده, قاعده موقت مانده}, yticklabel style={text=cInk}, xlabel={امتیاز ریسک}, xmajorgrids=true, ymajorgrids=false, xtick={0,5,...,25}]
+    \foreach \y/\a/\b in {1/8/2,2/9/6,3/12/6,4/12/4,5/16/8,6/20/5} {
+      \edef\t{\noexpand\draw[-{Stealth}, cInkB, line width=0.9pt] (axis cs:\a,\y) -- (axis cs:\b+0.45,\y);}\t }
+    \addplot[only marks, mark=*, mark size=3pt, cLoss] coordinates {(8,1) (9,2) (12,3) (12,4) (16,5) (20,6)};
+    \addplot[only marks, mark=*, mark size=3pt, cBESS] coordinates {(2,1) (6,2) (6,3) (4,4) (8,5) (5,6)};
+    \node[note, text=cInk, anchor=south] at (axis cs:20,6.1) {پیش از کنترل}; \node[note, text=cInk, anchor=south] at (axis cs:5,6.1) {پس از کنترل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, ybar stacked, bar width=15mm, ylabel={سهم از ساعت‌های سال (\%)}, xmin=0.4, xmax=3.6, xtick={1,2,3}, xticklabels={{همه توقف‌ها}, {سرویس استثنا}, {سرویس و انتظار استثنا}}, xticklabel style={text width=32mm, align=center}, ymin=0, ymax=2.8, legend columns=3, legend style={at={(0.5,-0.24)}, anchor=north}]
+    \addplot[draw=cWind, fill=cWind!55] coordinates {(1,0.449) (2,0.449) (3,0.449)}; \addlegendentry{تعمیر}
+    \addplot[draw=cLoss, fill=cLoss!45] coordinates {(1,1.333) (2,1.333) (3,0)}; \addlegendentry{انتظار}
+    \addplot[draw=cLoad, fill=cLoad!30] coordinates {(1,0.548) (2,0) (3,0)}; \addlegendentry{سرویس}
+    \node[font=\small, text=cInk] at (axis cs:1,2.52) {$97.7\,\%$};
+    \node[font=\small, text=cInk] at (axis cs:2,1.97) {$98.2\,\%$};
+    \node[font=\small, text=cInk] at (axis cs:3,0.64) {$99.5\,\%$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

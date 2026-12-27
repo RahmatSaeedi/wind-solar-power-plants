@@ -1,0 +1,151 @@
+decibel: half=3.0103, ten=10, db35=0.446684
+ring A: straight=10.1906, road=16.0903, longest=1.87883
+ring B: straight=8.98109, road=14.1807, longest=1.97231
+ring PV: straight=4.82461, road=7.6178, longest=1.88053
+ring B parts: string3=4.86936, close=0.6, spare=3.51172, tail=4.11172
+new trench: a=1.8, b=0.6, pv=0.73, all=3.13, road=4.94211, pv_road=1.15263
+short links in the solar field: km=0.58135
+trench shared by both turbine rings: km=3.51172
+span last span of string 3 straight: km=1.97231, splices=0, fibre=0.690308, db=5.69031
+span last span of string 3 road: km=3.11417, splices=1, fibre=1.08996, db=6.18996
+span T06 to substation straight: km=4.11172, splices=8, fibre=1.4391, db=7.2391
+span T06 to substation road: km=6.4922, splices=9, fibre=2.27227, db=8.17227
+ring A as one passive loop straight: km=10.1906, splices=21, db=10.6667
+ring A as one passive loop road: km=16.0903, splices=24, db=13.0316
+bypass of T01: km=3.78947, splices=1, db=8.92632
+bypass of T02: km=1.89474, splices=0, db=8.16316
+bypass of T03: km=2.84211, splices=1, db=8.59474
+bypass of T04: km=3.78947, splices=1, db=8.92632
+bypass of T05: km=2.84211, splices=1, db=8.59474
+bypass of T06: km=9.17176, splices=10, db=11.7101
+bypass of T07: km=4.86131, splices=2, db=9.40146
+bypass of T08: km=3.65009, splices=1, db=8.87753
+bypass of T09: km=2.84211, splices=1, db=8.59474
+bypass of T10: km=4.06154, splices=2, db=9.12154
+bypass of T11: km=1.89474, splices=0, db=8.16316
+bypass of T12: km=3.62693, splices=1, db=8.86943
+return, glass twice as lossy: db=10.4445
+farthest turbine by its string: km=4.86936, road=7.68847
+one link: a=0.99984, hours=1.40138
+chain place 1: hours=1.40138
+chain place 2: hours=2.80253
+chain place 3: hours=4.20345
+chain place 4: hours=5.60416
+ring of eight, worst: seconds=16.1322, by_hand=16.1413
+own switch: u=1.59997e-05, seconds=504.568, exact=523.296
+shared 100 m: seconds=86.4, total=102.532, factor=6.35574
+two carriers: one=43.8, two=0.219, shared=4.599
+tags turbines: n=7200, mbit=1.152
+tags inverters: n=2500, mbit=0.4
+tags met: n=80, mbit=0.0128
+tags substation: n=4500, mbit=0.72
+tags: base=14280, mbit=2.2848, battery=9600, with_battery=23880, mbit_battery=3.8208
+share: edge=0.022848, gigabit=0.0022848
+frame with 1: bytes=86, per=86, eff=0.232558, mbit=9.82464
+frame with 5: bytes=166, per=33.2, eff=0.60241, mbit=3.79277
+frame with 20: bytes=466, per=23.3, eff=0.858369, mbit=2.66179
+frame with 50: bytes=1066, per=21.32, eff=0.938086, mbit=2.4356
+burst: kb=285.6, edge_ms=22.848, wan_s=1.1424
+grid list: kbit=3, share=0.046875, interrogation=0.9375
+vibration files: seconds_all=48, one=4
+poll 9600: one_ms=60.7292, each_ms=75.7292, cycle=2.27188, mean=1.13594, wait_share=0.198074, eight_bits=1.775
+poll 19200: one_ms=30.3646, each_ms=45.3646, cycle=1.36094, mean=0.680469, wait_share=0.330654, eight_bits=1.1125
+two lines: cycle=1.13594
+by exception: per_s=0.5, polled=13.205
+ring message: km=16.0903, hops=9, serial=0.108, light=0.0804517, switch=0.09, net=0.278452, frame100=0.12
+to the grid centre: total=45.2785
+round trips: mean=64.7401, p95=92.7823, p99=291.465, under200=0.9822, slow=178
+priority: behind=120, first=0.12
+queue 0.023: ms=0.00282497, frames=0.0235415, fixed=0.0117707
+queue 0.3: ms=0.0514286, frames=0.428571, fixed=0.214286
+queue 0.5: ms=0.12, frames=1, fixed=0.5
+queue 0.7: ms=0.28, frames=2.33333, fixed=1.16667
+queue 0.9: ms=1.08, frames=9, fixed=4.5
+queue 0.99: ms=11.88, frames=99, fixed=49.5
+subnet substation: devices=30, need=45, prefix=26, usable=62
+subnet turbines: devices=24, need=36, prefix=26, usable=62
+subnet inverters: devices=20, need=30, prefix=27, usable=30
+subnet control: devices=12, need=18, prefix=27, usable=30
+subnet battery: devices=24, need=36, prefix=26, usable=62
+broadcast: devices=86, flat=42.5, largest=14.5
+time chain 6 switches: us=1.45
+time chain 9 switches: us=1.6
+time chain 12 switches: us=1.75
+holdover crystal: hours=0.277778
+holdover oven: hours=27.7778
+holdover rubidium: hours=2777.78
+poll every 16: ms=0.32
+poll every 64: ms=1.28
+poll every 1024: ms=20.48
+poll every 3600: ms=72
+millisecond at 20 ppm: s=50
+radio: loss=121.688, rx=-57.688, margin=22.312, fresnel=8.04061
+register: right=132.1, wrong=1321, raw=1321
+words: high=4, low=32996, swapped=2.16243e+09
+int16: f_fine=32.767, f_ok=327.67, wrapped=-15.536, half_step_mw=0.275
+counter: day=808.603, wrap=40.523, years32=7276.15, shown_day41=-32.3833
+counter in kWh: signed_years=7.27615, unsigned_years=14.5523, bits64_years=3.12508e+10, mwh_signed_years=7276.15
+float: total=7.3785e+09, step=512, minute=1666.67, counted=921600, lost=0.0784
+float first year: step=32
+total: true=14.4, screen=1215.01, scale_fixed=16.21, eleven=13.19, replaced=14.3891, low=0.0840278, mean=1.19909
+order gap 0.5 ms: ms1=0.361837, ms02=0.0385499, us1=0
+order gap 1 ms: ms1=0.23975, ms02=0.000203476, us1=0
+order gap 2 ms: ms1=0.0786496, ms02=7.6873e-13, us1=0
+order gap 5 ms: ms1=0.000203476, ms02=3.11597e-70, us1=0
+stamped on arrival: wrong=0.28592, by_hand=0.287422
+trace: worst=2170.1, age=2070.1, pushed=3170.1, typical=1170.1, road=170.1
+interoperability: pairs=180, profile=72, ten=540, ten_profile=120
+dead band 0.14 K: sent=1844, err=0.139956
+dead band 0.7 K: sent=27, err=0.694894
+dead band 1.4 K: sent=13, err=1.3847
+alias: seen=0.02, period=50, true_period=12.5
+alarms raw: n=358
+alarms band: n=94
+alarms delay: n=10
+alarms both: n=6
+flood: boxes=84, inverters=40, transformers=8, feeder=3, all=135, left=4, minutes=67.5, minutes_left=2
+priorities: before=0.4, after=0.075
+report: true=337.414, skipped=326.651, line=340.283, over=2.86863, cover=0.979167, day_cover=0.961538
+completeness: fleet=0.9996, one_dead=0.954545
+frozen T07: extra=14.56, shown=24.16, true=9.6
+rows: raw=1.3392e+09, ten=2.232e+06, ratio=600
+trend: per=108, seen=0.0462963
+raw year: points=14502, fast=840.876, slow=464.714, gb=1305.59, all_seconds=5488.02
+disk: raw2=261.118, minute=6860.03, events=3.65, total=7124.79, share=0.962838, ten=686.003, raw25=3263.98
+disk of the plan: minute5=1372.01, total=2322.78, bought=6636.5, without_minute=950.771
+back-fill: fast=3.456, slow=2.12198, gb=5.57798, three=16.734, full=7.43731, tenth=74.3731
+restore: daily=6, hourly=0.25
+heal 0.02 s: beats=0.02, fallback=0, stale_cycles=0.2
+heal 0.2 s: beats=0.2, fallback=0, stale_cycles=2
+heal 2.0 s: beats=2, fallback=0, stale_cycles=20
+heal 30.0 s: beats=30, fallback=1, stale_cycles=300
+old server: refused=5
+link lost: last_step=90, wanted=60, steps=30, target=0, schedule=35, zero=-60
+trip: comms=1.45, start=1.15, ramp=120, total=121.95
+sample 0.01: n=299
+sample 0.005: n=598
+sample 0.001: n=2995
+miss: ten=0.904382, hundred=0.366032, n299=0.0495363
+site test: points=14502, all_days=60.425, plan=1021, plan_days=4.25417, repair=1.19117
+lab flow: made=2824, kept=2821, refused=3, why=tag time value
+lab PLP-SUB-01.PocVoltage: last=131.831, age=0, old=0, signs=none, scale=0, bad=0
+lab PLP-WTG-01.ActivePower: last=1254.59, age=0, old=0, signs=range, scale=1, bad=0
+lab PLP-WTG-07.ActivePower: last=3.02, age=179, old=1, signs=age, scale=0, bad=0
+lab PLP-TRF-01.OilTemp: last=89.7293, age=0, old=0, signs=none, scale=0, bad=0
+lab PLP-MET-01.WindSpeed: last=6.27287, age=0, old=0, signs=none, scale=0, bad=30
+lab curve: at420=3.0378, at599=1.22136, wind420=8.52, wind599=6.32, first=3.0378
+lab alarm: at=469, first_above=438, n=1, n_raw=9
+beat 10 s, 1 missed: found=10, false=3153.6
+beat 10 s, 2 missed: found=20, false=3.1536
+beat 10 s, 3 missed: found=30, false=0.0031536
+beat 2 s, 3 missed: found=6, false=0.015768
+fire clock: minutes=6
+requests: raw=358
+queue: messages=2880, repeated=78, share=0.0270833
+gearbox: place=42000, before=20000, here=15000, own=35000
+long day: hours=25, share=0.0416667
+devices: n=38, spans=25, hours=46.25
+spare switch: expected=0.08064, stock=1, none_short=0.0774743
+spare server: expected=0.04032, stock=0, none_short=0.039518
+spare RTU: expected=0.00672, stock=0, none_short=0.00669747
+spare optic: expected=0.14112, stock=1, none_short=0.131615

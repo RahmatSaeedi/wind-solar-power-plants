@@ -1,0 +1,15 @@
+% Chapter 36 (rewrite 2026-12). Numbers: companion/ch36/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, b/.style={blk, minimum width=30mm, minimum height=9mm}]
+  \node[b] (r) at (0,3.6) {رله حفاظت}; \node[b] (s) at (0,2.4) {زنجیره توقف توربین}; \node[b] (f) at (0,1.2) {تابلوی حریق};
+  \node[b] (k) at (-9,3.6) {کلید قدرت}; \node[b] (t) at (-9,2.4) {ترمز و پره توربین}; \node[b] (e) at (-9,1.2) {هشدار و خاموش‌کننده};
+  \draw[flow, line width=1.2pt] (r) -- node[note, above=0pt, text=cInk] {سیم} (k); \draw[flow, line width=1.2pt] (s) -- node[note, above=0pt, text=cInk] {سیم} (t); \draw[flow, line width=1.2pt] (f) -- node[note, above=0pt, text=cInk] {سیم} (e);
+  \draw[cRule, line width=0.8pt] (-11,0.35) -- (2,0.35);
+  \node[blkLoad, minimum width=30mm, minimum height=9mm] (sc) at (0,-0.6) {صفحه و سرور}; \node[blkLoad, minimum width=30mm, minimum height=9mm] (p) at (0,-1.8) {کنترل‌گر نیروگاه};
+  \node[blkWind, minimum width=30mm, minimum height=9mm] (u) at (-9,-1.2) {توربین‌ها و اینورترها};
+  \node[b, minimum width=22mm, densely dashed] (n) at (-4.5,-1.2) {شبکه داده};
+  \draw[line width=0.9pt, densely dashed] (sc.west) -- (n); \draw[line width=0.9pt, densely dashed] (p.west) -- (n); \draw[flow, densely dashed] (n) -- (u);
+  \draw[cLoss, line width=2pt] (-6.6,-0.9) -- (-6.0,-1.5) (-6.6,-1.5) -- (-6.0,-0.9);
+\end{tikzpicture}}
+\end{document}

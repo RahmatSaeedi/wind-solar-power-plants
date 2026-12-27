@@ -1,0 +1,17 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[bus] (0,2.4) -- (0,-2.4);
+  \node[note, anchor=south, text=cInk] at (0,2.5) {شینه $132\,\text{kV}$};
+  \node[blkWind, text width=27mm] (p) at (-6.6,0) {\textbf{نیروگاه}\\حداکثر $100\,\text{MW}$};
+  \draw[flow, line width=1.6pt] (p.east) -- node[above, pos=0.36, font=\footnotesize] {خط $7.06\,\text{km}$} (0,0);
+  \node[blk, text width=30mm] (u) at (5.6,1.6) {\textbf{شبکه بالادست}\\حد آموزشی: $90\,\text{MW}$};
+  \node[blk, text width=30mm] (t) at (5.6,-1.6) {دو ترانسفورماتور\\$63\,\text{MVA}$، $132/33\,\text{kV}$};
+  \node[blkLoad, text width=30mm] (l) at (5.6,-4.2) {\textbf{بار منطقه}\\$16$ تا $52\,\text{MW}$};
+  \draw[flow, {Stealth[length=2.2mm]}-{Stealth[length=2.2mm]}] (0,1.6) -- node[above, font=\footnotesize] {جریان خالص} (u.west);
+  \draw[flow] (0,-1.6) -- (t.west); \draw[flow] (t) -- (l);
+  \draw[boundary] (-1.1,-5.1) rectangle (7.9,3.4);
+  \node[note, anchor=south east] at (7.9,3.45) {پست برق منطقه و شبکه: دارایی شرکت برق};
+\end{tikzpicture}}
+\end{document}

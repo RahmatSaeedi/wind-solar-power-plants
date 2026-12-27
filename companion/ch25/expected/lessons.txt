@@ -1,0 +1,213 @@
+turns: vt=169.83, n_hv=448.744, n_lv=194.312, i_hv=275.554, i_lv=1102.21, i_delta=636.364, at_hv=123.653, at_lv=123.653, mm2=212.121, at_no_load=0.247306, i0=0.551107
+overexcitation 1.0: b=1.7, loss=1, mag=1
+overexcitation 1.05: b=1.785, loss=1.1025, mag=1.97388
+overexcitation 1.1: b=1.87, loss=1.21, mag=3.89619
+overexcitation 1.15: b=1.955, loss=1.3225, mag=7.69061
+overexcitation 1.2: b=2.04, loss=1.44, mag=15.1803
+inrush 0.0: b_peak=3.4, stiff=1046.82, times=3.79897, weak=848.772, ik=3936.48, dip_peak=15.2464, dip_half=7.62321
+inrush 0.4: b_peak=4.08, stiff=1566.41, times=5.68458, weak=1270.06, ik=3936.48, dip_peak=22.814, dip_half=11.407
+inrush 0.8: b_peak=4.76, stiff=2086, times=7.5702, weak=1691.35, ik=3936.48, dip_peak=30.3816, dip_half=15.1908
+circuit: r=0.00460317, x=0.119912, z=0.12, g=0.000666667, b=0.00188562, r_hv=1.27311, x_hv=33.1641
+efficiency 0.25: eta=99.5998, loss=60.125
+efficiency 0.5: eta=99.6188, loss=114.5
+efficiency 0.8: eta=99.5269, loss=227.6
+efficiency 1.0: eta=99.4483, loss=332
+best load: k=0.380562, eta=99.6326
+regulation 1.0: pct=1.17926
+regulation 0.95: pct=4.81412
+regulation 0.9: pct=6.202
+regulation 0.8: pct=7.99696
+tap low, idle: v33_tap0=0.9, ideal=-10, step=-10, v33=1, q33=0
+tap low, full, giving Q: v33_tap0=0.944636, ideal=-6.12444, step=-6.25, v33=1.00122, q33=44.3441
+tap rated, full, giving Q: v33_tap0=1.03922, ideal=4.30617, step=3.75, v33=1.00487, q33=44.2528
+tap high, idle: v33_tap0=1.1, ideal=10, step=10, v33=1, q33=0
+tap high, full, no Q: v33_tap0=1.10671, ideal=10.9205, step=10, v33=1.00816, q33=9.5168
+tap high, full, giving Q: v33_tap0=1.135, ideal=14.7368, step=10, v33=1.03922, q33=43.4469
+tap high, full, absorbing Q: v33_tap0=1.07842, ideal=7.56944, step=7.5, v33=1.00067, q33=-22.827
+unit reactive at 1.0: mvar=68.1249
+unit reactive at 0.95: mvar=56.6878
+unit reactive at 0.9: mvar=43.1186
+call at 0.9: need=116.97, limit=121, margin=3.33055, one_out=115.5, tapped=109.659, margin_tap=9.37239
+maker limit: units=39.93
+grid returns: v33=1.10297, q33=42.1697
+tap travel: positions=17, steps=16, hv_low=118.8, hv_high=145.2, ops=5191, years=19.2641
+closed and battery: all=12.5363, no_battery=12.1514, factor11=13.5185
+impedance 8: split_1000=7.70779, closed_1500=11.9532, closed_conv=14.6332, regulation=3.2082, q100=7.04006, force=2.25
+impedance 12: split_1000=6.02303, closed_1500=9.82271, closed_conv=12.5027, regulation=4.81412, q100=10.5601, force=1
+impedance 16: split_1000=4.94266, closed_1500=8.3368, closed_conv=11.0168, regulation=6.56374, q100=14.0801, force=0.5625
+infinite bus: x=8.33333, ka=9.18512, force=69.4444
+impedance 13.4: dq=1.23201, fault=5.595, reg=5.3557, reg12=4.75973, share=57.6094, share2=51.5906
+neutral z: z1=17.424, z0=24.3936, zt=29.8697
+neutral 0: ka=3.85929, plant=0
+neutral 1: ka=4.73594, plant=44.9541
+neutral 2: ka=5.18303, plant=62.0253
+parallel 12 and 15: a=70, b=56, first_full=113.4
+circulating 1: pct=5.20833, kw=1.57335, amp=57.407
+circulating 2: pct=10.4167, kw=6.2934, amp=114.814
+circulating 4: pct=20.8333, kw=25.1736, amp=229.628
+wrong group: du=0.517638, i=2.15683
+harmonics good: h5=0.0225, h7=0.0196, h11=0.017424, h13=0.010816, extra=0.07034, loss_pct=0.63306, kw=1.83587
+harmonics poor: h5=0.16, h7=0.1225, h11=0.1089, h13=0.0676, extra=0.459, loss_pct=4.131, kw=11.9799
+rated 30 C: hs=108, rate=3.1748
+hot spot k=1 at 20: hs=98, rate=1
+hot spot k=1 at 30: hs=108, rate=3.1748
+hot spot k=1 at 40: hs=118, rate=10.0794
+hot spot k=1 at 45: hs=123, rate=17.9594
+hot spot at 30 C k=0.5: hs=61.3948, rate=0.0145698
+hot spot at 30 C k=0.8: hs=86.9016, rate=0.277443
+hot spot at 30 C k=0.95: hs=102.445, rate=1.6711
+hot spot at 30 C k=1.0: hs=108, rate=3.1748
+hot spot at 30 C k=1.1: hs=119.645, rate=12.1893
+hot spot at 30 C k=1.2: hs=131.978, rate=50.6706
+year A: kmax=0.943294, kmean=0.319093, hs_max=107.273, hs_mean=40.7106, days=6.47035, above_onan=293, top100=51.6687, llf=0.164694
+year B: kmax=0.91946, kmean=0.277471, hs_max=104.588, hs_mean=38.1437, days=5.62306, above_onan=227, top100=48.113, llf=0.128513
+year one left: kmax=1, kmean=0.549697, hs_max=118.7, hs_mean=58.5204, days=127.875, above_onan=3120, top100=19.8963, llf=0.435889
+three kelvin: rate=1.41421, winding_only=1.56917, h14=2
+hot day both in service: hs=108.456, at=13.5, steady=115.291, life=0.551197, life_wet=2.75598
+hot day one left: hs=112.663, at=13.4167, steady=120.381, life=0.854085, life_wet=4.27042
+hot day fifteen over: hs=127.228, at=13.4167, steady=138.035, life=4.00238, life_wet=20.0119
+overload 1.1: minutes=0, final=124.636
+overload 1.2: minutes=0, final=136.967
+overload 1.3: minutes=261, final=149.959
+overload 1.5: minutes=84, final=177.837
+battery day: hs=97.0182, steady=117.445, life=0.0586339
+PV unit need: at_100=5.05981, at_5mw=0.909091, q_at_5=2.29129, old=5.55556
+PV unit 45 C: k=0.955072, mva=5.2529, mva56=5.3484, plate45=5.6, q=1.61026, buy=5.75873
+PV unit 45 C and altitude: k=0.945924, mva=5.20258, mva56=5.29718, plate45=5.54636, q=1.43767, buy=5.81442
+PV unit 45 C, altitude, dark tank: k=0.871324, mva=4.79228, mva56=4.87941, plate45=5.10895, q=0, buy=6.31223
+PV unit 45 C, altitude, white tank: k=0.922745, mva=5.07509, mva56=5.16737, plate45=5.41045, q=0.869821, buy=5.96048
+main unit 45 C: k=0.955072, mva=60.1695
+main unit 45 C and altitude: k=0.945924, mva=59.5932
+PV unit sun: dark=7.9224, white=2.50629, k_eq=1.10737
+night Q 1.0: kw=1.4876
+night Q 2.0: kw=5.95041
+unit tap -2.5: full, giving=1.06342, full, absorbing=1.01611, night, giving=1.05077, night, absorbing=0.999227, low=0.986054, high=1.07592
+unit tap +0.0: full, giving=1.03844, full, absorbing=0.989989, night, giving=1.02574, night, absorbing=0.972871, low=0.960008, high=1.05061
+unit tap +2.5: full, giving=1.01472, full, absorbing=0.965133, night, giving=1.00196, night, absorbing=0.947762, low=0.935193, high=1.02657
+unit tap +5.0: full, giving=0.992164, full, absorbing=0.941452, night, giving=0.979345, night, absorbing=0.923812, low=0.911522, high=1.00372
+factors 7: a=7.14598, b=1.04763, llf=0.146604, llf_low=0.122942, b_0128=0.914685, A=2375.33, B=2303.94
+factors 7.5: a=6.83531, b=1.00208, llf=0.146604, llf_low=0.122942, b_0128=0.874919, A=2356.84, B=2277.69
+bids contract: A=2330.72, B=2242.48
+bids pf1: llf=0.122942, b=0.878538, A=2338.97, B=2254.91, saves=203.413
+factor turbine unit: llf=0.214842, b=1.53526
+bids: saves=218.959, value=15.3271, extra=26.4526, pv=178.616, break_price=97.9758, break_contract=108.185
+loss year load q0: main=624.642, wind=1129.21, pv=573.672, all=2327.52, llf_wind=0.214842, llf_pv=0.145528, llf_main=0.122942
+loss year load pf95: main=744.863, wind=1399.23, pv=710.849, all=2854.94, llf_wind=0.266215, llf_pv=0.180327, llf_main=0.146604
+loss year idle: main=735.84, wind=735.84, pv=394.2, all=1865.88, kw=213
+loss year: transformers=4193.4, cables=661.644, line=753.692, total=5608.74, ch24=5359.97, model=3292.64, model_idle=876, units_over_main=2.08229, money=293.538
+battery units: idle=157.68, load=236.52
+night: hours_low=2115, saved=88.83, value=6.2181, dark=4413, pv_idle=198.585, pv_value=13.9009, amorphous=271.56, amorphous_value=221.525
+night Q: wind=1.12386, pv_cables=0.445611, line=0.35, main=-0.252, pv_units=-0.44, wind_units=-0.792, net=0.435473, pv_off=0.875473
+one out: mw=57.14, above=2.54728, hours=1850, six=11157.1, year=22314.1, month=1859.51, month_k=130.166, spare=1834.04, k6=780.995, k12=1561.99, ks=128.383
+way repair: cost=900, lost=780.995, all=1680.99
+way new: cost=1700, lost=1561.99, all=3261.99
+way pool: cost=1050, lost=128.383, all=1178.38
+pool range: all_repair=10.0522, all_lost=41.6721, half=25.8622, fifty_years=39.4994
+pool: without=33.6199, with_=23.5677, fee=10.0522
+own spare: mwh=186.461, value=13.0522, yearly=179.878
+one 125: event=147891, yearly=1478.91, two=223.141
+late by month: best=344.91, best_m=6, worst=3205.93, worst_m=9, months=1192 2436 2041 1624 3112 345 2278 897 3206 1336 1003 2845
+three winding: zh=0.005, z1=0.055, z2=0.055, fault=16.6667, ka=88.2063, left=0.916667, ib=5292.38
+cancel equal: pct=0
+cancel half: pct=1
+cancel 20 deg: pct=0.694593
+ux: base=11.8824, gap=13.4007, short=13.2026, turns=14.3777, b_turns=1.54545, turns_ratio=1.21
+core 0.9: t=40.5797
+core 1.05: t=34.7826
+copper 2.5: w_kg=14.7472, t=17.8771
+copper 3.0: w_kg=21.236, t=12.4146
+copper 3.5: w_kg=28.9045, t=9.12095
+strand 2.5: share=10, kw=290, value=0
+strand 1.8: share=5.184, kw=277.303, value=11.1731
+strand 1.2: share=2.304, kw=269.711, value=17.8547
+force 12: ka=14.2501, b=2.316, p=2.1342, r=0.6525, hoop=38.6824
+force 10: ka=17.1001, b=2.7792, p=3.07325, r=0.6525, hoop=55.7027
+force 8: ka=21.3751, b=3.47399, p=4.80196, r=0.6525, hoop=87.0355
+force grid: pu=6.17284, ratio=0.548697
+impulse 10.0: kv=76.377, times=9.40025
+impulse 5.0: kv=39.3852, times=4.84741
+impulse 2.5: kv=20.274, times=2.49527
+oil: swing=1.815, tank=2.3595
+radiator ONAN: kw=224.666, m2=936.107
+radiator ONAF: kw=332, m2=691.667
+tower 10: m3s=4.72637, site=5.47667
+tower 15: m3s=3.15091, site=3.65111
+tower 20: m3s=2.36318, site=2.73834
+tower with cable: kw=102.7, site=6.57841
+nacelle: amp=4183.7, lv_kw=45.7274, lv_pct=0.914549, mv_kw=0.808081, llf=0.259959, mwh=102.292, twelve=1.22751, share=0.635565
+drying: kg=600, kn=2431.2, per=405.2
+ester: main=52.8, unit=6.24
+phase error no-load: tan=6.59124, pct=0.329562
+phase error load: tan=33.3183, pct=1.66592
+reference loss: k=1.20623, right=246.655, wrong=273.813
+heat run: final=61.6815, tau=2.66667, three_point=61.1133, d1=15.7, d2=7, d0=13.3, aitken=60.9322, step3=61.4634
+gas 10 0.16: expected=0.166675, lost=0.565827
+gas 10 0.12: expected=0.166675, lost=3.95659
+gas -5 0.11: expected=0.104181, lost=-0.520856
+transport: mass=72, axle=9
+fra 0.005: cc=0.999465
+fra 0.02: cc=0.991529
+fra 0.06: cc=0.930628
+bushing C: pct=4.91071
+bushing tan: pct=44.1176
+milestones progress: k=95.4804
+milestones delivery: k=52.2742
+dossier main no-load loss kW: ok=1, over=3.14286
+dossier main load loss kW at 75 C: ok=1, over=4.8
+dossier main total loss kW: ok=1, over=4.59649
+dossier main impedance % (principal tap): ok=0, over=11.6667
+dossier main ratio error % (principal tap): ok=1, over=0.3
+dossier main no-load current %: ok=1, over=20
+dossier main top-oil rise K: ok=1, over=-5
+dossier main winding rise K: ok=0, over=4.61538
+dossier PV no-load loss kW: ok=0, over=20
+dossier PV load loss kW: ok=1, over=4
+dossier PV impedance %: ok=1, over=3.33333
+dossier PV top-oil rise K: ok=0, over=2.5
+dossier PV winding rise K: ok=1, over=-1.53846
+dossier PV sound dB: ok=0, over=2.08333
+penalty: noload=7.524, load=10.56, all=18.084, pv_p0=6.156, pv_pk=1.584, pv_one=7.74
+series: p0=4.507, pk=45.11, p0max=4.63, pkmax=46.8, m0=0.4788, mk=0.968, money=1.4468
+furan 0.05: dp=803.151
+furan 0.3: dp=580.822
+furan 1: dp=431.429
+furan 3: dp=295.108
+furan 6: dp=209.1
+health T1: index=95
+health T2: index=61.6667
+fans fail air 35: model=11.9167, fixed=13.25, top=99.1657, top_ok=87.0862
+fans fail air 20: model=11.9167, fixed=nan, top=84.1657, top_ok=72.0862
+life cost: price=1700, losses=603.942, care=93.2287, tap=30.6707, monitor=60, end=-2.76374, all=2485.08, share_price=68.4083, share_loss=24.3028, share_care=7.40015
+breather 50: m3=0.4125, kg=1.73147, months=5.1979
+breather 80: m3=0.4125, kg=2.77035, months=3.24869
+earthing: mva=7.62102
+spares held: k=111
+bund: oil=24.2, rain=3, all=27.2
+flux 8: kw=33.4598, total=89.7
+flux 12: kw=14.871, total=89.7
+flux 16: kw=8.36496, total=89.7
+flux 24: kw=3.71776, total=89.7
+drain: ls=36.6667, v200=1.16714
+arc fuse: kj=30
+arc fast: kj=960
+arc graded: kj=4800
+sound: lw=86.0206, two=89.0309, at50=46.9515, at120=39.2073, at200=34.6103, at400=28.1897, at800=21.3691
+at home: main=39.2067, pv_tr=27.8776, inv=35.8776, hvac=41.5921, day0=41.0769, night0=39.5152, day1=44.3525, night1=43.687
+load noise 0.35: db=72.0259
+load noise 0.6: db=72.2185
+load noise 0.95: db=73.2197
+load noise 1.15: db=74.295
+carbon: core=40.6, copper=12.4, steel=14.4, oil=19.4, insulation=8.2, materials=211.6, losses=8503.01, times=40.1844, one_year=680.241
+bus gain: line=0.72, bus=0.12, hours=0.84, mean=33.7651, mwh=28.3627, k=1.98539, capital=18.7636, capital140=37.5272
+yard items: single=33, double=50
+yard: single=1485, double=2376
+meter below 0.01: mw=1.3032, amp=6, energy=0.0644328, hours=308, mwh=190.265
+meter below 0.05: mw=6.51598, amp=30, energy=1.24434, hours=1196, mwh=3674.44
+meter below 0.2: mw=26.0639, amp=120, energy=12.8452, hours=3376, mwh=37930.7
+meter error: pct05=1476.46, k=103.352
+altitude: d=0.863087, up=1.15863, kv=753.11, from_1000=1.02484, kv_1000=666.148
+seismic: weight=931.95, f03=279.585, tip=559.17, hold=2096.89
+tube 8: w=46.9312, sag=18.1971, limit=40
+tube 10: w=46.9312, sag=44.4265, limit=50
+tube 12: w=46.9312, sag=92.1228, limit=60
+tube force: rated=537.055

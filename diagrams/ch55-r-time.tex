@@ -1,0 +1,22 @@
+% Chapter 55 (rewrite 2026-12) - ten documents of one bylaw, right to left
+% Dates: companion/ch55/lessons.py (TEXTS). Spacing is NOT to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    t/.style={text width=24mm, align=center, font=\footnotesize, text=cInk}]
+  \draw[flow, line width=1pt] (14.6,0) -- (-1.6,0);
+  \foreach \x/\s/\d/\txt/\c in {13.8/1/{۱۴۰۲/۱۲/۲۳}/{هیئت وزیران:\\متن نخست}/cWind, 12.2/-1/{۱۴۰۳/۲/۲۳}/{رئیس مجلس:\\جمله مغایر قانون}/cLoss,
+     10.6/1/{۱۴۰۳/۳/۱۲}/{هیئت وزیران:\\اصلاح جمله}/cWind, 9.0/-1/{۱۴۰۳/۵/۶}/{رئیس مجلس:\\باز هم مغایر}/cLoss,
+     7.4/1/{۱۴۰۳/۹/۴}/{اصلاحیه\\بزرگ}/cWind, 5.8/-1/{۱۴۰۳/۱۰/۳}/{افزودن\\دو ماده}/cWind,
+     4.2/1/{۱۴۰۳/۱۱/۱۰}/{رئیس مجلس: ماده\\۱۵ مغایر قانون}/cLoss, 2.6/-1/{۱۴۰۳/۱۱/۲۳}/{حذف\\ماده ۱۵}/cWind,
+     1.0/1/{۱۴۰۴/۱/۱۸}/{وزارت راه و شهرسازی:\\نسخه تلفیقی با جمله}/cInkB, -0.6/-1/{۱۴۰۵/۳/۲۳}/{آیین‌نامه تازه،\\بدون آن جمله}/cBESS} {
+     \draw[draw=\c, line width=0.8pt] (\x,0) -- (\x,0.75*\s);
+     \fill[\c] (\x,0) circle (2.4pt);
+     \node[t] at (\x,1.6*\s) {\textbf{\d}\\\txt};}
+  \draw[line width=5pt, draw=cLoss!45] (13.8,-3.0) -- (12.0,-3.0);
+  \draw[line width=5pt, draw=cLoss!45] (10.6,-3.0) -- (8.8,-3.0);
+  \node[note, anchor=east] at (8.6,-3.0) {برداشت ما: دو دوره‌ای که جمله اثر داشت، روی هم حدود ۱۳۰ روز};
+  \draw[line width=5pt, draw=cInkB!45] (13.8,-3.6) -- (-0.6,-3.6);
+  \node[note, anchor=north] at (6.6,-3.75) {جمله هنوز در نسخه‌های چاپ‌شده دیده می‌شد: ۲۷ ماه};
+\end{tikzpicture}}
+\end{document}

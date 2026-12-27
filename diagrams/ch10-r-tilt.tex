@@ -1,0 +1,14 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, xmin=0, xmax=46, ymin=1800, ymax=2200, xtick={0,10,20,25,30,40},
+      xlabel={شیب صفحه (درجه)}, ylabel={تابش سالانه ($\text{kWh/m}^2$)}]
+    \addplot[sPV, solid] table[x=t, y=poa, col sep=comma] {data/ch10-tilt.csv};
+    \addplot[sInk, densely dashed] table[x=t, y=eff, col sep=comma] {data/ch10-tilt.csv};
+    \draw[cRule] (axis cs:25,1800) -- (axis cs:25,2200);
+    \node[note, text=cInk, anchor=south] at (axis cs:12,2110) {روی صفحه آرایه};
+    \node[note, text=cInk, anchor=north west] at (axis cs:12,1990) {پس از بازتاب شیشه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

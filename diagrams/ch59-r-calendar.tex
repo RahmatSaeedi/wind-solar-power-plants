@@ -1,0 +1,23 @@
+% Chapter 59 (rewrite 2026-12). Numbers: companion/ch59/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\newcommand{\TimeBar}[6]{\draw[b, draw=#4, fill=#4!25] ({15.2-0.62*#1},#3) rectangle ({15.2-0.62*#2},#3-0.55); \node[l] at ({15.2-0.31*#1-0.31*#2},#3-#6) {#5};}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % time runs right to left: x = 15.2 - 0.62 m
+  \tikzset{b/.style={line width=0.6pt}, l/.style={font=\footnotesize, text=cInk}}
+  \foreach \m in {0,3,...,24} {\draw[cGridline] ({15.2-0.62*\m},0.4) -- ({15.2-0.62*\m},-5.6); \node[font=\footnotesize, text=cMuted] at ({15.2-0.62*\m},0.65) {$\m$};}
+  \node[note] at (7.8,1.15) {ماه از یکم مارس ۲۰۲۷};
+  \node[font=\small\bfseries, text=cInk, anchor=west] at (15.4,-0.6) {همه منتظر};
+  \TimeBar{0}{12}{-0.05}{cLoss}{پیمایش پرنده، یک سال}{0.28}
+  \TimeBar{12}{14}{-0.75}{cInkB}{}{0.28} \TimeBar{14}{19.72}{-0.75}{cWind}{نصب ۱۲ توربین}{0.28} \TimeBar{19.72}{20.72}{-0.75}{cBESS}{}{0.28}
+  \node[font=\small\bfseries, text=cInk, anchor=west] at (15.4,-3.0) {هشت تا جلوتر};
+  \TimeBar{0}{12}{-2.35}{cLoss}{پیمایش پرنده، یک سال}{0.28}
+  \TimeBar{8}{10}{-3.05}{cInkB}{}{0.28} \TimeBar{10}{13.82}{-3.05}{cWind}{هشت توربین}{0.28}
+  \TimeBar{12}{14}{-3.75}{cInkB}{}{0.28} \TimeBar{14}{15.91}{-3.75}{cWind}{چهار}{0.28} \TimeBar{15.91}{16.91}{-3.75}{cBESS}{}{0.28}
+  \draw[cLoss, line width=1.2pt, dashed] ({15.2-0.62*18},0.35) -- ({15.2-0.62*18},-5.0);
+  \node[l, align=center] at ({15.2-0.62*18},-5.35) {آغاز بهره‌برداری در برنامه};
+  \node[l] at (0.9,-1.55) {$2.7$ ماه دیر}; \node[l] at (2.9,-4.6) {$1.1$ ماه شناوری};
+  \draw[draw=cBESS, fill=cBESS!25] (15.0,-5.55) rectangle (14.6,-5.2); \node[l, anchor=east] at (14.5,-5.37) {آزمون آخرین توربین};
+  \draw[draw=cInkB, fill=cInkB!25] (11.0,-5.55) rectangle (10.6,-5.2); \node[l, anchor=east] at (10.5,-5.37) {فونداسیون};
+\end{tikzpicture}}
+\end{document}

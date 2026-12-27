@@ -1,0 +1,58 @@
+A. shape and change
+  rotor 150 -> 170 m: d x1.133, area x1.284, volume x1.456
+  battery string 800 V, 0.05 ohm, 1 MW: roots 1366.8 A, 14633.2 A; largest power 3.20 MW
+  0.995^25 = 0.8822, straight line 0.8750; years to 0.90: 21.0
+  12 sources of 105 dB: 115.8 dB; two equal: +3.01 dB
+  annuity factor 7 %, 25 a: 11.654; 7 % 1 unit in year 25: 0.1842
+  LCOE with 170.2 M units, 4.0 M units/a, 295.1 GWh, 7.5 %, 25 a: 65.3 units/MWh (annuity 11.147)
+  row: h 1.944 m, ground 4.169 m, elevation 32.55 deg, shadow 3.046 m, pitch 7.215 m, coverage 0.638; at 0.40: 11.50 m
+  power curve: P(7, 7.5, 8, 8.5, 9) = 1676, 2073, 2522, 3017, 3537 kW; slope 944 kW per m/s; relative 2.99
+  layout, wind from 283 deg: downwind unit (0.9744, -0.2250); 600 E 1100 N -> along 337 m, across 1207 m
+  day: p max 62.1 MW at hour 12, day energy 857 MWh, feeder 286 MWh
+  feeder power (MW): 11.0 9.2 5.3 14.3 15.3 15.2 16.6 16.9 18.0 17.5 20.6 20.3 20.7 20.1 18.3 17.6 13.0 6.9 3.0 0.7 0.1 1.7 1.6 1.6
+  feeder current (A): 203 170 97 263 282 280 305 312 331 323 379 374 381 369 338 324 240 127 56 13 2 32 30 29
+  mean current 219.2 A, rms 256.2 A; loss of the day 2.95 MWh, with the mean current 2.16 MWh (-27 %); largest 273 kW
+  PV energy of the day 436 MWh; half sine 2 P L / pi with 50 MW, 14 h: 446 MWh
+B. several unknowns, oscillation, time
+  feeder at noon: P 20.71 MW, Q 6.81 Mvar, S 21.80 MVA, phi 18.19 deg, I 381.5 A
+  drop: exact 513 V, RP+XQ 512 V (RP 392, XQ 120), 1.55 %; loss 273 kW, 1.32 %
+  Z base 33 kV, 100 MVA: 10.89 ohm; feeder 0.0574 + j0.0533 pu
+  step to rated current: 1 h 11.3, 3 h 25.3, 9 h 38.0 K; steady at 381 A 42.7 K
+  Euler to 3 h: dt 60 min 28.15 K, dt 30 min 26.60 K, dt 15 min 25.92 K; exact 25.28 K; dt 7 h: 0, 93, -31, 135, -86, 209, -185
+  rise at the end of each hour (K): 3.4 4.9 4.3 8.8 13.0 15.8 19.1 21.8 24.7 26.4 30.9 33.8 36.3 37.4 36.3 34.7 29.7 22.6 16.5 11.8 8.5 6.1 4.5 3.3
+  buried: largest 37.4 K at hour 14; in air (30 min): 42.5 K; after a warm night (start 25 K): 37.6 K
+  tower 0.22 Hz: 1P 0.192 Hz r 0.871 gain 4.14; 3P 0.575 Hz r 2.61 gain 0.17; peak 50
+  rpm where 1P = f: 13.2; where 3P = f: 4.4
+  free sway: period 4.55 s; after 60 s 0.436 of the start; one cycle x0.939
+B2. small systems and arrows
+  box currents (A): 262.1 262.1 235.9; rises above the bus (V): 5.178 5.146 4.432
+  currents to the bus (A): 258.9 205.8 295.4; sum 760.2, injected 760.2; 1->2 3.2, 2->3 59.5
+  100 A at 0 deg + 80 A at -60 deg = 156.2 A at -26.3 deg
+  module line: mean 521.23 W at 40 C, slope -1.914 W/K, at 25 C 549.95 W, -0.35 %/K
+  cup anemometer, tau 0.375 s: 0.05 Hz 0.99, 0.2 Hz 0.90, 1.0 Hz 0.39
+C. data and chance
+  year: hours above 369 A 893, largest 614 A (9 hours at the 100 MW limit), longest run above 12 h
+  rise over the year: largest 97.4 K at 2023-05-01 13:00:00+04:00; hours above 40 K 869; in air 110.6 K
+  the hours before it (A): 298 297 324 334 392 457 524 573 598 614 614 607
+  steady rise at 614 A: 111 K
+  days on which the rise passes 40 K: 109
+  yearly loss of one feeder 1008 MWh of 96609
+  wind: below 4 m/s 1801 h, 1.3 GWh; 4-8: 3731 h, 45.6; 8-13: 2713 h, 118.4; 13 up: 515 h, 27.2; sum 192.5 GWh
+  summer day: 2023-06-23 00:00:00+04:00
+D. computing and deciding
+  3 feeders, 240 mm2: rated 369 A, peak 614 A, largest rise 97.4 K; each: cable 475, loss 1008 MWh/a = 922, sum 1397; all: 4190 k units
+  3 feeders, 400 mm2: rated 468 A, peak 614 A, largest rise 60.6 K; each: cable 625, loss 627 MWh/a = 574, sum 1199; all: 3596 k units
+  3 feeders, 630 mm2: rated 594 A, peak 614 A, largest rise 37.6 K; each: cable 825, loss 378 MWh/a = 346, sum 1171; all: 3512 k units
+  6 feeders, 240 mm2: rated 369 A, peak 307 A, largest rise 24.4 K; each: cable 475, loss 252 MWh/a = 230, sum 705; all: 4233 k units
+  6 feeders, 400 mm2: rated 468 A, peak 307 A, largest rise 15.1 K; each: cable 625, loss 157 MWh/a = 143, sum 768; all: 4610 k units
+  6 feeders, 630 mm2: rated 594 A, peak 307 A, largest rise 9.4 K; each: cable 825, loss 95 MWh/a = 86, sum 911; all: 5469 k units
+  Kelvin, 3 feeders: k 221204 k units mm2, c1 0.1795 k units/(km mm2), c0 51.9, A* 496 mm2; six feeders A* 248 mm2
+  mean of I^2 over the year 61369 A2, rms 248 A
+  80 MW, 3 x 240: largest rise 69.0 K, all 4112 k units
+  80 MW, 3 x 400: largest rise 42.9 K, all 3547 k units
+  80 MW, 3 x 630: largest rise 26.6 K, all 3483 k units
+  80 MW, 6 x 240: largest rise 17.2 K, all 4193 k units
+  soil model, share of the final rise after 3 h, 1 d, 7 d, 30 d: 0.28, 0.56, 0.81, 0.94
+  largest rise with factor 0.9 (simple / soil model): 3 x 240: 97.4 / 57.0 K; 3 x 400: 60.6 / 35.5 K; 3 x 630: 37.6 / 22.0 K; 6 x 240: 24.4 / 14.3 K
+  largest rise with factor 0.675 (simple / soil model): 3 x 240: 173.2 / 101.4 K; 3 x 400: 107.7 / 63.0 K; 3 x 630: 66.8 / 39.1 K; 6 x 240: 43.3 / 25.4 K
+  630 with factor 0.80 and 1 h together: 53.4 K

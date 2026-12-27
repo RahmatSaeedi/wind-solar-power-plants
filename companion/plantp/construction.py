@@ -133,3 +133,62 @@ def duplicates(values) -> list:
             dup.add(v)
         seen.add(v)
     return sorted(dup)
+
+
+# ------------------------------------------------ added for the rewrite
+def logic_dates(tasks: dict) -> dict:
+    """The two passes of chapter 22 without crew limits. tasks as in
+    serial_schedule. Returns name -> (earliest start, latest start, float);
+    a hold belongs to the task it follows."""
+    es: dict[str, float] = {}
+    todo = list(tasks)
+    while todo:
+        for t in [t for t in todo if all(p in es for p in tasks[t][1])]:
+            es[t] = max((es[p] + tasks[p][0] + tasks[p][3] for p in tasks[t][1]), default=0.0)
+            todo.remove(t)
+    end = max(es[t] + v[0] + v[3] for t, v in tasks.items())
+    ls: dict[str, float] = {}
+    todo = list(tasks)
+    while todo:
+        done = [t for t in todo if all(s in ls for s, v in tasks.items() if t in v[1])]
+        for t in done:
+            ls[t] = (min((ls[s] for s, v in tasks.items() if t in v[1]), default=end)
+                     - tasks[t][0] - tasks[t][3])
+            todo.remove(t)
+    return {t: (es[t], ls[t], ls[t] - es[t]) for t in tasks}
+
+
+# [start: crews]
+def crew_schedule(tasks: dict, crews: dict[str, list[float]],
+                  order: dict | None = None) -> dict:
+    """One rule, day by day: a crew that is free takes the released task with
+    the earliest "latest start", or the smallest number in "order".
+    crews: type -> the day each crew arrives.
+    Returns name -> (start, finish, release)."""
+    late = order or {t: v[1] for t, v in logic_dates(tasks).items()}
+    free = {c: list(d) for c, d in crews.items()}
+    out: dict[str, tuple[float, float, float]] = {}
+    day = 0.0
+    while len(out) < len(tasks):
+        ready = [t for t, v in tasks.items() if t not in out
+                 and all(p in out and out[p][2] <= day for p in v[1])]
+        for t in sorted(ready, key=lambda t: late[t]):
+            days, _, crew, hold = tasks[t]
+            k = min(range(len(free[crew])), key=free[crew].__getitem__)
+            if free[crew][k] <= day:
+                free[crew][k] = day + days
+                out[t] = (day, day + days, day + days + hold)
+        later = [d for v in out.values() for d in v if d > day]
+        later += [d for c in free.values() for d in c if d > day]
+        if len(out) < len(tasks):
+            day = min(later)
+    return out
+# [end: crews]
+
+
+def crew_days(tasks: dict) -> dict[str, float]:
+    """Days of work asked from each crew type: a lower bound for one crew."""
+    out: dict[str, float] = {}
+    for days, _, crew, _ in tasks.values():
+        out[crew] = out.get(crew, 0.0) + days
+    return out

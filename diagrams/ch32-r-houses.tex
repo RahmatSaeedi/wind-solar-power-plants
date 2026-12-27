@@ -1,0 +1,26 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % scale: 1 unit = 700 m; from companion/ch14/sources.py
+  \begin{scope}[x=0.00142857cm, y=0.00142857cm]
+    \draw[line width=1.6pt, cInkB] (1900,600) -- (9000,600); \draw[line width=0.9pt, cInkB, dashed] (7600,600) -- (7600,6100);
+    \draw[draw=cPV, fill=cPV!15, line width=0.8pt] (6900,2300) rectangle (7560,3150); \draw[draw=cPV, fill=cPV!15, line width=0.8pt] (7640,2300) rectangle (8300,3150);
+    \draw[draw=cLoad, fill=cLoad!15, line width=0.8pt] (6350,3370) rectangle (6650,3630);
+    \draw[line width=0.8pt, cWind!70] (6500,600) -- (4890,1690) -- (4800,2700) -- (4800,5700) (4800,2700) -- (3600,2700) (3600,1500) -- (3600,4500);
+    \draw[line width=1.1pt, cInkB] (6500,600) -- (6390,990) -- (6390,2010) -- (6500,2900) -- (6500,3370);
+    \draw[line width=1.2pt, cLoss, fill=white] (6500,2900) circle (3.4pt); \draw[line width=1.2pt, cLoss] (6440,2900) -- (6560,2900) (6500,2840) -- (6500,2960);
+    \node[note, text=cInk, anchor=east] at (6400,2950) {درمانگاه};
+    \foreach \y in {1500,2100,...,4500} \fill[cWind] (3600,\y) circle (2.2pt); \foreach \y in {2700,3300,...,5700} \fill[cWind] (4800,\y) circle (2.2pt);
+    \foreach \x/\y in {5600/2200,3200/5200,6800/1500,2600/750} \fill[cInk] (\x-70,\y-70) rectangle (\x+70,\y+70);
+    \draw[draw=cInk, fill=cFill] (7600,6250) ellipse (520 and 230);
+    \node[note, text=cInk] at (7600,6250) {روستا}; \node[note, text=cInk, anchor=south] at (6250,3650) {پست};
+    \node[note, text=cInk, anchor=west] at (8330,2720) {آرایه خورشیدی}; \node[note, text=cInk, anchor=north] at (5600,2110) {خانه الف}; \node[note, text=cInk, anchor=north] at (6890,1410) {خانه ج}; \node[note, text=cInk, anchor=south] at (2950,5290) {اردوگاه فصلی دامداران}; \node[note, text=cInk, anchor=south] at (2600,830) {خانه د};
+    \node[note, text=cInk, anchor=east] at (3520,4500) {$\text{T06}$}; \node[note, text=cInk, anchor=south west] at (4850,2680) {$\text{T07}$}; \node[note, text=cInk, anchor=west] at (4870,5700) {$\text{T12}$};
+    \draw[flow] (6500,100) -- (6500,560); \node[note, text=cInk, anchor=north] at (6400,100) {ورودی ساختگاه}; \draw[flow] (7600,100) -- (7600,560); \node[note, text=cInk, anchor=north] at (7900,100) {تقاطع راه روستا};
+    \draw[dimline] (6800,1610) -- (6900,2300); \node[note, text=cInk, anchor=west] at (6900,1800) {$806\,\text{m}$};
+    \draw[dimline] (8050,3170) -- (7900,5990); \node[note, text=cInk, anchor=west] at (8020,4600) {$2.7\,\text{km}$};
+    \draw[flow] (9100,5300) -- (9100,6100); \node[note, text=cInk, anchor=west] at (9130,5700) {شمال};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

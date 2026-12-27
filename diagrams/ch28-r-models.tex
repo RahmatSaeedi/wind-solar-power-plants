@@ -1,0 +1,15 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmode=log, xmin=1e-5, xmax=1e4, ymin=0, ymax=4, width=124mm, height=58mm, ytick=\empty, ymajorgrids=false,
+      xtick={1e-4,1e-2,1,100,1e4}, xticklabels={$0.1\ \text{ms}$,$10\ \text{ms}$,$1\ \text{s}$,$100\ \text{s}$,$3\ \text{h}$}, xlabel={زمان پدیده}]
+    \fill[cLoss!15] (axis cs:1e-5,2.8) rectangle (axis cs:1,3.7);
+    \fill[cWind!15] (axis cs:1e-2,1.5) rectangle (axis cs:100,2.4);
+    \fill[cBESS!18] (axis cs:20,0.2) rectangle (axis cs:1e4,1.1);
+    \node[align=center] at (axis cs:3e-3,3.25) {\textbf{گذرای الکترومغناطیسی}\\کلیدزنی، حلقه جریان};
+    \node[align=center] at (axis cs:1,1.95) {\textbf{پویای مؤثر}\\خطا، بسامد، حلقه ولتاژ};
+    \node[align=center] at (axis cs:450,0.65) {\textbf{حالت پایا}\\ولتاژ، تلفات، بار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

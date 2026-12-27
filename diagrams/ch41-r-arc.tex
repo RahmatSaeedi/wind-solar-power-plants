@@ -1,0 +1,22 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cWind!22] (0,0) rectangle (9.6,1.5);
+  \fill[cInkB!35] (0,-1.1) rectangle (9.6,0);
+  \draw[cInk, line width=0.8pt] (0,1.5) -- (9.6,1.5);
+  \draw[cInk, line width=0.8pt] (0,0) -- (9.6,0);
+  \draw[flow, draw=cPV, line width=1.4pt] (1.6,3.6) -- (2.9,1.55);
+  \draw[flow, draw=cInk, line width=1.1pt] (2.9,1.55) -- (4.2,3.6);
+  \draw[draw=cPV, line width=1.4pt] (2.9,1.5) -- (3.7,0.0);
+  \draw[draw=cInk, line width=1.1pt, densely dashed] (3.7,0.0) -- (4.5,1.5);
+  \draw[flow, draw=cInk, line width=1.1pt, densely dashed] (4.5,1.5) -- (5.8,3.6);
+  \node[note, text=cInk, anchor=east] at (1.6,3.3) {نور تابیده};
+  \node[note, text=cInk, anchor=south] at (4.0,3.6) {موج ۱};
+  \node[note, text=cInk, anchor=south] at (5.9,3.6) {موج ۲};
+  \draw[dimline] (9.0,0) -- node[left, text=cInk] {$d=\lambda/4n$} (9.0,1.5);
+  \node[note, text=cInk, anchor=west] at (0.2,0.35) {پوشش، ضریب شکست $n$};
+  \node[note, text=cInk, anchor=west] at (0.2,-0.6) {سیلیسیم};
+  \node[note, text=cInk, anchor=west, text width=36mm] at (6.1,2.6) {موج ۲ نیم طول موج عقب‌تر است و موج ۱ را خنثی می‌کند};
+\end{tikzpicture}}
+\end{document}

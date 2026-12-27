@@ -1,0 +1,17 @@
+% Chapter 11 - gust 18 to 23 m/s with fixed pitch gains and with gain scheduling.
+% Data: ch11-r-gust.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=60mm, xmin=0, xmax=60, ymin=11, ymax=12.4,
+      xlabel={زمان، $\text{s}$}, ylabel={دور روتور، $\text{rpm}$}, xtick={0,10,...,60}, ytick={11,11.5,12},
+      y tick label style={/pgf/number format/fixed, /pgf/number format/precision=1}]
+    \fill[cWind!12] (axis cs:10,11) rectangle (axis cs:14,12.4);
+    \addplot[sPV] table[x=t, y=fixed, col sep=comma] {data/ch11-r-gust.csv};
+    \addplot[sWind, line width=1.4pt] table[x=t, y=sched, col sep=comma] {data/ch11-r-gust.csv};
+    \node[note, text=cInk] at (axis cs:12,12.32) {تندباد};
+    \node[note, text=cInk, anchor=west] at (axis cs:17.5,12.05) {بهره کاهنده با زاویه گام};
+    \node[note, text=cInk, anchor=north west] at (axis cs:24,11.42) {بهره ثابت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

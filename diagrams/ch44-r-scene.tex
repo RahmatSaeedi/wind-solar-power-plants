@@ -1,0 +1,17 @@
+% Chapter 44 (rewrite 2026-12) - opening: ten machines, one stamp
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \i in {1,...,10}{
+    \pgfmathsetmacro\x{1.36*(\i-1)}
+    \draw[cInkB, line width=0.7pt, fill=cFill, rounded corners=1pt] (\x,0) rectangle +(1.14,2.5);
+    \draw[cInkB, line width=0.5pt] (\x+0.12,0.2) rectangle +(0.9,1.05);
+    \foreach \k in {0.38,0.56,0.74,0.92}{\draw[cRule, line width=0.6pt] (\x+0.22,\k+0.05) -- +(0.7,0);}
+    \draw[cInkB, line width=0.5pt, fill=white] (\x+0.2,1.95) rectangle +(0.74,0.34);
+    \node[draw=cBESS, text=cInk, line width=0.8pt, rounded corners=1.5pt, rotate=8, fill=white, inner sep=1.5pt, font=\scriptsize\bfseries] at (\x+0.57,1.55) {قبول};
+    \node[font=\footnotesize] at (\x+0.57,-0.3) {$\i$};
+  }
+  \draw[bus] (-0.2,0) -- (13.6,0);
+  \node[note] at (6.7,3.0) {ده دستگاه، یک نقشه، یک مهر. کدام یک را نمی‌فرستید؟};
+\end{tikzpicture}}
+\end{document}

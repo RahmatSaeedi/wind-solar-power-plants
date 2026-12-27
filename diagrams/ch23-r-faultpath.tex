@@ -1,0 +1,15 @@
+% Chapter 23 (rewrite 2026-12). Numbers: companion/ch23/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\tr}[2]{\draw[cInk, line width=0.8pt] (#1,#2+0.18) circle (0.27); \draw[cInk, line width=0.8pt] (#1,#2-0.18) circle (0.27);}
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13);}
+  \newcommand{\cbo}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13); \draw[cLoss, line width=0.9pt] (#1-0.13,#2-0.13) -- (#1+0.13,#2+0.13);}
+  \foreach \x/\t/\v in {12/{شینه منطقه\\ $132\,\text{kV}$}/{$1000$},9/{شینه نیروگاه\\ $132\,\text{kV}$}/{$861$},6/{نیمه شینه\\ $33\,\text{kV}$}/{$326$},3/{توربین آخر\\ $33\,\text{kV}$}/{$282$},0/{توربین آخر\\ $0.69\,\text{kV}$}/{$69$}}
+    { \node[blk, minimum width=21mm] (n\x) at (\x,0) {\t}; }
+  \draw[flow] (n12) -- (n9); \draw[flow] (n9) -- (n6); \draw[flow] (n6) -- (n3); \draw[flow] (n3) -- (n0);
+  \foreach \x/\t/\u in {10.5/{خط}/{0.016},7.5/{ترانسفورماتور}/{0.190},4.5/{کابل}/{0.060},1.5/{ترانسفورماتور}/{1.091}} { \node[note] at (\x,1.15) {\t}; \node[note] at (\x,0.75) {$\u$}; }
+  \foreach \x/\v/\h/\k in {12/1000/3.0/4.4,9/861/2.58/3.8,6/326/0.98/5.7,3/282/0.85/4.9,0/69/0.21/58} { \fill[cLoss!30] (\x-0.45,-5.0) rectangle (\x+0.45,-5.0+\h); \draw[cLoss] (\x-0.45,-5.0) rectangle (\x+0.45,-5.0+\h); \node[note, text=cInk, anchor=south] at (\x,-5.0+\h) {$\v$}; \node[note, text=cInk] at (\x,-5.4) {$\k\,\text{kA}$}; }
+  \draw[cInkB] (-0.9,-5.0) -- (12.9,-5.0); \node[note, anchor=east] at (10.9,-1.35) {توان اتصال کوتاه، $\text{MVA}$};
+\end{tikzpicture}}
+\end{document}

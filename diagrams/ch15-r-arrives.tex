@@ -1,0 +1,11 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xlabel={اندازه تازه بلوک خورشیدی (MW)}, ylabel={درصدی که به شبکه می‌رسد}, ybar, bar width=9mm,
+      xmin=0.4, xmax=6.6, ymin=0, ymax=112, xtick={1,...,6}, xticklabels={60,70,80,90,100,110},
+      ytick={0,20,...,100}, nodes near coords, every node near coord/.append style={font=\footnotesize, text=cInk}]
+    \addplot[draw=cPV, fill=cPV!50] coordinates {(1,92) (2,88) (3,83) (4,79) (5,72) (6,60)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

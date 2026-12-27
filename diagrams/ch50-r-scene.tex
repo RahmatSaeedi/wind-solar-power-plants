@@ -1,0 +1,15 @@
+% Chapter 50 (rewrite 2026-12) - the pile of sheets
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={minimum width=34mm, minimum height=30mm, text width=31mm, align=center},
+    k/.style={font=\footnotesize\bfseries, text=cBESS, draw=cBESS, rounded corners=1.5pt, inner sep=2pt, rotate=9}]
+  \node[s, blkPV] (a) at (11.4,0) {رشته‌های خورشیدی\\[2pt]ولتاژ و جریان\\[9pt]\strut};
+  \node[s, blkLoad] (b) at (7.6,0) {رله فیدر\\[2pt]زمان قطع\\[9pt]\strut};
+  \node[s, blkWind] (c) at (3.8,0) {توان راکتیو\\[2pt]مگاوار روز آزمون\\[9pt]\strut};
+  \node[s, blk] (d) at (0,0) {نسبت عملکرد\\[2pt]۹ روز معتبر\\[9pt]\strut};
+  \foreach \n in {a,b,c,d} \node[k] at ([yshift=5mm]\n.south) {قبول};
+  \draw[bus] (13.4,-2.0) -- (-2.0,-2.0);
+  \node[note, anchor=north] at (5.7,-2.15) {فردا صبح، امضای پذیرش بهره‌برداری. این چهار مهر چه چیزی را ثابت می‌کنند؟};
+\end{tikzpicture}}
+\end{document}

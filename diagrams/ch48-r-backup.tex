@@ -1,0 +1,11 @@
+% Chapter 48 (rewrite 2026-12) - a backup older than the last change
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1cm, y=1cm]
+  \draw[{Stealth[length=2.4mm]}-, line width=0.8pt, cInk] (-0.4,0) -- (13,0);
+  \foreach \x/\t/\u in {11.4/{۱۴ فوریه}/{نسخه پشتیبان\\\babelsublr{110}},6.0/{۲۰ مه}/{گستره اصلاح شد\\\babelsublr{120}},
+      3.4/{یکم ژوئن}/{کارت خراب شد},0.8/{همان روز}/{بازیابی\\\babelsublr{110}}} {
+    \fill[cInk] (\x,0) circle (2pt); \node[note] at (\x,-0.42) {\t}; \node[note, text=cInk, anchor=south] at (\x,0.18) {\u};}
+  \draw[-{Stealth[length=2.2mm]}, sLoss] (11.4,1.35) to[bend right=14] node[above, note, text=cInk] {گستره غلط هم برمی‌گردد} (0.8,1.35);
+\end{tikzpicture}}
+\end{document}

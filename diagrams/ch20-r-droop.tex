@@ -1,0 +1,15 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=64mm, xmin=49.4, xmax=50.6, ymin=-34, ymax=34, xtick={49.4,49.6,...,50.6}, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill},
+      ytick={-30,-20,...,30}, xlabel={بسامد، $\text{Hz}$}, ylabel style={yshift=2mm}, ylabel={تغییر توان خواسته، $\text{MW}$}]
+    \addplot[sBESS, solid] table[x=f, y=p, col sep=comma] {data/ch20-r-droop.csv};
+    \draw[sLimit] (axis cs:49.4,20) -- (axis cs:50,20);
+    \node[note, anchor=south west] at (axis cs:49.75,20.3) {توان باتری};
+    \fill[cInk] (axis cs:49.8,9.9) circle[radius=2pt];
+    \node[note, anchor=west] at (axis cs:49.82,10.5) {بسامد $49.80\,\text{Hz}$، توان $9.9\,\text{MW}$};
+    \node[note, anchor=north] at (axis cs:50,-3) {باند مرده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

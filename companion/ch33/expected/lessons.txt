@@ -1,0 +1,222 @@
+numbers of the lessons of chapter 33 (teaching inputs)
+A noise camp: nearest 806 m, turbines 41.4, with background 28 41.6; over 40: True; over background + 5 = 33: True; all quiet 39.4
+A noise house A: nearest 943 m, turbines 40.1, with background 28 40.4; over 40: True; over background + 5 = 33: True; all quiet 38.1
+A noise house C: nearest 2332 m, turbines 31.9, with background 28 33.4; over 40: False; over background + 5 = 33: False; all quiet 29.9
+A noise house D: nearest 1250 m, turbines 36.7, with background 28 37.3; over 40: False; over background + 5 = 33: True; all quiet 34.7
+A noise village: nearest 2854 m, turbines 29.2, with background 28 31.7; over 40: False; over background + 5 = 33: False; all quiet 27.2
+A old sphere: camp 38.4, house A 37.1
+A camp 28 + 33 34.2; + turbines 42.2; + second farm 38 43.6; two farms 43.0; second farm alone 38
+A 39.99 and 38: 42.1
+A quiet four 39.99 / 39.99
+A T06 stopped, T05 T10 T11 quiet: camp 37.65, house A 39.94
+A only T06 stopped: camp 38.61, A 40.07
+A T06 stopped, T07 quiet: camp 38.57, A 39.29
+A T06 night share of the year's energy Apr-Oct 21.5 %: 3.52 GWh = 246 k u
+C change: T06 150 m nearer, 656 m: camp 42.52 from 41.42; A 40.13; quiet four 40.97
+A birds T06: 1885 m, exp 0.123, passages 739, 1.18 a year
+A birds T05: 2180 m, exp 0.089, passages 532, 0.85 a year
+A birds T04: 2583 m, exp 0.057, passages 340, 0.54 a year
+A birds T11: 2952 m, exp 0.038, passages 226, 0.36 a year
+A birds all 4.82; nearest four 61 %; T06 25 %; passages 3011
+A birds avoidance 0.95: W2b 12.0, W1 92
+A birds avoidance 0.98: W2b 4.8, W1 37
+A birds avoidance 0.99: W2b 2.4, W1 18
+A birds avoidance 0.995: W2b 1.2, W1 9
+A birds decay 600 m: 1.2
+A birds decay 1200 m: 10.2
+A birds chance around 4.8: 2 to 9 in 90 % of years; none 0.8 %
+A birds both: 0 to 18
+C change birds 4.98, 3 %
+A transit mean over the disc 0.083; omega 1.204 rad/s
+A transit r 15: blade 18.1 m/s, depth 3.60, bird 1.20, p 0.230; spacing 20.9 m
+A transit r 45: blade 54.2 m/s, depth 0.92, bird 0.60, p 0.073; spacing 20.9 m
+A transit r 75: blade 90.3 m/s, depth 0.17, bird 0.60, p 0.037; spacing 20.9 m
+A bats Jul-Oct under 5.0 m/s: 424 of 1353 h, 0.37 % of the energy
+A bats Jul-Oct under 6.0 m/s: 558 of 1353 h, 0.96 % of the energy
+A bats Jul-Oct under 7.0 m/s: 698 of 1353 h, 2.00 % of the energy
+A bats chapter 15 rule: 750 h, 2,252 MWh, 1.17 %, 158 k u
+A land permanent 127.0 ha, temporary 8.1; offset 137.0 ha
+A seen: all twelve 86 %, none 5.7 %, one to eleven 8 % of 1456 cells (52 x 28)
+A angle camp 806 m: 12.2 deg; sees 12
+A angle house A 943 m: 10.5 deg; sees 12
+A angle house C 2332 m: 4.3 deg; sees 12
+A angle house D 1250 m: 8.0 deg; sees 12
+A angle village 2854 m: 3.5 deg; sees 12
+A lights: 4380 h, detection 2 % = 88 h
+B cemetery: nearest turbine 1237 m, substation 1393 m
+B ruin: nearest turbine 5004 m, substation 3300 m
+B ruin: line 426 m, corridor edge 376 m (chapter 14); first draft 120 m
+B chance finds 45 km x 0.04 = 1.8; none 17 %
+B meetings: women 64 of 203 = 32 %, two village meetings 15 of 131 = 11 %; herders 27 of 203 = 13 %, at the camp 74 %
+B grazing: 0.77 animals/ha, income 72 k u; 3.1 ha: 0.29 k u a year; pv 25 y 6 % 3.7; factor 12.78
+B exact 0.286
+B south pasture closed 90 of 214 days, 30 % of the fodder: 21.6 x 0.421 = 9.1 k u, a family 1.8, of its income 13 %
+B cash 20 k u a family of five: income 14.4 a family; income under baseline when sold 25 % of the animals: 54
+B influx: 270/600 = 45 %, 270/3500 = 8 %; clinic 22 + 5.4 = 27.4 of 30 = 91 %; medic treats 3 of 4: 23.35 = 78 %
+B road: base 760, + 60, one way 1980 4.2 dB; both ways 3140 6.2 dB; half the trucks 4.2 dB; cars only 0.3
+B house D to the main road 150 m; house C 900 m
+B guards: 3 / 6.57 = 0.46 per 1000 guard-days; interval 0.12 to 1.18; 16/18 89 %
+B claims 450 x 45 % 202, 36 % 162
+B supplier S1: 0.98
+B supplier S2: 0.36
+B supplier steel: 0.68
+B budget 270 of revenue 20660 k u = 1.3 %; fund 0.5 % 103
+C survey 4 m/s: total 29.0, background 26.0, turbines nan, model 25.0
+C survey 5 m/s: total 31.1, background 27.2, turbines 28.8, model 28.0
+C survey 6 m/s: total 33.1, background 28.4, turbines 31.3, model 31.0
+C survey 7 m/s: total 35.7, background 29.6, turbines 34.5, model 34.0
+C survey 8 m/s: total 38.6, background 30.8, turbines 37.8, model 37.0
+C survey 9 m/s: total 41.2, background 32.0, turbines 40.6, model 40.0
+C survey 10 m/s: total 41.0, background 33.2, turbines 40.2, model 40.0
+C survey 11 m/s: total 41.2, background 34.4, turbines 40.2, model 40.0
+C survey 12 m/s: total 42.0, background 35.6, turbines 40.9, model 40.0
+C 43 - 40: 40.0; 41 - 40: 34.1; 41.5 - 40 36.2
+C power spread 1: 10 d 30 %, 20 d 50 %, 40 d 77 %, 60 d 90 %, 80 d 96 %, 120 d 100 %
+C days for 80 %, spread 1: 30 % 44, 15 % 179
+C power spread 3: 10 d 15 %, 20 d 23 %, 40 d 37 %, 60 d 50 %, 80 d 61 %, 120 d 77 %
+C days for 80 %, spread 3: 30 % 131, 15 % 536
+C 20 days: 60 and 42 birds, difference 18, sd 10.1
+C carcass raptors: stays 0.77, found 0.456, estimate 4.4, 0.8 to 13.8
+C carcass bats 14: stays 0.28, found 0.078, estimate 116.0, 60.5 to 202.4
+C carcass bats 3: stays 0.70, found 0.197, estimate 45.7, 23.8 to 79.7
+C none found: up to 6.6 a year at 95 %; chance of none if 4.8: 11 %; found expected 2.2
+D operation 4 %: plant 3,279, all 34,179, of recharge 47 %, dry half 95 %; plant of users 10 %
+D operation 8 %: plant 2,031, all 32,931, of recharge 46 %, dry half 91 %; plant of users 6 %
+D operation 4 % with battery: plant 3,459, all 34,359, of recharge 48 %, dry half 95 %; plant of users 10 %
+D operation 8 % with battery: plant 2,211, all 33,111, of recharge 46 %, dry half 92 %; plant of users 7 %
+D construction, our wells: plant 20,217, all 51,117, of recharge 71 %, dry half 142 %; plant of users 40 %
+D construction, all local: plant 58,305, all 89,205, of recharge 124 %, dry half 248 %; plant of users 65 %
+D recharge 72,000; village 21,900; before the plant 43 %; spring 3.67 L/s = 115,737 m3
+D recharge 1 % 24,000, 5 % 120,000
+D well W-1 (borehole BH-09) to the nearest village house 2858 m, centre 3269 m
+D drawdown 3000 m 0.40 L/s 1 y: 0.38 m; Q 0.400 L/s; u 0.095
+D drawdown 3000 m 0.40 L/s 10 y: 0.87 m; Q 0.400 L/s; u 0.010
+D drawdown 3000 m operation 1 y: 0.10 m; Q 0.104 L/s; u 0.095
+D drawdown 3000 m operation 10 y: 0.23 m; Q 0.104 L/s; u 0.010
+D drawdown 3000 m operation 25 y: 0.28 m; Q 0.104 L/s; u 0.004
+D drawdown 3000 m 0.40 L/s 540 d: 0.46 m; Q 0.400 L/s; u 0.064
+D both wells, 540 d: 0.46 + 0.65 = 1.11 m
+D day when both reach 0.5 m: 178; 1.0 m: 445
+D both wells, full solution: 540 d 1.14 m; 0.5 m on day 135, 1.0 m on day 405; operation 1 y 0.10, 25 y 0.28 m
+D washing paused: 2,184 m3 raw a year at 4 %, 936 at 8 %
+D salinity 10.9 y; at 5 % 6.6; after 5 y 1681
+D wash film 0.39 L/m2; intensity 11.1 and 6.9 L/MWh, with battery 11.8
+D camp waste water mean 10.6 m3/d, x 0.8 x 540 = 4,570 m3 = 8 % of 57,130; first draft 12,960
+D brine 655 m3 x 8,333 mg/L = 5.5 t salt a year; 281 m3 2.3 t
+D drip: table 4.17 m in plan, x 13.9, 25 mm -> 347 mm
+E smoke village: 2962 m, wind from 202 +/- 22.5: 1.5 % of hours; at least one hour in a six-hour fire 2.5 %
+E smoke village: 2962 m, wind from 202 +/- 45.0: 8.0 % of hours; at least one hour in a six-hour fire 11.5 %
+E smoke house A: 1581 m, wind from 35 +/- 22.5: 0.6 % of hours; at least one hour in a six-hour fire 1.0 %
+E smoke house A: 1581 m, wind from 35 +/- 45.0: 3.4 % of hours; at least one hour in a six-hour fire 5.2 %
+E smoke house C: 2022 m, wind from 351 +/- 22.5: 4.2 % of hours; at least one hour in a six-hour fire 7.3 %
+E smoke house C: 2022 m, wind from 351 +/- 45.0: 18.1 % of hours; at least one hour in a six-hour fire 24.2 %
+E smoke camp: 3712 m, wind from 117 +/- 22.5: 9.1 % of hours; at least one hour in a six-hour fire 12.1 %
+E smoke camp: 3712 m, wind from 117 +/- 45.0: 15.0 % of hours; at least one hour in a six-hour fire 16.7 %
+E nickel 39 39 41 42 50 51 56 56 66 74 76 79; mean 55.8, sd 15.0, upper 87; ln mean 3.988, sd 0.266
+E spill 2000/30 = 67 m3, x 1.7 = 113 t; yard 2400/100 = 24
+E pond 160 m3, 8 loads of 20
+F PV modules (kWp): 60,000 x 450 = 27,000 t, 36 %, cov 0.3
+F inverters and transformers (kW): 50,000 x 45 = 2,250 t, 3 %, cov 0.4
+F PV structures, steel (t): 2,900 x 2,000 = 5,800 t, 8 %, cov 0.2
+F turbines excl. tower (MW): 60 x 300,000 = 18,000 t, 24 %, cov 0.3
+F towers, steel (t): 4,464 x 2,000 = 8,928 t, 12 %, cov 0.2
+F foundations, concrete (m3): 10,716 x 300 = 3,215 t, 4 %, cov 0.25
+F rebar (t): 1,068 x 1,900 = 2,029 t, 3 %, cov 0.2
+F cables, aluminium (t): 450 x 9,000 = 4,050 t, 5 %, cov 0.3
+F cables, copper (t): 60 x 4,000 = 240 t, 0 %, cov 0.3
+F transport, sea and road (t km x 1e3): 40,000 x 25 = 1,000 t, 1 %, cov 0.4
+F construction diesel (m3): 900 x 2,700 = 2,430 t, 3 %, cov 0.1
+F manufacture 74,942, replacements 5,995, operation 2,112 + 540 = 2,652, total 83,590 t; energy 7,222 GWh; 11.57 g/kWh
+F first draft 90,252 t / 7,377.5 = 12.23; energy alone 12.50; import alone 11.33
+F end-of-life credit 3,747 t = 0.52 g/kWh
+F without battery: median 11.84, 90 % 9.70 to 14.82
+F with battery: median 12.61, 90 % 10.42 to 15.63
+F difference, same draws: median 0.73, 90 % 0.46 to 1.21
+F if drawn apart, the battery plan is lower in 36 % of pairs; same draws 0 %
+F battery 4,320 t x 1.08 = 4,666; / 7,182 = 0.65; less energy 0.06; det 12.29; 6.2 %
+F spread 10,130 t = 13.5 %: PV modules (kWp) 64 %, turbines excl. tower ( 28 %, towers 3 %, cables 1 %, PV structures 1 %, inverters and transfor 1 %, foundations 1 %, rebar (t) 0 %, transport 0 %, construction diesel (m 0 %, cables 0 %
+F modules 350, cov 0.10: 68,942 t, spread 6,436 t = 9.3 %; g 10.68
+F all together (added, not squares): 20,485 t = 27 %
+F avoided at 0.3: year 1 88,542 t, mean 86,667; 11.3 months
+F avoided at 0.5: year 1 147,570 t, mean 144,445; 6.8 months
+F avoided at 0.7: year 1 206,598 t, mean 202,223; 4.9 months
+F avoided 25 y: constant 3.61 Mt, falling to 0.2 2.53 Mt; own 0.084 Mt
+F import falling grid: 1,479 t against 2,112; grid charge 30 %: 3600 MWh x .5 x 25 = 45,000 t = 6.3 g
+F module on a 0.3 grid: 300 kg/kWp, 18,000 t, 2.69 g/kWh
+F module on a 0.6 grid: 450 kg/kWp, 27,000 t, 4.04 g/kWh
+F module on a 0.8 grid: 550 kg/kWp, 33,000 t, 4.93 g/kWh
+F towers cut-off: 1790 kg/t, 7,991 t, 1.19 g/kWh
+F towers 50:50: 1280 kg/t, 5,714 t, 0.85 g/kWh
+F towers end of life: 770 kg/t, 3,437 t, 0.51 g/kWh
+F towers weighed 411 t: +936 t = 0.14 g/kWh
+F replacements item by item 3,195 t = 4.3 %
+R noise four quiet: camp 39.99, A 39.99; loss 0.66 GWh = 46 k u
+R noise six quiet: camp 39.91, A 38.82; loss 0.99 GWh = 69 k u
+R noise T06 off, 3 quiet: camp 37.65, A 39.94; loss 4.01 GWh = 281 k u
+R noise T06 off, 5 quiet: camp 37.51, A 38.76; loss 4.34 GWh = 304 k u
+R noise T07 off, 5 quiet: camp 39.86, A 36.77; loss 4.34 GWh = 304 k u
+R noise T06 T07 off, 3 quiet: camp 37.51, A 37.26; loss 7.54 GWh = 527 k u
+R noise undecided, T06 and T07 stopped two of seven months: 2.15 GWh = 151 k u
+R noise winter, T07 quiet: A 39.37; year 0.79 GWh = 55 k u
+R T06 150 m away from the camp: 40.7; four quiet 39.3; A 40.00
+R birds all assumptions: 0.6 to 25
+R birds ridge / plain: 600 m 22.3, 900 m 7.7, 1200 m 4.5
+R blade r 15: c sin b 1.04 + c cos b v/(w r) 2.57
+R blade r 45: c sin b 0.37 + c cos b v/(w r) 0.55
+R blade r 75: c sin b 0.03 + c cos b v/(w r) 0.13
+R W-1 alone, 540 d, village (nearest house): r 2858 m, 0.49 m (0.16 to 0.99); 0.5 m on day None, 1.0 m on day None
+R W-1 alone, 540 d, spring: r 2912 m, 0.49 m (0.15 to 0.97); 0.5 m on day None, 1.0 m on day None
+R W-1 alone, 540 d, house A: r 1834 m, 0.67 m (0.24 to 1.35); 0.5 m on day 231, 1.0 m on day None
+R W-1 alone, 540 d, house C: r 1566 m, 0.74 m (0.28 to 1.48); 0.5 m on day 169, 1.0 m on day None
+R W-1 alone, 540 d, village 3000: r 3000 m, 0.47 m (0.15 to 0.95); 0.5 m on day None, 1.0 m on day None
+R W-1 alone, 540 d, shepherd: r 300 m, 1.44 m (0.62 to 2.87); 0.5 m on day 7, 1.0 m on day 69
+R W-1 alone, 540 d, monitoring 1500: r 1500 m, 0.76 m (0.28 to 1.51); 0.5 m on day 155, 1.0 m on day None
+R W-1 alone, 540 d, monitoring 2000: r 2000 m, 0.64 m (0.23 to 1.28); 0.5 m on day 275, 1.0 m on day None
+R W-1 rate that keeps the shepherd's well at 0.5: 0.14 L/s, 6,492 m3
+R W-1 rate that keeps the shepherd's well at 1.0: 0.28 L/s, 12,985 m3
+R outside water, full dust, both wells: 57,131 m3, tankers of 20 a day 5.3
+R outside water, full dust, W-1: 68,795 m3, tankers of 20 a day 6.4
+R outside water, full dust, shepherd 1.0: 74,472 m3, tankers of 20 a day 6.9
+R outside water, full dust, no wells: 87,457 m3, tankers of 20 a day 8.1
+R outside water, half dust, with compaction, both wells: 25,220 m3, tankers of 20 a day 2.3
+R outside water, half dust, with compaction, W-1: 36,884 m3, tankers of 20 a day 3.4
+R outside water, half dust, with compaction, shepherd 1.0: 42,561 m3, tankers of 20 a day 3.9
+R outside water, half dust, with compaction, no wells: 55,546 m3, tankers of 20 a day 5.1
+R u after 365 d 0.095; day when u = 0.05: 694; full solution 1 y 0.40
+R spring + wells 146,600: infiltration on 20 km2 6.1 %, or area at 3 % 41 km2; spring use 2.54 L/s = 80,101
+R round 2: recharge 162,000, users 110,900
+R round 2 before: plant 0, all 110,900, 68 % of recharge, dry year 137 %
+R round 2 operation 4 %: plant 3,279, all 114,179, 70 % of recharge, dry year 141 %
+R round 2 operation 8 %: plant 2,031, all 112,931, 70 % of recharge, dry year 139 %
+R round 2 operation 4 %, battery: plant 3,459, all 114,359, 71 % of recharge, dry year 141 %
+R round 2 construction, both wells: plant 20,217, all 131,117, 81 % of recharge, dry year 162 %
+R round 2 construction, all local: plant 58,305, all 169,205, 104 % of recharge, dry year 209 %
+R round 2 construction half dust, all local: plant 37,031, all 147,931, 91 % of recharge, dry year 183 %
+R round 2 operation + another 20,000: plant 23,279, all 134,179, 83 % of recharge, dry year 166 %
+R decommissioning like transport + construction fuel: 3,430 t = 0.47 g/kWh
+R grid-charged battery, falling factor: 31,500 t = 4.4 g/kWh
+R second battery 0.60 g/kWh; with the first 1.3
+R house D, empty trucks by another road: 4.2 dB
+R exact Poisson 90 %: 2 -> 0.36 to 6.30; 3 -> 0.82 to 7.75
+T stay (4800.0, 2700.0): house A 943 m, four quiet A 39.99, camp 39.99, winter T07 quiet A 39.37; flicker A 0.0 h, days 0, worst day 0 min; energy +0.00 GWh = +0 k u; herd route 727 m; next turbine 600 m; broken []
+T south (4800.0, 2400.0): house A 825 m, four quiet A 40.68, camp 39.97, winter T07 quiet A 39.88; flicker A 38.2 h, days 72, worst day 44 min; energy +0.03 GWh = +2 k u; herd route 632 m; next turbine 900 m; broken []
+T west (4500.0, 2700.0): house A 1208 m, four quiet A 38.97, camp 40.01, winter T07 quiet A 38.66; flicker A 23.6 h, days 70, worst day 26 min; energy -0.48 GWh = -34 k u; herd route 443 m; next turbine 671 m; broken []
+T eleven turbines: -14.9 GWh = -1043 k u a year; four quiet A 37.3, camp 39.9
+T pressure under 0.5 m of stone: 123 kPa against 51
+T pressure under 1.5 m of stone: 80 kPa against 51
+T pressure under 2.5 m of stone: 56 kPa against 51
+T mat 6 x 7 m under 0.5 m: 49.2 kPa
+T fill: pad 4,375 + lane 4,000 = 8,375 m3; at 25 + 6 u: 260 k u; less planned pad stone 17 = 243; share of 6,147: 3.9 %; trucks 670
+T house D with 34 trucks a day: 3.0 dB; stone lasts 19.7 days at 34
+T house D with 116 trucks a day: 6.2 dB; stone lasts 19.7 days at 34
+T house D with 150 trucks a day: 7.0 dB; stone lasts 19.7 days at 34
+T pump 100 dB at house A: 30.6; with background 28 32.5
+T medical to T07: 5.28 km, 18.7 min
+T medical to T12: 8.28 km, 25.9 min
+T west place 19.4 min; detour that keeps T12 at 30 min: 1.7 km
+T approvals: convoys day 49, standing crane 145, pad 210; bypass 45 (float 4), stay 112 (lane 33, pad 98), west 202 (float 8)
+T lane is dug from day 63; first convoy 63 days before it is ready, 16 convoys; waiting with a hired crane 1,827 k u
+T bypass: stone 0.78 m under a wheel group of 60 kN; 1,920 m3, 48 k u, 154 trucks; T12 in 26.8 min
+T blade in a bend of 60 m: 5.9 inside, 12.3 outside, strip 18.2 m
+T ground and bypass 291 k u; eleven turbines cost 3.6 times that in a year
+T undecided pad: crane waits at 29 k u a day, 30 days 870

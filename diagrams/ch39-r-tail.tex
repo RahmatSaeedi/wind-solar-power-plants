@@ -1,0 +1,18 @@
+% Chapter 39 (rewrite 2026-12) - share of orders that arrive in each week, two makers (lessons.py, tail)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=62mm, xmin=20, xmax=54, ymin=0, ymax=10.5,
+      xlabel={هفته پس از سفارش}, ylabel={سهم سفارش‌ها در هر هفته ($\%$)},
+      legend style={at={(0.5,1.05)}, anchor=south}, legend cell align=right]
+    \addplot[draw=none, fill=cWind!35, forget plot] table[x expr={max(\thisrow{w},34)}, y expr={\thisrow{w}<34 ? 5.53 : \thisrow{a}}, col sep=comma] {data/ch39-r-tail.csv} \closedcycle;
+    \addplot[draw=none, fill=cBESS!35, fill opacity=0.6, forget plot] table[x expr={max(\thisrow{w},34)}, y expr={\thisrow{w}<34 ? 7.63 : \thisrow{c}}, col sep=comma] {data/ch39-r-tail.csv} \closedcycle;
+    \addplot[sWind, restrict x to domain=20:54] table[x=w, y=a, col sep=comma] {data/ch39-r-tail.csv};
+    \addplot[sBESS, restrict x to domain=20:54] table[x=w, y=c, col sep=comma] {data/ch39-r-tail.csv};
+    \legend{$\text{U-A}$, $\text{U-C}$}
+    \draw[sLimit] (axis cs:34,0) -- (axis cs:34,10);
+    \node[note, text=cInk, anchor=west] at (axis cs:34.4,9.6) {هفته نیاز، $34$};
+    \node[note, text=cInk, anchor=west] at (axis cs:40.5,5.2) {تأخیر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

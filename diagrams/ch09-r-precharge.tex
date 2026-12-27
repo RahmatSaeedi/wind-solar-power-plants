@@ -1,0 +1,17 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=top, width=110mm, height=42mm, xmin=0, xmax=15, ymin=0, ymax=1250, xticklabels={}, xtick={0,3,...,15},
+      ylabel={ولتاژ خازن، $\text{V}$}, ytick={0,550,1100}]
+    \addplot[sPV, solid] table[x=t, y=v, col sep=comma] {data/ch09-r-precharge.csv};
+    \draw[cRule, densely dotted] (axis cs:7.9,0) -- (axis cs:7.9,1045);
+    \fill[cInk] (axis cs:7.9,1045) circle (1.6pt);
+    \node[note, text=cInk, anchor=north west] at (axis cs:8.1,960) {$95\%$ پس از $7.9\ \text{s}$};
+  \end{axis}
+  \begin{axis}[plantp, at={(top.south)}, anchor=north, yshift=-5mm, width=110mm, height=38mm, xmin=0, xmax=15, ymin=0, ymax=23,
+      xlabel={زمان، $\text{s}$}, ylabel={جریان، $\text{A}$}, xtick={0,3,...,15}, ytick={0,10,20}]
+    \addplot[sInk] table[x=t, y=i, col sep=comma] {data/ch09-r-precharge.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

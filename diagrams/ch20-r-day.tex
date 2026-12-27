@@ -1,0 +1,16 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=54mm, xmin=0, xmax=23, ymin=0, ymax=115, xtick=\empty, ytick={0,20,...,100}, ylabel={توان، $\text{MW}$}, name=a,
+      legend style={at={(0.5,1.03)}, anchor=south}]
+    \addplot[sWind] table[x=h, y=act, col sep=comma] {data/ch20-day.csv}; \addlegendentry{توان موجود}
+    \addplot[sInk] table[x=h, y=export, col sep=comma] {data/ch20-day.csv}; \addlegendentry{صادرات}
+    \addplot[sLimit, const plot] table[x=h, y=cap, col sep=comma] {data/ch20-day.csv}; \addlegendentry{سقف}
+  \end{axis}
+  \begin{axis}[plantp, width=122mm, height=42mm, xmin=0, xmax=23, ymin=0, ymax=40, xtick={0,3,...,21}, ytick={0,10,...,40}, xlabel={ساعت}, ylabel={باتری، $\text{MWh}$}, at={(a.below south west)}, anchor=above north west, yshift=-2mm]
+    \addplot[sBESS, solid] table[x=h, y=soc, col sep=comma] {data/ch20-day.csv};
+    \node[note, anchor=south] at (axis cs:14.5,21) {پر، پیش از برنامه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

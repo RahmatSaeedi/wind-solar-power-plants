@@ -1,0 +1,13 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=110mm, height=78mm, xbar, bar width=5.5mm, xmin=0, xmax=185, ymin=0.4, ymax=8.6, ymajorgrids=false, xmajorgrids=true,
+     xlabel={جرم، $\text{t}$}, ytick={1,...,8}, yticklabels={پره,توپی,بخش ۴ برج,ترانسفورماتور,بخش ۳ برج,بخش ۲ برج,بخش ۱ برج,ناسل}, y tick label style={text=cInk}]
+    \addplot[draw=cWind, fill=cWind!35, nodes near coords, every node near coord/.append style={font=\footnotesize, text=cInk, anchor=west}]
+      coordinates {(22,1)(45,2)(57,3)(72,4)(89,5)(122,6)(149,7)(160,8)};
+    \draw[cLoss, line width=1.6pt] (axis cs:50,2.62)--(axis cs:50,3.38) (axis cs:71,4.62)--(axis cs:71,5.38) (axis cs:96,5.62)--(axis cs:96,6.38) (axis cs:124,6.62)--(axis cs:124,7.38);
+    \draw[cLoss, line width=1.6pt] (axis cs:128,2.2)--(axis cs:128,2.9); \node[note, text=cInk, anchor=west] at (axis cs:131,2.55) {فهرست قدیمی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xlabel={ساعت روز}, ylabel={انرژی در سلول‌ها (MWh)}, xmin=10, xmax=15, xtick={10,...,15}, ymin=0, ymax=42, legend columns=2, legend style={at={(0.5,-0.24)}, anchor=north}]
+
+    \addplot[sWind, mark=square*, mark size=1.4pt] table[col sep=comma, x=h, y=k] {data/ch51-r-room.csv}; \addlegendentry{شیفت کاوه}
+    \addplot[sBESS, mark=*, mark size=1.6pt, mark options={solid}] table[col sep=comma, x=h, y=l] {data/ch51-r-room.csv}; \addlegendentry{شیفت لیلا}
+    \addplot[sLimit, forget plot] coordinates {(10,36) (15,36)};
+    \addplot[sLimit, forget plot] coordinates {(10,9.4) (15,9.4)};
+    \node[note, anchor=south] at (axis cs:12.5,36.4) {بالای پنجره $36$};
+    \node[note, anchor=north] at (axis cs:12.9,9.0) {کف تعهد غروب $9.4$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

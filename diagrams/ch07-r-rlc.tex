@@ -1,0 +1,32 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    vv/.style={cWind, line width=1.5pt, -{Stealth[length=2.4mm]}},
+    ii/.style={cPV, line width=1.5pt, dash pattern=on 6pt off 2.5pt, -{Stealth[length=2.4mm]}}]
+  \foreach \x/\t in {10.2/{مقاومت}, 6.8/{سلف}, 3.4/{خازن}, 0/{مقاومت و سلف سری}}{
+    \node[text=cInk, font=\small\bfseries] at (\x+0.7,2.2) {\t};
+  }
+  \begin{scope}[shift={(10.0,0)}]
+    \draw[vv] (0,0.06) -- (1.7,0.06); \draw[ii] (0,-0.06) -- (1.2,-0.06);
+    \node[note,text=cInk,anchor=south] at (1.6,0.1) {$\mathbf V$}; \node[note,text=cInk,anchor=north] at (1.0,-0.1) {$\mathbf I$};
+    \node[note,text=cInk] at (0.8,-1.7) {$\mathbf Z=R$};
+  \end{scope}
+  \begin{scope}[shift={(6.6,0)}]
+    \draw[vv] (0,0) -- (1.7,0); \draw[ii] (0,0) -- (0,-1.2);
+    \node[note,text=cInk,anchor=south] at (1.6,0.05) {$\mathbf V$}; \node[note,text=cInk,anchor=east] at (-0.05,-0.9) {$\mathbf I$};
+    \node[note,text=cInk] at (0.8,-1.7) {$\mathbf Z=\text{j}X_L$};
+  \end{scope}
+  \begin{scope}[shift={(3.2,0)}]
+    \draw[vv] (0,0) -- (1.7,0); \draw[ii] (0,0) -- (0,1.2);
+    \node[note,text=cInk,anchor=south] at (1.6,0.05) {$\mathbf V$}; \node[note,text=cInk,anchor=east] at (-0.05,0.9) {$\mathbf I$};
+    \node[note,text=cInk] at (0.8,-1.7) {$\mathbf Z=-\text{j}X_C$};
+  \end{scope}
+  \begin{scope}[shift={(-0.2,0)}]
+    \draw[vv] (0,0) -- (1.7,0); \draw[ii] (0,0) -- (-36.87:1.35);
+    \node[note,text=cInk,anchor=south] at (1.6,0.05) {$\mathbf V$}; \node[note,text=cInk,anchor=north] at (0.85,-0.85) {$\mathbf I$};
+    \draw[cInkB, line width=0.5pt] (0.62,0) arc (0:-36.87:0.62); \node[note,text=cInk] at (-17:0.85) {$\varphi$};
+    \node[note,text=cInk] at (0.8,-1.7) {$\mathbf Z=R+\text{j}X_L$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=105, ymin=-65, ymax=70, width=120mm, height=78mm, xlabel={توان اکتیو در نقطه اتصال، $\text{MW}$}, ylabel={توان راکتیو، $\text{Mvar}$}]
+    \addplot[sWind] table[x=p, y=cur, col sep=comma] {data/ch28-r-envelope.csv};
+    \addplot[sBESS] table[x=p, y=maker, col sep=comma] {data/ch28-r-envelope.csv};
+    \addplot[sBESS] table[x=p, y=absorb, col sep=comma] {data/ch28-r-envelope.csv};
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:100,32.9);
+    \draw[cInkB] (axis cs:0,0) -- (axis cs:105,0);
+    \fill[cLoss] (axis cs:85,27.9) circle (1.8pt);
+    \node[note, anchor=south west, text=cWind] at (axis cs:50,53) {حد جریان};
+    \node[note, anchor=south west, text=cBESS] at (axis cs:4,38.5) {حد سازنده، تولید};
+    \node[note, anchor=south west, text=cBESS] at (axis cs:4,-56) {حد سازنده، مصرف};
+    \node[note, anchor=north west] at (axis cs:42,13) {ضریب توان $0.95$};
+    \node[note, anchor=north, text=cLoss] at (axis cs:85,19) {تا $85\ \text{MW}$ کافی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

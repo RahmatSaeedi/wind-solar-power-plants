@@ -1,0 +1,15 @@
+% Chapter 4 (rewrite) - two parallel bars: magnetic field of one pushes the other
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \r in {0.8,1.5,2.2} \draw[cWind!70, line width=0.7pt] (0,0) circle[radius=\r];
+  \draw[cWind, ->, line width=0.9pt] (1.56,1.56) -- (1.5,1.62);
+  \draw[cInk, fill=cPV!35] (-0.14,-0.42) rectangle (0.14,0.42);
+  \draw[cInk, fill=cPV!35] (3.2,-0.42) rectangle (3.48,0.42);
+  \draw[cLoss, ->, line width=1.6pt] (3.2,0) -- (1.75,0);
+  \node[text=cInk, fill=white, inner sep=1pt] at (2.55,0.3) {نیرو $F$};
+  \node[text=cInk, anchor=south] at (0,2.3) {میدان شینه نخست};
+  \node[text=cInk, anchor=south] at (4.1,0.5) {شینه دوم، جریان هم‌جهت};
+  \draw[dimline] (0,-2.6) -- node[below, text=cInk] {$d=0.25\,\text{m}$} (3.34,-2.6);
+\end{tikzpicture}}
+\end{document}

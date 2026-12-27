@@ -1,0 +1,13 @@
+% Chapter 39 (rewrite 2026-12) - the factory and the four makers behind it
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\t/\p in {2.4/فولاد هسته/95, 0.8/سیم مسی/97, -0.8/بوشینگ/96, -2.4/تپ‌چنجر/98} {
+    \node[blk, minimum width=32mm] (n\p) at (10.6,\y) {\t\\احتمال $\p\,\%$};
+    \draw[flow] (n\p.west) -- (6.9,{\y*0.18});
+  }
+  \node[blkWind, minimum width=34mm, minimum height=16mm] (f) at (5.1,0) {کارخانه ترانسفورماتور\\احتمال $99\,\%$};
+  \node[blkWarn, minimum width=30mm, minimum height=16mm] (o) at (0.6,0) {همه به‌موقع\\$86\,\%$};
+  \draw[flow] (f) -- (o);
+\end{tikzpicture}}
+\end{document}

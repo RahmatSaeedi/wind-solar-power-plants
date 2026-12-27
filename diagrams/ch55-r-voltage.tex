@@ -1,0 +1,23 @@
+% Chapter 55 (rewrite 2026-12) - the same line at other voltages
+% Numbers: companion/ch55/expected/lessons.txt (line_case)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ybar, bar width=9mm, width=78mm, height=62mm, ymin=0, ymax=1100, xmin=0.4, xmax=4.6,
+      xtick={1,2,3,4}, xticklabels={{$63$\\یک مدار},{$63$\\دو مدار},{$132$\\یک مدار},{$230$\\یک مدار}},
+      xticklabel style={align=center, font=\footnotesize}, ylabel={جریان هر مدار، $\text{A}$}, xmajorgrids=false,
+      nodes near coords, every node near coord/.append style={font=\footnotesize, text=cInk}]
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(1,965) (2,482) (3,460) (4,264)};
+    \draw[sLoss] (axis cs:0.4,612) -- (axis cs:4.6,612);
+    \node[note, anchor=south east, text=cLoss] at (axis cs:4.6,615) {حد $612$، هوای معین};
+  \end{axis}
+  \begin{axis}[plantp, ybar, bar width=9mm, at={(88mm,0)}, width=76mm, height=62mm, ymin=0, ymax=3800, xmin=0.4, xmax=4.6,
+      xtick={1,2,3,4}, xticklabels={{$63$\\یک مدار},{$63$\\دو مدار},{$132$\\یک مدار},{$230$\\یک مدار}},
+      xticklabel style={align=center, font=\footnotesize}, ylabel={تلفات خط، $\text{MWh}$ در سال}, xmajorgrids=false,
+      nodes near coords, every node near coord/.append style={font=\footnotesize, text=cInk, /pgf/number format/1000 sep={}}]
+    \addplot[draw=cLoss, fill=cLoss!30, bar shift=0pt] coordinates {(2,1655) (3,754) (4,248)};
+    \addplot[draw=cLoss, pattern=north east lines, pattern color=cLoss, bar shift=0pt] coordinates {(1,3310)};
+    \node[note, anchor=west, text=cLoss] at (axis cs:1.55,3150) {هاشور: مجاز نیست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

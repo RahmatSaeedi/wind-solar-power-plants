@@ -1,0 +1,13 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xbar, width=108mm, height=66mm, xmin=0, xmax=58, ymin=0.4, ymax=7.6, bar width=4.4mm,
+      xlabel={تلفات، $\text{kW}$}, ytick={1,...,7}, yticklabels={خازن‌های پیوند,کنترل و درایور,میرایی صافی,شینه و کابل,پمپ و فن,سلف‌های صافی,نیمه‌رساناها},
+      yticklabel style={text=cInk}, xtick={0,10,...,50}, ymajorgrids=false, xmajorgrids=true]
+    \addplot[draw=cLoss, fill=cLoss!25] coordinates {(0.2,1) (1.2,2) (3.7,3) (4.4,4) (5.5,5) (19.2,6) (50.1,7)};
+    \foreach \v/\y in {0.2/1, 1.2/2, 3.7/3, 4.4/4, 5.5/5, 19.2/6, 50.1/7}
+      {\edef\tmp{\noexpand\node[note, text=cInk, anchor=west] at (axis cs:\v,\y) {$\v$};}\tmp}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

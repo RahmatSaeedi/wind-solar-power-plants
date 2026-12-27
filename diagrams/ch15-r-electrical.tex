@@ -1,0 +1,15 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xlabel={توان نیروگاه (MW)}, ylabel={تلفات، درصد همان توان},
+      xmin=0, xmax=103, ymin=0, ymax=3.6, xtick={0,20,...,100}, ytick={0,1,2,3}, legend style={at={(0.5,-0.24)}}]
+    \addplot[sLimit] table[col sep=comma, x=p, y=noload] {data/ch15r-electrical.csv}; \addlegendentry{بی‌باری}
+    \addplot[sLoss] table[col sep=comma, x=p, y=load] {data/ch15r-electrical.csv}; \addlegendentry{بار}
+    \addplot[sInk] table[col sep=comma, x=p, y=total] {data/ch15r-electrical.csv}; \addlegendentry{جمع}
+    \addplot[only marks, mark=*, mark size=1.8pt, cInk, forget plot] coordinates {(25.8,0.775) (100,1.6)};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:27,0.95) {کمترین: $0.77\,\%$};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:100,1.65) {$1.60\,\%$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

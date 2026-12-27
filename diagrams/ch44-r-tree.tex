@@ -1,0 +1,16 @@
+% Chapter 44 (rewrite 2026-12) - share of price and share of failures
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, xbar, width=108mm, height=82mm, xmin=0, xmax=62, ymin=0.4, ymax=8.6, bar width=6pt,
+    xlabel={سهم (درصد)}, xmajorgrids=true, ymajorgrids=false,
+    ytick={1,...,8}, yticklabels={{خازن‌های پیوند \babelsublr{DC}},حس‌گرها,کنتاکتور و کلید,منبع‌های تغذیه,برد کنترل,برد درایور گیت,ماژول‌های قدرت,پنکه و پمپ},
+    yticklabel style={text=cInk, font=\footnotesize}, legend style={at={(0.5,-0.2)}},
+    nodes near coords={\pgfmathprintnumber[fixed, precision=0]{\pgfplotspointmeta}},
+    nodes near coords style={font=\scriptsize, text=cInk, anchor=west}, legend image code/.code={\draw[#1] (0mm,-0.8mm) rectangle (3.2mm,1.4mm);}]
+  \addplot[fill=cLoad!25, draw=cLoad] coordinates {(3.6,1) (1.2,2) (5.6,3) (0.75,4) (1.5,5) (7.5,6) (53.9,7) (3.7,8)};
+  \addplot[fill=cLoss!55, draw=cLoss] coordinates {(7.1,1) (8.5,2) (8.9,3) (10.6,4) (5.3,5) (16.0,6) (17.0,7) (26.6,8)};
+  \legend{سهم از بهای قطعه‌ها, سهم از خرابی‌ها}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

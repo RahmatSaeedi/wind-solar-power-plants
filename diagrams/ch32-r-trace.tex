@@ -1,0 +1,12 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{tr/.style={minimum width=27mm, text width=25mm, minimum height=15mm}}
+  \node[blkWarn, tr] (a) at (13.2,0) {\textbf{خطر}\\خطای درونی، $22\,\text{m}^3$ روغن}; \node[blk, tr] (b) at (9.9,0) {\textbf{پیشگیری}\\حفاظت، آزمون روغن}; \node[blk, tr] (c) at (6.6,0) {\textbf{حفاظت ثابت}\\حوضچه، جداسازی}; \node[blk, tr] (d) at (3.3,0) {\textbf{آشکارسازی و قطع}\\از هر دو سو}; \node[blkLoad, tr] (e) at (0,0) {\textbf{پاسخ}\\افراد، آب، آتش‌نشانی};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \node[blkBESS, tr] (b2) at (9.9,-2.3) {گزارش آزمون دوره‌ای}; \node[blkBESS, tr] (c2) at (6.6,-2.3) {محاسبه حجم و تابش}; \node[blkBESS, tr] (d2) at (3.3,-2.3) {آزمون علت و معلول}; \node[blkBESS, tr] (e2) at (0,-2.3) {مانور و زمان رسیدن};
+  \draw[flowinfo] (b)--(b2); \draw[flowinfo] (c)--(c2); \draw[flowinfo] (d)--(d2); \draw[flowinfo] (e)--(e2);
+  \node[note, text=cInk] at (13.2,-2.3) {مدرک هر حلقه};
+\end{tikzpicture}}
+\end{document}

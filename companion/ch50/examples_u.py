@@ -38,8 +38,8 @@ def differential(load_pu: float = 0.30, pickup: float = 0.20) -> dict:
 
 
 # ------------------------------------------------ 2. earth grid measured
-def earth(r_design: float = 0.50, r_meas: float = 0.62, i_grid_ka: float = 3.0,
-          gpr_limit_kv: float = 1.6) -> dict:
+def earth(r_design: float = 0.86, r_meas: float = 0.93, i_grid_ka: float = 1.71,
+          gpr_limit_kv: float = 1.74) -> dict:
     g1 = protection.gpr(i_grid_ka * 1000, r_design) / 1000
     g2 = protection.gpr(i_grid_ka * 1000, r_meas) / 1000
     lines = ["substation earth grid: measured resistance against the design (ch 26)",

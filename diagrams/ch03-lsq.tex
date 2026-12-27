@@ -4,9 +4,9 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, name=fit, width=82mm, height=64mm,
-      xlabel={دمای سلول (°C)}, ylabel={توانِ بیشینه (W)},
+      xlabel={دمای سلول (°C)}, ylabel={توان بیشینه (W)},
       xmin=10, xmax=70, ymin=460, ymax=580, xtick={15,25,...,65}, ytick={460,480,...,580},
-      title={الف) نقطه‌ها و خطِ برازش}]
+      title={الف) نقطه‌ها و خط برازش}]
     \addplot[only marks, mark=*, mark size=1.9pt, color=cPV, mark options={draw=white, line width=0.3pt}]
       table[x=t, y=p, col sep=comma] {data/ch03-lsq.csv};
     \addlegendentry{آزمون}
@@ -14,9 +14,9 @@
     \addlegendentry{کمترین مربعات}
   \end{axis}
   \begin{axis}[plantp, at={(fit.east)}, anchor=west, xshift=22mm, width=82mm, height=64mm,
-      xlabel={دمای سلول (°C)}, ylabel={باقیمانده (W)},
+      xlabel={دمای سلول (°C)}, ylabel={باقی‌مانده (W)},
       xmin=10, xmax=70, ymin=-2, ymax=2, xtick={15,25,...,65}, ytick={-2,-1,...,2},
-      title={ب) باقیمانده‌ها}]
+      title={ب) باقی‌مانده‌ها}]
     \addplot[sLimit, domain=10:70, samples=2, forget plot] {0};
     \addplot[only marks, mark=square*, mark size=1.8pt, color=cLoss] table[x=t, y=resid, col sep=comma] {data/ch03-lsq.csv};
     \addlegendentry{اندازه‌گیری منهای برازش}

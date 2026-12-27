@@ -1,0 +1,15 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xlabel={توان ورودی DC، درصد توان نامی}, ylabel={بازده (\%)},
+      xmin=0, xmax=105, ymin=80, ymax=100, xtick={0,20,...,100}, ytick={80,85,...,100}, clip=true]
+    \addplot[sPV, solid] table[col sep=comma, x=x, y=eff] {data/ch15r-inverter.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, cInk] coordinates {(10,96.86) (50,98.60) (100,98.32)};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:10.5,96.6) {$96.9$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:50,98.65) {$98.6$};
+    \node[text=cInk, anchor=north, font=\footnotesize] at (axis cs:98,98.0) {$98.3$};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:12,86) {در توان کم، مصرف ثابت دستگاه سهم بزرگی دارد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

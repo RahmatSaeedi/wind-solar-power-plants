@@ -1,0 +1,31 @@
+% Chapter 14 - straight line, least-cost route and the 5 % corridor to the 132 kV substation (A-262); data ch14r-route.csv, ch14r-corridor.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=140mm, height=94mm, xmin=6, xmax=13, ymin=0.6, ymax=5, axis equal image,
+      xlabel={شرق، $\text{km}$}, ylabel={شمال، $\text{km}$}, xtick={6,7,...,13}, ytick={2,3,4,5}, ymajorgrids=false, clip=true, clip marker paths=true]
+    \addplot[only marks, mark=square*, mark size=2.25pt, color=cBESS!28, forget plot] table[x=x, y=y, col sep=comma] {data/ch14r-corridor.csv};
+    \draw[cInkB, line width=0.8pt, dash pattern=on 3pt off 1.5pt] (axis cs:9.0,2.3) rectangle (axis cs:12.4,3.9);
+    \pgfplotsinvokeforeach{9.425,9.85,10.275,10.7,11.125,11.55,11.975}{\draw[cInkB!70, line width=0.3pt] (axis cs:#1,2.3) -- (axis cs:#1,3.9);}
+    \draw[cPV, line width=0.8pt, fill=cPV!12] (axis cs:6.9,2.3) rectangle (axis cs:8.3,3.15);
+    \draw[cLoss, line width=0.8pt, densely dashed] (axis cs:9.8,3.5) circle[radius=0.3];
+    \draw[sLimit, line width=1.2pt] (axis cs:6.5,3.5) -- (axis cs:12.7,3.0);
+    \addplot[sInk, line width=1pt, densely dashed] table[x=x, y=y, col sep=comma] {data/ch14r-south.csv};
+    \addplot[sLoad, solid, line width=1.7pt] table[x=x, y=y, col sep=comma] {data/ch14r-route.csv};
+    \node[draw=cInk, fill=white, line width=0.9pt, minimum size=6pt, inner sep=0pt] at (axis cs:6.5,3.5) {};
+    \node[note, text=cInk, anchor=south] at (axis cs:6.75,3.75) {پست نیروگاه};
+    \node[draw=cInk, fill=cInk, minimum size=6pt, inner sep=0pt] at (axis cs:12.7,3.0) {};
+    \node[note, text=cInk, anchor=north] at (axis cs:12.3,1.75) {پست $132\ \text{kV}$};
+    \draw[cInkB, line width=0.4pt] (axis cs:12.45,1.78) -- (axis cs:12.68,2.88);
+    \node[note, text=cInk, fill=white, inner sep=1pt] at (axis cs:10.9,2.62) {نوارهای کشاورزی};
+    \node[note, text=cInk, fill=white, inner sep=1pt] at (axis cs:11.05,3.55) {ویرانه کاروانسرا};
+    \draw[cInkB, line width=0.4pt] (axis cs:10.35,3.55) -- (axis cs:10.1,3.52);
+    \node[note, text=cInk, fill=white, inner sep=1pt] at (axis cs:8.3,4.35) {دالان ۵ درصد};
+    \node[note, text=cInk, fill=white, inner sep=1pt] at (axis cs:11.6,4.35) {کم‌هزینه‌ترین مسیر};
+    \draw[cInkB, line width=0.4pt] (axis cs:11.6,4.25) -- (axis cs:11.4,3.95);
+    \node[note, text=cInk] at (axis cs:7.62,2.7) {بلوک خورشیدی};
+    \node[note, text=cInk, fill=white, inner sep=1pt] at (axis cs:9.6,3.02) {خط راست};
+    \node[note, text=cInk, anchor=south] at (axis cs:9.3,1.2) {مسیر جنوبی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

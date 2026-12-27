@@ -1,0 +1,36 @@
+sheet scaling: ma=17.2 ma12=19.84 dead=-40
+sheet uncertainty: vt=0.11547 tx=0.069982 ai=0.091851 k2=0.3266 kv=0.43112
+    mvar=2.6945
+sheet cycle late=True: d=0.565 margin=63.512 over=1.6408
+sheet cycle late=False: d=0.365 margin=72.281 over=0.050899
+sheet battery: a=6.2626 raw=187.68 ah=286.44 hours250=3.4839 hours300=4.1921
+    charger=79.263
+sheet panel: rise=12.338 at42=54.338 at47=59.338
+sheet feeder: drop=4.2 end=92.05
+sheet modules: ai=9 di=11.25 do=2.85
+sheet calibration: own=1.5 plant=4
+step 1: zero=12 at60=16 dead=-180 err=0.48 pct=0.8
+step 2: raw=24.283 sized=37.062 drop=3.36
+step 3: late=0.21333 same=0.64 d=0.48 margin=67.239
+e scaling: kv8=37.5 c=17.5
+e loop: ohm=159.09 m=10714
+e uncert: c=0.14142 k2=0.28284
+e ct: a=43.739 pct=7.2898
+e phase: mvar=0.34907
+e rtd: r=123.24 err=4.8485
+e filter: noise=0.08 budget=465
+e cal: years=3 clock_s=500 week=6.048
+e scan: worst=100 miss=25
+e cycle: late=0.09 same=0.415
+e watchdog: two=12.614 three=0.025229
+e pair: one=1.3138 total=0.065887
+e modules: ai=10.938 di=3.9062
+e panel: rise=12.929 area=7.2727
+e defects: n=51.489 left=11.489
+e battery: raw=174.73 ah=266.69 hours=3.7457 per2=7.9333
+e uv: drop4=7.875 area=3.8182
+e hold: ms=115.66
+e fire: ah=47.5
+e freq: mw=0.275 tol=0.78102
+e line: a=349.91 mw=0.31111 mvar=0.68948
+e burn: c100=3.7927 none125=1.8252

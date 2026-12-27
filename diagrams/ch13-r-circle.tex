@@ -1,0 +1,17 @@
+% Chapter 13 (rewrite 2026-12) - arithmetic mean against vector mean of three directions.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=0.8pt] (0,0) circle (2.4);
+  \foreach \a/\t in {90/{شمال، $0^\circ$}, 0/{$90^\circ$}, 270/{$180^\circ$}, 180/{$270^\circ$}}{ \node[note] at (\a:2.95) {\t}; }
+  \foreach \b in {350,10,30}{ \draw[cWind, line width=1.4pt, -{Stealth[length=2.4mm]}] (0,0) -- (90-\b:2.3); }
+  \draw[cBESS, line width=2.2pt, -{Stealth[length=3mm]}] (0,0) -- (80:1.7);
+  \draw[cLoss, line width=2pt, dash pattern=on 4pt off 2.5pt, -{Stealth[length=3mm]}] (0,0) -- (-40:2.3);
+  \node[note, text=cInk, anchor=west] at (3.9,1.6) {سه جهت: $350^\circ$، $10^\circ$ و $30^\circ$};
+  \node[note, text=cInk, anchor=west] at (3.9,0.7) {میانگین برداری: $10^\circ$};
+  \node[note, text=cInk, anchor=west] at (3.9,-1.5) {میانگین ساده سه عدد: $130^\circ$};
+  \draw[cInkB, line width=0.4pt] (3.8,0.7) -- (0.32,1.35);
+  \draw[cInkB, line width=0.4pt] (3.8,-1.5) -- (1.85,-1.5);
+\end{tikzpicture}}
+\end{document}

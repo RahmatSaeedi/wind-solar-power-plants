@@ -5,12 +5,6 @@ import pytest
 from plantp import cellmfg as cf
 
 
-def test_areal_capacity_and_balance_by_hand():
-    assert cf.areal_capacity(40.0, 0.95, 155.0) == pytest.approx(5.89)
-    assert cf.np_ratio(6.17, 5.89) == pytest.approx(6.17 / 5.89)
-    assert cf.cell_capacity_ah(5.0, 1000.0, 0.9) == pytest.approx(4.5)
-
-
 def test_k_value_sign_and_size():
     assert cf.k_value(3.3150, 3.3143, 14) == pytest.approx(0.05)
     assert cf.k_value(3.3, 3.3, 7) == 0.0
@@ -67,11 +61,6 @@ def test_soc_sim_cut_is_partial_and_logged():
     assert got == pytest.approx(1.0)
     assert sim.soc == pytest.approx(0.90)
     assert sim.log and sim.log[0][0] == "cut"
-
-
-def test_dew_point_water():
-    assert cf.abs_humidity_g_m3(10.0) == pytest.approx(9.4, abs=0.1)
-    assert cf.abs_humidity_g_m3(-40.0) < 0.2
 
 
 def test_recovered_rates():

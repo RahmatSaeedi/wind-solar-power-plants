@@ -1,0 +1,12 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=110mm, height=56mm, xmin=0, xmax=100, ymin=0, ymax=20, xlabel={بار پیوند (\%)}, ylabel={انتظار (برابر زمان یک قاب)}, xtick={0,20,...,100}]
+    \addplot[sWind] table[x=load, y=frames, col sep=comma] {data/ch35-r-queue.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, cInk] coordinates {(50,1) (70,2.33) (90,9)};
+    \node[note, text=cInk, anchor=south] at (axis cs:50,1.5) {$1$}; \node[note, text=cInk, anchor=south east] at (axis cs:70,2.6) {$2.3$};
+    \node[note, text=cInk, anchor=east] at (axis cs:88,9.4) {$9$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

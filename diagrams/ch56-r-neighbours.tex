@@ -1,0 +1,22 @@
+% Chapter 56 (rewrite 2026-12) - sketch of grid sections and neighbours; NOT a map
+% Source: OSCE 2024 (secondary), register rows AF-10 and AF-51
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    n/.style={minimum width=34mm, minimum height=13mm, text width=32mm, align=center},
+    g/.style={minimum width=27mm, minimum height=11mm, text width=25mm, align=center}]
+  \node[g, blk] (uz) at (11.4,2.6) {شبکه ازبکستان};
+  \node[g, blk] (tj) at (7.6,2.6) {شبکه تاجیکستان};
+  \node[g, blk] (tm) at (3.4,2.6) {شبکه ترکمنستان};
+  \node[g, blk] (ir) at (-0.4,2.6) {شبکه ایران};
+  \node[n, blkBESS] (ne) at (9.5,0) {شمال شرق\\و کابل};
+  \node[n, blkBESS] (h) at (1.5,0) {هرات};
+  \node[n, blkBESS] (k) at (5.5,-2.4) {قندهار};
+  \draw[flow] (uz.south) -- (ne.north -| uz.south); \draw[flow] (tj.south) -- (ne.north -| tj.south);
+  \draw[flow] (tm.south) -- (2.6,0.65); \draw[flow] (ir.south) -- (0.4,0.65);
+  \draw[flowinfo] (ne.west) -- (h.east) node[midway, above, note] {پیوند؟ باید پرسید};
+  \draw[flowinfo] (ne.south) |- (k.east);
+  \node[blkWarn, n] (p) at (0.6,-2.4) {نیروگاه ما:\\کدام بخش؟};
+  \draw[flowinfo] (p) -- (k); \draw[flowinfo] (p.north) -- (0.6,-0.65);
+\end{tikzpicture}}
+\end{document}

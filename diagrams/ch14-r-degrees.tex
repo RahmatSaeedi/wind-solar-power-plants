@@ -1,0 +1,17 @@
+% Chapter 14 - a 600 m buffer drawn as a circle in degrees is an ellipse on the ground at 34 deg north (497 m east-west).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[cWind, line width=1.2pt, fill=cWind!10] (0,0) circle (2.4);
+    \draw[cLoss, line width=1.2pt, dash pattern=on 4pt off 2pt, fill=cLoss!12] (0,0) ellipse (1.99 and 2.4);
+    \fill[cInk] (0,0) circle (2pt);
+    \draw[dimline] (0,-2.75) -- node[note, below, text=cInk] {$600\ \text{m}$} (2.4,-2.75);
+    \draw[dimline] (0,0.35) -- node[note, above, text=cInk] {$497\ \text{m}$} (1.99,0.35);
+    \draw[dimline] (-0.35,0) -- node[note, rotate=90, above, text=cInk] {$600\ \text{m}$} (-0.35,2.4);
+    \draw[cInkB, line width=0.4pt] (2.2,0.9) -- (3.0,1.5); \node[note, text=cInk, anchor=west] at (3.0,1.6) {فاصله حریم درست: دایره روی زمین};
+    \draw[cInkB, line width=0.4pt] (1.45,-1.6) -- (3.0,-1.3); \node[note, text=cInk, anchor=west] at (3.0,-1.3) {دایره‌ای که با درجه کشیده شده است};
+    \draw[->, cInk, line width=0.8pt] (7.6,-0.4) -- (7.6,0.5); \node[note, text=cInk, anchor=south] at (7.6,0.5) {شمال};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

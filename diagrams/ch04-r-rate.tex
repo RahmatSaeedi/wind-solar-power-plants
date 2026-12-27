@@ -1,0 +1,15 @@
+% Chapter 4 (rewrite) - rate of a thermally driven change, 70 kJ/mol, 1 at 40 C
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=60mm, xlabel={دما (درجه سلسیوس)}, ylabel={آهنگ نسبت به $40\,^\circ\text{C}$},
+      xmin=20, xmax=110, ymin=0, ymax=112, restrict y to domain=0:112, xtick={20,40,...,100}, ytick={0,25,...,100}]
+    \addplot[sLoss, solid] table[col sep=comma, x=t, y=r] {data/ch04-r-rate.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(40,1) (60,5.0) (80,21.0) (100,75.4)};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:40,3) {$1$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:59,8) {$5$};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:80,22) {$21$};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:100,76) {$75$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[bus] (0,0) -- (12.75,0); \node[note, text=cInk, anchor=south west] at (0,0.05) {نیمه $\text{A}$ شینه، $33\,\text{kV}$};
+  \foreach \x/\p/\f in {0.7/H01/{ورودی\\$\text{T1}$},2.1/H02/{رشته\\$\text{WS1}$},3.5/H03/{رشته\\$\text{WS2}$},4.9/H04/{فیدر\\$\text{PVF3}$},6.3/H05/{جای\\باتری},7.7/H06/{تغذیه\\کمکی},9.1/H07/{ترانسفورماتور\\زمین},10.5/H08/{کلید\\میان‌بخش},11.95/H09/{ولتاژ\\شینه}} {
+    \draw[cInk, line width=0.8pt] (\x,0) -- (\x,-0.7); \draw[cInk, line width=0.8pt, fill=white] (\x-0.17,-1.04) rectangle (\x+0.17,-0.7); \draw[cInk, line width=0.8pt] (\x,-1.04) -- (\x,-1.6);
+    \draw[boundary] (\x-0.67,-3.5) rectangle (\x+0.67,0.0); \node[note, text=cInk] [font=\fontsize{6.6}{8.5}\selectfont] at (\x,-2.2) {\f}; \node[note] at (\x,-3.15) {$\text{\p}$}; }
+  \node[note, anchor=north] at (6.2,-3.65) {هر قاب خط‌چین یک پانل است؛ هر نماد نمودار باید درون یک قاب باشد};
+\end{tikzpicture}}
+\end{document}

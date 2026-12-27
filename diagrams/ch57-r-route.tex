@@ -1,0 +1,23 @@
+% Chapter 57 (rewrite 2026-12) - straight, around, or into the crossing line
+% Teaching geometry, 1 unit = 1.25 km. Numbers: companion/ch57/lessons.py (route)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\normalsize, t/.style={font=\small, text=cInkB, align=center}]
+  \fill[cBESS!16] (7.2,0.2) ellipse (1.6 and 2.9);
+  \draw[cBESS, line width=0.6pt] (7.2,0.2) ellipse (1.6 and 2.9);
+  \node[t, text width=24mm] at (7.2,1.6) {منطقه کلیدی تنوع زیستی};
+  \node[blkPV, minimum width=17mm, minimum height=11mm] (p) at (14.4,0) {نیروگاه};
+  \node[blk, minimum width=20mm, minimum height=11mm] (s) at (0,0) {پست موجود};
+  \draw[sLoss] (p.west) -- (s.east);
+  \node[t, text=cLoss, anchor=south] at (11.0,0.05) {راست: $\text{18 km}$};
+  \draw[sWind] (p.south west) -- (7.2,-4.0) -- (s.south east);
+  \draw[<->, cInkB] (7.2,-0.08) -- (7.2,-3.92);
+  \node[t, anchor=west] at (7.3,-1.7) {$\text{5 km}$};
+  \node[t, text=cWind, anchor=north] at (7.2,-4.1) {دور زدن: $\text{20.6 km}$};
+  \draw[sInk, line width=1.6pt] (16.6,3.6) -- (11.6,3.6);
+  \node[t, anchor=south] at (14.1,3.65) {خط موجود $\text{220 kV}$};
+  \draw[sBESS] (p.north) -- (14.4,2.55);
+  \node[blkBESS, minimum width=30mm, minimum height=9mm] at (14.4,3.05) {پست کلیدزنی تازه};
+  \node[t, anchor=west, text=cBESS] at (14.6,1.55) {خط کوتاه: $\text{3 km}$};
+\end{tikzpicture}}
+\end{document}

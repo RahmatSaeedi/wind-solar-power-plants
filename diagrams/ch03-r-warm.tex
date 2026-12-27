@@ -1,0 +1,15 @@
+% Chapter 3 (rewrite) - summer day: steady target of each hour and the real rise
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=64mm, xlabel={ساعت روز}, ylabel={افزایش دما (K)},
+      xmin=0, xmax=24, ymin=0, ymax=49, xtick={0,4,...,24}, ytick={0,10,...,40}]
+    \addplot[sLoad, const plot] table[col sep=comma, x=h, y=steady] {data/ch03-r-warm.csv};
+    \addplot[sLoss, solid] table[col sep=comma, x=h, y=rise] {data/ch03-r-warm.csv};
+    \addplot[sLimit, domain=0:24, samples=2] {40};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:3.5,40.3) {حد مجاز $40\,\text{K}$};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:17.9,26) {دمای کابل};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:12.5,43.4) {دمای نهایی هر ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

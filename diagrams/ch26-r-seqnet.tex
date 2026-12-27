@@ -1,0 +1,13 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{im/.style={draw=cInk, fill=white, line width=0.8pt, minimum width=17mm, minimum height=6mm, font=\footnotesize}}
+  \draw[line width=0.9pt] (0,0) -- (0,4.4) -- (9.8,4.4) -- (9.8,0) -- (0,0);
+  \draw[line width=0.9pt, fill=white] (0,2.2) circle (0.42); \node at (0,2.2) {$E$}; \node[note, anchor=east] at (-0.55,2.2) {ولتاژ پیش از خطا};
+  \node[im] at (2.0,4.4) {$Z_1$}; \node[im] at (4.9,4.4) {$Z_2$}; \node[im] at (7.8,4.4) {$Z_0$};
+  \node[note, text=cInk] at (2.0,5.05) {توالی مثبت}; \node[note, text=cInk] at (4.9,5.05) {توالی منفی}; \node[note, text=cInk] at (7.8,5.05) {توالی صفر};
+  \node[im, draw=cLoss, minimum width=22mm] at (4.9,0) {$3R$}; \node[note, text=cInk] at (4.9,-0.65) {مقاومت نقطه ستاره یا قوس، سه برابر};
+  \draw[flow, cLoss] (9.8,3.4) -- (9.8,1.4); \node[note, text=cInk, anchor=west] at (10.0,2.4) {$I_0=I_1=I_2$};
+\end{tikzpicture}}
+\end{document}

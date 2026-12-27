@@ -1,0 +1,14 @@
+% Chapter 5 (rewrite) - one file, two answers
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=34mm, minimum height=13mm] (f) at (10,0) {یک فایل دکل\\ $428$ سطر};
+  \node[blkWind, minimum width=32mm] (l) at (5.4,1.3) {حساب لیلا};
+  \node[blkBESS, minimum width=32mm] (m) at (5.4,-1.3) {حساب مریم};
+  \node[blkWind, minimum width=30mm, font=\small\bfseries] (a) at (0.8,1.3) {$1787\,\text{MWh}$};
+  \node[blkBESS, minimum width=30mm, font=\small\bfseries] (b) at (0.8,-1.3) {$1718\,\text{MWh}$};
+  \draw[flow] (f.west) -- (l.east); \draw[flow] (f.west) -- (m.east);
+  \draw[flow] (l.west) -- (a.east); \draw[flow] (m.west) -- (b.east);
+  \node[note] at (5.4,0) {همان منحنی توان، همان فرمول};
+\end{tikzpicture}}
+\end{document}

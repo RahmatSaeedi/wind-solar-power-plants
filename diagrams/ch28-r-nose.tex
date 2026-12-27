@@ -1,0 +1,15 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=200, ymin=0.75, ymax=1.05, width=114mm, height=64mm, ytick={0.8,0.9,1},
+      xlabel={توان در نقطه اتصال، $\text{MW}$}, ylabel={ولتاژ نقطه اتصال، $\text{pu}$}]
+    \addplot[sWind] table[x=p, y=v, col sep=comma] {data/ch28-r-nose900.csv};
+    \addplot[sLoss] table[x=p, y=v, col sep=comma] {data/ch28-r-nose300.csv};
+    \draw[sLimit] (axis cs:100,0.75) -- (axis cs:100,1.05);
+    \node[note, anchor=west] at (axis cs:102,0.77) {سقف صادرات};
+    \node[note, anchor=south west, text=cWind] at (axis cs:120,0.985) {$900\ \text{MVA}$};
+    \node[note, anchor=east, text=cLoss] at (axis cs:85,0.91) {$300\ \text{MVA}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

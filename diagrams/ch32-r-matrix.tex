@@ -1,0 +1,22 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \l in {1,...,5} \foreach \s in {1,...,5} {
+    \pgfmathtruncatemacro{\p}{\l*\s}
+    \pgfmathsetmacro{\sh}{\p>16 ? 62 : (\p>9 ? 38 : (\p>4 ? 16 : 0))}
+    \fill[cLoss!\sh] (\s*1.5-0.75,\l*0.95-0.475) rectangle (\s*1.5+0.75,\l*0.95+0.475);
+    \draw[cRule] (\s*1.5-0.75,\l*0.95-0.475) rectangle (\s*1.5+0.75,\l*0.95+0.475);
+    \node at (\s*1.5,\l*0.95) {$\p$};
+  }
+  \foreach \s in {1,...,5} \node[note] at (\s*1.5,0.15) {$\s$};
+  \foreach \l in {1,...,5} \node[note] at (0.45,\l*0.95) {$\l$};
+  \node[note] at (4.5,-0.35) {شدت پیامد}; \node[note, rotate=90] at (-0.05,2.85) {احتمال};
+  \draw[line width=1.6pt, cInk] (1.5,4.75) circle (0.42); \draw[line width=1.6pt, cInk] (7.5,0.95) circle (0.42);
+  \node[note, text=cInk, text width=33mm, anchor=west] (t) at (8.9,0.95) {به‌ندرت، ولی کشنده};
+  \draw[flowinfo] (t.west) -- (7.98,0.95);
+  \node[note, text=cInk, text width=33mm] (u) at (1.5,6.2) {هر هفته، ولی آسیب آن بسیار کم است};
+  \draw[flowinfo] (u.south) -- (1.5,5.22);
+  \foreach \y/\c/\t in {4.75/62/{بسیار بالا},4.15/38/{بالا},3.55/16/{متوسط},2.95/0/{پایین}} {\draw[cRule, fill=cLoss!\c] (9.1,\y-0.18) rectangle (9.6,\y+0.18); \node[note, anchor=west] at (9.75,\y) {\t};}
+\end{tikzpicture}}
+\end{document}

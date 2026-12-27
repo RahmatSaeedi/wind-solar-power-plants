@@ -1,0 +1,11 @@
+% Chapter 53 (rewrite 2026-12) - twelve old rotors and nine new ones
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \i in {0,...,5} \foreach \j in {0,1} {\draw[draw=cInkB, fill=cInkB!14, line width=0.6pt] (7.6+\i*1.12,\j*1.25) circle (0.5);}
+  \foreach \i in {0,...,4} {\draw[draw=cWind, fill=cWind!18, line width=0.8pt] (0.2+\i*1.25,1.25) circle (0.567);} \foreach \i in {0,...,3} {\draw[draw=cWind, fill=cWind!18, line width=0.8pt] (0.8+\i*1.25,0) circle (0.567);}
+  \node[text=cInk, font=\small\bfseries] at (10.4,2.3) {دوازده توربین موجود}; \node[text=cInk, font=\small\bfseries] at (2.7,2.3) {۹ توربین نو};
+  \node[note, text=cInk] at (10.4,-1.15) {$60\ \mathrm{MW}$\quad $188\ \mathrm{GWh}$}; \node[note, text=cInk] at (2.7,-1.15) {$55.8\ \mathrm{MW}$\quad $184\ \mathrm{GWh}$};
+  \draw[flow] (6.75,0.62) -- (6.05,0.62);
+\end{tikzpicture}}
+\end{document}

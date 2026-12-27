@@ -1,0 +1,13 @@
+% Chapter 33 (rewrite 2026-12): raptor estimate against the avoidance assumption, log axis. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=56mm, xmode=log, xmin=1, xmax=200, ymin=0.4, ymax=2.7, ytick={1,2}, yticklabels={دشت, یال}, yticklabel style={text=cInk},
+      xtick={1,2,5,10,20,50,100,200}, xticklabels={$1$,$2$,$5$,$10$,$20$,$50$,$100$,$200$}, xlabel={برخورد در سال (محور لگاریتمی)}, ymajorgrids=false, xmajorgrids=true]
+    \draw[cWind, line width=3pt] (axis cs:2.4,1) -- (axis cs:12,1); \draw[cPV, line width=3pt] (axis cs:18,2) -- (axis cs:92,2);
+    \fill[cInk] (axis cs:4.8,1) circle[radius=3pt] (axis cs:37,2) circle[radius=3pt];
+    \node[note, text=cInk, anchor=south] at (axis cs:4.8,1.12) {$98$ درصد پرهیز}; \node[note, text=cInk, anchor=north] at (axis cs:2.4,0.9) {$99$}; \node[note, text=cInk, anchor=north] at (axis cs:12,0.9) {$95$};
+    \node[note, text=cInk, anchor=south] at (axis cs:37,2.12) {$98$}; \node[note, text=cInk, anchor=north] at (axis cs:18,1.9) {$99$}; \node[note, text=cInk, anchor=north] at (axis cs:92,1.9) {$95$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

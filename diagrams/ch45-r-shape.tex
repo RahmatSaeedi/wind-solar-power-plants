@@ -1,0 +1,15 @@
+% Chapter 45 (rewrite 2026-12) - three causes, three shapes of the gap over the state of charge (lessons.py, weak)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=58mm, xmin=10, xmax=90, ymin=0, ymax=32, xtick={10,30,50,70,90}, ytick={0,10,20,30},
+      xlabel={حالت شارژ بقیه رک، $\%$}, ylabel={ولتاژ کمتر از بقیه، $\text{mV}$}]
+    \addplot[sLoss] table[x=soc, y=leak, col sep=comma] {data/ch45-r-shape.csv};
+    \addlegendentry{نشتی، روز ۲۲}
+    \addplot[sBESS] table[x=soc, y=cap, col sep=comma] {data/ch45-r-shape.csv};
+    \addlegendentry{کم‌ظرفیت}
+    \addplot[sWind] table[x=soc, y=wire, col sep=comma] {data/ch45-r-shape.csv};
+    \addlegendentry{خطای خواندن}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

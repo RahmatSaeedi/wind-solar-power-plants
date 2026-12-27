@@ -1,0 +1,13 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=58mm, xlabel={فاصله از پست (km)}, ylabel={دمای هادی $(^\circ\text{C})$}, xmin=0, xmax=1.9, ymin=60, ymax=97, xtick={0,0.5,1.0,1.5}]
+    \addplot[sWind] table[x=km, y=t, col sep=comma] {data/ch24-r-dts.csv};
+    \draw[sLimit] (axis cs:0,90) -- (axis cs:1.9,90); \node[note, anchor=south west] at (axis cs:0.02,90) {حد عایق: $90\,^\circ\text{C}$};
+    \node[note, text=cInk, anchor=south] at (axis cs:0.65,78.4) {لوله زیر راه};
+    \node[note, text=cInk, anchor=south] at (axis cs:1.4,90.2) {خاک خشک، $200$ متر};
+    \node[note, text=cInk, anchor=north] at (axis cs:1.0,69) {ترانشه معمولی: $69\,^\circ\text{C}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

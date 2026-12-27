@@ -1,0 +1,13 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lg/.style={minimum width=30mm, text width=28mm, minimum height=13mm}}
+  \node[blkWarn, lg] (d) at (12,1.5) {آشکارساز\\(ورودی)}; \node[blk, lg] (p) at (7.8,1.5) {تابلوی اعلام حریق\\(منطق)};
+  \node[blkBESS, lg] (o1) at (3.2,3.3) {هشدار به اتاق کنترل}; \node[blkBESS, lg] (o2) at (3.2,1.5) {قطع از دور}; \node[blkBESS, lg] (o3) at (3.2,-0.3) {هشدار محلی، تخلیه افراد};
+  \node[blkLoad, lg] (f) at (-1.4,1.5) {بازخورد وضعیت:\\واقعاً باز شد؟};
+  \draw[flow] (d)--(p); \draw[flow] (p.west) -- (o1.east); \draw[flow] (p.west)--(o2.east); \draw[flow] (p.west) -- (o3.east); \draw[flow] (o2)--(f);
+  \draw[flowinfo] (f.south) |- (7.8,-1.6) -| (p.south);
+  \node[note, text=cInk] at (3.2,-1.95) {تا بازخورد نیاید، نمی‌دانیم فرمان اجرا شده است};
+\end{tikzpicture}}
+\end{document}

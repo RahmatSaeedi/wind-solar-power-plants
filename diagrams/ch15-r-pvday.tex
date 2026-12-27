@@ -1,0 +1,16 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=68mm, xlabel={ساعت روز}, ylabel={توان (MW)},
+      xmin=4, xmax=20, ymin=0, ymax=66, xtick={4,6,...,20}, ytick={0,10,...,60}, legend style={at={(0.5,-0.22)}}]
+    \addplot[sLimit, forget plot] coordinates {(4,49) (20,49)};
+    \addplot[sLoad] table[col sep=comma, x=h, y=stc] {data/ch15r-pvday.csv}; \addlegendentry{توان نامی در این تابش}
+    \addplot[sPV] table[col sep=comma, x=h, y=inv] {data/ch15r-pvday.csv}; \addlegendentry{خروجی ممکن اینورتر}
+    \addplot[sInk] table[col sep=comma, x=h, y=mv] {data/ch15r-pvday.csv}; \addlegendentry{مرز فشار متوسط}
+    \node[text=cInk, anchor=south west, font=\footnotesize] at (axis cs:4.1,49.3) {حد اینورترها $49\,\text{MW}$};
+    \draw[cInkB, line width=0.4pt] (axis cs:12.3,61.3) -- (axis cs:14.2,62.5) node[anchor=west, text=cInk, font=\footnotesize] {$61.3$};
+    \draw[cInkB, line width=0.4pt] (axis cs:12.1,46.6) -- (axis cs:12.6,38) node[anchor=north, text=cInk, font=\footnotesize] {$47.0$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

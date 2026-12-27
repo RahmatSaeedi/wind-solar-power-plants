@@ -1,0 +1,69 @@
+-- small boxes
+loan 100, 10 %, 3 yr: payment 40.21; interest [10.0, 6.98, 3.66]; principal [30.21, 33.23, 36.56]; balance [100.0, 69.79, 36.56]
+crf: 7 %/25 0.0858; 6 %/15 0.10296; 5 %/25 0.0710; 7.5 %/25 0.0897; 10 %/3 0.4021
+box -100, 5 x 30: NPV 10 % 13.72, NPV 20 % -10.28, IRR 15.24 %
+small box -10, +15 after one year: IRR 50 %, NPV 10 % 3.64; large -100, +130: IRR 30 %, NPV 18.18
+-100, +230, -132: IRR 10 and 20 %; NPV at 15 % 0.189
+leverage one year, good: plant 8 %, owner gets 33.8 on 30 = +12.7 %
+leverage one year, bad: plant 4 %, owner gets 29.8 on 30 = -0.7 %
+-- rates
+nominal 7.5 % = real 4.88 %; real 7 % = nominal 9.67 %; real 5 % = nominal 7.625 %; 10 % nominal = real 7.32 %
+project IRR before tax 9.62 % nominal = 6.94 % real; after tax 7.84 % nominal
+purchase 1,000 saving 100/yr: quick 7 % constant money +165; model way 7.5 % nominal, after tax +171; pre-tax 7.5 % nominal +392; pv dep shield 127
+  wrong: constant money at 7.5 % nominal +115; break-even saving quick 85.8
+NPV after tax at 6, 7, 7.5, 8, 9 %: 30,645, 13,087, 5,159, -2,265, -15,754; at 0 %: 213,835
+undiscounted: margin year 1 16,183, x 25 = 404,580; / capex 2.59
+  that margin at 7.5 %, constant: PV 180,393
+1 unit of year 10, 25 at 7.5 %: 0.49, 0.16
+annuity factors: 7 %/25 11.65; 7.5 %/25 11.15; real 4.88 %/25 14.27
+-- LCOE
+hand LCOE at 5 % constant money: (156,450 x 0.0710 + 4,270) / 285,965 = 53.7
+hand LCOE at 7 % constant money: (156,450 x 0.0858 + 4,270) / 285,965 = 61.9
+  S0 at 5 %: 49.8; at 7 %: 57.2
+levelised real price received at 5 %: 64.9
+no dates at all: 37.8
+-- construction
+spend 62,580, 93,870; average spent 31,290, 109,515; loan share 0.730; IDC 1,370 + 4,795 = 6,165
+fee 1,815; DSRA half of 11,514 = 5,757; uses 170,188; extra over capex 13,738
+-- debt
+year 1 by hand: revenue 20,453, EBITDA 16,183, depreciation 8,222, interest 7,261, tax 175
+working capital year 1: 2,522 - 351 = 2,171; DSCR year 1 without it 1.39
+loan the case P50                supports at 1.30: 121,999 (energy factor 1.000)
+loan the case P90 1-yr           supports at 1.20: 121,025 (energy factor 0.935)
+  first three years of the sizing cash [13817.0, 14041.0, 14269.0], service [11514.0, 11701.0, 11891.0]
+loan the case P90 10-yr          supports at 1.20: 123,353 (energy factor 0.949)
+loan the case P90 of sigma 3.5 % supports at 1.20: 124,460 (energy factor 0.955)
+same loan, P90 every year: DSCR min 1.12, by year 1.12 1.29 1.29 1.28 1.26 1.24 1.23 1.23 1.21 1.19 1.18 1.19 1.16 1.14 1.14
+sculpted small: cash 22 and 24.2, DSCR 1.10, 10 %: loan 36.36; service [20.0, 22.0]; interest [3.64, 2.0]; principal [16.36, 20.0]; annuity loan with service 20: 34.71
+LLCR year 1 1.30, min 1.23; PV CFADS 15 yr 157,648
+-- energy 1.14 GWh lower (own loads, ch 17)
+base: equity IRR 10.22, NPV 5,159, min DSCR 1.202, debt 121,025
+same loan: IRR 10.12, NPV 4,416, min DSCR 1.197
+loan resized: debt 120,404, IRR 10.09, NPV 4,411, min DSCR 1.203
+-- battery on every basis
+capital 13,650; PV O&M 2,227; PV renewals 715; PV shifting at 50 u prices 6,528, at 70 u 9,140; service 915; growing annuity 13.92
+share of capital repaid: 70 u 45 %, with service 52 %, at 50 u 26 %
+share of all costs covered: 50 u 39 %, 70 u 55 %
+ch 19 yearly: 1,431 + 261 = 1,691; 375 = 22 %, 455 = 27 %
+  same with 25 years at real 4.88 %: 1,117
+NPV of battery with shifting at 70 u, before tax: -7,452
+S0: NPV 19,610, IRR 12.76, debt 113,526, uses 155,643, equity 42,117, min DSCR 1.27, LLCR 1.31, project IRR 8.90
+NPV difference S1 - S0: flat -14,451; with shifting 657: -7,645
+yearly battery revenue for equal NPV: 1,397 k u (year-1 money); shifting gives 47 %
+  discharge about 9,967 MWh/yr: needed 140 u per MWh, shifting 66
+-- delay of one month
+revenue 1,704; costs 356, half goes on 178; interest 605
+loss against the plan 1,527; cash the owner must find 783; first draft added both: 2,487
+damages 1,995 a month = 131 % of the loss, 2.5 x the cash need; cap 13,298 = 6.7 months; covers the loss up to 8.7 months
+  loss             mean 2,551, P90 7,943, P99 21,952
+  damages          mean 2,785, P90 10,379, P99 13,298
+  left with owner  mean 264, P90 0, P99 8,654
+  chance that the cap is reached 6.5 %, that a loss is left 3.7 %; P99 delay 14.4 months
+one year late, every payment one year later and the owner pays 9,396: equity IRR 8.19 % (model shortcut 8.70 %)
+-- small checks
+break-even energy 86.1 %: 2.7 one-year sigmas, 3.9 shared sigmas
+lock-up energy 92.5 %: 1.5 one-year sigmas
+price of year 21: 73.7; tariff year 20: 102.0; real tariff year 20 63.8
+PV over the contract of 3.84 GWh/yr: 3,175
+decommissioning 2,500 in year 25: 4,522; PV today 741
+tariff to earn 10 %: 69.5; margin 0.5 u

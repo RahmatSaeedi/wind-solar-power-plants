@@ -1,0 +1,10 @@
+% Chapter 5 (rewrite) - differences between two register revisions, sorted by permission
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=30mm] (a) at (11.4,1.2) {بازنگری A\\ $77$ سطر}; \node[blk, minimum width=30mm] (b) at (11.4,-1.2) {بازنگری B\\ $80$ سطر};
+  \node[blkLoad, minimum width=30mm, minimum height=14mm] (d) at (7.0,0) {تفاوت\\ $12$ تغییر};
+  \node[blkBESS, minimum width=44mm] (g) at (1.8,1.2) {در اعلان تغییر هست\\ $8$ تغییر}; \node[blkWarn, minimum width=44mm] (r) at (1.8,-1.2) {در اعلان تغییر نیست\\ $4$ تغییر};
+  \draw[flow] (a.west) -- (d.north east); \draw[flow] (b.west) -- (d.south east); \draw[flow] (d.west) -- (g.east); \draw[flow] (d.west) -- (r.east);
+\end{tikzpicture}}
+\end{document}

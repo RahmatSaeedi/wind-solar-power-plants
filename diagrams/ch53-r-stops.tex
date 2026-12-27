@@ -1,0 +1,12 @@
+% Chapter 53 (rewrite 2026-12) - hours stopped, by turbine
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, ybar, bar width=5mm, bar shift=0pt, ymin=0, ymax=1600, xmin=0.4, xmax=12.6, xtick={1,...,12}, xticklabel style={font=\footnotesize, text=cInk}, xticklabels={$\text{T03}$,$\text{T07}$,$\text{T11}$,$\text{T06}$,$\text{T04}$,$\text{T10}$,$\text{T05}$,$\text{T12}$,$\text{T08}$,$\text{T01}$,$\text{T09}$,$\text{T02}$}, ylabel={ساعت توقف}]
+    \addplot[draw=cInkB, fill=cWind!55] coordinates {(1,1420) (2,760) (3,690)};
+    \addplot[draw=cInkB, fill=cInkB!20] coordinates {(4,240) (5,230) (6,220) (7,210) (8,208) (9,205) (10,190) (11,180) (12,175)};
+    \draw[sLimit] (axis cs:0.4,166) -- (axis cs:12.6,166); \node[note, text=cInk, anchor=south east] at (axis cs:12.6,300) {خط: $166$ ساعت، مدل سال نخست};
+    \draw[dimline] (axis cs:0.6,1530) -- (axis cs:3.4,1530); \node[note, text=cInk, anchor=west] at (axis cs:3.6,1530) {۶۱ درصد همه توقف‌ها};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

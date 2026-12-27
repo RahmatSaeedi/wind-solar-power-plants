@@ -1,0 +1,47 @@
+PUZZLE
+  rows 428; mean of the columns as read -11.16 C, 871.6 hPa; cleaned 12.23 C, 882.7 hPa
+  as read                                    1786.9 MWh  density 1.1590  against the last +4.03 %
+  no-value marker removed                    1703.6 MWh  density 1.0640  against the last -0.82 %
+  pressure in one unit                       1715.9 MWh  density 1.0775  against the last -0.10 %
+  duplicate removed                          1707.5 MWh  density 1.0775  against the last -0.59 %
+  hour by hour, incomplete hour left out     1704.8 MWh  density nan  against the last -0.74 %
+  incomplete hour filled                     1717.6 MWh  density nan  against the last +0.00 %
+  shift of the mean by one marker: (-9999 - 12.23) / 428 = -23.39 K
+A. numbers
+  0xFF9C = 65436, signed -100; 37 = 100101; 45 = 101101
+  2^32 Wh = 4295.0 MWh; 5 MW at cf 0.366: 97.8 d; 60 MW at full power 71.6 h
+  float32 spacing: 1 1.19e-07, 1e6 0.0625, 2.95e8 32, 2.95e11 32768
+  float32 readings 295100345.6 and 295100100.2: 295100352.0 295100096.0 difference 256.0
+B. time and averages
+  3 April PV by local hour: 0.0 0.0 0.0 0.0 0.0 0.0 5.5 17.1 26.2 34.1 39.9 42.2 40.4 38.5 34.9 26.7 17.4 6.8 0.1 0.0 0.0 0.0 0.0 0.0
+  PV one hour late: total the same 96434 = 96434; rms 4.64 MW, mean daylight 21.1 MW, ratio 0.220
+  gross energy hourly/daily/yearly means: 218.8 215.9 184.8 GWh; -1.3 % -15.6 %; mean 7.103, sd 3.529
+  4 and 10 m/s: P [ 248. 1676. 4442.] kW; mean of cubes 532.0, cube of mean 343, second order 3*7*9 = 189
+  second-order for v^3 over the year: 1+3(s/m)^2 = 1.740, exact 1.804; within-day sd 1.86, between days 3.00
+  mean direction of 350,355,5,10: 0.0
+C. quality
+  midday gaps: 605 h, share 0.0691; mean seen 189.1, missing 669.1, true 222.3 W/m2; f*(seen-lost) = -33.1, seen-true = -33.1; year 1657 against 1947 kWh/m2 (-14.9 %)
+  nights dropped: share 0.478, mean 426.2, year 3733 (+92 %)
+  filled with the mean of the same hour: 1950 kWh/m2
+G. models
+  PV 96.43, wind 177.08, sum 273.52 GWh; largest hour 99.8 MW
+  23 June 12:00: G 1030.3, T 36.3, cell 68.50, factor 0.8478, P 46.22 against 50.00 MW (+8.2 %); year 97.30 (+0.9 %)
+  hours with more than 3 MW between the models: 343; winter Dec-Feb -853 MWh, summer Jun-Aug 1799 MWh
+  meter file: 71 hours, 964.0 MWh
+  battery: charged 12594, delivered 10831 MWh, export -1763 MWh, revenue 471 k u (+3.8 %), per MWh 43.49; break-even price ratio 1.163
+  battery, first hours: stored 18.55 MWh after 1 h; full after 1.73 h; delivers 29.68 MWh
+  three wind feeders: full 52.8 MW, loss there 1.12 %, mean of x 0.3829, mean of x^2 0.2738, year 1418 of 177082 MWh = 0.80 %
+  three solar feeders: full 50.0 MW, loss there 1.06 %, mean of x 0.2202, mean of x^2 0.1348, year 626 of 96434 MWh = 0.65 %
+  both groups 2044 MWh = 0.75 %
+  feeder R 0.6252 ohm; at 100 MW cable 1060 kW (1.06 %), transformers 489 kW; year cable 1367 MWh (0.50 %), transformers 1258 (0.46 %), of which no load 736
+  mean power 31.22 MW, load factor 0.3122, mean square ratio 0.1472, ratio of percentages 0.471; best load of a transformer 0.381 = 45.6 MW for two
+  money: revenue 20.657, free 16.657, instalment 12.442 M; cover 1.339 to 1.226; NPV 6.07 M; IRR 7.92 %
+  NPV change: price -10 -22.09; price +10 +22.09; energy -10 -22.09; capex +10 -17.02; capex -10 +17.02; opex +20 -8.92; opex -20 +8.92; rate 8.5 -14.03; rate 6.5 +16.11
+  price for NPV 0: 68.08; price for cover 1.30 in year 15: 73.34
+  beam 1 elements 0.449631 Hz error 0.47543 %
+  beam 2 elements 0.447719 Hz error 0.04834 % order 3.30
+  beam 4 elements 0.447518 Hz error 0.00327 % order 3.89
+  beam 8 elements 0.447504 Hz error 0.00021 % order 3.97
+  exact 0.447503 Hz; with 271 t on top 0.2151 Hz
+  spring for 0.208 Hz: 99 GN m/rad (by hand 92.3 with M = 351 t); model +3.4 %
+  same frequency from a clamped tower with stiffness x 0.935; second mode clamped / spring / softer: 2.089 2.011 2.020 Hz

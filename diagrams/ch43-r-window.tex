@@ -1,0 +1,23 @@
+% Chapter 43 (rewrite 2026-12) - half limb of the design with the leakage field above it
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=0.33mm, y=0.18mm]
+  \fill[cInk!14] (230,0) rectangle (319,300);
+  \node[note, rotate=90] at (274,150) {ستون هسته};
+  \fill[cWind!18, draw=cWind] (344,20) rectangle (409,280);
+  \node[note, rotate=90] at (376,150) {فشار ضعیف};
+  \foreach \b in {425, 446, 467} {\draw[cPV, line width=0.8pt] (\b,8) -- (\b,292);}
+  \fill[cLoad!14, draw=cLoad] (484,20) rectangle (594,280);
+  \node[note, rotate=90] at (539,150) {فشار قوی};
+  \foreach \a/\b/\t in {319/344/{25}, 344/409/{a_1=65}, 409/484/{a_{12}=75}, 484/594/{a_2=110}}{
+    \draw[dimline] (\a,-22) -- (\b,-22); \node[note, anchor=north, font=\footnotesize] at ({(\a+\b)/2},-28) {$\t$};}
+  \draw[dimline] (622,20) -- (622,280); \node[note, anchor=west] at (628,150) {$h=2050$};
+  \draw[cInkB, line width=0.5pt] (319,360) -- (610,360);
+  \draw[cLoss, line width=1.2pt] (344,360) -- (409,470) -- (484,470) -- (594,360);
+  \node[note, anchor=south, text=cInk] at (446,476) {میدان نشتی، اوج $0.166\ \text{T}$};
+  \draw[cInkB, dash pattern=on 2pt off 2pt] (344,360) -- (344,284) (409,470) -- (409,284) (484,470) -- (484,284) (594,360) -- (594,284);
+  \draw[cInk, dash pattern=on 4pt off 2pt on 1pt off 2pt] (446.5,-75) -- (446.5,-112);
+  \node[note, anchor=north, text=cInk] at (446.5,-114) {$D_\text{m}$: قطر حلقه‌ای که از وسط شکاف می‌گذرد};
+  \node[note, anchor=west] at (628,-24) {میلی‌متر};
+\end{tikzpicture}}
+\end{document}

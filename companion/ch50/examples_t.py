@@ -79,8 +79,8 @@ def asbuilt() -> dict:
 
 
 # ------------------------------------------------ 4. UPS autonomy at the design load
-def ups_extrapolate(p_test: float = 6.4, t_test: float = 26.0, p_design: float = 8.0,
-                    exponent: float = 1.15, required: float = 30.0) -> dict:
+def ups_extrapolate(p_test: float = 8.0, t_test: float = 192.0, p_design: float = 25.0,
+                    exponent: float = 1.15, required: float = 60.0) -> dict:
     t_design = t_test * (p_test / p_design) ** exponent
     need_kwh = required / 60 * p_design
     lines = [f"UPS-1 autonomy: tested {t_test:.0f} min at {p_test} kW; the design load is "

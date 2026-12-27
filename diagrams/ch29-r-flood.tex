@@ -1,0 +1,27 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=48mm, xmin=0, xmax=2300, ymin=1200, ymax=1212,
+      ylabel={تراز (m)}, xtick={0,500,...,2000}, xticklabel style={/pgf/number format/1000 sep={}},
+      yticklabel style={/pgf/number format/1000 sep={}}]
+    \addplot[sInk] table[x=d, y=z, col sep=comma] {data/ch29-flood.csv};
+    \draw[cWind, line width=1.4pt] (axis cs:50,1203.82) -- (axis cs:153,1203.82);
+    \node[note, text=cInk, anchor=south] at (axis cs:850,1210.6) {پشته};
+    \node[note, text=cInk, anchor=south east] at (axis cs:2290,1204.3) {پست};
+    \fill[cLoss] (axis cs:2274,1203.42) circle[radius=2.4pt];
+    \node[note, text=cInk, anchor=north west] at (axis cs:170,1202.6) {آبراهه وادی};
+  \end{axis}
+  \begin{axis}[plantp, yshift=-62mm, width=116mm, height=56mm, clip=true, xmin=0, xmax=300, ymin=1201, ymax=1208,
+      xlabel={فاصله از خط وادی (m)}, ylabel={تراز (m)}, yticklabel style={/pgf/number format/1000 sep={}}]
+    \addplot[sInk] table[x=d, y=z, col sep=comma] {data/ch29-flood.csv};
+    \draw[sLimit] (axis cs:0,1203.42) -- (axis cs:300,1203.42);
+    \draw[cWind, densely dashed, line width=1.2pt] (axis cs:83,1202.37) -- (axis cs:118,1202.37) (axis cs:67.4,1203.06) -- (axis cs:137,1203.06) (axis cs:50.3,1203.82) -- (axis cs:153,1203.82);
+    \node[note, text=cInk, anchor=south] at (axis cs:100,1203.85) {$300$};
+    \node[note, text=cInk, anchor=west] at (axis cs:142,1202.95) {$150$};
+    \node[note, text=cInk, anchor=west] at (axis cs:128,1202.25) {$50$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:298,1203.45) {تراز زمین پست};
+    \node[note, text=cInk, anchor=west] at (axis cs:180,1201.6) {دبی‌ها موقت، $\text{m}^3/\text{s}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

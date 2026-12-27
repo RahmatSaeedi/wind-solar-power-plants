@@ -4,9 +4,9 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=118mm, height=68mm,
-      xlabel={تعدادِ ساعت‌هایی از سال که توان از این مقدار بیشتر است},
+      xlabel={تعداد ساعت‌هایی از سال که توان از این مقدار بیشتر است},
       ylabel={توان (MW)}, xmin=0, xmax=8760, ymin=0, ymax=112,
-      xtick={0,2000,4000,6000,8000,8760}, ytick={0,20,...,100},
+      xtick={0,2000,4000,6000,8760}, ytick={0,20,...,100},
       legend style={at={(0.5,-0.25)}}]
     \addplot[sPV]   table[x=hours, y=pv_mw, col sep=comma] {data/ch01-duration.csv};
     \addlegendentry{خورشیدی}
@@ -15,10 +15,10 @@
     \addplot[sInk]  table[x=hours, y=total_mw, col sep=comma] {data/ch01-duration.csv};
     \addlegendentry{مجموع}
     \addplot[sLimit, domain=0:8760, samples=2] {100};
-    \addlegendentry{سقفِ تحویل}
-    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:3500,30) {مجموع};
-    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:2600,15) {بادی};
-    \node[font=\footnotesize, text=cInk, anchor=north east] at (axis cs:3600,8) {خورشیدی};
+    \addlegendentry{سقف تحویل}
+    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:3700,40) {مجموع};
+    \node[font=\footnotesize, text=cInk, anchor=south west] at (axis cs:3100,29) {بادی};
+    \node[font=\footnotesize, text=cInk, anchor=north east] at (axis cs:2300,16) {خورشیدی};
   \end{axis}
 \end{tikzpicture}}
 \end{document}

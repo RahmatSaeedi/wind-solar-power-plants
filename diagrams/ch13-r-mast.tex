@@ -1,0 +1,20 @@
+% Chapter 13 (rewrite 2026-12) - the measuring mast of Plant P and what each height answers.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=0.8pt] (-1.6,0) -- (9.4,0);
+  \draw[cInk, line width=1.8pt] (0,0) -- (0,5.2);
+  \foreach \h in {3,4,5}{ \draw[cInk, line width=0.9pt] (0,\h) -- (0.7,\h); \fill[cWind] (0.7,\h) circle (0.11);
+    \draw[cInkB, line width=0.6pt, dash pattern=on 2pt off 1.5pt] (0,\h) -- (-0.7,\h); \draw[cBESS, line width=0.9pt, fill=white] (-0.7,\h) circle (0.11); }
+  \foreach \h/\t in {2.8/{بادنما}, 4.8/{بادنما}}{ \draw[cPV, line width=1.6pt] (-0.35,\h) -- (0.35,\h); \fill[cPV] (0.35,\h+0.09) -- (0.58,\h) -- (0.35,\h-0.09) -- cycle; }
+  \draw[cLoad, fill=cLoad!15, line width=0.8pt] (-0.28,0.5) rectangle (0.28,1.0);
+  \foreach \y/\t in {5/{$100$ متر: باد نزدیک توپی}, 4/{$80$ متر: شاهد نیم‌رخ}, 3/{$60$ متر: پایه نمای برش}, 0.75/{دما، فشار، ثبت‌کننده، ساعت}}{
+    \draw[cRule, line width=0.6pt] (1.0,\y) -- (1.7,\y);
+    \node[note, text=cInk, anchor=west] at (1.8,\y) {\t};}
+  \node[note, text=cInk, anchor=west] at (1.8,2.2) {بادنما در دو ارتفاع: چرخش جهت و وارسی یکدیگر};
+  \draw[cRule, line width=0.6pt] (0.75,2.75) -- (1.7,2.2);
+  \fill[cWind] (6.6,5) circle (0.11); \node[note, text=cInk, anchor=west] at (6.8,5) {بادسنج امروز};
+  \draw[cBESS, line width=0.9pt, fill=white] (6.6,4.45) circle (0.11); \node[note, text=cInk, anchor=west] at (6.8,4.45) {پیشنهاد مریم};
+\end{tikzpicture}}
+\end{document}

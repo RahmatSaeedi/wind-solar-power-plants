@@ -1,0 +1,27 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{u/.style={minimum width=22.5mm, text width=21.3mm, minimum height=15mm, align=center, font=\small}}
+  \node[blkWind, u] (w1) at (12,1.35) {باد توپی و منحنی توان};
+  \node[blkWind, u] (w2) at (9.4,1.35) {چگالی و زمین};
+  \node[blkWind, u] (w3) at (6.8,1.35) {دنباله};
+  \node[blkWind, u] (w4) at (4.2,1.35) {سال میانگین و توقف};
+  \node[blkPV, u] (p1) at (12,-1.35) {تابش صفحه و توان نامی};
+  \node[blkPV, u] (p2) at (9.4,-1.35) {زاویه، گرما، سیم‌کشی};
+  \node[blkPV, u] (p3) at (6.8,-1.35) {اینورتر و برش};
+  \node[blkPV, u] (p4) at (4.2,-1.35) {غبار، سال میانگین، پیری، توقف};
+  \node[blk, u] (g1) at (0.5,0) {تلفات برق و مصرف داخلی};
+  \node[blkLoad, u] (g2) at (-2.3,0) {سقف و قطع شبکه};
+  \foreach \a/\b in {w1/w2,w2/w3,w3/w4,p1/p2,p2/p3,p3/p4} \draw[flow] (\a) -- (\b);
+  \draw[flow] (w4.west) -- (2.35,1.35) -- (2.35,0.2) -- (g1.east |- 0,0.2);
+  \draw[flow] (p4.west) -- (2.35,-1.35) -- (2.35,-0.2) -- (g1.east |- 0,-0.2);
+  \draw[flow] (g1) -- (g2); \draw[flow] (g2.west) -- (-4.4,0);
+  \draw[boundary] (2.75,-2.6) -- (2.75,2.6);
+  \draw[boundary] (8.1,-2.6) -- (8.1,-0.3);
+  \draw[boundary] (-3.75,-1.6) -- (-3.75,1.6);
+  \node[note, text=cInk] at (2.75,2.95) {مرز فشار متوسط: $301.49$};
+  \node[note, text=cInk] at (8.1,-2.95) {مرز DC: $115.74$};
+  \node[note, text=cInk] at (-3.2,1.95) {نقطه اتصال: $295.14$};
+\end{tikzpicture}}
+\end{document}

@@ -1,5 +1,4 @@
-"""Chapter 45, round s: deeper lessons - the coating's edge and the slit
-width, electrolyte fill weight, grade bins of a lot, pulse resistance
+"""Chapter 45, round s: deeper lessons - grade bins of a lot, pulse resistance
 corrected for temperature, cell swelling against the module's end plates,
 temperature spread in a rack and the ageing it causes, why an LFP voltage
 says little about SOC, balancing current for a spread of self-discharge,
@@ -22,54 +21,6 @@ from plantp import quality as qy
 from plantp import storage as st
 
 C, B = src.CELL, src.BUILD
-
-
-# ------------------------------------------------ 1. coating edge and slit width
-def edge(width_mm: float = 600.0, bead_mm: float = 25.0, bead: float = 0.06,
-         tol: float = 0.02) -> dict:
-    """Loading across the web: flat in the middle, heavier near each edge
-    (a linear bead, teaching). Lanes are kept where loading is in +-tol."""
-    x = np.linspace(0, width_mm, 1201)
-    d = np.minimum(x, width_mm - x)
-    load = 1 + bead * np.clip(1 - d / bead_mm, 0, None)
-    ok = np.abs(load - 1) <= tol
-    keep = x[ok]
-    trim = width_mm - (keep.max() - keep.min())
-    lines = [f"positive coating across a {width_mm:.0f} mm web: +{bead:.0%} at the "
-             f"edges, fading over {bead_mm:.0f} mm",
-             f"  (teaching profile); lanes kept where loading is within +-{tol:.0%}",
-             f"  usable width {keep.max() - keep.min():.0f} mm; trimmed "
-             f"{trim:.0f} mm ({trim / width_mm:.1%} of the coated web)",
-             f"  N/P at the very edge (negative flat): "
-             f"{1.047 / (1 + bead):.3f} - below one",
-             "  the heavy edge is trimmed away at slitting: material is",
-             "  traded for balance, and the profile across the web is part",
-             "  of the coating record, not only the mean"]
-    emit("s_edge", lines)
-    return dict(trim=trim, share=trim / width_mm)
-
-
-# ------------------------------------------------ 2. electrolyte fill weight
-def fill(seed: int = 4505, n: int = 80, sd: float = 0.006, shift: float = -0.004,
-         lsl: float = 0.985, usl: float = 1.015) -> dict:
-    rng = np.random.default_rng(seed)
-    w = rng.normal(1.0 + shift, sd, n)
-    m, s, cp, cpk = qy.cp_cpk(list(w), lsl, usl)
-    low = int((w < lsl).sum())
-    p_low = 0.5 * math.erfc((m - lsl) / (s * math.sqrt(2)))
-    lines = ["electrolyte fill weight relative to target (teaching limits "
-             f"{lsl:.3f} - {usl:.3f}),",
-             f"  {n} cells",
-             f"  mean {m:.4f}, sd {s:.4f}: Cp {cp:.2f}, Cpk {cpk:.2f}",
-             f"  cells under the lower limit in the sample: {low}; expected "
-             f"share {p_low:.2%}",
-             "  an under-filled cell passes formation and loses capacity",
-             "  faster; each cell is weighed before and after filling and",
-             f"  both weights stay in its record; Cpk {cpk:.2f}: the line fills",
-             "  light and wide - the low side matters more than the high,",
-             "  so the mean is centred first, then the spread narrowed"]
-    emit("s_fill", lines)
-    return dict(cpk=cpk, p_low=p_low)
 
 
 # ------------------------------------------------ 3. grade bins
@@ -262,8 +213,6 @@ def wip(rate_day: float = 12000.0, rest_days=(14, 7, 3)) -> dict:
 
 
 if __name__ == "__main__":
-    edge()
-    fill()
     bins()
     dcir_temp()
     swelling()

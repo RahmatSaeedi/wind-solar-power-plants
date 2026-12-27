@@ -1,0 +1,33 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\tr}[2]{\draw[cInk, line width=0.8pt] (#1,#2+0.18) circle (0.27); \draw[cInk, line width=0.8pt] (#1,#2-0.18) circle (0.27);}
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13);}
+
+  % plan of Leila
+  \node[note, text=cInk] at (0,4.6) {\textbf{طرح لیلا}};
+  \draw[bus] (-1.2,3.6) -- (1.2,3.6);
+  \draw[line width=1pt] (0,3.6) -- (0,2.5); \node[note, anchor=west] at (0.1,3.05) {یک مدار};
+  \draw[bus] (-1.8,2.5) -- (1.8,2.5);
+  \foreach \x in {-1.1,1.1} {\draw[line width=0.8pt] (\x,2.5) -- (\x,1.95); \tr{\x}{1.5} \draw[line width=0.8pt] (\x,1.05) -- (\x,0.5);}
+  \node[note] at (0,1.5) {$2\times63$};
+  \draw[bus] (-2.2,0.5) -- (-0.3,0.5); \draw[bus] (0.3,0.5) -- (2.2,0.5);
+  \foreach \x in {-1.9,0.6} \draw[cWind, line width=1pt] (\x,0.5) -- (\x,-0.6);
+  \foreach \x in {-1.25,1.25} \draw[cPV, line width=1pt] (\x,0.5) -- (\x,-0.6);
+  \foreach \x in {-0.6,1.9} \draw[cBESS, line width=1pt] (\x,0.5) -- (\x,-0.6);
+  \node[note, text=cInk] at (0,-0.9) {در هر نیمه: باد، خورشید و باتری};
+  % compact plan
+  \begin{scope}[shift={(7,0)}]
+  \node[note, text=cInk] at (0,4.6) {\textbf{طرح فشرده مشاور}};
+  \draw[bus] (-1.2,3.6) -- (1.2,3.6);
+  \draw[line width=1pt] (-0.3,3.6) -- (-0.3,2.5); \draw[line width=1pt] (0.3,3.6) -- (0.3,2.5); \node[note, anchor=west] at (0.4,3.05) {دو مدار};
+  \draw[bus] (-1.8,2.5) -- (1.8,2.5);
+  \draw[line width=0.8pt] (0,2.5) -- (0,1.95); \tr{0}{1.5} \draw[line width=0.8pt] (0,1.05) -- (0,0.5);
+  \node[note, anchor=west] at (0.4,1.5) {$1\times125$};
+  \draw[bus] (-2.2,0.5) -- (2.2,0.5);
+  \draw[cWind, line width=2pt] (-1.3,0.5) -- (-1.3,-0.6); \draw[cPV, line width=1pt] (1.2,0.5) -- (1.2,-0.6);
+  \node[note, text=cInk] at (-1.3,-0.9) {باد، کابل ضخیم}; \node[note, text=cInk] at (1.4,-0.9) {خورشید با باتری};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

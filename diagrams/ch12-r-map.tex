@@ -1,0 +1,20 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=33mm, text width=31mm, minimum height=19mm, align=center}}
+  \node[blkWarn, st] (a) at (11.4,0) {فایل خام ایستگاه\\[2pt]{\large $1863$}\\[2pt]\footnotesize هر چه ثبت‌کننده نوشت};
+  \node[blkPV, st] (b) at (7.6,0) {سال وارسی‌شده\\[2pt]{\large $1947$}\\[2pt]\footnotesize تابش سال ۲۰۲۳};
+  \node[blk, st] (c) at (3.8,0) {سال میانگین\\[2pt]{\large $1920$}\\[2pt]\footnotesize بیست سال};
+  \node[blkBESS, st] (d) at (0,0) {عدد بانک\\[2pt]{\large $1825$}\\[2pt]\footnotesize یک سال، با احتمال ۹۰ درصد بیشتر از این};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \node[note, text=cInk, text width=52mm] (e) at (9.5,2.35) {گروه‌های الف، ب و پ:\\ خورشید، ایستگاه و پاک‌سازی داده};
+  \node[note, text=cInk, text width=52mm] (f) at (1.9,2.35) {گروه پ:\\ سال‌های دیگر و عدم قطعیت};
+  \draw[cInkB, line width=0.5pt] (7.0,1.45) -- (7.0,1.65) -- (12.0,1.65) -- (12.0,1.45);
+  \draw[cInkB, line width=0.5pt] (-0.6,1.45) -- (-0.6,1.65) -- (4.4,1.65) -- (4.4,1.45);
+  \node[blk, minimum width=54mm, text width=52mm] (g) at (9.5,-2.5) {گروه ت: انرژی و طرح اندازه‌گیری};
+  \node[blk, minimum width=54mm, text width=52mm] (h) at (1.9,-2.5) {گروه ث: مدرک برای شست‌وشو};
+  \draw[flowinfo] (b.south) -- (g.north -| b.south);
+  \draw[flowinfo] (g) -- (h);
+\end{tikzpicture}}
+\end{document}

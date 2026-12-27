@@ -1,14 +1,12 @@
 # Everything listed here is generated or personal and is rebuilt by the tools;
 # docs/BUILD.md section 7 lists what recreates each entry.
 
-# Quarto build outputs. This book's render takes ~7 h, longer than a GitHub
-# Actions job may run, so the built editions in _book/ ARE committed and the
-# workflow only publishes them to GitHub Pages. Rebuild locally with
-# `python tools/build_all.py`, then commit _book/.
-# The Kindle Previewer .kpf (~220 MB) is over GitHub's 100 MB per-file limit:
-# a push containing it is rejected, so it stays local.
-/_book/kindle-preview/
-/_site/
+# Two books are published as one website, and _site/ IS committed: the landing
+# page, learn/ (this edition) and reference/ (the first edition). A render takes
+# hours, longer than a GitHub Actions job may run, so the workflow only uploads it.
+# `python tools/build_all.py` makes _book/, then `python tools/build_site.py`
+# joins it with the finished first edition into _site/.
+/_book/
 /.quarto/
 # Volume editions: the nine PDFs in _volumes/ are committed; the per-volume
 # render folders and the generated profile are not. Volume EPUBs are built
@@ -45,8 +43,11 @@ CLAUDE.local.md
 !_extensions/**/*.html
 # theme/*.html are source includes (e.g. mathjax-config.html), not rendered output:
 !theme/*.html
-# the built website is committed (see the _book/ note above)
-!/_book/**/*.html
+# the joint website is committed (see the _site/ note above)
+!/_site/**/*.html
+!/landing/*.html
+# the website of the reference book, for the Windows app:
+!/editions/*/_book/**/*.html
 
 # Smoke-test render artifacts (the source smoke-test.qmd is tracked)
 /smoke-test.pdf
@@ -111,3 +112,15 @@ desktop.ini
 /_quarto-draft.yml
 # pytest cache of the companion code
 .pytest_cache/
+
+# The Windows app edition (tools/build_app.py) and its compiler output
+/_app/
+/app/shell/bin/
+/app/shell/obj/
+
+# Files for the book shops, collected by tools/make_shop_files.py
+/_shops/
+
+# draft prints kept while writing (tools/draft.py, tools/draft_pilot.py)
+/_pilot/
+/_quarto-pilot.yml

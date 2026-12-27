@@ -1,0 +1,17 @@
+% Chapter 4 (rewrite) - force in the bolt and in the clamped plates
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=64mm, xlabel={نیروی بیرونی سهم هر پیچ (kN)}, ylabel={نیرو (kN)},
+      xmin=0, xmax=2300, ymin=0, ymax=2400, xtick={0,500,...,2000}, ytick={0,500,...,2000}]
+    \addplot[sWind] coordinates {(0,1600) (1818,1818) (2250,2250)};
+    \addplot[sPV] coordinates {(0,1600) (1818,0)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(666,1680) (666,1014)};
+    \draw[cMuted, dashed] (axis cs:666,0) -- (axis cs:666,1680);
+    \draw[cMuted, dashed] (axis cs:1818,0) -- (axis cs:1818,1818);
+    \node[text=cInk, anchor=south west, font=\footnotesize] at (axis cs:90,1800) {نیروی پیچ: تنها $80\,\text{kN}$ بیشتر};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:750,1080) {نیروی فشردگی فلنج‌ها};
+    \node[text=cInk, anchor=west, align=center, font=\footnotesize] at (axis cs:1850,900) {فلنج‌ها\\ باز می‌شوند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

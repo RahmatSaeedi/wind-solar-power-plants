@@ -1,0 +1,208 @@
+block: modules=10920, tables=210, posts=2520, module_days=11.8696, rig_days=5.72727, table_days=7.77778, crew_rate=230
+sum: work=62, holds=17, both=79
+float WP01: early=0, late=0, float=0
+float WP02: early=1, late=1, float=0
+float WP03: early=7, late=7, float=0
+float WP04: early=15, late=15, float=0
+float WP05: early=7, late=32, float=25
+float WP06: early=12, late=37, float=25
+float WP07: early=16, late=41, float=25
+float WP08: early=7, late=31, float=24
+float WP09: early=17, late=41, float=24
+float WP10: early=24, late=24, float=0
+float WP11: early=24, late=33, float=9
+float WP12: early=36, late=36, float=0
+float WP13: early=43, late=43, float=0
+float WP14: early=19, late=44, float=25
+float WP15: early=47, late=47, float=0
+float WP16: early=48, late=48, float=0
+critical: path=WP01 WP02 WP03 WP04 WP10 WP12 WP13 WP15 WP16, work=44, holds=6, n_holds=10
+rule earliest: days=50, cables=12, strings=36, terms=43
+rule priority: days=55, cables=42, strings=36, terms=48
+crew days: survey=1, earthworks=11, piling=6, tables=8, electrical=16, concrete=3, crane=1, modules=12, jointer=2, walkdown=2
+third rig: days=48, exact=3.81818
+second module team: days=44
+second electrical: days=50, base=50
+split: days=47
+together day 7: packages=WP03 WP08 WP05
+together day 8: packages=WP03 WP08 WP05
+together day 9: packages=WP03 WP08 WP05
+together day 17: packages=WP04 WP07 WP09
+trench after tables: days=50, trench=23, cable=28, float_left=9
+lower bounds: survey=10, earthworks=110, piling=60, tables=80, electrical=160, concrete=30, crane=10, modules=120, jointer=20, walkdown=20
+ten one electrical, block first: last=189, week=57.5, blocks=59 69 76 98 114 130 146 162 178 189
+ten one electrical, least float: last=204, week=60, blocks=186 188 190 192 194 196 198 200 202 204
+ten two electrical: last=158, week=52.3333, blocks=50 62 74 86 98 110 122 134 146 158
+ten two module teams: last=189, week=57.5, blocks=59 61 82 98 114 130 146 162 178 189
+ten two of both: last=144, week=50, blocks=52 61 68 81 95 100 112 125 136 144
+ten two rigs teams: last=189, week=57.5, blocks=59 69 76 98 114 130 146 162 178 189
+ten two electrical, modules, earthworks: last=122, week=46.3333, blocks=52 61 68 77 82 90 98 106 114 122
+skids set: days=17 22 35 48 59 64 79 92 103 108, latest=41 53 65 77 89 101 113 125 137 149
+skids promise: first=-2.35237, tenth=17.8685, first_week=77.6079, tenth_week=80.9781, spare_first=43.3524, spare_tenth=131.131, longest=90.1315, peak=9, skid_weeks=90.9193
+skids plan: first=21.6476, tenth=41.8685, first_week=81.6079, tenth_week=84.9781, spare_first=19.3524, spare_tenth=107.131, longest=66.1315, peak=7, skid_weeks=52.0884
+first skid at 90 %: week=83.9709, day=35.8254, week_first_base=80.8333, week_first_latest=84.8333, week_tenth_base=96, week_tenth_latest=102.833
+desiccant: days=5.33333
+first skid, room at 90 %: weeks=0.862441, days=5.17465
+six locks: p90=0.531441, p98=0.885842, need=0.982593, four_of_six=0.666667
+ten packages: ready=5.31441
+look 10-WP02: start=86, clears=86, late=0, block_moves=0, field_moves=0
+look 9-WP05: start=91, clears=90, late=0, block_moves=0, field_moves=0
+look 5-WP12: start=94, clears=90, late=0, block_moves=0, field_moves=0
+look 6-WP10: start=94, clears=97, late=3, block_moves=6, field_moves=0
+look 9-WP04: start=95, clears=99, late=4, block_moves=0, field_moves=0
+look 5-WP14: start=97, clears=104, late=7, block_moves=0, field_moves=0
+road crossing: start=90, clears=108
+swap: before=58 77 84 103 110 132 148 164 180 191, after=58 77 84 103 110 138 140 164 180 191
+electricians before: jobs=5-WP12:94-100 4-WP15:100-101 5-WP13:101-104 6-WP11:104-107 5-WP15:107-108 6-WP12:108-114 6-WP06:114-117 7-WP11:117-120 6-WP13:120-123 7-WP12:123-129 6-WP15:129-130 7-WP06:130-133 8-WP11:133-136 7-WP13:136-139 8-WP12:139-145 7-WP15:145-146 8-WP06:146-149
+electricians after: jobs=5-WP12:94-100 4-WP15:100-101 5-WP13:101-104 6-WP11:104-107 5-WP15:107-108 6-WP06:108-111 7-WP11:111-114 7-WP12:114-120 6-WP12:120-126 7-WP06:126-129 6-WP13:129-132 7-WP13:132-135 6-WP15:135-136 7-WP15:136-137 8-WP11:137-140 8-WP12:140-146 8-WP06:146-149
+promises kept: promised=54, done=32, share=0.592593, next8=4.74074
+permit road crossing: ask_typical=33, ask_careful=30
+permit ruin buffer works: ask_typical=36, ask_careful=32
+permit wadi works: ask_typical=2, ask_careful=-1
+road crossing asked week 36: typical=44, careful=47, late=3, worst=6
+pallets: block=304, day=25.3333, three_days=76, area=4.176, area_block=1269.5, area_three=317.376, field=12670
+post: full=11.3658, short=6.95906, share=0.632642, depth_share=0.814286
+post project: h=9.18764, share=0.83524
+post least depth: z=2.07116
+post factor: full=2.0665, short=1.26528, exponent=2.38782
+ring: healthy=0.018, broken=0.18, radial=0.02
+ring half bad: joint=0.5, reads=0.132353
+ring of 24: broken=0.46
+cable CB09: design=395, laid=452, more=0.144304, off=57
+fault at 300 m: from_other_end=152, map_from_other_end=95
+route: straight=300.042, route=395
+depth: mean=0.913, low=0.71, below=2
+sample 10 of 120, six bad: see=0.413632, miss=0.586368
+sample 32 of 120, six bad: see=0.851637, miss=0.148363
+sample 50 of 120, six bad: see=0.964105, miss=0.0358952
+strings: connectors=21840, per_string=27, sample=200, miss=0.81593, bad=11, share=0.00100733
+found one in 12: found=5, share=0.416667, expected=50
+torque band: low=22.5, high=27.5
+wrench: tables_a_day=9, days=7, tables=63, clamps=6552
+credit block 3: share=0.857
+credit greedy: share=0.957
+week 31: modules=3800, hours=900, crews=3, rate=4.22222
+week 32: modules=4300, hours=920, crews=3, rate=4.67391
+week 33: modules=4700, hours=950, crews=3, rate=4.94737
+week 34: modules=3100, hours=960, crews=3, rate=3.22917
+week 35: modules=5200, hours=1220, crews=4, rate=4.2623
+week 36: modules=5400, hours=1260, crews=4, rate=4.28571
+week 37: modules=4100, hours=1280, crews=4, rate=3.20312
+week 38: modules=5600, hours=1250, crews=4, rate=4.48
+week 39: modules=5300, hours=1230, crews=4, rate=4.30894
+week 40: modules=5000, hours=1240, crews=4, rate=4.03226
+three crews: all=4.26273, calm=4.62094, week=4266.67
+four crews: all=4.09091, calm=4.27419, week=5300
+fourth crew: adds=1033.33, average=1422.22, share=0.726562
+curve: done=46500, plan=55200, gap=8700, spi=0.842391, weeks_behind=1.57609, blocks=4.25824, share=0.425824
+forecast: pace=5100, left=62700, weeks=12.2941, end=52.2941, plan_end=49.7826, sd_week=529.15, early=51.3413, late=53.247, half=0.95286
+real module days: days=16 15 13 13 13 13 13 13 13 13
+curve day 36: plan=0.173333, now=0.16155, gap=0.0117829
+curve day 84: plan=0.589612, now=0.54006, gap=0.0495528
+curve day 100: plan=0.725736, now=0.677949, gap=0.0477877
+curve day 130: plan=0.927752, now=0.832964, gap=0.0947883
+curve day 150: plan=0.994109, now=0.919666, gap=0.0744425
+curve day 158: plan=1, now=0.955277, gap=0.0447227
+curve day 189: plan=1, now=0.99907, gap=0.000930233
+curve day 190: plan=1, now=0.999535, gap=0.000465116
+plan: days=158, week=52.3333
+case as now: end=191, week=57.8333, late_weeks=5.5, saves_weeks=0, cost=0, worth=0, modules_done=52.5, electricians_done=57.5, blocks=58 77 84 103 110 132 148 164 180 191
+case two more module crews: end=191, week=57.8333, late_weeks=5.5, saves_weeks=0, cost=108, worth=0, modules_done=50, electricians_done=57.5, blocks=58 77 84 103 110 132 148 164 180 191
+case second electrical crew: end=173, week=54.8333, late_weeks=2.5, saves_weeks=3, cost=165, worth=438, modules_done=52.5, electricians_done=54.5, blocks=58 77 84 99 112 123 135 147 160 173
+case electrical and module: end=158, week=52.3333, late_weeks=0, saves_weeks=5.5, cost=243, worth=803, modules_done=50, electricians_done=52, blocks=58 77 84 99 112 122 130 138 148 158
+electrical crew-days plan: done=79, left=81, share=0.49375
+electrical crew-days now: done=59, left=101, share=0.36875
+turnover 18 days a block: electrical_crew=34.875, module_crews=0
+turnover 16 days a block: electrical_crew=18, module_crews=0
+turnover 15 days a block: electrical_crew=8.625, module_crews=-0.9375
+turnover 14 days a block: electrical_crew=0, module_crews=-0.25
+turnover 13 days a block: electrical_crew=0, module_crews=7.3125
+turnover 12 days a block: electrical_crew=0, module_crews=15
+overtime of two hours until day 96: end=189, saves=2
+overtime of two hours until day 1000: end=172.833, saves=18.1667
+price of a crew: weeks_one_loss_week_buys=12.1667
+weather year: lost=0.0618721, wind=0.0577626, heat=0.0043379
+weather month 1: lost=0.0833333, morning=0.0645161, afternoon=0.102151, wind=0.0833333, heat=0
+weather month 2: lost=0.0833333, morning=0.10119, afternoon=0.0654762, wind=0.0833333, heat=0
+weather month 3: lost=0.0295699, morning=0.016129, afternoon=0.0430108, wind=0.0295699, heat=0
+weather month 4: lost=0.0277778, morning=0.0222222, afternoon=0.0333333, wind=0.0277778, heat=0
+weather month 5: lost=0.0806452, morning=0.102151, afternoon=0.0591398, wind=0.0806452, heat=0
+weather month 6: lost=0.0111111, morning=0.00555556, afternoon=0.0166667, wind=0.00277778, heat=0.00833333
+weather month 7: lost=0.0806452, morning=0.0322581, afternoon=0.129032, wind=0.0403226, heat=0.0430108
+weather month 8: lost=0.00537634, morning=0, afternoon=0.0107527, wind=0.00537634, heat=0
+weather month 9: lost=0.075, morning=0.1, afternoon=0.05, wind=0.075, heat=0
+weather month 10: lost=0.0295699, morning=0.0376344, afternoon=0.0215054, wind=0.0295699, heat=0
+weather month 11: lost=0, morning=0, afternoon=0, wind=0, heat=0
+weather month 12: lost=0.233871, morning=0.236559, afternoon=0.231183, wind=0.233871, heat=0
+weather hour 6: year=0.0739726, july=0.0322581, december=0.258065
+weather hour 7: year=0.0575342, july=0.0322581, december=0.225806
+weather hour 8: year=0.060274, july=0.0322581, december=0.225806
+weather hour 9: year=0.0630137, july=0.0322581, december=0.258065
+weather hour 10: year=0.0465753, july=0.0322581, december=0.225806
+weather hour 11: year=0.0575342, july=0.0322581, december=0.225806
+weather hour 12: year=0.0575342, july=0.0645161, december=0.258065
+weather hour 13: year=0.0684932, july=0.16129, december=0.193548
+weather hour 14: year=0.0712329, july=0.193548, december=0.258065
+weather hour 15: year=0.0684932, july=0.16129, december=0.258065
+weather hour 16: year=0.060274, july=0.129032, december=0.225806
+weather hour 17: year=0.0575342, july=0.0645161, december=0.193548
+weather forecast: calm_pace=5388.68, week=52.8571, flat=52.2941
+july from 6 to 18: lost=0.0806452, useful=11.0323
+july from 5 to 12: lost=0.0322581, useful=6.77419
+july from 5 to 15: lost=0.0645161, useful=9.35484
+data year week 34: hours_lost=0
+data year week 37: hours_lost=1
+weather days: clean=306, whole_lost=14, some=59
+delay days: owner=12, contractor=12, both=4, total=20, only_owner=8, only_contractor=8
+delay with float 0: moves=20, owner_alone=12, contractor_alone=12
+delay with float 9: moves=11, owner_alone=3, contractor_alone=3
+sheets: need=740, done=722, share=0.975676, missing=18, complete=4, startable=0
+sheets other: share=0.935135, startable=5, names=AUX CTL MV CONV DC-E
+burn-down: drops=58 51 39 26 15, first=43.8103, mean=45.8466, last=54.7333
+burn-down parts: net=58 51 39 26 15
+asset CB09: off=11.0114
+asset T1: off=0.565685
+asset Q1: off=0.360555
+asset CB10: off=0.223607
+mound: volume=462, truck=12, share=0.155844, weight=1296, layer=0.155844
+water: tickets=2080, weighed=1913.6, says=3765, real=3598.6, uses=3435, gap_ticket=330, gap_real=163.6, over=0.0869565, gap_share=0.0876494, real_share=0.0454621, trucks_day=4, dust=0.655022
+pond: q=1.84278, vol=3317
+reach substation: km=0.6, minutes=7.44
+reach far corner of the PV block: km=2.4, minutes=11.76
+reach T07: km=5.28026, minutes=18.6726
+reach T02: km=7.08026, minutes=22.9926
+reach T01: km=7.68026, minutes=24.4326
+reach T12: km=8.28026, minutes=25.8726
+reach tower 18 along the line: km=5.16935, minutes=18.4064
+reach tower 18 by the public road: km=10.052, minutes=30.1248
+tower 5: line_km=1.49749, line_min=9.59397, road_km=6.22199, road_min=20.9328
+tower 6: line_km=1.70962, line_min=10.1031, road_km=6.52199, road_min=21.6528
+tower 18: line_km=5.16935, line_min=18.4064, road_km=10.052, road_min=30.1248
+tower 28: line_km=7.63699, line_min=24.3288, road_km=10.972, road_min=32.3328
+towers by road inside 30 min: last=17, number=17
+line: access=26, share=0.928571, sections_free=2
+joint bays: cut=1.9176, drum=1.4, joints=1, long=2
+house D: arrive=116, pass_by=232
+workers: total=4533.92, first9=2266.96, month9=450
+local 0.33: needed=0.47
+local 0.35: needed=0.45
+local 0.37: needed=0.43
+camp: outside=301.5, beds=270, short=31.5, planned=270
+induction: people=7, invalid=3
+ex locks 8: p=0.66342
+ex toy: A=0/0/0, B=3/4/1, C=3/3/0, D=9/9/0, days=11
+ex toy B later: A=0, B=0, C=1, D=0
+ex five blocks: electrical=80, modules=60, two=98, one=109
+ex sample: see=0.691679
+ex ring 6: healthy=0.025, broken=0.15
+ex credit: share=0.535
+ex forecast: weeks=6.97674, fast=6.52174, slow=7.5
+ex recovery: worth=365, cost=183, net=182
+ex reach: km=9.2, minutes=28.08, max_km=10, faster=23
+ex water: tickets=2880, real=2640
+ex post: h=8.96095
+project block 7: days=51, strings=37, terms=44, f14=26, f06=26, f11=10
+project credit: share=0.62, mounted=8190
+project sheets: need=740, done=726, share=0.981081, startable=AUX
+project ring: reads=0.12, broken=0.24, healthy=0.0184615
+project cable: laid=338, design=310, more=0.0903226

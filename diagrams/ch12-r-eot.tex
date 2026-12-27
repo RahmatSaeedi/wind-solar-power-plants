@@ -1,0 +1,15 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xmin=0, xmax=366, ymin=-18, ymax=20, clip=true,
+      xtick={1,60,121,182,244,305,366}, xticklabels={ژانویه,مارس,مه,ژوئیه,سپتامبر,نوامبر,},
+      ytick={-15,-10,...,15}, xlabel={ماه}, ylabel={معادله زمان (دقیقه)}]
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:366,0);
+    \addplot[sPV, solid] table[x=n, y=e, col sep=comma] {data/ch12r-eot.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:70,-12.5) {۱۱ فوریه: خورشید $14$ دقیقه عقب};
+    \node[note, text=cInk, anchor=east] at (axis cs:278,16.3) {۳ نوامبر: خورشید $16$ دقیقه جلو};
+    \fill[cPV] (axis cs:42,-14.2) circle[radius=1.6pt] (axis cs:307,16.4) circle[radius=1.6pt];
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

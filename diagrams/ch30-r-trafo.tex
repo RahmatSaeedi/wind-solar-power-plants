@@ -1,0 +1,17 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, fill=cRule!60, line width=0.9pt] (0.6,-0.6) rectangle (6.4,0);
+  \draw[cInk, fill=cLoad!10, line width=1pt] (1.5,0) rectangle (5.5,4.0);
+  \draw[cInk, line width=1.4pt] (2.4,4.0) -- (2.4,4.9) (3.5,4.0) -- (3.5,4.9) (4.6,4.0) -- (4.6,4.9);
+  \fill[cInk] (3.5,1.9) circle (2.2pt);
+  \draw[flow, draw=cLoss, line width=1.6pt] (3.5,1.9) -- (6.7,1.9); \node[note, text=cInk, anchor=west] at (6.75,1.9) {زلزله $582\ \text{kN}$};
+  \draw[flow, line width=1.6pt] (3.5,1.9) -- (3.5,0.6); \node[note, text=cInk, anchor=east] at (3.4,1.2) {وزن $932\ \text{kN}$};
+  \draw[flow, draw=cInkB, line width=1.6pt] (4.6,0.18) -- (2.6,0.18); \node[note, text=cInk, anchor=west] at (6.75,0.3) {اصطکاک فقط $280\ \text{kN}$};
+  \draw[flowinfo] (6.7,0.3) -- (4.75,0.2);
+  \draw[dimline] (0.9,0) -- node[note, left, text=cInk] {$2.0\ \text{m}$} (0.9,1.9);
+  \draw[dimline] (1.55,-0.95) -- node[note, below, text=cInk] {فاصله مهارها $4.5\ \text{m}$} (5.45,-0.95);
+  \foreach \x in {1.55,5.45} {\draw[cInk, line width=1.6pt] (\x,0.25) -- (\x,-0.45);}
+\end{tikzpicture}}
+\end{document}

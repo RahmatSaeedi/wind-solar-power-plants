@@ -75,4 +75,4 @@ FIRE = [  # signal, direction, kind, failure state, who may reset
 SERVICE = dict(p_limit=(0.0, 100.0, 10.0),        # MW: range and largest step per minute
                q_set=(-33.0, 33.0, 10.0),          # Mvar
                v_set=(0.95, 1.05, 0.02),           # pu
-               stale_s=10.0, hold_s=3600.0)        # ch 20 comms hold (A-391)
+               stale_s=30.0, hold_s=3600.0)        # ch 20 comms hold (A-391)

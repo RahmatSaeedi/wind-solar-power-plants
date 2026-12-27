@@ -1,0 +1,14 @@
+% Chapter 8 (rewrite) - power paths of the doubly-fed generator above synchronous speed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWind, minimum height=14mm] (s) at (0,0) {محور\\ $5.21\,\text{MW}$};
+  \node[blk, minimum height=26mm, minimum width=30mm] (g) at (4.8,0) {ژنراتور القایی\\ $s=-0.2$};
+  \node[blkLoad, minimum height=26mm] (n) at (13.2,0) {شبکه\\ $50\,\text{Hz}$};
+  \node[blk] (c) at (9.2,-0.8) {مبدل\\ $0.87\,\text{MW}$};
+  \draw[flow, line width=2.6pt] (s) -- (g);
+  \draw[flow, line width=2.2pt] (g.east |- 0,0.8) -- node[above, note, text=cInk] {استاتور $4.34\,\text{MW}$} (n.west |- 0,0.8);
+  \draw[flow] (g.east |- 0,-0.8) -- node[below, note, text=cInk] {روتور} (c);
+  \draw[flow] (c) -- (n.west |- 0,-0.8);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,87 @@
+M months: 300 climates of 20 independent years; spread of single years 5.03 %
+M  1 months: 90 % of campaigns -24.0 .. +27.2 %, rms 15.63 %
+M  2 months: 90 % of campaigns -19.6 .. +21.8 %, rms 12.60 %
+M  3 months: 90 % of campaigns -17.5 .. +18.9 %, rms 11.12 %
+M  4 months: 90 % of campaigns -16.0 .. +16.8 %, rms 10.02 %
+M  6 months: 90 % of campaigns -13.0 .. +13.4 %, rms 8.11 %
+M  9 months: 90 % of campaigns -9.5 .. +9.5 %, rms 5.75 %
+M 12 months: 90 % of campaigns -7.5 .. +7.6 %, rms 4.58 %; month by month rms 4.58
+M 15 months: 90 % of campaigns -7.2 .. +7.4 %, rms 4.41 %; month by month rms 4.34
+M 18 months: 90 % of campaigns -7.0 .. +6.9 %, rms 4.21 %; month by month rms 4.04
+M 21 months: 90 % of campaigns -6.2 .. +6.0 %, rms 3.69 %; month by month rms 3.68
+M 24 months: 90 % of campaigns -5.5 .. +5.4 %, rms 3.30 %; month by month rms 3.30
+M 36 months: 90 % of campaigns -4.3 .. +4.3 %, rms 2.64 %; month by month rms 2.64
+M 2023 by month: 6.81 7.74 7.33 6.80 8.17 5.65 6.65 5.81 8.13 6.45 6.38 9.34; mean 7.103
+M typical:       7.60 7.60 7.40 7.05 6.61 6.26 6.04 6.04 6.24 6.63 7.02 7.40; mean 6.819
+T 80 wrong: true 6.705, reads -3.3 %, shear 0.234
+T 100 wrong: true 6.655, reads +6.2 %, shear 0.117
+T 60 wrong: true 5.803, reads +8.0 %, shear 0.385
+T 60/100 by direction 0.881 .. 0.922; in the shadow 0.883, outside 0.890
+T shadow sector 22.2 % of all, 22.6 % of valid; worst window from 265: 44.0 %
+S shear 0.2000: nine rotors 15.45 (maker's curve), 14.66 (blade model); seven and nine boxes 15.69, 15.08; forty boxes 13.57, 13.57
+S shear 0.2260: nine rotors 15.84 (maker's curve), 15.05 (blade model); seven and nine boxes 15.99, 15.38; forty boxes 13.57, 13.57
+S shear 0.2300: nine rotors 15.90 (maker's curve), 15.11 (blade model); seven and nine boxes 16.04, 15.42; forty boxes 13.57, 13.57
+S shear 0.2345: nine rotors 15.96 (maker's curve), 15.17 (blade model); seven and nine boxes 16.09, 15.48; forty boxes 13.57, 13.57
+R Jan: 2 m 1.1029, hub 1.0922
+R Jul: 2 m 1.0099, hub 1.0009
+R hourly means 186.69, ten-minute records 186.53 GWh (-0.08 %)
+R 100 m: at rated 6.2 % of time, S 1.60
+R 120 m: at rated 7.8 % of time, S 1.49
+R 150 m: at rated 10.5 % of time, S 1.37
+R 5-7 m/s: time 22.2 %, energy 11.5 %
+R 8-12 m/s: time 27.1 %, energy 52.5 %
+R 9-11 m/s: time 13.6 %, energy 28.2 %
+R energy below 9.5 m/s: 44 %
+R mean power: all 2074 kW, 90-120 2487, 300-330 1731
+R least sd of a sound record 0.123 m/s
+L night: 6.419 7.565, z0 3.435 m, u* 0.898 m/s
+L day: 6.208 6.608, z0 0.022 m, u* 0.314 m/s
+L day fit through 6.21 6.43 6.61: slope 0.782, u* 0.313, z0 0.0214 m, 120 m 6.75; power law 6.76
+C reference full 2023 6.529, common 6.494, 20 years 6.662
+C one hour of 12.0: least squares 12.75; of 3.0: 3.46
+C one hour of 12.0: variance ratio 13.05; of 3.0: 3.27
+C cubes 1.070
+C ratio 240-330: 1.115 (2404), 1.102 (2768), 1.062 (1310)
+C ratio rest: 1.114 (653), 1.106 (921), 1.049 (555)
+C leave one month out: +0.7 +1.2 +0.5 +0.7 +0.2 +3.3 -3.7 -1.6 +2.4 -0.7 -0.3 -2.1; rms 1.84 %
+C r hourly 0.951, daily 0.985 on 355 days
+C ratio by sector: 0: 1.173 (22), 30: 1.083 (53), 60: 1.095 (312), 90: 1.068 (525), 120: 1.071 (399), 150: 1.106 (59), 180: 1.078 (32), 210: 1.093 (411), 240: 1.092 (1668), 270: 1.091 (3041), 300: 1.086 (1773), 330: 1.088 (316)
+X annual maxima mean 27.54, sd 2.00; beta 1.56, mu 26.64
+X 50 years: annual ('32.73', '29.32', '35.30'), storms ('30.85', '29.62', '32.35')
+X 3000 climates: annual 30.53 sd 0.91, storms 30.59 sd 0.60
+X 25 years 0.397; gust 38.6 m/s, pressure x 1.56
+F month  1: 60 m 100.0, 80 m  91.3, 100 m  94.6 %; iced 240, outage 0
+F month  2: 60 m 100.0, 80 m  56.2, 100 m  98.8 %; iced 48, outage 0
+F month  3: 60 m 100.0, 80 m  64.2, 100 m 100.0 %; iced 0, outage 0
+F month  4: 60 m 100.0, 80 m  80.2, 100 m 100.0 %; iced 0, outage 0
+F month  5: 60 m  87.1, 80 m  63.9, 100 m  87.1 %; iced 0, outage 576
+F month  6: 60 m 100.0, 80 m  83.3, 100 m 100.0 %; iced 0, outage 0
+F month  7: 60 m 100.0, 80 m   6.5, 100 m 100.0 %; iced 0, outage 0
+F month  8: 60 m 100.0, 80 m   0.0, 100 m 100.0 %; iced 0, outage 0
+F month  9: 60 m 100.0, 80 m   0.0, 100 m 100.0 %; iced 0, outage 0
+F month 10: 60 m 100.0, 80 m   0.0, 100 m 100.0 %; iced 0, outage 0
+F month 11: 60 m 100.0, 80 m   0.0, 100 m 100.0 %; iced 0, outage 0
+F month 12: 60 m 100.0, 80 m   0.0, 100 m 100.0 %; iced 0, outage 0
+F order for 80 m: 52560 possible; outage 576; shadow 11664; then wear 20907; left 19413 (36.9 %); wear first 26208, then shadow 6363
+F August ratio by week: 31:0.9273 32:0.9262 33:0.9316 34:0.9420 35:0.9444
+F August: noon vane difference +2.0, shadow records 778, mean 100 m 5.81, records 4464
+I lidar 100 m mean 7.145
+I lidar 120 m mean 7.459
+I lidar 150 m mean 7.865
+I mast on the same records 7.110
+I jet: 130 m 8.70, 150 m 8.10 against 9.11, 175 m 7.35 against 9.57
+I veer: rms angle 9.38 deg, square 0.0268, loss 4.0 %
+V annuity 11.654
+V 120 m: P50 205.52 (+13.65), P90 +13.3 GWh = 931 k u a year; per m and turbine 97.0 plain, 45.2 today; per turbine 904 against 700: +204; at 90 % energy +114
+V 120 m shear +-0.03: +0.87 -0.87 %
+V 150 m: P50 222.12 (+30.25), P90 +29.9 GWh = 2093 k u a year; per m and turbine 87.2 plain, 40.7 today; per turbine 2033 against 2300: -267; at 90 % energy -471
+V 150 m shear +-0.03: +1.77 -1.78 %
+V base: u(v) 2.52, u(E) 4.6, P90 180.6 (+-0.0 GWh, -3 k u)
+V second year: u(v) 2.14, u(E) 3.9, P90 182.3 (+1.7 GWh, 118 k u)
+V second year and mast: u(v) 2.02, u(E) 3.7, P90 182.8 (+2.2 GWh, 152 k u)
+V better cup: u(v) 2.36, u(E) 4.3, P90 181.3 (+0.7 GWh, 49 k u)
+V mast 60 m for a 120 m hub: extrapolation 2.08, u(v) 3.27, u(E) 5.5 %, P90 191.0 GWh
+V mast 80 m for a 120 m hub: extrapolation 1.22, u(v) 2.80, u(E) 4.7 %, P90 193.1 GWh
+V mast 100 m for a 120 m hub: extrapolation 0.55, u(v) 2.58, u(E) 4.4 %, P90 193.9 GWh
+V mast 120 m for a 120 m hub: extrapolation 0.00, u(v) 2.52, u(E) 4.3 %, P90 194.2 GWh
+V mast 150 m for a 120 m hub: extrapolation 0.00, u(v) 2.52, u(E) 4.3 %, P90 194.2 GWh

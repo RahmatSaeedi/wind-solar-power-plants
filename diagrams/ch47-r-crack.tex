@@ -1,0 +1,13 @@
+% Chapter 47 (rewrite 2026-12) - three conditions of a cold crack
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=40mm, minimum height=15mm, text width=38mm}]
+  \node[c, blkWind] (h) at (0,2.6) {\textbf{هیدروژن}\\از رطوبت، زنگ، روغن};
+  \node[c, blkPV] (s) at (5.2,2.6) {\textbf{ساختار سخت}\\کربن زیاد، سرد شدن تند};
+  \node[c, blkLoad] (t) at (10.4,2.6) {\textbf{کشش ماندگار}\\درز نمی‌تواند جمع شود};
+  \node[c, blkWarn, minimum width=54mm, text width=50mm] (k) at (5.2,0) {\textbf{ترک سرد}\\ساعت‌ها پس از جوش};
+  \draw[flow] (h.south) -- (k.north west); \draw[flow] (s) -- (k); \draw[flow] (t.south) -- (k.north east);
+  \node[note] at (0,4.0) {مواد خشک، پیش‌گرم}; \node[note] at (5.2,4.0) {پیش‌گرم}; \node[note] at (10.4,4.0) {ترتیب مناسب جوش};
+  \node[note, anchor=east] at (13.9,4.75) {چه چیزی آن را کم می‌کند:};
+\end{tikzpicture}}
+\end{document}

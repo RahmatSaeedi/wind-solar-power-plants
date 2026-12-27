@@ -1,0 +1,107 @@
+year: gwh=295.141, mean_mwh=33.6919
+5 days stopped: mwh=4040.21, u=282815, worst_mwh=8119.23, worst_u=568346, hand=4043.02
+5 days at local limits: mwh=1350.04, u=94503.1, worst_mwh=4023, worst_u=281610, share_hours=0.527511
+loss an hour: at_units=11.5342, at_grid=11.3101, of_stop=0.335691, pooled=4.36489, pooled_hours=0.292123, pooled_5_days=36665.1, half_of_the_mean=16.8459
+day at 2 h: wind=54, sun=0, pooled=4, separate=26.7
+day at 7 h: wind=16, sun=11, pooled=0, separate=0
+day at 9 h: wind=7, sun=38, pooled=0, separate=15.3
+day at 12 h: wind=11, sun=47, pooled=8, separate=24.3
+day: wind=238.636, sun=138.73, pooled=53.6894
+controls: year=60000, stop_every=4.71358, limited_every=1.57505
+zones: ot_devices=86, rows=23, conduits=9, pairs_flat=3655, with_battery=110, core=9, crossing=13, no_login=11
+risk vendor path always open: before=16, band=very high, after=8, band_after=medium
+risk test rule never removed: before=20, band=very high, after=5, band_after=medium
+risk backup never restored: before=12, band=high, after=4, band_after=low
+risk shared account: before=8, band=medium, after=2, band_after=low
+risk file by USB stick: before=12, band=high, after=6, band_after=medium
+risk unsupported system: before=9, band=medium, after=6, band_after=medium
+ale vendor path: before=20000, after=4000, saved=16000, cost=15000, net=1000, break_even=0.1875
+ale backup fails: before=7500, after=1500, saved=6000, cost=8000, net=-2000, break_even=0.0666667
+ale test rule: before=8000, after=2000, saved=6000, cost=2000, net=4000, break_even=0.0333333
+rare: none_in_25=0.286505, none_in_5_at_005=0.778801, upper_after_5_quiet=0.599146, saved_low=2400, saved_high=18000
+hits: r1=60480, r2=10080, r3=4200, r4=2, r5=2, r6=100817, r7=0, r8=0, r9=0
+findings: any-any=6, shadowed=7 8 9, unused=7 8 9, undocumented=6
+after: r1=60480, r2=10080, r3=4200, r4=2, r5=2, r8=3, r9=100814
+services at the border: n=12, names=copy copy-read fetch file-in file-share forecast log login session telecontrol telemetry time
+open ways before: n=360, wanted=13, extra=347, missing=0
+open ways cleaned: n=6, wanted=13, extra=0, missing=7
+open ways complete: n=13, wanted=13, extra=0, missing=0
+rules never: live=111.892, dead=128.108, share=0.533781, mean_dead=48.9643
+rules yearly: live=111.892, dead=38.5392, share=0.256191, mean_dead=11.7101
+rules quarterly: live=111.892, dead=9.94848, share=0.0816514, mean_dead=2.26307
+rules limit: live=133.333, live_60=111.892, all_added=240
+access: excess=op-2:settings mnt-1:command ven-1:settings, dormant=ven-1
+accounts: local=228, central=6, leaver_review_days=540, leaver_process=12
+remote: always=8760, asked=48, share=0.00547945, forgotten_h=1296, with_timeout=4.8, admin_always=26280, admin_asked=600
+secret 8 lower case: bits=37.6035, log10=11.3198
+secret 12 letters and digits: bits=71.4504, log10=21.5087
+secret 16 letters and digits: bits=95.2671, log10=28.6783
+secret 5 words of 2048: bits=55, log10=16.5566
+secret machine key: bits=128, log10=38.5318
+secret step: letter=4.70044, mixed=5.9542, eight_mixed=47.6336, twelve_lower=56.4053
+rotation service: n=40, every=365, each=0.5, year=20
+rotation local admin: n=150, every=365, each=0.25, year=37.5
+rotation vendor: n=12, every=90, each=0.5, year=24.3333
+rotation certificates: n=60, every=730, each=1, year=30
+certificates: one_month=60, spread=2.5, a_year=30
+rotation: n=262, hours=111.833
+harden: devices=38, items=228, open=19, share=0.916667
+log firewalls: per_day=800000, gb=87.6
+log switches: per_day=60000, gb=5.475
+log servers: per_day=240000, gb=35.04
+log jump host: per_day=10000, gb=0.9125
+log all: gb=129.027, events_day=1.11e+06, events_month=3.33e+07
+clock: per_day=1.728, month=51.84
+coverage: substation=1, turbines=0.583333, inverters=0.5, control=1, all=0.767442
+alerts: true=24, false=1199.98, all=1223.98, right=0.0196082, hours=101.998, a_day=40.7992
+alerts tuned: false=119.998, all=143.998, right=0.16667, hours=11.9998
+deny watch: mean=9.7, spread=3.3, limit=22.9, poisson=3.11448
+unseen: daily=0.5, weekly=3.5, monthly=15, quarterly=45
+ready: firewall=2.2, clock=1, key=0.5, directory=3, servers=9.2, screens=11.2, historian=25, serial=35.9
+steps server, new installation: total=6.2
+steps server, spare and image: total=3.2
+steps firewall: total=2.2
+steps firewall, spare with settings: total=1.2
+faster historian: screens=11.2
+options: firewall=11.2, grid_link=1.2, screens_early=9.2, server_image=8.2, all=6.2, screens_done=5, target=8
+one person, first plan: screens=11.2, firewall_first=13.4
+one person, three changes: screens=8.2, firewall_first=9.4
+two people, three changes: end=6.2, firewall=1.2, directory=3, servers=6.2, screens=5
+test every 1 months: avg=0.00993367, end=0.0198013, small=0.01
+test every 3 months: avg=0.0294089, end=0.0582355, small=0.03
+test every 12 months: avg=0.110949, end=0.213372, small=0.12
+test every 36 months: avg=0.287156, end=0.513248, small=0.36
+copies: three=0.000125, shared=0.0101238, two=0.0025, two_shared=0.012475
+backup: gb=1082.5, hours=4.81111, configs=2.5
+window 30: mean=29, worst=44, with_notice=59, share_waiting=0.517241
+window 90: mean=59, worst=104, with_notice=89, share_waiting=0.762712
+window 365: mean=196.5, worst=379, with_notice=226.5, share_waiting=0.928753
+maker's notice 14: total=73
+maker's notice 30: total=89
+maker's notice 90: total=149
+notices: a_month=2, mean_waiting=3.87945, a_window=5.91781
+queue: arrival=297, severity=216, product=207, brute=207, order=bcda
+change: hours=120, drift_quarter=45, drift_week=3.5, drift_day=0.5
+support 5: generations=5, replacements=4, of_38=152
+support 7: generations=4, replacements=3, of_38=114
+support 10: generations=3, replacements=2, of_38=76
+support 15: generations=2, replacements=1, of_38=38
+servers, without core 2: lost=nothing
+servers, without core 1: lost=PV ring
+servers, without server cabinet: lost=turbine ring 1 + turbine ring 2 + PV ring + substation + middle + grid link + servers
+servers, without supply panel: lost=turbine ring 1 + turbine ring 2 + PV ring + substation + middle + grid link
+plant controller, without core 2: lost=nothing
+plant controller, without core 1: lost=PV ring
+plant controller, without server cabinet: lost=middle + grid link + servers
+plant controller, without supply panel: lost=turbine ring 1 + turbine ring 2 + PV ring + substation + middle + grid link + servers
+after two supplies, two cabinets and the second cable: lost=nothing
+one unit: from_the_maker_h=12.5963, spare_and_version_min=23.1254
+pair, no earlier version: min_at_5=39.0351, min_at_10=76.8783, h_at_10=1.2813, share_at_1_h=0.0776997
+pair, earlier version ready: min_at_5=2.34819, min_at_10=3.50451, h_at_10=0.0584085, share_at_1_h=2.5429
+pair as promised: minutes=1.08675
+pair, parts: fail_a_year=0.1752, common=0.63072, switch=0.001752, both=0.0181125
+scores: A=3.63636, B=2.72727, C=3.81818
+scores, support 5: A=3.69231, B=2.76923, C=3.53846
+tie: support_weight=4
+wipe: n=50
+laptop: contract=5.2

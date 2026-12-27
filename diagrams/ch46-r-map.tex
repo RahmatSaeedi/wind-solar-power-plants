@@ -1,0 +1,15 @@
+% Chapter 46 (rewrite 2026-12) - the five groups
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=46mm, minimum height=13mm, text width=44mm}]
+  \node[c, blkPV] (a) at (11.6,0) {\textbf{الف. کابل}\\عایق، قرقره، گزارش};
+  \node[c, blkWarn] (b) at (5.8,0) {\textbf{ب. اتصال}\\تماس، پرس، سرکابل};
+  \node[c, blkWind] (d) at (0,0) {\textbf{پ. تابلوی قطع‌ووصل}\\گواهی، گرما، کلید، اینترلاک};
+  \node[c, blkBESS] (e) at (11.6,-2.3) {\textbf{ت. تابلوی حفاظت}\\سیم، فرمان قطع، تنظیم};
+  \node[c, blkLoad] (f) at (5.8,-2.3) {\textbf{ث. از نقشه تا مدرک}\\فهرست، نماد، پرونده};
+  \node[c, blk] (g) at (0,-2.3) {\textbf{پروژه}\\برگه \babelsublr{SG-001}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.5) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+\end{tikzpicture}}
+\end{document}

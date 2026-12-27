@@ -1,0 +1,113 @@
+id,field,old,new
+STD-001,edition,2023 (Ed. 1.0); Amendment 1:2025; consolidated 2025-12-15,"Edition 1.0, 2023-12-07; Amendment 1 2025-12-15; consolidated edition 1.1 (IEC 62548-1:2023+AMD1:2025 CSV) 2025-12-15"
+STD-001,date_verified,2026-11-14,2026-12-24
+STD-001,note,Clause content not reviewed; replaces IEC 62548:2016; webstore shows conflicting edition numbers for the consolidated version - confirm before citing a clause,Clause content not reviewed; replaces IEC 62548:2016; edition numbers settled on the IEC page (page seen 2026-12-24)
+STD-003,edition,2010 (Ed. 3.0) + AMD1:2016; consolidated Ed. 3.1 (2017),"2010 (Ed. 3.0) + AMD1:2016; COR1:2011, ISH1:2013, COR2:2013 and AMD1/COR1:2019; consolidated Ed. 3.1 (2017); Amendment 2 to Ed. 3.0 at stage ""Being published"", forecast 2027-01-22 (page seen 2026-12-24)"
+STD-003,date_verified,2026-11-14,2026-12-24
+STD-004,edition,2010 (Ed. 1.0) + AMD1:2021; consolidated Ed. 1.1 (2021-04-09),2010 (Ed. 1.0) + AMD1:2021; COR1:2010 and AMD1/COR1:2021-11; consolidated Ed. 1.1 (2021-04-09)
+STD-004,date_verified,2026-11-14,2026-12-24
+STD-005,edition,9th edition 2019 (text revised since; English v4.01 listed 2026-06),9th edition 2019; English text updated in 2026 (page seen 2026-12-24)
+STD-005,date_verified,2026-11-14,2026-12-24
+STD-005,note,Cite the edition; check the current text version before quoting,Cite the edition; name the year of the text when quoting
+STD-034,edition,4th edition 2025-10-24; Corrigendum 1 2026-07 (corrected version 2026-07); cancels and replaces the 2015 third edition,4th edition 2025-10-24; Corrigendum 1 2026-07-17; cancels and replaces the 2015 third edition
+STD-034,date_verified,2026-11-15,2026-12-24
+STD-034,note,Corrigenda listed in 2026 - check before citing a clause,Corrigendum list read on the IEC page (page seen 2026-12-24); clause content not reviewed
+STD-035,edition,Consolidated edition 2.1 (2009-10),"Consolidated edition 2.1 (2009-10-28); Corrigendum 1 to Ed. 2.0 2004-07-21; next edition at stage ""Draft circulated as CD"", forecast 2028-03-31 (page seen 2026-12-24)"
+STD-035,date_verified,2026-11-15,2026-12-24
+STD-035,note,Newer edition not found in the search; check before citing,No newer edition published on the date seen
+STD-036,edition,7th edition 2009-06; Amendment 1:2021 (consolidated version exists),"7th edition 2009-06; Amendment 1:2021 (consolidated edition 7.1); Amendment 2 at stage ""Preparation of RVD"", forecast 2027-02-17 (page seen 2026-12-24)"
+STD-036,date_verified,2026-11-15,2026-12-24
+STD-039,official_source,https://webstore.iec.ch/publication/65446,https://webstore.iec.ch/en/publication/89961
+STD-039,date_verified,2026-11-15,2026-12-24
+STD-039,note,Clause content not reviewed; rail and road vehicle machines are out of scope; webstore page of the 2022 edition (official_source) shows the withdrawal - replace with the 2026 edition's page,Clause content not reviewed; rail and road vehicle machines are out of scope; record of edition 15.0 page seen 2026-12-24
+STD-044,designation,IEC 62109-1:2010,IEC 62109-1:2026
+STD-044,title,Safety of power converters for use in photovoltaic power systems - Part 1: General requirements,Photovoltaic power systems - Safety - Power conversion equipment - Part 1: General requirements
+STD-044,edition,Edition 1.0 2010-04; a new edition (2026 PRV) is listed as a pre-release; edition 2.0 (IEC 62109-1:2026) listed by two sellers as published 2026-11-27 and replacing the 2010 edition; confirm on the IEC page,"Edition 2.0, 2026-11-27; replaces Edition 1.0 (IEC 62109-1:2010), withdrawn 2026-11-27"
+STD-044,official_source,https://webstore.iec.ch/en/publication/6470,https://webstore.iec.ch/en/publication/86154
+STD-044,note,Clause content not reviewed; check whether the new edition has been published before use,Clause content not reviewed; chapters written before 2026-11-27 name the 2010 edition; page seen 2026-12-24
+STD-045,edition,Edition 1.0 2011-06; a new edition (2026 PRV) is listed as a pre-release,"Edition 1.0 2011-06; next edition at stage ""Being published"", forecast 2027-01-15 (page seen 2026-12-24)"
+STD-045,date_verified,2026-11-15,2026-12-24
+STD-048,edition,Edition 2.0 2014; third edition in development,"Edition 2.0 2014; next edition at stage ""Approved for CD"", forecast 2028-01-31 (page seen 2026-12-24)"
+STD-048,date_verified,2026-11-15,2026-12-24
+STD-048,note,Clause content not reviewed; mainly relevant to distributed PV; check for the third edition,Clause content not reviewed; mainly relevant to distributed PV
+STD-059,date_verified,2026-11-15,2026-12-24
+STD-059,note,Clause content not reviewed; title as listed for the series - confirm wording of edition 2 before quoting,Clause content not reviewed; title read on the IEC page (page seen 2026-12-24)
+STD-063,edition,Consolidated edition 1.1 2018-08-10; edition 2 in development,"Consolidated edition 1.1 2018-08-10; next edition at stage ""FDIS received and registered"" (page seen 2026-12-24)"
+STD-063,date_verified,2026-11-15,2026-12-24
+STD-068,edition,Edition 1.0 2017-06-15; edition 2 in development,"Edition 1.0 2017-06-15; next edition at stage ""DTS received and registered"" (page seen 2026-12-24)"
+STD-068,date_verified,2026-11-15,2026-12-24
+STD-074,edition,Edition 1.0 2019; edition 2 in development,"Edition 1.0 2019; next edition at stage ""Approved for FDIS"" (page seen 2026-12-24)"
+STD-074,date_verified,2026-11-15,2026-12-24
+STD-077,edition,Edition 2.0 2024-11-07; Amendment 1 2026-03-16; replaces the 2019 first edition (withdrawn 2024-11-07),"Edition 2.0, 2024-11-07; Amendment 1 2026-03-16; consolidated edition 2.1 2026-03-16; replaces the 2019 first edition (withdrawn 2024-11-07)"
+STD-077,official_source,https://webstore.iec.ch/en/publication/34357,https://webstore.iec.ch/en/publication/112783
+STD-077,date_verified,2026-11-15,2026-12-24
+STD-080,edition,Edition 4.0 2019-02-08; Corrigendum 1 2019-09; Interpretation Sheet 1 2025-02; Amendment 1 2025-12-18 (consolidated edition 4.1: IEC 61400-1:2019+AMD1:2025 CSV),Edition 4.0 2019-02-08; Corrigendum 1 2019-09; Interpretation Sheet 1 2025-02; Amendment 1 2025-12-18 (consolidated edition 4.1: IEC 61400-1:2019+AMD1:2025 CSV); Corrigendum 1 to Amendment 1 2026-10-29
+STD-080,date_verified,2026-11-15,2026-12-24
+STD-080,note,Clause content not reviewed; a corrigendum to AMD1 (2026) is listed by resellers - check on IEC before citing a clause,Clause content not reviewed; Corrigendum 1 to AMD1 read on the IEC page
+STD-092,edition,Edition 2.1 2016-06-07 (consolidated); the IEC copy includes the corrigendum of August 2023,"Edition 2.1 2016-06-07 (consolidated); the IEC copy includes the corrigendum of August 2023; Amendment 2 at stage ""Approved for publication"", forecast 2027-04-12 (page seen 2026-12-24)"
+STD-092,date_verified,2026-11-16,2026-12-24
+STD-104,official_source,https://webstore.iec.ch/publication/31475,https://webstore.iec.ch/en/publication/89555
+STD-104,date_verified,2026-11-16,2026-12-24
+STD-104,note,Ed. 2 lists compliance field test; simulation; hardware-in-the-loop simulation and monitoring (secondary summaries - confirm on the IEC record); the book's three ways are those of Ed. 1,Ed. 2 lists compliance field test; simulation; hardware-in-the-loop simulation and monitoring (secondary summaries only - confirm in the text); record of Ed. 2 page seen 2026-12-24; the book's three ways are those of Ed. 1
+STD-105,edition,"Edition 2.0, 2020-07 (an edition 3 reported in development)","Edition 2.0, 2020-07-30; next edition at stage ""Approved for CD"" (page seen 2026-12-24)"
+STD-105,date_verified,2026-11-16,2026-12-24
+STD-105,note,Edition 3 not confirmed,No later edition published on the date seen
+STD-116,official_source,https://webstore.iec.ch/,https://webstore.iec.ch/en/publication/4016
+STD-116,date_verified,2026-11-16,2026-12-24
+STD-118,official_source,https://webstore.iec.ch/,https://webstore.iec.ch/en/publication/32338
+STD-118,date_verified,2026-11-16,2026-12-24
+STD-119,edition,Consolidated edition 2.2 (2013-08),"Consolidated edition 2.2 (2013-08-29) with COR1:2013 and COR2:2015; COR1:2019 to Amendment 2 came later; next edition at stage ""Approved for CD"", forecast 2027-12-31 (page seen 2026-12-24)"
+STD-119,date_verified,2026-11-16,2026-12-24
+STD-120,edition,"Edition 3.0, 2011-04-20; edition 4 in development - confirm","Edition 3.0, 2011-04-20; next edition at stage ""Preparation of RVC"" (after the CDV vote; page seen 2026-12-24)"
+STD-120,date_verified,2026-11-16,2026-12-24
+STD-123,edition,"Edition 3.0, 2021; EN amendment A11:2025 reported - confirm","Edition 3.0, 2021-07-07; EN amendment A11:2025 reported - confirm with the national body"
+STD-123,official_source,https://webstore.iec.ch/,https://webstore.iec.ch/en/publication/64490
+STD-123,date_verified,2026-11-16,2026-12-24
+STD-124,edition,"Edition 1.0, 2009-08","Edition 1.0, 2009-08-28"
+STD-124,official_source,https://webstore.iec.ch/,https://webstore.iec.ch/en/publication/1166
+STD-124,date_verified,2026-11-16,2026-12-24
+STD-125,edition,"Edition 2.0 (2019-07), consolidated 2.1 with AMD1 (2024-11); edition 3 forecast 2026 - confirm","Edition 2.0 (2019-07-03); consolidated edition 2.1 with AMD1 2024-11-13; next edition at stage ""Preparation of CC"" (page seen 2026-12-24)"
+STD-125,official_source,https://webstore.iec.ch/publication/32050,https://webstore.iec.ch/en/publication/103374
+STD-125,date_verified,2026-11-16,2026-12-24
+STD-127,edition,"Edition 3.0, 2024-09-12; COR1 2024-10","Edition 3.0, 2024-09-12; COR1 2024-10; COR2 2026-10-12"
+STD-127,date_verified,2026-11-16,2026-12-24
+STD-132,edition,"Edition 1.0, 2020-07","Edition 1.0, 2020-07-14; next edition at stage ""Approved for CD"" (page seen 2026-12-24)"
+STD-132,official_source,https://webstore.iec.ch/,https://webstore.iec.ch/en/publication/34543
+STD-132,date_verified,2026-11-16,2026-12-24
+STD-146,official_source,https://webstore.iec.ch,https://webstore.iec.ch/en/publication/68533
+STD-146,date_verified,2026-11-16,2026-12-24
+STD-147,edition,"Edition 3.0, 2022-01; replaces IEC 60751:2008; EN IEC 60751:2022","Edition 3.0, 2022-01-27; replaces IEC 60751:2008; EN IEC 60751:2022"
+STD-147,official_source,https://webstore.iec.ch,https://webstore.iec.ch/en/publication/63753
+STD-147,date_verified,2026-11-16,2026-12-24
+STD-149,edition,"Edition 1.0, 2011-07; replaces IEC 60044-2; read with IEC 61869-1; a second edition is in development","Edition 1.0, 2011-07-13; replaces IEC 60044-2; read with IEC 61869-1; next edition at stage ""Approved for CD"" (page seen 2026-12-24)"
+STD-149,official_source,https://webstore.iec.ch,https://webstore.iec.ch/en/publication/6051
+STD-149,date_verified,2026-11-16,2026-12-24
+STD-149,note,Confirm whether Ed. 2 has been published before citing,Edition 2 not published on the date seen
+STD-151,edition,"Edition 4.0, 2021-12-15; replaces Ed 3 (2016); corrigendum COR1:2023; Ed 5 reported in development","Edition 4.0, 2021-12-15; replaces Ed 3 (2016); corrigendum COR1:2023; next edition at stage ""Approved for CDV"" (page seen 2026-12-24)"
+STD-151,date_verified,2026-11-17,2026-12-24
+STD-151,note,Confirm the edition before a contract,Edition 4.0 current on the date seen
+STD-158,edition,"Edition 1.0, 2013 (corrigendum 2014); no newer IEC edition found - confirm","Edition 1.0, 2013-08-07; corrigendum 2014-04; no newer edition (page seen 2026-12-24)"
+STD-158,official_source,https://webstore.iec.ch,https://webstore.iec.ch/en/publication/7033
+STD-158,date_verified,2026-11-17,2026-12-24
+STD-158,note,Confirm the current edition on the IEC webstore,Stability date 2027 on the IEC page
+STD-160,date_verified,2026-11-17,2026-12-24
+STD-160,note,A newer edition may follow (AS IEC 62443.4.2:2025 seen) - confirm,No newer IEC edition on the date seen; AS IEC 62443.4.2:2025 is a national adoption
+STD-173,edition,"Edition 3.0, 2011-02-23; edition 4 reported in development - confirm","Edition 3.0, 2011-02-23; replaces the 1993 second edition; next edition at stage ""Preparation of RVC"" (vote on the draft closed, report in preparation), forecast 2027-11-12 (page seen 2026-12-24)"
+STD-173,date_verified,2026-11-17,2026-12-24
+STD-175,edition,"Edition 3.0, 2006-02; listed as current by national bodies - confirm on the IEC webstore","Edition 3.0, 2006-02-07; current (page seen 2026-12-24)"
+STD-175,date_verified,2026-11-17,2026-12-24
+STD-187,designation,ISO/IEC 17065:2012,ISO/IEC 17065:2026
+STD-187,edition,1st edition 2012; DAmd 1 cancelled and merged into a revision: ISO/IEC FDIS 17065 (Edition 2) at approval stage (2026-05-18) - check publication,2nd edition 2026-12-18; replaces ISO/IEC 17065:2012 (withdrawn 2026-12-18)
+STD-187,official_source,https://www.iso.org/standard/46568.html,https://webstore.iec.ch/en/publication/118839
+STD-187,date_verified,2026-11-18,2026-12-24
+STD-187,note,Accreditation of the certification body is checked for the product and the standard edition,Accreditation of the certification body is checked for the product and the standard edition; certificates issued under the 2012 edition remain records of their date; accreditation transition period not read - confirm; page seen 2026-12-24
+STD-188,title,Conformity assessment - Requirements for bodies performing inspections,Conformity assessment - Requirements for bodies performing inspection
+STD-188,edition,3rd edition 2026-03-27; replaces ISO/IEC 17020:2012 (withdrawn the same day),3rd edition 2026-03-27 (corrected version 2026-06); replaces ISO/IEC 17020:2012 (withdrawn the same day)
+STD-188,official_source,https://www.iso.org/standard/86292.html,https://webstore.iec.ch/en/publication/112905
+STD-188,applicability_in_book,"ch58: inspection bodies (types A, B, C by independence) named; no clause quoted",ch58: inspection bodies named; independence classes not used in the text; no clause quoted
+STD-188,date_verified,2026-11-18,2026-12-24
+STD-188,note,Inspection reports issued under the 2012 edition remain records of their date,"Inspection reports issued under the 2012 edition remain records of their date; the 2026 edition names type A and type non-A in place of A, B, C (NATA gap analysis, August 2026)"
+STD-190,edition,1st edition 2005 - confirm no newer edition,1st edition 2005-05-12; current (page seen 2026-12-24)
+STD-190,official_source,https://www.iso.org/standard/39799.html,https://webstore.iec.ch/en/publication/11933
+STD-190,date_verified,2026-11-18,2026-12-24
+STD-195,edition,Edition 1.0 2014-04-08; no amendment listed; stability date 2025 or 2026 on two IEC pages - confirm that no new edition is out,"Edition 1.0 2014-04-08; no amendment listed; stability date 2027; next edition at stage ""Approved for CDV"" (page seen 2026-12-24)"

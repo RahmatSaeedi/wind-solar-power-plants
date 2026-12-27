@@ -1,0 +1,13 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWarn, text width=36mm] (g) at (11,0) {شرکت شبکه فرمان کاهش می‌دهد};
+  \node[blkWind, text width=36mm] (p) at (5.5,0) {نیروگاه P انرژی را نمی‌فروشد};
+  \node[blk, text width=40mm] (c) at (9.3,-2.6) {\textbf{قرارداد اتصال}\\«جبران در قرارداد فروش است»};
+  \node[blk, text width=40mm] (o) at (1.7,-2.6) {\textbf{قرارداد فروش}\\«فقط انرژی تحویلی»};
+  \node[blkLoad, text width=40mm] (l) at (5.5,-5.1) {زیان نزد مالک و، از راه نسبت پوشش، نزد وام‌دهنده می‌ماند};
+  \draw[flow] (g) -- (p); \draw[flowinfo] (p) -- (c); \draw[flowinfo] (p) -- (o);
+  \draw[flow] (c) -- (l); \draw[flow] (o) -- (l);
+\end{tikzpicture}}
+\end{document}

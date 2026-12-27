@@ -1,0 +1,21 @@
+% Chapter 11 - from the Betz limit to the power coefficient of this rotor at tsr 8.5
+% (values: companion/ch11/lessons.py, A6 lines).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ybar stacked, width=118mm, height=66mm, bar width=13mm, ymin=0, ymax=0.68,
+      xmin=0.4, xmax=6.6, xtick={1,2,3,4,5,6}, ytick={0,0.2,0.4,0.6},
+      xticklabels={حد بتز, چرخش دنباله, شکل واقعی, نوک پره, پسار, روتور ما},
+      x tick label style={font=\footnotesize, text=cInk}, ylabel={ضریب توان}]
+    \addplot[draw=none, fill=cWind!65] coordinates {(1,0.593) (2,0) (3,0) (4,0) (5,0) (6,0.485)};
+    \addplot[draw=none, fill=none] coordinates {(1,0) (2,0.583) (3,0.569) (4,0.532) (5,0.485) (6,0)};
+    \addplot[draw=none, fill=cLoss!65] coordinates {(1,0) (2,0.010) (3,0.014) (4,0.037) (5,0.047) (6,0)};
+    \node[note, text=cInk, anchor=south] at (axis cs:1,0.60) {$0.593$};
+    \node[note, text=cInk, anchor=south] at (axis cs:2,0.60) {$-0.010$};
+    \node[note, text=cInk, anchor=south] at (axis cs:3,0.59) {$-0.014$};
+    \node[note, text=cInk, anchor=south] at (axis cs:4,0.575) {$-0.037$};
+    \node[note, text=cInk, anchor=south] at (axis cs:5,0.54) {$-0.047$};
+    \node[note, text=cInk, anchor=south] at (axis cs:6,0.49) {$0.485$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,167 @@
+A1 weights MN: top 2.66 tower 4.09 concrete 21.43 backfill 20.74 sum 48.92; base and soil 86 %
+   masses t: shell 341 -> 382; shell 372 -> 417; published 340; effective 353 371
+   d 20: weight 35.27; pit 1100 m3, in it 1420: mound 320 m3, 1.02 m high
+      no mound, published: 35.3 -> 29.5; e prod dry 3.24 water 5.10 of 2.50; overturning water 0.83; storm x0.9 e 12.06 q tips
+      no mound, 417 t: 36.0 -> 30.3; e prod dry 3.16 water 4.90 of 2.50; overturning water 0.86; storm x0.9 e 11.56 q tips
+   d 24: weight 48.16; pit 1583 m3, in it 2045: mound 462 m3, 1.02 m high
+      no mound, published: 48.2 -> 39.9; e prod dry 2.40 water 3.93 of 3.00; overturning water 1.28; storm x0.9 e 9.35 q 374
+      no mound, 417 t: 48.9 -> 40.6; e prod dry 2.35 water 3.81 of 3.00; overturning water 1.33; storm x0.9 e 9.05 q 330
+   50-year storm in 25 years: 40 %
+A2 characteristic 136.7 MN m 1.185 MN; design 184.6 1.6
+   beta R 1.5 CoV 0.1 S CoV 0.2: 2.00  P 2.3e-02
+   beta R 1.5 CoV 0.1 S CoV 0.3: 1.49  P 6.8e-02
+   beta R 1.8 CoV 0.1 S CoV 0.3: 2.29  P 1.1e-02
+   beta R 1.5 CoV 0.05 S CoV 0.1: 4.00  P 3.2e-05
+A3 hub gust 52.9 m/s q 1528 Pa; q10 921; drag 276 kN 14.3 MN m = 10 % of char
+A4 bare ch 11: f 0.548 Hz, v 8.2 m/s, hours 1967 = 22 %; m_e 2554 kg/m, Sc 6.5 32.7 130.9
+A4 bare final: f 0.562 Hz, v 8.4 m/s, hours 1959 = 22 %; m_e 2671 kg/m, Sc 6.8 34.2 136.8
+   417 t tower with the nacelle: f 0.230 v 3.4 m/s
+A5 with production 124 of 137 MN m
+A5 turbine T 4.35 s Sa 0.0862 g m 371 t V 314 kN M 31.4 MN m; transformer 582 kN; turbine on plateau 2275 kN
+A6 table 134.3 m2 q 646 Pa normal 104.1 kN up 94.4 side 44.0 dead 29.0; snow 49 kN
+   mean post up 5.45 side 3.67; edge up 9.38 side 5.50  x2: 18.8 11.0
+   dense skin 25: L 1.36 m
+   loose skin 12: L 2.84 m
+   gypsum skin 10: L 3.41 m
+   Broms Kp 3.0: 1.2:2.9 1.6:5.9 2.0:10.1 2.1:11.4 2.2:12.7
+   Broms Kp 3.5: 1.2:3.4 1.6:6.9 2.0:11.8 2.1:13.3 2.2:14.8
+   pull-out west: [21.1 21.3 22.1 22.4 24.5 24.6 25.6 25.7 25.9 27.2] mean 24.0 s 2.2 fractile 19.9 (1.645: 20.5) below 0
+   pull-out east: [ 8.5 13.9 14.8 19.5 19.5 20.6 20.9 21.6 23.1 23.3] mean 18.6 s 4.7 fractile 9.5 (1.645: 10.8) below 3
+   zinc dry: 85.0 yr; wall at 25 yr 3.00 mm; coating for 25 yr 25 um
+   zinc moist: 28.3 yr; wall at 25 yr 3.00 mm; coating for 25 yr 75 um
+   zinc saline: 10.6 yr; wall at 25 yr 1.85 mm; coating for 25 yr 200 um
+   purlin span 5.90 m w 883 N/m M 3.84 kN m limit 29.5 mm; I need 225 cm4, W need 11.9 cm3
+   C100 W 9 I 45: middle 426 MPa 147.1 mm; rim 640 MPa 220.7 mm; rim, six spans of 4.91 m: 106.4 of 24.6 mm
+   C120 W 14 I 84: middle 274 MPa 78.8 mm; rim 411 MPa 118.2 mm; rim, six spans of 4.91 m: 57.0 of 24.6 mm
+   C150 W 19 I 142: middle 202 MPa 46.6 mm; rim 303 MPa 69.9 mm; rim, six spans of 4.91 m: 33.7 of 24.6 mm
+   C200 W 32 I 320: middle 120 MPa 20.7 mm; rim 180 MPa 31.0 mm; rim, six spans of 4.91 m: 15.0 of 24.6 mm
+   rim: I need 337 cm4 at the same span
+   rail 29.5 m x 74.3 K: 26 mm; restrained 112 kN
+B7 ch 11 s1 t 46: stress 271 (weight 10) el 1039 cap 253 use 1.07 x1.1 1.18; range 48.6 damage 1.39 slope3 1.61
+B7 ch 11 s2 t 40: stress 278 (weight 11) el 987 cap 256 use 1.09 x1.1 1.20; range 50.0 damage 1.59 slope3 1.74
+B7 ch 11 s3 t 32: stress 281 (weight 13) el 867 cap 247 use 1.14 x1.1 1.25; range 50.1 damage 1.61 slope3 1.75
+B7 ch 11 s4 t 26: stress 216 (weight 13) el 782 cap 239 use 0.90 x1.1 0.99; range 37.8 damage 0.40 slope3 0.76
+B7 final s1 t 50: stress 250 (weight 10) el 1129 cap 258 use 0.97 x1.1 1.06; range 44.9 damage 0.93 slope3 1.26
+B7 final s2 t 45: stress 248 (weight 10) el 1110 cap 257 use 0.97 x1.1 1.06; range 44.6 damage 0.90 slope3 1.24
+B7 final s3 t 36: stress 250 (weight 11) el 976 cap 255 use 0.98 x1.1 1.08; range 44.7 damage 0.91 slope3 1.24
+B7 final s4 t 26: stress 216 (weight 13) el 782 cap 239 use 0.90 x1.1 0.99; range 37.8 damage 0.40 slope3 0.76
+   section 1: least wall buckling 49, with 1.1 53, fatigue 50 mm
+   section 2: least wall buckling 44, with 1.1 48, fatigue 45 mm
+   section 3: least wall buckling 36, with 1.1 39, fatigue 36 mm
+   section 4: least wall buckling 25, with 1.1 26, fatigue 22 mm
+   knee of the S-N curve 52.3 MPa at 5e6
+   door, 50 mm: nominal 119 MPa; Kt 3 357; Kt 1.6 191
+   DEL of ten cycles, m 3: 25.0 MN m; share of the two largest 82 %
+   DEL of ten cycles, m 4: 27.4 MN m; share of the two largest 91 %
+   DEL of ten cycles, m 5: 29.3 MN m; share of the two largest 95 %
+   wake TI 0.197/0.184 = 1.071: m3 1.23 m5 1.41
+B11 ch 11 382 t: fixed 0.2192 | 24 m dense 0.2177 T07 0.2147 wet 0.2136; over 1P 14.4 13.6 12.0 11.5; under 3P 12.3 12.9 14.1 14.5
+B11 final 417 t: fixed 0.2298 | 24 m dense 0.2280 T07 0.2246 wet 0.2233; over 1P 19.9 19.0 17.2 16.5; under 3P 8.1 8.8 10.2 10.7
+   lowest speed that puts the final tower inside, rpm: 5.11 5.07 4.99 4.96
+   window 0.2108 to 0.2250 Hz; 12 % rule 0.21467 Hz
+B10 published tower: m_eff 352.6 t; f_rot 1.076; K need 161.2 GN m/rad; for 12 %: 2070
+    417 t tower: K need 41.2 (springs) 44.6 (beam); K at the upper limit 180 (springs) 193 (beam)
+   d 20 dense: K 304.8 (+89 % of need) f 0.2128 margin 11.0 %
+   d 20 T07: K 102.6 (-36 % of need) f 0.2086 margin 8.8 %
+   d 20 T07 wet: K 82.1 (-49 % of need) f 0.2070 margin 8.0 %
+   d 24 dense: K 526.6 (+227 % of need) f 0.2137 margin 11.5 %
+   d 24 T07: K 177.2 (+10 % of need) f 0.2112 margin 10.2 %
+   d 24 T07 wet: K 141.8 (-12 % of need) f 0.2103 margin 9.7 %
+   radius at T07: base 11.63; G -30/+30 % 13.09 10.65; margin 8/11/12 % 9.27 14.34 27.23
+   strain 1e-05 small: G/G0 0.91 G 68.2 K 483 f 0.2136
+   strain 0.0002 operation: G/G0 0.33 G 25.0 K 177 f 0.2112
+   strain 0.001 storm: G/G0 0.09 G 6.8 K 48 f 0.2020
+   24 m base, median G 80 CoV 0.3: P(K < need) 0.000; 417 t tower above the range 1.00
+   24 m base, median G 25 CoV 0.3: P(K < need) 0.374; 417 t tower above the range 0.38
+   24 m base, median G 25 CoV 0.5: P(K < need) 0.419; 417 t tower above the range 0.43
+   deflection at peak thrust 1.28 m; rocking 0.54 mrad = 0.054 m
+   sun 5 K: 80 mm
+   sun 10 K: 160 mm
+   sun 15 K: 240 mm
+   DAF r 0.8: 2.8 2.8 2.7
+   DAF r 0.9: 5.3 5.2 4.8
+   DAF r 0.95: 10.2 9.6 7.3
+C13 at the underside: production 95.5, design 190.2 MN m
+   d 20 dry: U 0.0; resisting 318 ratio 1.67; slide 11.4 MN ratio 7.1; e prod 2.71 of 2.50
+      weight x1.0: e 5.39 m A' 110 of 314 m2 (0.35) q 322 kPa
+      weight x0.9: e 5.99 m A' 90 of 314 m2 (0.29) q 353 kPa
+   d 20 water at ground: U 10.8; resisting 210 ratio 1.10; slide 7.6 MN ratio 4.7; e prod 3.90 of 2.50
+      weight x1.0: e 7.76 m A' 39 of 314 m2 (0.12) q 635 kPa
+      weight x0.9: e 9.06 m A' 11 of 314 m2 (0.03) q 1972 kPa
+   d 24 dry: U 0.0; resisting 521 ratio 2.74; slide 15.6 MN ratio 9.8; e prod 1.98 of 3.00
+      weight x1.0: e 3.95 m A' 266 of 452 m2 (0.59) q 181 kPa
+      weight x0.9: e 4.38 m A' 247 of 452 m2 (0.55) q 176 kPa
+   d 24 water at ground: U 15.5; resisting 334 ratio 1.76; slide 10.0 MN ratio 6.3; e prod 2.92 of 3.00
+      weight x1.0: e 5.82 m A' 184 of 452 m2 (0.41) q 177 kPa
+      weight x0.9: e 6.83 m A' 143 of 452 m2 (0.32) q 194 kPa
+   hand: e 3 r 12 A' 309.9
+C16 S1 dense: G 80.0 e/r 0.271 K 305 (+89 %) cost 179; f published 0.2128 417 t 0.2267
+C16 S1 T07: G 25.0 e/r 0.271 K 103 (-36 %) cost 179; f published 0.2086 417 t 0.2210
+C16 S1 wet: G 20.0 e/r 0.367 K 82 (-49 %) cost 179; f published 0.2070 417 t 0.2189
+C16 S2 dense: G 80.0 e/r 0.165 K 527 (+227 %) cost 257; f published 0.2137 417 t 0.2280
+C16 S2 T07: G 25.0 e/r 0.165 K 177 (+10 %) cost 257; f published 0.2112 417 t 0.2246
+C16 S2 wet: G 20.0 e/r 0.228 K 142 (-12 %) cost 257; f published 0.2103 417 t 0.2233
+C16 S3 T07: G 31.7 e/r 0.165 K 225 (+40 %) cost 313; f published 0.2120 417 t 0.2257
+C16 S3 wet: G 26.4 e/r 0.228 K 187 (+16 %) cost 0; f published 0.2114 417 t 0.2248
+   rock 5.5 m under the base: factor 1.36, K 242
+   S4 piles cost 305
+   pile test: limit 2205 kN, elastic shortening 3.6 mm, shifted line 12.6 mm
+C17 anchors: weight 6.75 MN; 4M/nD 1073; F 1031 kN; on the clamp x0.86 = 887; DEL 174 kN -> bolt 24
+   preload 600: opens at 698, ratio 0.68
+   preload 1000: opens at 1163, ratio 1.13
+   preload 1250: opens at 1453, ratio 1.41
+   preload 1075: opens at 1250, ratio 1.21
+   flange bolts of the tower, 120 on 4.30 m: F 1375 kN; preload 1600 opens at 1818
+   grout 4.0-4.6: A 4.05 m2 W 4.09 m3: 51.0 + 45.1 = 96.1 MPa; class 90 / 1.5 = 60
+   grout 3.9-4.7: A 5.40 m2 W 5.36 m3: 38.3 + 34.4 = 72.7 MPa; class 90 / 1.5 = 60
+C18 slab: net pressure 88 kPa, static moment 620 m3, over 23.4 m: 2.33 MN m/m; As 3831 mm2/m = 4.76 bars, spacing 210 mm
+D25 pass 1: 1.62 kJ/mm
+D25 pass 2: 1.82 kJ/mm
+D25 pass 3: 1.39 kJ/mm
+D25 pass 4: 1.95 kJ/mm
+D25 pass 5: 2.23 kJ/mm
+D25 pass 6: 1.34 kJ/mm
+D27 M48 preload 0.7 x 1000 x 1473: 1031 kN; lowest 773 876 928
+D26 section 1: ten cans, girth 13.5 m, seams 147 m, with the flange welds 174
+   section 1: shell 133 t, with fittings 149 t; chapter 47 plans 159 t
+   lug: 791 kN for 124 t, 950 for 149 t, 1014 for 159 t
+   life with DEL 26 instead of 30: m 3: 38 m 5: 51
+D29 settlement 5.23 log t + 1.67; 25 yr 22.4 mm
+   loose 1: sample 12 -> 0.10, 60 -> 0.50
+   loose 3: sample 12 -> 0.27, 60 -> 0.88
+   loose 6: sample 12 -> 0.48, 60 -> 0.99
+E31 gust 44.4 q 1072 wire 25.7 N/m x300 7.72 kN earth 3.86 total 35.0; at 24 m 841 kN m
+   tension: storm at 15 C 38.3 kN; calm at -9 C 22.2; calm 75 C 14.3
+   first draft design 35 kN: tower 164, legs 302
+E32 every day: T 19.0 earth 8.1 kN; bend 86: phase 25.9 tower 88.9 x2.5 of 35.0; M 2133; leg 188 uplift 143
+E32 cold night: T 22.2 earth 9.5 kN; bend 86: phase 30.2 tower 103.7 x3.0 of 35.0; M 2489; leg 220 uplift 175
+E32 storm: T 38.3 earth 16.4 kN; bend 86: phase 52.3 tower 179.2 x5.1 of 35.0; M 4301; leg 380 uplift 335
+E32 storm, angle 30: phase 19.8 tower 68.0 kN x1.9
+E32 storm, angle 40: phase 26.2 tower 89.9 kN x2.6
+E32 storm, angle 44: phase 28.7 tower 98.4 kN x2.8
+E32 storm, angle 45: phase 29.3 tower 100.6 kN x2.9
+E32 storm, angle 86: phase 52.3 tower 179.2 kN x5.1
+E32 storm, angle 43: phase 28.1 tower 96.3 kN x2.8
+   legs base 6: M 4301 diagonal 507 uplift 462; square to a face 358
+   legs base 8: M 4301 diagonal 380 uplift 335; square to a face 269
+   legs base 10: M 4301 diagonal 304 uplift 259; square to a face 215
+E33 hollow 0: weight span 300 m
+E33 hollow 5: weight span 233 m
+E33 hollow 10: weight span 166 m
+E33 hollow 15: weight span 98 m
+E33 hollow 20: weight span 31 m
+E33 hollow 25: weight span -36 m
+   zero at 22.3 m
+   swing weight span 300: 65 deg
+   swing weight span 200: 72 deg
+   swing weight span 100: 80 deg
+E34 transformer V 582 kN M 1165 resist 2097; friction .3: 280 kN; tips from Sa 1.12 g
+   33 kV open: ik 7.8 ip 20.0 kA 160 N/m; middle bar of three 138
+   33 kV closed: ik 12.5 ip 32.0 kA 410 N/m; middle bar of three 355
+   132 kV: ik 7.2 ip 18.6 kA 28 N/m; middle bar of three 24
+   33 kV gear: ik 0.0 ip 63.0 kA 1588 N/m; middle bar of three 1375
+   132 kV gear: ik 0.0 ip 81.9 kA 537 N/m; middle bar of three 465
+   breaker k 4000: f 7.5 Hz Sa 0.62 g V 11.0 kN
+   breaker k 900: f 3.6 Hz Sa 0.62 g V 11.0 kN
+   breaker k 20000: f 16.8 Hz Sa 0.41 g V 7.2 kN
+   breaker k 80000: f 33.6 Hz Sa 0.25 g V 4.4 kN

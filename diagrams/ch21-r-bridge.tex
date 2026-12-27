@@ -1,0 +1,31 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/tables.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=76mm, xlabel={میلیون واحد پول}, xmin=0, xmax=520,
+      ymin=0.4, ymax=7.6, y dir=reverse, ymajorgrids=false, xmajorgrids=true, ytick={1,...,7}, xtick={0,100,...,500},
+      yticklabel style={font=\small, text=cInk},
+      yticklabels={{۲۵ برابر سال اول}, {رشد قیمت‌ها و هزینه‌ها}, {تنزیل، اثر زمان}, {مالیات}, {تعویض، برچیدن، طلب}, {هزینه ساخت}, {ارزش فعلی خالص}}]
+    \fill[cBESS!75] (axis cs:0,0.68) rectangle (axis cs:404.6,1.32);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:404.6,1) {$404.6$};
+    \fill[cBESS!75] (axis cs:404.6,1.68) rectangle (axis cs:451.0,2.32);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:451.0,2) {$+46.4$};
+    \fill[cLoss!75] (axis cs:199.7,2.68) rectangle (axis cs:451.0,3.32);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:451.0,3) {$-251.3$};
+    \fill[cLoss!75] (axis cs:171.3,3.68) rectangle (axis cs:199.7,4.32);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:199.7,4) {$-28.4$};
+    \fill[cLoss!75] (axis cs:166.3,4.68) rectangle (axis cs:171.3,5.32);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:171.3,5) {$-5.0$};
+    \fill[cLoss!75] (axis cs:5.2,5.68) rectangle (axis cs:166.3,6.32);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:166.3,6) {$-161.1$};
+    \fill[cInk!75] (axis cs:0,6.68) rectangle (axis cs:5.2,7.32);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:5.2,7) {$5.2$};
+    \draw[cInkB, line width=0.5pt] (axis cs:404.6,1.32) -- (axis cs:404.6,1.68);
+    \draw[cInkB, line width=0.5pt] (axis cs:451.0,2.32) -- (axis cs:451.0,2.68);
+    \draw[cInkB, line width=0.5pt] (axis cs:199.7,3.32) -- (axis cs:199.7,3.68);
+    \draw[cInkB, line width=0.5pt] (axis cs:171.3,4.32) -- (axis cs:171.3,4.68);
+    \draw[cInkB, line width=0.5pt] (axis cs:166.3,5.32) -- (axis cs:166.3,5.68);
+    \draw[cInkB, line width=0.5pt] (axis cs:5.2,6.32) -- (axis cs:5.2,6.68);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

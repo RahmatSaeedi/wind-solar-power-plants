@@ -1,0 +1,20 @@
+% Chapter 59 (rewrite 2026-12). Numbers: companion/ch59/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{c/.style={minimum width=29mm, minimum height=15mm, text width=27.5mm}, r/.style={c, minimum height=10mm}}
+  \node[c, blkWarn] (a) at (13.6,0) {پروانه\\از ۱۸۰ به ۱۵۰ متر مکعب};
+  \node[c, blk] (b) at (10.2,0) {شست‌وشو\\از ۶ به ۴ بار};
+  \node[c, blkPV] (d) at (6.8,0) {غبار\\از $2.7$ به $3.4\,\%$};
+  \node[c, blkPV] (e) at (3.4,0) {انرژی\\$-0.87\ \text{GWh}$};
+  \node[c, blkBESS] (f) at (0,0) {بازده\\از $11.11$ به $11.07\,\%$};
+  \foreach \x/\y in {a/b,b/d,d/e,e/f} \draw[flow] (\x) -- (\y);
+  \node[r, blk] (g) at (13.6,-2.3) {قول به روستا};
+  \node[r, blk] (h) at (10.2,-2.3) {پیمانکار شست‌وشو؛ دستور بهره‌برداری};
+  \node[r, blk] (i) at (6.8,-2.3) {آستانه هشدار پایش};
+  \node[r, blk] (j) at (3.4,-2.3) {مدل انرژی، نسخه تازه};
+  \node[r, blk] (k) at (0,-2.3) {مدل مالی؛ وام‌دهنده};
+  \foreach \x/\y in {a/g,b/h,d/i,e/j,f/k} \draw[flowinfo] (\x) -- (\y);
+  \node[note, text=cInk, anchor=west] at (15.3,0) {عدد}; \node[note, text=cInk, anchor=west] at (15.3,-2.3) {خبر به};
+\end{tikzpicture}}
+\end{document}

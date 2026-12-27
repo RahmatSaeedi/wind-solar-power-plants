@@ -1,0 +1,23 @@
+% Chapter 14 - sound level of W2b, 106 dB(A) each, 2 dB/km; 40 dB(A) line; data ch14r-noisemap.csv, ch14r-noise40.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=126mm, height=106mm, xmin=1, xmax=8, ymin=0.1, ymax=6.8, axis equal image,
+      xlabel={شرق، $\text{km}$}, ylabel={شمال، $\text{km}$}, xtick={1,2,...,8}, ytick={1,2,...,6}, ymajorgrids=false, clip=true,
+      colormap={snd}{rgb255=(250,250,248) rgb255=(238,226,222) rgb255=(224,176,170)}, point meta min=32, point meta max=54]
+    \addplot[matrix plot*, mesh/cols=81, point meta=explicit, forget plot]
+      table[x=x, y=y, meta=l, col sep=comma] {data/ch14r-noisemap.csv};
+    \addplot[sLoss, line width=1.4pt] table[x=x, y=y, col sep=comma] {data/ch14r-noise40.csv};
+    \pgfplotsinvokeforeach{0,...,5}{\fill[cWind] (axis cs:3.6,{1.5+0.6*#1}) circle[radius=2.2pt]; \fill[cWind] (axis cs:4.8,{2.7+0.6*#1}) circle[radius=2.2pt];}
+    \fill[cInk] (axis cs:3.2,5.2) circle[radius=2pt] (axis cs:5.6,2.2) circle[radius=2pt] (axis cs:2.6,0.75) circle[radius=2pt] (axis cs:6.8,1.5) circle[radius=2pt];
+    \node[note, text=cInk, anchor=south] at (axis cs:2.15,5.75) {اردوگاه، $41.4$};
+    \draw[cInkB, line width=0.4pt] (axis cs:2.5,5.75) -- (axis cs:3.2,5.26);
+    \node[note, text=cInk, anchor=west] at (axis cs:5.85,2.45) {خانه الف، $40.1$};
+    \draw[cInkB, line width=0.4pt] (axis cs:5.85,2.42) -- (axis cs:5.66,2.24);
+    \node[note, text=cInk, anchor=north] at (axis cs:2.6,0.66) {خانه د، $36.7$};
+    \node[note, text=cInk, anchor=north] at (axis cs:6.8,1.42) {خانه ج، $31.9$};
+    \node[note, text=cInk, anchor=west] at (axis cs:6.25,5.6) {مرز $40\ \mathrm{dB}(\mathrm{A})$};
+    \draw[cInkB, line width=0.4pt] (axis cs:6.23,5.58) -- (axis cs:5.98,5.3);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

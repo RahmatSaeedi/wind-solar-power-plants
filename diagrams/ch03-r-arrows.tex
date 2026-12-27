@@ -1,0 +1,23 @@
+% Chapter 3 (rewrite) - two currents, their sum in time and as arrows
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=80mm, height=62mm, xlabel={زمان (ms)}, ylabel={جریان (A)},
+      xmin=0, xmax=20, ymin=-245, ymax=245, xtick={0,5,...,20}, ytick={-200,-100,0,100,200}]
+    \addplot[sWind, domain=0:20, samples=100] {141.4*cos(18*x)};
+    \addplot[sPV, domain=0:20, samples=100] {113.1*cos(18*x-60)};
+    \addplot[sInk, line width=1.5pt, domain=0:20, samples=100] {220.9*cos(18*x-26.3)};
+    \node[text=cInk, font=\footnotesize, anchor=south] at (axis cs:4.6,205) {جمع};
+  \end{axis}
+  \begin{scope}[shift={(8.6,3.2)}, scale=0.034]
+    \draw[cMuted, -{Stealth[length=1.6mm]}] (-8,0) -- (165,0);
+    \draw[cMuted, -{Stealth[length=1.6mm]}] (0,-85) -- (0,35);
+    \draw[cWind, line width=1.4pt, -{Stealth[length=2.4mm]}] (0,0) -- (100,0);
+    \draw[cPV, line width=1.4pt, dash pattern=on 6pt off 2.5pt, -{Stealth[length=2.4mm]}] (100,0) -- (140,-69.3);
+    \draw[cInk, line width=1.6pt, -{Stealth[length=2.4mm]}] (0,0) -- (140,-69.3);
+    \node[text=cInk, anchor=south, font=\footnotesize] at (50,2) {$100\,\text{A}$};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (125,-32) {$80\,\text{A}$};
+    \node[text=cInk, anchor=north, font=\footnotesize] at (58,-45) {$156\,\text{A}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

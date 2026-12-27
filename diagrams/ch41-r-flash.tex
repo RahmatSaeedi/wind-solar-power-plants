@@ -1,0 +1,18 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=140mm, height=78mm, xmin=0, xmax=3050, ymin=544, ymax=560.5,
+    xlabel={ترتیب آزمون در روز}, ylabel={خوانش، W}, ytick={545,550,555,560}, xtick={0,600,1200,1800,2400,3000}]
+  \addplot[only marks, mark=*, mark size=0.7pt, color=cMuted, restrict y to domain=544:560] table[col sep=comma, x=seq, y=p] {data/ch41-r-flash.csv};
+  \addplot[sWind, mark=*, mark size=1.8pt] table[col sep=comma, x=seq, y=p] {data/ch41-r-golden.csv};
+  \draw[sLimit] (axis cs:0,552.1) -- (axis cs:3000,552.1);
+  \draw[sLimit] (axis cs:0,549.9) -- (axis cs:3000,549.9);
+  \draw[sLoss] (axis cs:2300,544) -- (axis cs:2300,560);
+  \draw[sLoss] (axis cs:2400,544) -- (axis cs:2400,560);
+  \node[note, text=cInk, anchor=south east, fill=white, inner sep=1pt] at (axis cs:2280,558.9) {آخرین وارسی خوب};
+  \node[note, text=cInk, anchor=south west, fill=white, inner sep=1pt] at (axis cs:2420,558.9) {نخستین وارسی بد};
+  \node[note, text=cInk, anchor=west, fill=white, inner sep=1pt] at (axis cs:120,545.3) {خط آبی: ماژول مرجع؛ خط‌چین: حد وارسی آن};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

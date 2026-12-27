@@ -1,0 +1,15 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % borrower's cash box: in (up), out (down); time runs left to right
+  \draw[cInkB, line width=0.8pt, ->] (-0.6,0) -- (10.4,0) node[right, text=cInkB] {سال};
+  \foreach \x/\t in {0/0,3/1,6/2,9/3} {\draw[cInkB] (\x,0.09) -- (\x,-0.09);
+     \node[note, anchor=north west] at (\x+0.05,-0.05) {$\t$};}
+  \draw[cBESS, line width=2.4pt, -{Stealth[length=3.4mm]}] (0,0) -- (0,2.5);
+  \node[anchor=west, text=cInk] at (0.15,2.1) {$+100$ وام به صندوق وارد می‌شود};
+  \foreach \x in {3,6,9} {\draw[cLoss, line width=2.4pt, -{Stealth[length=3.4mm]}] (\x,0) -- (\x,-1.55);
+     \node[anchor=north, text=cInk] at (\x,-1.6) {$-40.21$};}
+  \node[note, anchor=west] at (3.6,0.75) {قسط‌ها از صندوق خارج می‌شوند (رو به پایین)};
+\end{tikzpicture}}
+\end{document}

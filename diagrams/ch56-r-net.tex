@@ -1,0 +1,28 @@
+% Chapter 56 (rewrite 2026-12) - approvals with two critical paths, months
+% Numbers: companion/ch56/lessons.py (approvals)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    n/.style={minimum width=25mm, minimum height=16mm, text width=23.5mm, align=center},
+    u/.style={n, blk, densely dashed, line width=0.9pt}]
+  \node[u] (a) at (12.6,0) {کمیته سرمایه‌گذاری\\$2$};
+  \node[u] (b) at (9.4,0) {کمیسیون اقتصادی\\$2$};
+  \node[u] (c) at (6.0,1.25) {قرارداد با شرکت برشنا، $3$};
+  \node[u] (h) at (2.6,1.25) {اتصال\\$3$};
+  \node[u] (f) at (6.0,-1.25) {اجاره زمین\\$4$};
+  \node[n, blkBESS] (g) at (2.6,-1.25) {جواز آب\\$2$};
+  \node[n, blkWind] (s) at (12.6,-3.6) {ساختگاه نامزد، ولتاژ احتمالی، $2$};
+  \node[n, blkWind] (e) at (9.0,-3.6) {مطالعه و مشوره، اجازه‌نامه، $4$};
+  \node[u] (d) at (9.4,3.6) {جواز قانون ۱۳۹۵\\$2$};
+  \node[u] (i) at (2.6,3.6) {بازرسی واردات\\$2$};
+  \foreach \x/\y in {a/b,b/c,c/h,b/f,f/g} \draw[flow, draw=cInk, line width=1.7pt] (\x) -- (\y);
+  \draw[flow] (a.south) -- (12.6,-2.2) -| (e.north); \draw[flow] (s) -- (e);
+  \draw[flow] (b) -- (d); \draw[flow] (c.north) |- (i.east);
+  \draw[sLimit] (0.4,4.6) -- (0.4,-4.6);
+  \node[note, anchor=south] at (0.6,4.6) {همه تأییدها آماده: ماه $10$};
+  \foreach \x/\y in {h/1.25,g/-1.25,e/-3.6,i/3.6} \draw[flowinfo] (\x.west) -- (0.4,\y);
+  \node[note, anchor=south] at (6.8,-3.55) {شناوری $4$};
+  \node[note, anchor=south] at (9.4,4.45) {شناوری $4$};
+  \node[note, anchor=south] at (2.9,2.6) {شناوری $1$};
+\end{tikzpicture}}
+\end{document}

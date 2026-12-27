@@ -1,0 +1,16 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=34mm, text width=32mm, minimum height=19mm, align=center}}
+  \node[blk, st] (a) at (12.3,0) {دو حساب ساده\\[2pt]{\large $347.9$}\\[2pt]\footnotesize گیگاوات‌ساعت};
+  \node[blkWind, st] (b) at (8.2,0) {ساعت به ساعت\\[2pt]\footnotesize گروه‌های الف و ب:\\ تبدیل باد و خورشید};
+  \node[blkWarn, st] (c) at (4.1,0) {نمودار آبشاری\\[2pt]\footnotesize گروه پ:\\ هر زیان یک سطر};
+  \node[blkBESS, st] (d) at (0,0) {نقطه اتصال\\[2pt]{\large $295.1$}\\[2pt]\footnotesize سال نخست};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \node[blk, minimum width=52mm, text width=50mm] (e) at (1.1,-2.6) {گروه ت: آیا به عدد اعتماد کنیم؟ کجا بهترش کنیم؟};
+  \node[blkLoad, minimum width=62mm, text width=60mm] (f) at (10.0,-2.6) {گروه‌های ث و ج: همان نیروگاه برای فردا؛ چقدر پیشنهاد دهیم؟};
+  \draw[flowinfo] (d.south) -- (e.north -| d.south);
+  \draw[flowinfo] (b.south) -- (f.north -| b.south);
+\end{tikzpicture}}
+\end{document}

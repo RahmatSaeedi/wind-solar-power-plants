@@ -764,13 +764,13 @@ chapters:
        text: "Worked example: decompose Plant P into equipment and subassemblies"}
     - {id: ch18-ex3, kind: example, sections: [sec-ch18-c-mismatch],
        text: "Worked example: resolve a voltage, connector, thermal or communications mismatch before procurement"}
-    - {id: ch18-A, kind: blueprint, sections: [sec-ch18-a, sec-ch18-a-modes, sec-ch18-a-coupling, sec-ch18-a-boundaries, sec-ch18-a-aux, sec-ch18-a-sld],
+    - {id: ch18-A, kind: blueprint, sections: [sec-ch18-a, sec-ch18-a-modes, sec-ch18-a-coupling, sec-ch18-a-boundaries, sec-ch18-a-aux, sec-ch18-a-sld, sec-ch18-a-forming],
        text: "A. Operating concepts: modes, AC/DC/mixed coupling, power-flow boundaries, auxiliaries and losses"}
-    - {id: ch18-B, kind: blueprint, sections: [sec-ch18-b, sec-ch18-b-ratios, sec-ch18-b-export, sec-ch18-b-redundancy, sec-ch18-b-expansion, sec-ch18-b-inverters, sec-ch18-b-maturity, sec-ch18-b-mix],
+    - {id: ch18-B, kind: blueprint, sections: [sec-ch18-b, sec-ch18-b-ratios, sec-ch18-b-export, sec-ch18-b-redundancy, sec-ch18-b-expansion, sec-ch18-b-inverters, sec-ch18-b-maturity, sec-ch18-b-mix, sec-ch18-e-matrix],
        text: "B. Architecture selection: ratios, export limits, redundancy, expansion, maintainability, controllability, maturity, cost, risk"}
-    - {id: ch18-C, kind: blueprint, sections: [sec-ch18-c, sec-ch18-c-breakdown, sec-ch18-c-n2, sec-ch18-c-register, sec-ch18-c-icd, sec-ch18-c-lots, sec-ch18-c-network, sec-ch18-c-spares, sec-ch18-c-lifecycle],
+    - {id: ch18-C, kind: blueprint, sections: [sec-ch18-c, sec-ch18-c-breakdown, sec-ch18-c-n2, sec-ch18-c-register, sec-ch18-c-icd, sec-ch18-c-lots, sec-ch18-c-network, sec-ch18-c-spares, sec-ch18-c-lifecycle, sec-ch18-c-env],
        text: "C. Interfaces and functional decomposition: breakdown; mechanical/electrical/thermal/protection/control/network/civil/grid/water interfaces; ownership and documents"}
-    - {id: ch18-D, kind: blueprint, sections: [sec-ch18-d, sec-ch18-d-demand, sec-ch18-d-sources, sec-ch18-d-storage, sec-ch18-d-priority, sec-ch18-d-construction],
+    - {id: ch18-D, kind: blueprint, sections: [sec-ch18-d, sec-ch18-d-demand, sec-ch18-d-sources, sec-ch18-d-storage, sec-ch18-d-priority, sec-ch18-d-construction, sec-ch18-d-treatment],
        text: "D. Water-service architecture: source, quality, storage, treatment, reuse, distribution, metering, priority; consumptive use vs reserve"}
     - {id: ch18-E, kind: blueprint, sections: [sec-ch18-e, sec-ch18-e-common, sec-ch18-e-compare, sec-ch18-e-matrix, sec-ch18-e-baseline, sec-ch18-a-sld, sec-ch18-c-n2, sec-ch18-c-mismatch, sec-ch18-e-s0, sec-ch18-e-record, sec-ch18-e-errors],
        text: "E. Architecture lab: alternatives under common assumptions, block and interface diagrams, mismatches, justified baseline"}
@@ -797,13 +797,13 @@ chapters:
        text: "Cell/module/rack/container/system; chemistries; energy, power, C-rate, efficiency, usable capacity, operating limits"}
     - {id: ch19-b2, kind: bullet, sections: [sec-ch19-b-bms, sec-ch19-b-thermal, sec-ch19-a-degradation, sec-ch19-a-eol, sec-ch19-c-life, sec-ch19-a-soc],
        text: "BMS, thermal management, degradation, cycle/calendar life, replacement, monitoring, warranty limits"}
-    - {id: ch19-b3, kind: bullet, sections: [sec-ch19-b-protection, sec-ch19-e-detection, sec-ch19-e-interfaces, sec-ch19-b-mechanical, sec-ch19-c-tests, sec-ch19-c-eol, sec-ch19-d-commissioning],
+    - {id: ch19-b3, kind: bullet, sections: [sec-ch19-c-fat, sec-ch19-b-protection, sec-ch19-e-detection, sec-ch19-e-interfaces, sec-ch19-b-mechanical, sec-ch19-c-tests, sec-ch19-c-eol, sec-ch19-d-commissioning],
        text: "Protection, isolation, ventilation, fire detection, emergency response, layout, testing, recycling, end of life"}
     - {id: ch19-b4, kind: bullet, sections: [sec-ch19-e, sec-ch19-e-detection, sec-ch19-e-interfaces, sec-ch19-e-objectives, sec-ch19-e-case],
        text: "Battery fire as fire-engineering and emergency-planning problem; suppression vs propagation vs exposures"}
     - {id: ch19-b5, kind: bullet, sections: [sec-ch19-c-process, sec-ch19-a-how, sec-ch19-a-faraday, sec-ch19-c-formation],
        text: "Construction from electrode materials to container; industrial sequence and process-control purpose, no small-scale fabrication"}
-    - {id: ch19-b6, kind: bullet, sections: [sec-ch19-b-formats, sec-ch19-b-protection, sec-ch19-b-thermal, sec-ch19-b-mechanical, sec-ch19-b-bms],
+    - {id: ch19-b6, kind: bullet, sections: [sec-ch19-b-hierarchy, sec-ch19-b-formats, sec-ch19-b-protection, sec-ch19-b-thermal, sec-ch19-b-mechanical, sec-ch19-b-bms],
        text: "Cell formats and system architectures; electrical, thermal, mechanical design; busbars, contactors, fuses, sensors, BMS, containment, service isolation"}
     - {id: ch19-b7, kind: bullet, sections: [sec-ch19-c-hazards, sec-ch19-c-trace, sec-ch19-c-inspection, sec-ch19-c-grading, sec-ch19-c-tests],
        text: "Manufacturing hazards and controls, traceability, incoming inspection, pack quality, characterisation, functional testing, transport/installation evidence"}
@@ -825,10 +825,10 @@ chapters:
        text: "E. Battery fire protection interfaces"}
     - {id: ch19-x-theory, kind: audit, sections: [sec-ch19-a-how, sec-ch19-a-degradation, sec-ch19-c-runaway], text: "Theory: electrochemistry, storage, degradation, thermal propagation"}
     - {id: ch19-x-applied, kind: audit, sections: [sec-ch19-e-case, sec-ch19-c-defect], text: "Applied case: analyse a battery failure/propagation case"}
-    - {id: ch19-x-design, kind: audit, sections: [sec-ch19-d-map, sec-ch19-e-detection, sec-ch19-e-interfaces, sec-ch19-c-defect], text: "Design: cell-to-plant, detection, separation, emergency interfaces"}
+    - {id: ch19-x-design, kind: audit, sections: [sec-ch19-d-commissioning, sec-ch19-d-map, sec-ch19-e-detection, sec-ch19-e-interfaces, sec-ch19-c-defect], text: "Design: cell-to-plant, detection, separation, emergency interfaces"}
     - {id: ch19-x-calc, kind: audit, sections: [sec-ch19-b-sizing, sec-ch19-a-soc, sec-ch19-b-protection, sec-ch19-b-thermal], text: "Calculation: power, usable energy, SOC, sourced safety-design checks"}
     - {id: ch19-x-mfg, kind: audit, sections: [sec-ch19-c-process, sec-ch19-c-trace, sec-ch19-c-inspection, sec-ch19-mfg], text: "Manufacturing: trace cell, pack, BMS, container production and QC"}
-    - {id: ch19-x-impl, kind: audit, sections: [sec-ch19-deliverable, sec-ch19-plantp, sec-ch19-d-map], text: "Implementation: safety-bounded design basis, fire-interface evidence, dispatch model"}
+    - {id: ch19-x-impl, kind: audit, sections: [sec-ch19-d-commissioning, sec-ch19-deliverable, sec-ch19-plantp, sec-ch19-d-map], text: "Implementation: safety-bounded design basis, fire-interface evidence, dispatch model"}
     - {id: ch19-p-objectives, kind: pattern, sections: [sec-ch19-map], text: "Learning objectives and prerequisite review"}
     - {id: ch19-p-standards, kind: pattern, sections: [sec-ch19-std], text: "Standards/compliance box"}
     - {id: ch19-p-summary, kind: pattern, sections: [sec-ch19-summary, sec-ch19-vocab], text: "Summary, vocabulary, references"}
@@ -1239,9 +1239,9 @@ chapters:
        text: "Mastery gate: what each study proves, data needed, who approves, evidence that closes the requirement"}
     - {id: ch28-A, kind: blueprint, sections: [sec-ch28-a, sec-ch28-a-process, sec-ch28-a-data, sec-ch28-a-inputs, sec-ch28-a-models, sec-ch28-a-quality, sec-ch28-a-schedule, sec-ch28-a-aggregate],
        text: "Interconnection process and data"}
-    - {id: ch28-B, kind: blueprint, sections: [sec-ch28-b, sec-ch28-b-loadflow, sec-ch28-b-cases, sec-ch28-b-reactive, sec-ch28-b-losses, sec-ch28-b-sc, sec-ch28-b-protection, sec-ch28-b-validation, sec-ch28-b-stability, sec-ch28-b-earth, sec-ch28-b-locus, sec-ch28-b-night, sec-ch28-b-check, sec-ch28-b-life],
+    - {id: ch28-B, kind: blueprint, sections: [sec-ch28-b, sec-ch28-b-loadflow, sec-ch28-b-cases, sec-ch28-b-reactive, sec-ch28-b-tap, sec-ch28-b-losses, sec-ch28-b-sc, sec-ch28-b-protection, sec-ch28-b-validation, sec-ch28-b-stability, sec-ch28-b-earth, sec-ch28-b-locus, sec-ch28-b-night, sec-ch28-b-check, sec-ch28-b-life],
        text: "Steady-state and fault studies"}
-    - {id: ch28-C, kind: blueprint, sections: [sec-ch28-c, sec-ch28-c-frt, sec-ch28-c-freq, sec-ch28-c-vcontrol, sec-ch28-c-islanding, sec-ch28-c-restore, sec-ch28-c-tests, sec-ch28-c-predict, sec-ch28-c-limit, sec-ch28-c-qu, sec-ch28-c-signals, sec-ch28-c-trip, sec-ch28-c-intertrip],
+    - {id: ch28-C, kind: blueprint, sections: [sec-ch28-c, sec-ch28-c-frt, sec-ch28-c-freq, sec-ch28-c-vcontrol, sec-ch28-c-command, sec-ch28-c-islanding, sec-ch28-c-restore, sec-ch28-c-tests, sec-ch28-c-predict, sec-ch28-c-limit, sec-ch28-c-qu, sec-ch28-c-signals, sec-ch28-c-trip, sec-ch28-c-intertrip],
        text: "Dynamic and compliance studies"}
     - {id: ch28-D, kind: blueprint, sections: [sec-ch28-d, sec-ch28-d-checklist, sec-ch28-d-matrix, sec-ch28-d-log, sec-ch28-d-living, sec-ch28-d-report],
        text: "Study traceability exercise: input register, assumption log, requirement-to-model-to-test matrix, approval and model-ownership boundaries"}
@@ -1317,7 +1317,7 @@ chapters:
     - {id: ch29-p-summary, kind: pattern, sections: [sec-ch29-summary, sec-ch29-vocab, sec-ch29-refs], text: "Summary, vocabulary, references"}
     - {id: ch29-p-assess, kind: pattern, sections: [sec-ch29-assess, sec-ch29-solutions], text: "Progressive assessment with solutions"}
     - {id: ch29-p-deliverable, kind: pattern, sections: [sec-ch29-deliverable], text: "Durable Plant P deliverable"}
-    - {id: ch29-p-code, kind: pattern, sections: [sec-ch29-lab, sec-ch29-plantp, sec-ch29-examples-out], text: "Tested code compared with hand calculations"}
+    - {id: ch29-p-code, kind: pattern, sections: [sec-ch29-lab, sec-ch29-plantp], text: "Tested code compared with hand calculations"}
     - {id: ch29-p-safety, kind: pattern, sections: [sec-ch29-map, sec-ch29-d, sec-ch29-f, sec-ch29-a-limits],
        text: "Safeguards: no foundation presumed, correlations for screening, no fire-system prescription (placeholders, U-105), water rights project-specific (U-104), synthetic climate record, fictional site, safe excavation by the safety plan"}
     - {id: ch29-p-threads, kind: pattern, sections: [sec-ch29-e, sec-ch29-f, sec-ch29-g, sec-ch29-h, sec-ch29-i],
@@ -1364,7 +1364,7 @@ chapters:
     - {id: ch30-p-summary, kind: pattern, sections: [sec-ch30-summary, sec-ch30-vocab, sec-ch30-refs], text: "Summary, vocabulary, references"}
     - {id: ch30-p-assess, kind: pattern, sections: [sec-ch30-assess, sec-ch30-solutions], text: "Progressive assessment with solutions"}
     - {id: ch30-p-deliverable, kind: pattern, sections: [sec-ch30-deliverable], text: "Durable Plant P deliverable"}
-    - {id: ch30-p-code, kind: pattern, sections: [sec-ch30-lab, sec-ch30-plantp, sec-ch30-examples-out], text: "Tested code compared with hand calculations"}
+    - {id: ch30-p-code, kind: pattern, sections: [sec-ch30-lab, sec-ch30-plantp], text: "Tested code compared with hand calculations"}
     - {id: ch30-p-safety, kind: pattern, sections: [sec-ch30-map, sec-ch30-d, sec-ch30-c-approvals, sec-ch30-c-retension],
        text: "Safeguards: teaching loads and factors, never a design; maker's load set, codes and type certificate govern; qualified engineers and independent verifier decide; tests by purpose and evidence; lifting by competent persons"}
     - {id: ch30-p-threads, kind: pattern, sections: [sec-ch30-a-seismic, sec-ch30-d, sec-ch30-e, sec-ch30-b-durability],
@@ -1958,7 +1958,7 @@ chapters:
     - {id: ch42-p-safety, kind: pattern, sections: [sec-ch42-map, sec-ch42-b-cure, sec-ch42-c-pi], text: "Safeguards: fictional makers; no cure, weld or heat-treatment recipes; no rotating or electrical test procedures; no standard table copied"}
     - {id: ch42-p-threads, kind: pattern, sections: [sec-ch42-plantp, sec-ch42-a-alloc, sec-ch42-mfg], text: "Threads honoured: ch 11 turbine, ch 30 tower, ch 31 logistics, ch 37 reliability, ch 39 procurement, ch 40 quality system; ch 52 major components"}
   43:
-    - {id: ch43-b1, kind: bullet, sections: [sec-ch43-a, sec-ch43-a-flux, sec-ch43-a-turns, sec-ch43-a-impedance, sec-ch43-a-losses, sec-ch43-a-gap, sec-ch43-a-forces, sec-ch43-c-joints],
+    - {id: ch43-b1, kind: bullet, sections: [sec-ch43-a, sec-ch43-a-flux, sec-ch43-a-turns, sec-ch43-a-impedance, sec-ch43-a-losses, sec-ch43-a-gap, sec-ch43-a-forces, sec-ch43-a-size, sec-ch43-a-inner, sec-ch43-c-joints],
        text: "First principles: Faraday's law, flux, turns ratio, excitation, equivalent circuit, magnetizing current, leakage reactance, losses, efficiency, regulation, harmonics, sound, thermal behaviour, insulation stress, short-circuit forces (ch 25 for the circuit, regulation, harmonics and thermal model)"}
     - {id: ch43-b2, kind: bullet, sections: [sec-ch43-a-reqs, sec-ch43-d-trace, sec-ch43-e-data, sec-ch43-a-flux],
        text: "Requirements and architecture: rating, voltage, frequency, phases, vector group, impedance, taps, cooling, insulation coordination, loss guarantees, environment, noise, footprint, fire strategy, accessories, maintainability, grid-study constraints"}

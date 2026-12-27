@@ -1,0 +1,12 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{w/.style={minimum width=36mm, text width=34mm, minimum height=14mm}}
+  \node[blkWind, w] (a) at (0,0) {\textbf{کنترل‌گر نیروگاه}\\ولتاژ نقطه اتصال: $1.000$};
+  \node[blkBESS, w] (b) at (9.4,0) {\textbf{کنترل واحدها}\\ولتاژ پایانه: $1.000$};
+  \node[blk, w] (c) at (4.7,-2.6) {\textbf{نقطه اتصال}\\جمع توان راکتیو: صفر};
+  \draw[flow] (a) |- node[near start, left] {$+33\ \text{Mvar}$} (c);
+  \draw[flow] (b) |- node[near start, right] {$-33\ \text{Mvar}$} (c);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 53 (rewrite 2026-12) - the 23.1 GWh by cause
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=70mm, xbar, bar width=4.8mm, bar shift=0pt, xmin=0, xmax=9, ymin=0.4, ymax=7.6, ytick={1,...,7}, yticklabel style={text=cInk}, ymajorgrids=false, xmajorgrids=true,
+      yticklabels={{بی‌توضیح}, {توقف اینورتر}, {حس‌گر تابش}, {آلودگی ماژول‌ها}, {سقف مرکز کنترل شبکه}, {افزایش توقف توربین‌ها}, {پیری ماژول}}, xlabel={GWh در سال ۱۸}]
+    \addplot[draw=cInkB, fill=white] coordinates {(1.3,1)}; \node[note, text=cInk, anchor=west] at (axis cs:1.3,1) {$1.3$};
+    \addplot[draw=cInkB, fill=cPV!25] coordinates {(1.2,2)}; \node[note, text=cInk, anchor=west] at (axis cs:1.2,2) {$1.2$};
+    \addplot[draw=cInkB, fill=cInkB!20] coordinates {(1.5,3)}; \node[note, text=cInk, anchor=west] at (axis cs:1.5,3) {$1.5$};
+    \addplot[draw=cInkB, fill=cPV!25] coordinates {(2.1,4)}; \node[note, text=cInk, anchor=west] at (axis cs:2.1,4) {$2.1$};
+    \addplot[draw=cInkB, fill=cLoad!40] coordinates {(4.6,5)}; \node[note, text=cInk, anchor=west] at (axis cs:4.6,5) {$4.6$};
+    \addplot[draw=cInkB, fill=cWind!50] coordinates {(5.03,6)}; \node[note, text=cInk, anchor=west] at (axis cs:5.03,6) {$5.0$};
+    \addplot[draw=cInkB, fill=cPV!55] coordinates {(7.37,7)}; \node[note, text=cInk, anchor=west] at (axis cs:7.37,7) {$7.4$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

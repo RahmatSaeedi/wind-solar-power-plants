@@ -1,0 +1,18 @@
+% Chapter 56 (rewrite 2026-12) - cash when the buyer stops in the first or the seventh month
+% Numbers: companion/ch56/lessons.py (late_payment), thousand units
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=64mm, xmin=0, xmax=8, ymin=-5500, ymax=9000, scaled y ticks=false,
+      xlabel={ماه‌های پرداخت‌نشده}, ylabel={موجودی حساب، هزار واحد}, yticklabel style={/pgf/number format/1000 sep={}}]
+    \addplot[sWind] table[x=m, y=mid, col sep=comma] {data/ch56-r-late.csv};
+    \addplot[sPV] table[x=m, y=first, col sep=comma] {data/ch56-r-late.csv};
+    \draw[cInk, line width=0.7pt] (axis cs:0,0) -- (axis cs:8,0);
+    \fill[cWind] (axis cs:5.83,0) circle (2.2pt); \fill[cPV] (axis cs:3.97,0) circle (2.2pt);
+    \node[note, anchor=south west, text=cWind] at (axis cs:2.0,5500) {قطع پس از شش ماه پرداخت، مازاد نگه داشته شد};
+    \node[note, anchor=north east, text=cPV] at (axis cs:2.2,2500) {قطع از ماه اول};
+    \node[note, anchor=south west] at (axis cs:5.85,150) {$5.8$ ماه};
+    \node[note, anchor=north east] at (axis cs:3.95,-150) {$4.0$ ماه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 42 (rewrite 2026-12) - eight gap readings around the stator
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, fill=cFill, even odd rule] (0,0) circle (3.0) (0,0) circle (2.45);
+  \draw[cWind, fill=cWind!9, line width=0.9pt] (-0.15,-0.21) circle (1.95);
+  \fill[cInk] (0,0) circle (0.05); \fill[cWind] (-0.15,-0.21) circle (0.05);
+  \foreach \a in {0,45,...,315}{ \draw[cLoss, line width=1.6pt] (\a:2.32) -- (\a:3.15); \node at (\a:3.55) {$\a^\circ$};}
+  \node at (-0.15,-1.0) {روتور}; \node at (22:2.74) {};
+  \draw[flow, line width=1.2pt] (0.55,0.77) -- (-0.45,-0.63);
+  \node[anchor=west] at (0.35,0.35) {$e$};
+  \node[anchor=west] at (4.3,2.3) {بیشترین فاصله}; \node[anchor=east] at (-3.9,-2.6) {کمترین فاصله};
+  \draw[cInkB, line width=0.4pt] (4.3,2.2) -- (54:2.3); \draw[cInkB, line width=0.4pt] (-3.9,-2.5) -- (234:2.3);
+\end{tikzpicture}}
+\end{document}

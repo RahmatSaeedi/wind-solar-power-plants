@@ -1,0 +1,16 @@
+% Chapter 11 - response of the rotor to a wind step 7 -> 9 m/s (J 62.6e6 kg m2, k omega^2 law).
+% Data: ch11-r-step.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=62mm, xmin=0, xmax=80, ymin=0, ymax=3.6,
+      xlabel={زمان، $\text{s}$}, ylabel={توان، $\text{MW}$}, xtick={0,20,...,80}, ytick={0,1,2,3}]
+    \addplot[sLimit] table[x=t, y=ideal, col sep=comma] {data/ch11-r-step.csv};
+    \addplot[sWind, line width=1.5pt] table[x=t, y=mw, col sep=comma] {data/ch11-r-step.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:21,3.12) {اگر دور بی‌درنگ تغییر می‌کرد};
+    \node[note, text=cInk, anchor=west] at (axis cs:28,2.05) {توان واقعی توربین};
+    \node[note, text=cInk, anchor=north west] at (axis cs:20.5,0.9) {باد از هفت به نه می‌رسد};
+    \draw[->, cInkB] (axis cs:20,0.3) -- (axis cs:20,1.35);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % 0.72 cm an hour
+  \node[anchor=east] at (13.4,3.05) {\textbf{جدا از هم: کل نیروگاه $10$ ساعت متوقف}};
+  \draw[blkWind] (0,2.0) rectangle (4.32,2.65); \node at (2.16,2.32) {آزمون رله، $6$};
+  \draw[blkPV] (4.32,2.0) rectangle (7.2,2.65); \node at (5.76,2.32) {\footnotesize ترانسفورماتور جریان، $4$};
+  \draw[blkLoad, dash pattern=on 3pt off 2pt] (7.8,2.0) rectangle (11.4,2.65); \node at (9.6,2.32) {\footnotesize تپ‌چنجر، $5$؛ تا $57\ \text{MW}$};
+  \node[anchor=east] at (13.4,1.35) {\textbf{با هم: کل نیروگاه $6$ ساعت متوقف}};
+  \draw[blkWind] (0,0.3) rectangle (4.32,0.9); \node at (2.16,0.6) {آزمون رله};
+  \draw[blkPV] (0,-0.4) rectangle (2.88,0.2); \node at (1.44,-0.1) {\footnotesize ترانسفورماتور جریان};
+  \draw[blkLoad] (0,-1.1) rectangle (3.6,-0.5); \node at (1.8,-0.8) {تپ‌چنجر};
+  \draw[cLoss, line width=0.9pt, dash pattern=on 3pt off 2pt] (4.32,-1.3) -- (4.32,1.05);
+  \node[blkWarn, text width=56mm] at (8.6,-0.2) {یک نقطه جداسازی مشترک:\\تا آخرین گروه بیرون نیامده، هیچ‌کس نباید مدار را وصل کند};
+\end{tikzpicture}}
+\end{document}

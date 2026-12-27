@@ -1,0 +1,189 @@
+# drums
+drum D401: raw=0.079, temp=24, r20=0.0777467, pct=-0.0684797, raw_ok=False, ok=True
+drum D402: raw=0.0781, temp=22, r20=0.0774755, pct=-0.417035, raw_ok=False, ok=True
+drum D403: raw=0.0756, temp=12, r20=0.0781185, pct=0.409437, raw_ok=True, ok=False
+drum D404: raw=0.0826, temp=25, r20=0.0809685, pct=4.0726, raw_ok=False, ok=False
+factor: t12=0.96776, t24=1.01612
+one degree: pct=0.403
+D403 warm core: at14=0.0774733, at12=0.0781185
+D403 again: raw=0.0778, temp=19, r20=0.0781148
+self drum: raw=0.119, temp=8, r20=0.125047
+# conductor
+section from R: limit=362.468, d404=348.284
+D404 against the thirty: sigmas=14.6456
+mass D401: kg=0.982, section=363.704, mass_change=0, r_change=0
+mass D404: kg=0.945, section=350, mass_change=-3.76782, r_change=4.14392
+lay: ratio=1.00272
+W1 of string one: r90=0.0613331, volts=107.707, kw=46.9287, kw_high=48.8528, mwh=106.868, mwh_more=4.38159, money=0.306711
+line capability: cpk=0.289855, out=19.2269, mean133=0.07688
+# field
+field: inner=3.07084, outer=1.88404, mean=2.38157
+void: flat=7.06293, flat_peak=9.98849, air=5.75807, round_peak=5.35097, round_factor=1.23214
+void by shape: d1=1.42447, d2=1.66033, d5=1.94758, d10=2.09861
+void outside: flat_peak=6.1282
+point: ball=9.21251
+capacitance: uf=0.261911, thin=0.284896
+# thickness
+ends: start=7.94, start_max=8.3, end=7.93545, ecc0=4.33735, ecc1=4.44466
+worst: metre=925, thin=7.24358, thick=8.99642, ecc=19.4837, first=905, last=955, share=3.57143
+cut: piece1=905, piece2=445, need_ws1w2=1224, need_pvf1w2=173
+thin field: e=3.32414, more=8.24859
+# reports
+sample of three: miss=0.604396
+noise: floor=14, limit=10
+# compound
+lot D412 WS1-W2: metres=324, of=1224
+lot D412 PVF1-W2: metres=173, of=173
+lot D413 PVF2-W1: metres=867, of=867
+lot D413 PVF3-W1: metres=293, of=293
+lot D414 WS2-W2: metres=612, of=612
+lot D414 WS3-W2: metres=612, of=612
+lot total: metres=2881, sections=6, feeders=6, all400=5181
+lot if written: metres=1957, feeders=5
+# holm
+contact: area=32.4111, share=2.02569, a1=3.21197, r1=2.67748, r10=0.846694, a10=1.01572, half=1.19741
+contact self: r4=1.33874, ratio=2
+# crimps
+pull all: mean=18.4833, below=2, n=12
+pull A: mean=20.1333, s=0.637704, low=19.2, z=6.48158
+pull B: mean=16.8333, s=3.12068, low=12.6, z=0.267036
+tool B trend: slope=-1.60571, se=0.225919
+tool A trend: slope=-0.0342857, se=0.169569
+contain: days=4, lugs=48, ours=36
+# ageing
+cycling L-A: per1000=0.02, se=0.004, reach=18900, years=51.7808
+cycling L-B: per1000=0.3, se=0.004, reach=1173.33, years=3.21461
+# typetest
+short time: ordered=1875, tested=625, need=156.25, need135=182.25, ratio=0.333333
+rise 1.6: at1212=52.3493, at1276=56.8418, at1600=81.6392, limit_a=1387.57, site_a=1319.86
+rise 1.8: at1212=52.0271, at1276=57.0763, at1600=85.771, limit_a=1371.56, site_a=1311.91
+rise 2.0: at1212=51.7068, at1276=57.3118, at1600=90.112, limit_a=1358.89, site_a=1305.58
+self rise: at800=43.4986, at1100=77.165
+# contacts
+family: n=36, median=35, mad=1, s=1.4826, line=40.1891
+contact 44: z=6.07042, extra_w=1.3689
+contact 58: z=15.5133, extra_w=3.4983
+contact 37: z=1.34898, extra_w=0.3042
+ordinary z: z44=1.93187, z58=5.33628, s=4.11231
+site: before=35, after=44, pct=25.7143
+nine micro-ohm in a fault: kw=1.40625, ten_in_incomer=14.6894
+# timing
+open WS1: slow=31, spread=3, ok=True
+open WS2: slow=34, spread=1, ok=True
+open WS3: slow=31, spread=1, ok=True
+open PVF1: slow=39, spread=10, ok=False
+travel 1: apart=30, gap=40, after=10
+travel 0.75: apart=33.3333, gap=46.6667, after=13.3333
+# interlock
+interlock good: states=5, forbidden=0, allowed=8, blocked=12
+without close breaker: states=8, forbidden=3, first=(1, 0, 0, 0), path=close breaker
+without truck in: states=9, forbidden=4, first=(0, 1, 1, 0), path=close earth > truck in
+without truck out: states=8, forbidden=3, first=(1, 0, 0, 0), path=truck in > close breaker > truck out
+without close earth: states=9, forbidden=4, first=(0, 1, 1, 0), path=truck in > close earth
+without open earth: states=8, forbidden=3, first=(0, 0, 0, 1), path=close earth > open door > open earth
+without open door: states=8, forbidden=3, first=(0, 0, 0, 1), path=open door
+ex truck out: path=truck in > close breaker > truck out
+truck in rule keeps breaker only: path=close earth > truck in > close breaker, states=9, forbidden=4
+# interfaces
+bend 240: mm=1104, room=1300, fits=True
+bend 400: mm=1272, room=1300, fits=True
+bend 630: mm=1452, room=1300, fits=False
+# cores
+core min: sec=6.83333, volts=30.75, twice=61.5
+core max open: sec=11.9, volts=53.55, twice=107.1
+core max closed: sec=20.8333, volts=93.75, twice=187.5
+metering core: ends_at=5333.33
+incomer core: sec=7.8125, volts=101.562
+# wiring
+point to point: links=18, missing=3, extra=3
+p2p missing: list=F11:CT-L3-X1:5 ; Q1:TRIP1-X3:2 ; Q1:TRIP2-X3:3
+p2p extra: list=Q1:TRIP1-X3:3 ; Q1:TRIP2-X3:2 ; X4:3-X4:4
+wire faults: expected=1.8, none=0.165299, left=0.09, some_left=0.0860688
+# trips
+matrix: cells=21, must=7, stay=14, wrong=2, where=failure WS1/T1-Q2 ; failure WS1/T2-Q2
+failure clearing: right=0.466, wrong=0.662
+full matrix: rows=20, columns=17, cells=340
+# relays
+digest approved: d=5a91f68e
+digest WS2: d=90295184
+digest other order: d=5a91f68e
+digest differences: keys=I_phase_A
+injection: five_times=0.427972, at2500_new=0.427972, at2500_old=0.417214, band=0.034
+pickup: old=480, need=486, load=405
+# change
+margin base: before=0.33, after=0.318
+margin factor 1.1: before=0.3, after=0.288
+failure timer: before=140, after=152, set=150, spare_after=58
+allowed relay: ms=10
+# coils
+coil 1 on 2.5: volts=78.6, need=77
+coil 1 on 4: volts=85.2, need=77
+coil 2 on 4: volts=74.2, need=77
+coil 2 on 6: volts=81.5333, need=77
+# dc_demand
+dc all open: coils=150, total=194.7, first_minute=150
+dc half opens: breakers=8, coils=80, total=124.7
+dc springs: all_motors=120, total=164.7, last_minute=100, at_once=6
+# ctearth
+earths PVF2 core 2: n=1, ok=True
+earths WS1 core 1: n=1, ok=True
+earths WS1 core 2: n=2, ok=False
+earths PVF2 core 1: n=0, ok=False
+# gas
+gas: per_year=-1.28857, se=0.0472797, now=99.2492, years=4.84969, se_ratio=27.2542
+gas three months: per_year=-1.32, se=0.277128
+density with temperature: p20=1.4, cold=1.18509
+# schedule
+schedule: rows=22, clean=0, faults=5
+fault WS1-W2: text=length looks like km, not m
+fault WS2-W3: text=size as text '240mm2'
+fault WS3-W2: text=unknown to 'T13'
+fault PVF1-W3: text=missing type
+fault PVF3-W2: text=duplicate id
+schedule truth: ids_missing=PVF3-W3, need=292, may240=277, may400=351
+schedule km: km=18.473
+# dossier
+dossier: papers=132, present=126, pct=95.4545, circuits_open=5, complete=17, circuits_pct=77.2727
+chance all: pct=75.6449
+as laid: plan=1224, laid=1310, left=90, need=173, d413_left=240
+# spares
+spare WS1: free=10, pct=17.2414, left=6, left_pct=10.3448
+spare WS2: free=5, pct=8.62069, left=4, left_pct=6.89655
+spare PVF3: free=10, pct=16.6667, left=4, left_pct=6.66667
+# project
+project drum: label_r=0.122, label_r20=0.123493, real=1478, real_r=0.123816, r20=0.125331, over=0.264978
+project tool C: mean=20.325, s=0.763217, low=19.4
+project tool D: mean=19.6, s=3.89358, low=16.3
+project suspects C: days_off=-, lugs=0
+project suspects D: days_off=2 3 4, lugs=18
+project open: times=30 31 34, spread=4
+project contacts: family=35, s=1.4826, z43=5.39593, change=22.8571
+project ct: primary=333.2, load=292, load110=321.2
+project heat: w43=3.66635, w35=2.98424
+# worked
+worked drum: r20=0.0462809, r90=0.0605235, kw=51.9197, volts=113.069, pct=0.342632
+worked check: ratio=1.12115, kw=52.6141
+# exercises
+ex drum: r20=0.0488565, over=4.17161
+ex temp error: pct=1.209
+ex section: mm2=225.6, d=601.279
+ex field 240: inner=3.24141, outer=1.80078, flat_peak=10.5433
+ex thin: e=3.55131, more=9.56084
+ex sample: miss=0.424242
+ex holm: r=0.997895, ratio=1.17858
+ex plating: ratio=0.5
+ex cycle: a=0.6, slope=0.00012, reach=3333.33
+ex rise: k=72.5295, i=658.647
+ex short: s=1.5625, tested=1200, need=625
+ex family: m=41, mad=1, z=4.04694
+ex travel: apart=32, gap=43.1111, slow=37
+ex springs: at_once=4, turns=4
+ex factory plan: hours=22.6, days=3.22857, owner=1.29143
+ex spare: left=11, pct=13.75
+ex wires: expected=24, left=0.48, clean=0.618783
+ex timer: ms=140
+ex marks: m=1406, r=0.0475107
+ex marks20: r20=0.04732, label=0.0465258
+ex dossier: papers=97.5, circuits=87.5
+ex loss: kw=50.2494
+ex gas: years=5, z=1.77778

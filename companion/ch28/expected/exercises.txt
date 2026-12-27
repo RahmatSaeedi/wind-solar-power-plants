@@ -1,0 +1,35 @@
+# examples
+int 1: line=1.4459, mains=10.647, unit=5.4069, mag=1.484, cable=-1.4, total=50.453, each=2.2933, share=0.41697
+int 2: k=0.20306, p33=59.856, poc=59.356, model=59.432, year=18579, mwh=185.79
+int 3 limit 0.85: hi=0.38408, hours=1482
+int 3 limit 0.9: hi=0.23457, hours=1189
+# sheet
+sheet grid: z=0.1, r=0.0099504, x=0.099504, ohm=17.424, ka=4.3739
+sheet fault: x=0.3067, hand=5.7059, model=5.7047, mva=326.05
+sheet relay: grid=3968.3, ratio=6.8183, r=15.637, z=16.122
+sheet loop: ki=1000, same=0.9
+sheet neighbours: wscr=3.8854
+sheet frt: hand=0.33244
+sheet corner: bus=0.98332, poc=0.98774
+sheet corner low: tap=-6.25, bus=0.99536, before=0.92754
+# exercises
+10: z=0.083333, r=0.011785, x=0.082496, ohm=14.52, ka=5.2486
+11: r=0.0548, x=0.3288, b=1.1096, c=0.11111, g=0.0015118, dg=1.7808, v1=0.99915, exact=0.99915
+12: share=0.51852, r=0.15556, i=262.43, kw=32.14, check=32.14
+13: t=0.085, steps=6.8
+14: wind=2.8897, pv=3.9637, total=74.314, maker=39.93
+15: kw=486.14, mwh=754.98
+16: x=0.2416, ka=9.1318
+17: z=7.7138
+18: event=1889.5, year=37.79
+19: x=0.080042, u=0.28805
+20: rocof=0.375, mw=22
+21: gain=2, ki=450
+22: a=1.0954, b=1.2247
+23: pair=0.219, blind=0.03705, one=43.8
+24: over=0.6
+25: wscr=6.6667, third=5
+26: di=1.3053
+self: unit_x=1.0909, eq3=0.51852, v44=0.95346, jump10=1.1621, frt10=0.3326, two99=0.876, tap90=9.2, margin02=0.4, ku=13.3
+source 0.90: bus=0.87578, tap=-10, after=0.98532, cur=0.91486
+check of the hand budget: units=26.4, poc=10.211

@@ -1,0 +1,15 @@
+% Chapter 42 (rewrite 2026-12) - shear stress below the tooth surface
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=70mm, xmin=0, xmax=4, ymin=0, ymax=580,
+    xlabel={ژرفا زیر سطح دندانه (\babelsublr{mm})}, ylabel={تنش برشی (\babelsublr{MPa})}]
+  \addplot[sWind] table[col sep=comma, x=z, y=t1] {data/ch42-r-contact.csv};
+  \addplot[sLoss] table[col sep=comma, x=z, y=t2] {data/ch42-r-contact.csv};
+  \addplot[sLimit] coordinates {(2.09,0) (2.09,580)};
+  \node[note, anchor=west, text=cInk] at (axis cs:2.15,535) {لایه سخت \babelsublr{HT-43}: $2.09$};
+  \node[note, anchor=west, text=cInk] at (axis cs:1.2,528) {لبه دندانه};
+  \node[note, anchor=east, text=cInk] at (axis cs:1.0,300) {بار یکنواخت};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

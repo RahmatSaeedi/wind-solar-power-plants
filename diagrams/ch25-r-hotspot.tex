@@ -1,0 +1,14 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cLoad!10] (0,0) rectangle (3,1.5); \fill[cPV!18] (0,1.5) rectangle (3,4.1); \fill[cLoss!22] (0,4.1) rectangle (3,5.4);
+  \draw[cInkB, line width=0.7pt] (0,0) rectangle (3,5.4) (0,1.5) -- (3,1.5) (0,4.1) -- (3,4.1);
+  \node[note, text=cInk] at (1.5,0.75) {هوای بیرون\\ $30\,^\circ\text{C}$};
+  \node[note, text=cInk] at (1.5,2.8) {روغن بالایی از هوا گرم‌تر\\ $+52\,\text{K}$};
+  \node[note, text=cInk] at (1.5,4.75) {نقطه داغ از روغن گرم‌تر\\ $+26\,\text{K}$};
+  \node[note, text=cInk, anchor=west] at (3.3,1.5) {$30\,^\circ\text{C}$}; \node[note, text=cInk, anchor=west] at (3.3,4.1) {$82\,^\circ\text{C}$: دماسنج روغن این را می‌خواند};
+  \node[note, text=cInk, anchor=west] at (3.3,5.4) {$108\,^\circ\text{C}$: کاغذ عایق اینجا پیر می‌شود};
+  \foreach \y in {1.5,4.1,5.4} \draw[cInkB, line width=0.5pt] (3,\y) -- (3.25,\y);
+\end{tikzpicture}}
+\end{document}

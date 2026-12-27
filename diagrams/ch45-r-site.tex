@@ -1,0 +1,16 @@
+% Chapter 45 (rewrite 2026-12) - rest needed at site for a gap of 6 mV at 30 % charge (lessons.py, site)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=58mm, xmin=0, xmax=400, ymin=0, ymax=70, restrict y to domain=0:70, xtick={35,60,150,300,400}, ytick={3,15,31,60},
+      xlabel={نشت سلول، $\text{mA}$}, ylabel={روز استراحت لازم}]
+    \addplot[sBESS, solid] table[x=ma, y=days, col sep=comma] {data/ch45-r-site.csv};
+    \draw[sLimit] (axis cs:0,3) -- (axis cs:400,3);
+    \draw[sLimit] (axis cs:0,60) -- (axis cs:400,60);
+    \node[note, anchor=south east] at (axis cs:400,3) {وارسی سه‌روزه ساختگاه};
+    \node[note, anchor=south east] at (axis cs:400,60) {شصت روز از آزمون پذیرش کارخانه تا نخستین شارژ};
+    \addplot[only marks, mark=square*, mark size=2pt, color=cLoss] coordinates {(35,31.2)};
+    \node[note, text=cInk, anchor=west] at (axis cs:44,33) {سلول \babelsublr{L4507-0412}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

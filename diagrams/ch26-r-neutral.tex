@@ -1,0 +1,18 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[bus, line width=1.4pt] (0,3.0) -- (8.4,3.0); \draw[bus, line width=1.4pt] (0,2.4) -- (8.4,2.4); \draw[bus, line width=1.4pt] (0,1.8) -- (8.4,1.8);
+  \node[note, text=cInk, anchor=west] at (8.5,2.4) {سه فاز $33\,\text{kV}$};
+  \foreach \x/\y in {1.0/3.0,1.5/2.4,2.0/1.8} {\draw[line width=0.8pt] (\x,\y) -- (\x,0.75); \fill (\x,\y) circle (1.4pt);}
+  \node[blk, minimum width=22mm, minimum height=8mm] at (1.5,0.45) {ترانسفورماتور زمین};
+  \draw[line width=0.8pt] (1.5,0.05) -- (1.5,-0.3); \draw[line width=0.8pt, fill=white] (1.3,-0.3) rectangle (1.7,-1.3); \draw[line width=0.8pt] (1.5,-1.3) -- (1.5,-1.9);
+  \node[note, text=cInk, anchor=west] at (1.85,-0.8) {$47.6\,\Omega$};
+  \draw[line width=2pt, cInkB] (-0.4,-1.9) -- (9.6,-1.9); \node[note] at (4.9,-2.25) {زمین و پرده کابل‌ها};
+  \foreach \x/\y in {5.0/3.0,5.7/2.4} {\draw[line width=0.6pt, cInkB] (\x,\y) -- (\x,0.35); \draw[line width=1pt, cInkB] (\x-0.18,0.35) -- (\x+0.18,0.35) (\x-0.18,0.2) -- (\x+0.18,0.2); \draw[line width=0.6pt, cInkB] (\x,0.2) -- (\x,-1.9);}
+  \node[note] at (3.75,0.95) {خازن کابل‌ها};
+  \draw[line width=1pt, cLoss] (7.6,1.8) -- (7.6,0.9) -- (7.8,0.55) -- (7.5,0.45) -- (7.7,0) -- (7.6,-1.9); \node[note, text=cInk, anchor=west] at (7.95,0.3) {خطا};
+  \draw[flow, cLoss, line width=1.6pt] (6.9,-1.55) -- (2.3,-1.55); \node[note, text=cInk] at (3.6,-1.15) {$400\,\text{A}$};
+  \draw[flow, cInkB] (6.9,-0.75) -- (6.0,-0.75); \node[note, text=cInk] at (6.6,-0.35) {$47\,\text{A}$};
+\end{tikzpicture}}
+\end{document}

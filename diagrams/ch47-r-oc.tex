@@ -1,0 +1,16 @@
+% Chapter 47 (rewrite 2026-12) - two acceptance rules
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}\begin{axis}[plantp, width=120mm, height=66mm, xmin=30, xmax=46, ymin=0, ymax=105,
+    xlabel={میانگین واقعی بتن فونداسیون ($\text{MPa}$)}, ylabel={احتمال پذیرش، درصد}]
+  \addplot[sPV] table[col sep=comma, x=mu, y=a] {data/ch47-r-oc.csv};
+  \addplot[sWind] table[col sep=comma, x=mu, y=b] {data/ch47-r-oc.csv};
+  \addplot[sLimit] coordinates {(37,0) (37,100)}; \addplot[sLimit] coordinates {(41.7,0) (41.7,100)};
+  \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(37,81.9) (37,18.1) (41.7,99.9) (41.7,89.1)};
+  \node[note, text=cInk, anchor=south] at (axis cs:37,101) {بتن ضعیف}; \node[note, text=cInk, anchor=south] at (axis cs:41.7,101) {بتن سفارش};
+  \node[note, text=cInk, anchor=east] at (axis cs:36.7,84) {$82\,\%$}; \node[note, text=cInk, anchor=west] at (axis cs:37.2,16) {$18\,\%$};
+  \node[note, text=cInk, anchor=north west] at (axis cs:41.8,87) {$89\,\%$};
+  \node[note, text=cInk, anchor=east] at (axis cs:34.6,58) {حد $35$}; \node[note, text=cInk, anchor=west] at (axis cs:39.6,55) {حد $39$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=115mm, height=62mm, xmin=0, xmax=330, ymin=2.4, ymax=3.6, xtick={0,100,200,314},
+      ytick={2.4,2.6,...,3.6}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill},
+      xlabel={بار الکتریکی گرفته‌شده، $\text{Ah}$}, ylabel={ولتاژ سلول، $\text{V}$}]
+    \addplot[sBESS, solid] table[x=ah, y=v, col sep=comma] {data/ch19-r-rate025.csv};
+    \addlegendentry{$0.25\,\text{C}$}
+    \addplot[sBESS] table[x=ah, y=v, col sep=comma] {data/ch19-r-rate1.csv};
+    \addlegendentry{$1\,\text{C}$}
+    \addplot[sLoss] table[x=ah, y=v, col sep=comma] {data/ch19-r-rate2.csv};
+    \addlegendentry{$2\,\text{C}$}
+    \draw[sLimit] (axis cs:0,2.5) -- (axis cs:330,2.5);
+    \node[note, anchor=south west] at (axis cs:4,2.5) {کمترین ولتاژ مجاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 6 (rewrite 2026-12). Numbers: companion/ch06/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, ybar, bar width=4.2mm,
+      xlabel={جریان، درصدی از جریان آفتاب کامل}, ylabel={سهم از کل سال (درصد)},
+      xmin=0, xmax=110, ymin=0, ymax=31, xtick={0,10,...,110}, ytick={0,10,20,30}]
+    \addplot[bar shift=-2.2mm, draw=cPV, fill=cPV!35] table[x=mid, y=energy, col sep=comma] {data/ch06-energy-weight.csv};
+    \addplot[bar shift=2.2mm, draw=cLoss, fill=cLoss!75] table[x=mid, y=loss, col sep=comma] {data/ch06-energy-weight.csv};
+    \legend{سهم از انرژی منتقل‌شده, سهم از انرژی تلف‌شده در کابل}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

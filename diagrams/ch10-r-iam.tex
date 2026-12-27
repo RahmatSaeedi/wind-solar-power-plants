@@ -1,0 +1,14 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=62mm, xmin=0, xmax=90, ymin=0, ymax=1.08, xtick={0,30,60,75,90},
+      xlabel={زاویه پرتو با عمود بر شیشه (درجه)}, ylabel={نسبت به نور عمود}]
+    \addplot[sPV, solid, domain=0:87.2, samples=120] {max(0,1-0.05*(1/cos(x)-1))};
+    \addplot[sInk, densely dashed, domain=0:90, samples=90] {cos(x)};
+    \fill[cPV] (axis cs:60,0.95) circle[radius=2pt];
+    \node[note, text=cInk, anchor=north east] at (axis cs:58,0.93) {ضریب شیشه، $K$};
+    \node[note, text=cInk, anchor=north east] at (axis cs:55,0.55) {کسینوس زاویه، $\cos\theta$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

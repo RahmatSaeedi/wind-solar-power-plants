@@ -12,7 +12,7 @@ outline/chapters.yml. This tool writes the scratch profile _quarto-vol.yml
 (the volume's parts and chapters, its subtitle, output-dir _volumes/volN and
 the `bookvolume` metadata) and runs `quarto render --profile vol`. The filter
 theme/volume-xref.lua then prints a reference into another volume as plain
-text ("فصلِ ۴، جلدِ ۱") instead of an unresolved "?@sec-...".
+text ("فصل ۴، جلد ۱") instead of an unresolved "?@sec-...".
 
 This is the Part-end check while the book is being written; the full
 build_all.py runs once at the end. Never run it at the same time as another
@@ -33,6 +33,7 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import check_env  # noqa: E402
+from draft import render_lock, true_numbers  # noqa: E402
 
 PROFILE = os.path.join(ROOT, "_quarto-vol.yml")
 FA = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
@@ -67,14 +68,16 @@ def write_profile(n: int) -> list[dict]:
     lines = ["# scratch profile written by tools/build_volume.py -- safe to delete",
              "project:", f"  output-dir: _volumes/vol{n}",
              "book:",
-             f'  subtitle: "جلدِ {ORDINAL.get(n, str(n))}: فصل‌های {str(first).translate(FA)}'
+             f'  subtitle: "جلد {ORDINAL.get(n, str(n))}: فصل‌های {str(first).translate(FA)}'
              f' تا {str(last).translate(FA)}"',
              "  chapters:", "    - index.qmd"]
     chosen = []
-    for part in out["parts"]:
+    first_part = None
+    for k, part in enumerate(out["parts"], 1):
         chs = [c for c in part["chapters"] if first <= int(c["n"]) <= last]
         if not chs:
             continue
+        first_part = first_part or k
         lines.append(f'    - part: "{part["title_fa"]}"')
         lines.append("      chapters:")
         for c in chs:
@@ -86,6 +89,7 @@ def write_profile(n: int) -> list[dict]:
                   for a in out.get("appendices") or []]
     vmap = ";".join(f"{v}:{a}-{b}" for v, (a, b) in sorted(ranges.items()))
     lines += ["bookvolume:", f"  n: {n}", f'  map: "{vmap}"', f"  appendices: {app_vol}"]
+    lines += ["format:", "  pdf:"] + true_numbers(first, first_part)
     with open(PROFILE, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(lines) + "\n")
     return chosen
@@ -132,13 +136,15 @@ def main() -> int:
     env = check_env.tex_env()
     quarto = shutil.which("quarto", path=env.get("PATH")) or "quarto"
     for n in args.volumes:
-        write_profile(n)
         if not args.no_render:
             formats = [args.to] if args.to else ["pdf", "epub"]
             for fmt in formats:
                 cmd = [quarto, "render", "--profile", "vol", "--to", fmt]
-                print("$ " + " ".join(["quarto"] + cmd[1:]), flush=True)
-                code = subprocess.run(cmd, cwd=ROOT, env=env).returncode
+                with render_lock(f"volume {n} {fmt}"):   # writers may be rendering drafts
+                    write_profile(n)   # inside the lock: a second volume in the queue shares this file
+                    subprocess.run([sys.executable, "tools/gen_sec_alias.py"], cwd=ROOT, check=True)
+                    print("$ " + " ".join(["quarto"] + cmd[1:]), flush=True)
+                    code = subprocess.run(cmd, cwd=ROOT, env=env).returncode
                 if code != 0:
                     sys.exit(f"build_volume: quarto render of volume {n} ({fmt}) failed")
                 keep_output(n, fmt)

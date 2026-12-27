@@ -4,12 +4,12 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=112mm, height=60mm,
-      ybar, bar width=5mm, xlabel={تعدادِ توربین‌های در دسترس}, ylabel={احتمال},
+      ybar, bar width=5mm, xlabel={تعداد توربین‌های آماده}, ylabel={احتمال},
       xmin=6.5, xmax=12.5, ymin=0, ymax=0.8, xtick={7,...,12}, ytick={0,0.2,...,0.8},
       yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
       nodes near coords, nodes near coords style={font=\scriptsize, text=cInk, /pgf/number format/fixed,
         /pgf/number format/precision=3}]
-    \addplot[draw=cWind, fill=cWind!35] table[x=k, y=p, col sep=comma] {data/ch03-m-binom.csv};
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(7,0.0000) (8,0.0003) (9,0.0045) (10,0.0438) (11,0.2575) (12,0.6938)};
   \end{axis}
 \end{tikzpicture}}
 \end{document}

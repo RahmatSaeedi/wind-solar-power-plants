@@ -1,0 +1,19 @@
+% Chapter 42 (rewrite 2026-12) - vibration vectors before and after turning the coupling half
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[scale=2.1]
+  \draw[flowinfo] (-1.5,0) -- (1.8,0); \draw[flowinfo] (0,-1.2) -- (0,1.5);
+  \draw[flow, draw=cWind, line width=1.4pt] (0,0) -- (1.387,1.163);
+  \draw[flow, draw=cWind, line width=1.4pt] (0,0) -- (-1.125,-0.817);
+  \draw[cInkB, dash pattern=on 3pt off 2pt] (-1.125,-0.817) -- (1.387,1.163);
+  \draw[flow, draw=cLoss, line width=1.6pt] (0,0) -- (0.131,0.173);
+  \fill[cLoss] (0.131,0.173) circle (0.035);
+  \draw[cInkB, line width=0.4pt] (0.11,0.21) -- (-0.35,0.72);
+  \end{scope}
+  \node[anchor=west] at (3.0,2.45) {$v_1$، بار نخست};
+  \node[anchor=east] at (-2.45,-1.75) {$v_2$، کوپلینگ چرخیده};
+  \node[anchor=south] at (-1.5,1.5) {$s$، سهم محور};
+  \node[anchor=north west] at (1.5,1.0) {نیم این فاصله: $c$};
+\end{tikzpicture}}
+\end{document}

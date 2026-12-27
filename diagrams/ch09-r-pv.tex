@@ -1,0 +1,18 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=62mm, xmin=0, xmax=1300, ymin=0, ymax=16, xlabel={ولتاژ رشته، $\text{V}$},
+      ylabel={توان رشته، $\text{kW}$}, xtick={0,200,...,1200}, ytick={0,4,...,16}]
+    \addplot[sInk] table[x=v, y=a, col sep=comma] {data/ch09-r-pv.csv};
+    \addlegendentry{$1000\ \text{W}/\text{m}^2$، $25\,^\circ\text{C}$}
+    \addplot[sPV] table[x=v, y=c, col sep=comma] {data/ch09-r-pv.csv};
+    \addlegendentry{$1000\ \text{W}/\text{m}^2$، $65\,^\circ\text{C}$}
+    \addplot[sLoad] table[x=v, y=b, col sep=comma] {data/ch09-r-pv.csv};
+    \addlegendentry{$500\ \text{W}/\text{m}^2$، $25\,^\circ\text{C}$}
+    \fill[cInk] (axis cs:1091,14.30) circle (1.6pt);
+    \fill[cInk] (axis cs:933,12.33) circle (1.6pt);
+    \fill[cInk] (axis cs:1059,6.94) circle (1.6pt);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

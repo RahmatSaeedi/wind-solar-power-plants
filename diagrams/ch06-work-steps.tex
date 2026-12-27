@@ -1,0 +1,14 @@
+% Chapter 6 (rewrite 2026-12). Numbers: companion/ch06/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={blk, minimum width=37mm, minimum height=17mm, text width=35mm}}
+  \node[st] (s1) at (8.8,0) {\textbf{۱. منبع‌ها}\\رشته‌ها، باتری، خازن‌ها، شبکه};
+  \node[st] (s2) at (4.4,0) {\textbf{۲. جداسازی}\\همه منبع‌هایی که کلید دارند};
+  \node[st] (s3) at (0,0) {\textbf{۳. قفل و برچسب}\\کلید باز می‌ماند};
+  \node[st] (s4) at (8.8,-2.7) {\textbf{۴. آزمون بی‌برقی}\\با دستگاه سالم و دارای رده اندازه‌گیری مناسب};
+  \node[st, blkWarn, minimum width=81mm, text width=79mm] (s5) at (2.2,-2.7) {\textbf{۵. آنچه بی‌برق نمی‌شود}\\رشته در نور ولتاژ دارد؛ کار روی آن رویه ویژه و فرد مجاز می‌خواهد};
+  \draw[flow] (s1) -- (s2); \draw[flow] (s2) -- (s3);
+  \draw[flow] (s3.south) -- ++(0,-0.5) -| (s4.north); \draw[flow] (s4) -- (s5);
+\end{tikzpicture}}
+\end{document}

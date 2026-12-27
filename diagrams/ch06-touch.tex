@@ -1,0 +1,14 @@
+% Chapter 6 (rewrite 2026-12). Numbers: companion/ch06/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw (0,0) to[battery1, l={$V$}, invert] (0,4) -- (2.6,4) to[R, l={$R_+$}] (2.6,2) to[R, l={$R_-$}] (2.6,0) -- (0,0);
+  \draw (2.6,2) -- (6.0,2); \fill (2.6,2) circle (0.06);
+  \draw (4.2,2) node[cground]{};
+  \draw[cLoss, line width=0.9pt] (2.6,4) -- (6.0,4) to[R, l={$R_\text{b}$}, color=cLoss] (6.0,2);
+  \draw[flow, draw=cLoss] (4.0,4.25) -- (5.2,4.25) node[midway, above, note, text=cInk] {$I_\text{b}$};
+  \node[note, text=cInk, anchor=west] at (6.9,3) {بدن فردی که روی زمین\\ایستاده و قطب مثبت را\\لمس کرده است};
+  \node[note, text=cInk, anchor=west] at (4.5,1.55) {زمین};
+  \node[note, text=cInk, anchor=west, text width=30mm] at (3.3,0.6) {مقاومت عایق هر قطب نسبت به زمین};
+\end{tikzpicture}}
+\end{document}

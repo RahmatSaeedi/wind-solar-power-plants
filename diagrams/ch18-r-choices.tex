@@ -1,0 +1,19 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, xbar, bar width=6mm, xmin=-190, xmax=190, ymin=0.4, ymax=5.6,
+      ytick={1,2,3,4,5}, yticklabels={مجموع, کوپل مستقیم باتری, یک ترانسفورماتور, خط دومداره, کابل ضخیم}, xtick={-150,-100,...,150},
+      xlabel={سود سالانه طرح فشرده نسبت به طرح لیلا (هزار واحد پول)}, ymajorgrids=false, axis y line=none, clip=false]
+    \addplot[draw=white, fill=cLoss!65, bar shift=0pt] coordinates {(-41.4,5) (-144.2,4) (-13.8,3)};
+    \addplot[draw=white, fill=cBESS!70, bar shift=0pt] coordinates {(145.6,2)};
+    \addplot[draw=white, fill=cInkB!65, bar shift=0pt] coordinates {(-53.9,1)};
+    \draw[cInk, line width=0.7pt] (axis cs:0,0.4) -- (axis cs:0,5.6);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:4,5) {کابل ضخیم: $-41.4$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:4,4) {خط دومداره: $-144.2$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:4,3) {یک ترانسفورماتور: $-13.8$};
+    \node[anchor=east, text=cInk, font=\footnotesize] at (axis cs:-4,2) {کوپل مستقیم باتری: $+145.6$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:4,1) {\textbf{مجموع}: $-53.9$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

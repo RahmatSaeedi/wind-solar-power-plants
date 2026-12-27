@@ -23,7 +23,7 @@ MAIN_B = dict(   # ch 25 D-029, bid B; tolerances are contract teaching values
     s_mva=63.0, s_onan_mva=50.0, hv_kv=132.0, lv_kv=33.0, vector="YNd11",
     uk_pct=12.0, p0_kw=42.0, pk_kw=290.0, taps=(-10.0, 10.0, 1.25),
     transport_t=72.0, mass_t=95.0, oil_m3=22.0, top_oil_rise=60.0, winding_rise=65.0,
-    sound_lwa=88.0, tol=dict(p0=0.15, pk=0.15, total=0.10, uk=0.075, ratio=0.5))
+    sound_lwa=86.0, tol=dict(p0=0.15, pk=0.15, total=0.10, uk=0.075, ratio=0.5))
 # [end: main]
 
 # [start: design]
@@ -65,7 +65,7 @@ REQS = [   # requirement, purchase clause, test or evidence, status at FAT
      'dielectric tests, PD', 'done'),
     ('short-circuit withstand', 'C-3.4 short circuit',
      'test or design review', 'open'),
-    ('LWA 88 dB(A)', 'C-2.7 sound',
+    ('LWA 86 dB(A)', 'C-2.7 sound',
      'sound test', 'done'),
     ('frequency-response baseline', 'C-5.2 records',
      'FRA files', 'partial'),

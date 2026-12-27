@@ -1,0 +1,12 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=0, xmax=19, ymin=0.4, ymax=4.6, ytick={1,2,3,4}, yticklabels={{بهره‌برداری، ثبت‌شدنی: ۱},{بهره‌برداری، غیبت از کار: ۰},{ساخت، ثبت‌شدنی: ۱۱},{ساخت، غیبت از کار: ۳}}, y tick label style={font=\footnotesize, text=cInkB}, xlabel={حادثه در هر $200\,000$ ساعت کار}, xtick={0,2,4,6,8,10,12,14,16,18}, ymajorgrids=false, xmajorgrids=true]
+    \draw[line width=3pt, cWind!55] (axis cs:0.16,4) -- (axis cs:1.48,4); \draw[line width=3pt, cWind!55] (axis cs:1.18,3) -- (axis cs:3.47,3);
+    \draw[line width=3pt, cLoss!50] (axis cs:0,2) -- (axis cs:11.52,2); \draw[line width=3pt, cLoss!50] (axis cs:0.2,1) -- (axis cs:18.25,1);
+    \addplot[only marks, mark=*, mark size=2.4pt, cInk] coordinates {(0.57,4) (2.10,3) (0,2) (3.85,1)};
+    \node[note, text=cInk, anchor=west] at (axis cs:11.7,2) {تا $11.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

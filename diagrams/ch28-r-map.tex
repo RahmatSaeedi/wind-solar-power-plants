@@ -1,0 +1,16 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{w/.style={minimum width=36mm, text width=34mm, minimum height=15mm}}
+  \node[blk, w] (a) at (12.6,0) {\textbf{پرونده}\\داده، مرز، مدل};
+  \node[blkWind, w] (b) at (8.4,0) {\textbf{کار عادی}\\پخش بار، توان راکتیو، تلفات، اتصال کوتاه};
+  \node[blkWarn, w] (g) at (4.2,0) {\textbf{خروج یک تجهیز}\\ترانسفورماتور، خط};
+  \node[blkLoad, w] (c) at (0,0) {\textbf{چند ثانیه}\\خطا، بسامد، ولتاژ، جزیره};
+  \node[blkPV, w] (e) at (0,-2.8) {\textbf{شبکه ضعیف}\\قدرت هر محل، سازنده شبکه};
+  \node[blkBESS, w] (f) at (4.2,-2.8) {\textbf{خدمت‌ها}\\پوش توانایی، نسخه‌ها};
+  \node[blk, w] (d) at (8.4,-2.8) {\textbf{اثبات}\\ماتریس انطباق، گزارش زنده};
+  \node[blk, w] (h) at (12.6,-2.8) {\textbf{برگه و کارگاه}\\تعهد توان راکتیو};
+  \foreach \a/\b in {a/b,b/g,g/c,c/e,e/f,f/d,d/h} \draw[flow] (\a) -- (\b);
+\end{tikzpicture}}
+\end{document}

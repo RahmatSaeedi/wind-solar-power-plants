@@ -1,0 +1,12 @@
+% Chapter 5 (rewrite) - order of a checkable sheet
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkLoad, minimum width=34mm, minimum height=20mm] (i) at (10.4,0) {\textbf{ورودی}\\ هر عدد یک بار\\ با یکا و منبع};
+  \node[blk, minimum width=34mm, minimum height=20mm] (c) at (5.6,0) {\textbf{محاسبه}\\ یک فرمول برای\\ همه سطرها};
+  \node[blkBESS, minimum width=34mm, minimum height=20mm] (o) at (0.8,0) {\textbf{نتیجه}\\ جمع سال\\ ضریب ظرفیت};
+  \draw[flow] (i.west) -- (c.east); \draw[flow] (c.west) -- (o.east);
+  \node[blkWarn, minimum width=130mm, minimum height=8mm] (k) at (5.6,-2.0) {وارسی: جمع از راه دوم، یک سطر با دست، مقایسه با برنامه};
+  \draw[flowinfo] (o.south) -- (0.8,-1.58); \draw[flowinfo] (c.south) -- (5.6,-1.58);
+\end{tikzpicture}}
+\end{document}

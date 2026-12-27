@@ -1,0 +1,12 @@
+% Chapter 5 (rewrite) - chain of origin from the logger to the report
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \i/\t/\s in {0/{فایل خام ثبت‌کننده}/{بی‌تغییر},1/{جدول ده‌دقیقه‌ای\\ پرچم‌دار}/{۴۲۷ سطر},2/{جدول ساعتی}/{۷۲ ساعت},3/{عدد گزارش}/{یک عدد}} {
+    \node[blk, minimum width=29mm, minimum height=13mm] (n\i) at (11.4-3.8*\i,0) {\t};
+    \node[note] at (11.4-3.8*\i,-1.0) {\s};}
+  \foreach \i/\j in {0/1,1/2,2/3} {\draw[flow] (n\i.west) -- (n\j.east);}
+  \node[blkBESS, minimum width=105mm, minimum height=8mm] (b) at (5.7,1.7) {در هر گام می‌ماند: چکیده ورودی، نسخه برنامه، تنظیم‌ها};
+  \foreach \x in {9.5,5.7,1.9} {\draw[flowinfo] (\x,1.28) -- (\x,0.12);}
+\end{tikzpicture}}
+\end{document}

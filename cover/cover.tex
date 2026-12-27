@@ -25,15 +25,15 @@
 \usepackage{tikz}
 
 % ---- EDIT THESE ------------------------------------------------------
-\newcommand{\CoverTitle}{نیروگاه‌های هیبریدیِ\\[4pt] بادی–خورشیدی}
-\newcommand{\CoverSubtitle}{از مبانی تا طراحی، ساخت، راه‌اندازی و بهره‌برداری}
+\newcommand{\CoverTitle}{نیروگاه‌های هیبریدی\\[4pt] بادی–خورشیدی}
+\newcommand{\CoverSubtitle}{از نخستین پرسش تا رأی نهایی، همراه یک پروژه کامل}
 \newcommand{\CoverAuthor}{رحمت سعیدی}
 \newcommand{\CoverAuthorLatin}{Rahmat Saeedi}
 % ----------------------------------------------------------------------
 
-\definecolor{ink}{HTML}{0B1F3A}
-\definecolor{deep}{HTML}{12455A}
-\definecolor{accent}{HTML}{36D1DC}
+\definecolor{ink}{HTML}{0C3B3A}
+\definecolor{deep}{HTML}{1D6B57}
+\definecolor{accent}{HTML}{F4C56B}
 \definecolor{soft}{HTML}{9BE4EE}
 \definecolor{paper}{HTML}{EEF7FA}
 \definecolor{gold}{HTML}{F4C56B}
@@ -89,6 +89,10 @@
   \draw[accent, line width=1.2pt] (3.5,17.75)--(12.5,17.75);
   \node[anchor=north, align=center, text width=14cm, text=soft,
         font=\fontsize{15}{22}\selectfont] at (8,17.4) {\CoverSubtitle};
+
+  % badge: tells this book from the reference edition
+  \node[fill=gold, text=ink, rounded corners=9pt, inner xsep=16pt, inner ysep=7pt,
+        font=\fontsize{18}{22}\selectfont\bfseries] at (8,4.25) {کتاب درسی};
 
   % author
   \draw[soft!55, line width=0.8pt] (4.5,3.1)--(11.5,3.1);

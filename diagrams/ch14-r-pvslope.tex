@@ -1,0 +1,24 @@
+% Chapter 14 - two rows on ground that falls to the north by the fraction s: the lower edge of the back row is s d below.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=1cm,y=1cm]
+    % ground falls to the right (north); front row on the left; tilt 25 deg, table 3.4 cm, s = 0.10 drawn, a = 14.85 deg
+    \draw[cInkB, line width=1pt] (-0.8,0.08) -- (11.9,-1.19);
+    \draw[cPV, line width=2.4pt] (0,0.0) -- (3.08,1.437);
+    \draw[cPV, line width=2.4pt] (8.0,-0.8) -- (11.08,0.637);
+    \draw[cInkB, line width=0.8pt] (3.08,1.437) -- (3.08,-0.308);
+    \draw[cInkB, line width=0.8pt] (11.08,0.637) -- (11.08,-1.108);
+    \draw[flow, cLoss] (0.35,2.678) -- (8.0,-0.8);
+    \draw[cInkB, densely dashed, line width=0.6pt] (0,0) -- (8.0,0) -- (8.0,-0.8);
+    \draw[dimline] (0,-1.75) -- node[note, below, text=cInk] {$d$} (8.0,-1.75);
+    \draw[dimline] (0,-2.6) -- node[note, below, text=cInk] {$L_\text{t}\cos\beta$} (3.08,-2.6);
+    \draw[dimline] (3.35,0) -- node[note, pos=0.22, right, text=cInk] {$L_\text{t}\sin\beta$} (3.35,1.437);
+    \draw[dimline] (8.0,-0.8) -- (8.0,0); \node[note, text=cInk, anchor=west] at (8.1,-0.22) {$s\,d$};
+    \draw[cInkB, line width=0.4pt, densely dotted] (0,0) -- (0,-2.7) (3.08,-0.3) -- (3.08,-2.7) (8,-0.8) -- (8,-1.85);
+    \node[note, text=cInk, anchor=west] at (1.1,2.75) {پرتوی حدی: سایه درست به پای ردیف پشتی می‌رسد};
+    \node[note, text=cInk] at (5.9,-0.23) {$\alpha_0$};
+    \node[note, text=cInk, anchor=west] at (9.3,-1.75) {شمال $\rightarrow$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

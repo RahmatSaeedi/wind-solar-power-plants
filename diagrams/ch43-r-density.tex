@@ -1,0 +1,17 @@
+% Chapter 43 (rewrite 2026-12) - cost against current density: copper alone and the whole machine
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=72mm, xmin=1.3, xmax=5.6, ymin=200, ymax=820,
+    xlabel={چگالی جریان ($\text{A/mm}^2$)}, ylabel={هزینه (هزار \babelsublr{u})}]
+  \addplot[sPV] table[x=j, y=alone, col sep=comma] {data/ch43-r-density.csv};
+  \addplot[sWind] table[x=j, y=whole, col sep=comma] {data/ch43-r-density.csv};
+  \draw[dimline] (axis cs:2.7,640) -- (axis cs:3.5,640);
+  \node[note, anchor=north, text=cInk] at (axis cs:3.1,632) {هزینه تقریباً ثابت};
+  \draw[sLimit] (axis cs:1.91,200) -- (axis cs:1.91,274);
+  \node[note, anchor=south west, text=cInk] at (axis cs:3.0,740) {همه دستگاه، امپدانس ثابت};
+  \node[note, anchor=north west, text=cInk] at (axis cs:3.4,310) {فقط مس و تلفات بار};
+  \node[note, anchor=west] at (axis cs:1.95,225) {$1.9$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

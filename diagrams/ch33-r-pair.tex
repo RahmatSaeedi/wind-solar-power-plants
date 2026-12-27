@@ -1,0 +1,13 @@
+% Chapter 33 (rewrite 2026-12): two plans drawn together, and their difference. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[name=u, plantp, width=122mm, height=56mm, xmin=8, xmax=18, ymin=0, ymax=9, ytick={0,3,6,9}, xlabel={ردپا، $\text{g}/\text{kWh}$}, ylabel={درصد اجراها}]
+    \addplot[sWind, line width=1.6pt] table[x=g, y=a, col sep=comma] {data/ch33r-hist.csv}; \addplot[sBESS, line width=1.6pt] table[x=g, y=b, col sep=comma] {data/ch33r-hist.csv};
+    \node[note, text=cInk, anchor=east] at (axis cs:10.2,6.6) {بی باتری}; \node[note, text=cInk, anchor=west] at (axis cs:13.9,6.2) {با باتری};
+  \end{axis}
+  \begin{axis}[at={(u.south west)}, anchor=north west, yshift=-17mm, plantp, width=122mm, height=30mm, xmin=0, xmax=10, ymin=0, ymax=2, ytick=\empty, ymajorgrids=false, xlabel={تفاوت دو طرح در هر اجرا، با همان مقیاس، $\text{g}/\text{kWh}$}]
+    \draw[cPV, line width=4pt] (axis cs:0.46,0.8) -- (axis cs:1.21,0.8); \fill[cInk] (axis cs:0.73,0.8) circle[radius=2.6pt]; \node[note, text=cInk, anchor=west] at (axis cs:1.5,0.9) {همیشه مثبت، ولی کوچک: $0.5$ تا $1.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

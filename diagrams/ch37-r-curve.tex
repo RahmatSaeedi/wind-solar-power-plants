@@ -1,0 +1,10 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xlabel={تندی باد (m/s)}, ylabel={نسبت به میانه همتایان}, xmin=3, xmax=13.5, ymin=0.93, ymax=1.02, ytick={0.94,0.96,0.98,1.00}, yticklabel style={/pgf/number format/.cd, fixed, fixed zerofill, precision=2}]
+    \addplot[sWind, mark=*, mark size=1.9pt] table[col sep=comma, x=v, y=r] {data/ch37-r-curve.csv};
+    \addplot[sLimit] coordinates {(3,1) (13.5,1)} node[pos=0.25, above, font=\footnotesize, text=cInkB] {همتایان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

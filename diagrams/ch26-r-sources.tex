@@ -1,0 +1,20 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.14,#2-0.14) rectangle (#1+0.14,#2+0.14);}
+  \node[blkLoad, minimum width=26mm] (g) at (0,0) {شبکه};
+  \draw[line width=1pt] (g.east) -- (4,0); \cb{3.1}{0}
+  \draw[bus] (4,2.3) -- (4,-2.3); \node[note, text=cInk] at (4,2.65) {نیمه $\text{A}$ شینه $33\,\text{kV}$};
+  \foreach \y in {1.6,0,-1.6} {\draw[line width=1pt] (4,\y) -- (8.6,\y); \cb{4.8}{\y}}
+  \node[blkWarn, minimum width=34mm] at (10.4,1.6) {رشته خطادار، ۴ واحد};
+  \node[blkWind, minimum width=34mm] at (10.4,0) {رشته سالم، ۴ واحد};
+  \node[blkPV, minimum width=34mm] at (10.4,-1.6) {فیدر خورشیدی، ۳ واحد};
+  \draw[cLoss, line width=1.6pt] (6.7,1.95) -- (6.95,1.6) -- (6.75,1.6) -- (7.0,1.2);
+  \draw[flow, cLoad, line width=2.6pt] (1.6,0.35) -- (2.8,0.35); \node[note, text=cInk] at (2.2,0.85) {$5.70\,\text{kA}$};
+  \draw[flow, cWind, line width=1.1pt] (8.5,1.3) -- (7.2,1.3); \node[note, text=cInk] at (7.85,0.93) {$0.42\,\text{kA}$};
+  \draw[flow, cWind, line width=1.1pt] (8.2,0.32) -- (6.9,0.32); \node[note, text=cInk] at (6.2,0.38) {$0.42\,\text{kA}$};
+  \draw[flow, cPV, line width=1.1pt] (8.2,-1.28) -- (6.9,-1.28); \node[note, text=cInk] at (6.2,-1.22) {$0.32\,\text{kA}$};
+  \draw[flow, cLoss, line width=2.8pt] (5.1,1.95) -- (6.3,1.95); \node[note, text=cInk] at (5.7,2.4) {$6.45\,\text{kA}$};
+\end{tikzpicture}}
+\end{document}

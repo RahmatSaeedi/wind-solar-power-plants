@@ -1,0 +1,14 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xmin=0, xmax=25, ymin=0, ymax=1.4, xtick={0,5,...,25}, ytick={0,0.2,...,1.4},
+      xlabel={زمان، ثانیه}, ylabel={توان نسبت به خواسته}]
+    \addplot[sLoss] table[x=t, y=d10, col sep=comma] {data/ch20-r-delay.csv}; \addlegendentry{تأخیر ۱ ثانیه}
+    \addplot[sBESS] table[x=t, y=d5, col sep=comma] {data/ch20-r-delay.csv}; \addlegendentry{تأخیر نیم ثانیه}
+    \addplot[sInk] table[x=t, y=d0, col sep=comma] {data/ch20-r-delay.csv}; \addlegendentry{بدون تأخیر}
+    \node[note, anchor=west] at (axis cs:3.6,1.3) {یک ثانیه: $31\,\%$ فراجهش};
+    \draw[sLimit] (axis cs:0,1) -- (axis cs:25,1);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

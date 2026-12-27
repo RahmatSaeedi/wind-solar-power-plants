@@ -1,0 +1,14 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xlabel={خطای پیش‌بینی (MW)}, ylabel={چگالی}, xmin=-35, xmax=35, ymin=0, ymax=0.056, ytick=\empty, legend columns=3, domain=-35:35, samples=121, legend style={at={(0.5,-0.24)}, anchor=north}]
+
+    \addplot[sWind] {exp(-(x-0.3)^2/(2*10.7^2))/(10.7*2.5066)}; \addlegendentry{\babelsublr{A}}
+    \addplot[sLoss] {exp(-(x-6.6)^2/(2*8.9^2))/(8.9*2.5066)}; \addlegendentry{\babelsublr{B} خام}
+    \addplot[sBESS] {exp(-(x-0.3)^2/(2*8.9^2))/(8.9*2.5066)}; \addlegendentry{\babelsublr{B} اصلاح‌شده}
+    \draw[cInkB, dash pattern=on 2pt off 2pt] (axis cs:0,0) -- (axis cs:0,0.052);
+    \draw[flow] (axis cs:6.6,0.0475) -- (axis cs:0.6,0.0475);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

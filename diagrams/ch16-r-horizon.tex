@@ -1,0 +1,15 @@
+% Chapter 16 (rewrite 2026-12). Numbers: companion/ch16/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=64mm, xmin=0, xmax=25, ymin=272, ymax=284, xtick={1,5,10,15,20,25}, ytick={272,274,...,284},
+      xlabel={شمار سال‌هایی که میانگین می‌گیریم}, ylabel={$P_{90}$ (GWh)}]
+    \addplot[sWind, line width=1.4pt] table[x=n, y=flat, col sep=comma] {data/ch16r-horizon.csv};
+    \addplot[sPV, line width=1.4pt] table[x=n, y=aged, col sep=comma] {data/ch16r-horizon.csv};
+    \draw[sLimit] (axis cs:0,280.44) -- (axis cs:25,280.44);
+    \node[note, text=cInk, anchor=south] at (axis cs:15,280.4) {بیشترین مقدار ممکن، $280.4$};
+    \node[note, text=cInk, anchor=west] at (axis cs:15.5,279.2) {ماژول همیشه نو};
+    \node[note, text=cInk, anchor=east] at (axis cs:16.5,275.3) {ماژول با پیری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

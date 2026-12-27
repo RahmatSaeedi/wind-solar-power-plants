@@ -1,0 +1,15 @@
+% Chapter 33 (rewrite 2026-12): the flight length taken by one blade section. Numbers: companion/ch33/expected/lessons.txt (R blade)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[flow, cWind, line width=1.4pt] (0,3.3) -- (0,0.2); \node[note, text=cInk, anchor=south] at (0,3.35) {راستای پرواز، $v$};
+  \begin{scope}[shift={(3.6,1.8)}, rotate=-24]
+    \draw[draw=cInk, fill=cRule!60, line width=1pt] (0,0) .. controls (0.5,0.45) and (2.2,0.4) .. (4.0,0) .. controls (2.2,-0.15) and (0.5,-0.25) .. (0,0);
+  \end{scope}
+  \draw[cInkB, dashed] (3.6,1.8) -- (8.6,1.8); \draw[cInkB] (5.2,1.8) arc[start angle=0, end angle=-24, radius=1.6]; \node[note, text=cInk] at (5.55,1.42) {$\beta$};
+  \draw[flow, cLoss, line width=1.4pt] (7.6,2.6) -- (5.2,2.6); \node[note, text=cInk, anchor=south] at (6.4,2.7) {چرخش پره، $\omega r$};
+  \draw[<->, cInk] (8.9,1.8) -- (8.9,0.17); \draw[cInkB, dashed] (7.25,0.17) -- (9.0,0.17); \node[note, text=cInk, anchor=west] at (9.0,1.0) {سهم اول: $c\sin\beta$};
+  \draw[<->, cInk] (3.6,-0.35) -- (7.25,-0.35); \draw[cInkB, dashed] (3.6,1.8) -- (3.6,-0.45); \draw[cInkB, dashed] (7.25,0.17) -- (7.25,-0.45); \node[note, text=cInk, anchor=north] at (5.4,-0.4) {پهنای پره در راستای چرخش، $c\cos\beta$};
+  \node[note, text=cInk, anchor=north, text width=100mm, align=center] at (5.4,-1.15) {سهم دوم: راهی که پرنده می‌رود تا همین پهنا از جلوی او بگذرد};
+\end{tikzpicture}}
+\end{document}

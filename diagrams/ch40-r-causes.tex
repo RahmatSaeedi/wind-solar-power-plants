@@ -1,0 +1,19 @@
+% Chapter 40 (rewrite 2026-12) - cause and effect diagram of the weak joints
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\normalsize,
+    h/.style={blk, minimum width=26mm, minimum height=8mm, text width=25mm, font=\normalsize\bfseries}]
+  \node[blkWarn, minimum width=24mm, minimum height=14mm, text width=23mm, font=\normalsize] (e) at (0,0) {مقاومت بالا\\در سه اسکید};
+  \draw[flow, line width=1.1pt] (13.6,0) -- (e.east);
+  \foreach \x/\n/\t in {12.6/a/ابزار, 8.6/b/آدم, 4.6/d/روش}
+    {\node[h] (\n) at (\x,2.6) {\t}; \draw[cInkB, line width=0.8pt] (\n.south) -- (\x-1.3,0);}
+  \foreach \x/\n/\t in {12.6/f/قطعه, 8.6/g/سنجه, 4.6/i/محیط}
+    {\node[h] (\n) at (\x,-2.6) {\t}; \draw[cInkB, line width=0.8pt] (\n.north) -- (\x-1.3,0);}
+  \node[text=cInk, anchor=east] at (11.7,1.45) {آچار \babelsublr{TW-14}};
+  \node[text=cInk, anchor=east] at (7.7,1.45) {جانشین \babelsublr{E3}};
+  \node[text=cInk, anchor=east] at (3.7,1.45) {سطح برس نخورده};
+  \node[text=cInk, anchor=east] at (11.7,-1.45) {کابل‌شو، تسمه};
+  \node[text=cInk, anchor=east] at (7.7,-1.45) {میکرواهم‌سنج};
+  \node[text=cInk, anchor=east] at (3.7,-1.45) {گردوغبار، رطوبت};
+\end{tikzpicture}}
+\end{document}

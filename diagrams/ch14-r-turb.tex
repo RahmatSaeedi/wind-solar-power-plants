@@ -1,0 +1,18 @@
+% Chapter 14 - effective turbulence behind a neighbour at 15 m/s against the design value 0.184; data ch14r-turb.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=60mm, xmin=2, xmax=12, ymin=0.10, ymax=0.28, xtick={2,4,6,8,10,12}, ytick={0.10,0.15,0.20,0.25},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+      xlabel={فاصله از توربین جلویی، چند برابر قطر}, ylabel={شدت تلاطم}]
+    \addplot[sWind, line width=1.4pt] table[x=x, y=eff, col sep=comma] {data/ch14r-turb.csv};
+    \draw[sLimit] (axis cs:2,0.184) -- (axis cs:12,0.184);
+    \draw[sInk, line width=0.8pt, densely dotted] (axis cs:2,0.132) -- (axis cs:12,0.132);
+    \fill[cInk] (axis cs:4.73,0.184) circle (2.2pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:12,0.186) {مقدار طراحی توربین};
+    \node[note, text=cInk, anchor=north east] at (axis cs:12,0.130) {هوای آزاد ساختگاه};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.0,0.238) {پشت همسایه};
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.75,0.186) {$4.7D$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

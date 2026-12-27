@@ -1,0 +1,21 @@
+% Chapter 58 (rewrite 2026-12) - one value, three decision rules (companion/ch58/lessons.py, decision)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=132mm, height=66mm, xmin=62, xmax=70, ymin=0, ymax=0.86, ytick=\empty, xtick={62,63,64,65,66,67,68,69,70},
+      xlabel={افزایش دمای سیم‌پیچ، کلوین}, ylabel={چگالی احتمال مقدار واقعی}]
+    \fill[cPV, opacity=0.14] (axis cs:63.4,0) rectangle (axis cs:66.6,0.60);
+    \addplot[sWind] table[x=x, y=y, col sep=comma] {data/ch58-r-rule.csv};
+    \draw[sLimit] (axis cs:63.4,0) -- (axis cs:63.4,0.62);
+    \draw[sLimit] (axis cs:65,0) -- (axis cs:65,0.62);
+    \draw[sLimit] (axis cs:66.6,0) -- (axis cs:66.6,0.62);
+    \node[note, anchor=south, text width=21mm] at (axis cs:63.4,0.62) {حد پذیرش\\احتیاط خریدار\\$63.4$};
+    \node[note, anchor=south, text width=21mm] at (axis cs:65,0.62) {حد پذیرش\\قاعده ساده\\$65$};
+    \node[note, anchor=south, text width=23mm] at (axis cs:66.6,0.62) {حد پذیرش\\احتیاط فروشنده\\$66.6$};
+    \node[note] at (axis cs:64.2,0.30) {نامعین در فصل ۲};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(66.5,0)};
+    \draw[flow] (axis cs:65.95,0.13) -- (axis cs:66.44,0.02);
+    \node[note, anchor=south] at (axis cs:65.8,0.12) {$66.5$، \babelsublr{T1}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

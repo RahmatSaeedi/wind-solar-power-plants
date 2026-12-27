@@ -1,0 +1,16 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=66mm, xlabel={نرخ تنزیل (درصد در سال)}, ylabel={ارزش فعلی خالص (واحد)},
+      xmin=0, xmax=26, ymin=-25, ymax=55, xtick={0,5,...,25}, ytick={-20,0,20,40}]
+    \addplot[sInk] table[x=r, y=npv, col sep=comma] {data/ch21-r-npvbox.csv};
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0) -- (axis cs:26,0);
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(0,50) (10,13.72) (15.24,0) (20,-10.28)};
+    \node[anchor=south west, text=cInk, font=\footnotesize] at (axis cs:0.4,49) {$+50$ (بدون تنزیل)};
+    \node[anchor=south west, text=cInk, font=\footnotesize] at (axis cs:10,14) {$+13.7$};
+    \node[anchor=south west, text=cInk, font=\footnotesize] at (axis cs:15.3,1.2) {نرخ بازده داخلی: $15.2\,\%$};
+    \node[anchor=north east, text=cInk, font=\footnotesize] at (axis cs:19.8,-10.6) {$-10.3$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

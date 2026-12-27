@@ -1,0 +1,61 @@
+int-1: tc=34.3645, factor=1.39709, i=38.1406, q=5.19551, pipe=0.980585, n=5.29838, hw5=0.827716, hw3=1.49921, hw2=2.81073
+int-2: solids=18559.2, wet=1440, water=693, ice=3960, t=23.6799, t0=29.7045, hours=12.7571, trucks=6.5625, rise=44.4125, core=68.0924
+int-3 14 washes: raw=3279, spare=-879
+int-3 9 washes: raw=2499, spare=-99
+int-3 7 washes: raw=2187, spare=213
+int-3 6 washes: raw=2031, spare=369
+int-3 most: room=1305, washes=8.36538
+step T02 pad: kpa=105.495, z=0.877422
+step T08: d=600, idw=2
+step road: fall=8.61, pct=2.87
+step permit 180, 4 %: supply=2160, balance=-1119
+step permit 180, 8 %: supply=2160, balance=129
+news 240: depth=1.886, level=1203.54, over=0.115996, pipes=244.752
+self rain: ten=92.821, q1=3.892, second=0.694444, dam3=10
+self heat: pct=62.963
+self proctor: rel=96.6281
+self lot: mean=96, s=0.707107, judged=95.6464
+self fck: s3=37.065, s6=32.13
+self agg: dt=6.48174
+self dust: share=20
+self well: s30=1.80132, wash=156, half=49657, month=1283.6
+self brine: x80=5, x95=20, pond8=151.784
+self corridor: fire=180, half=1.4
+self spt: n60=25, mm=21.4
+self slope: f=1.24974
+self mean: phi=30.65
+self rules: pct=68.4899
+self curve: w=4.60608
+self mass: left=-300
+self esal: x90=1.60181, over=1.728
+self stone: h=0.332456
+self pad: kpa=62.7451
+self takeoff: less=155
+self a: loop=24, h=51.1203, depth=7.07107, idw=1.2
+ex11: gsd=2.19091, width=119.886
+ex12: z=12.3744
+ex13: area=314.159, u=6.1638, left=23.8362, e=2.09765, dry=1.66667
+ex14: mm=13.3333
+ex15: steered=3.54192, fixed=15.1669
+ex16: full=7.73511, back=0.277588, total=16025.4, over=11.6026
+ex17: z=0.84768, top=120
+ex18: q=4.0032, n=4.08246, hw5=0.674245, hw3=1.0729
+ex19: build=14.6185, life25=63.9603, t=237.781
+ex20: rest=0.134071, alone=0.261036, v=3.73967
+ex21: rel=94.1463, water=146.062
+ex22: a=35.065, b=34.2425, need=40.7575
+ex23: plain=30.9369, ice30=24.632
+ex24 r 0.2: s=2.30927
+ex24 r 150: s=0.553237
+ex25: raw=1538.46, brine=538.462, mg=5142.86, pond=336.538
+ex26: f=30, spans=11
+ex27: trucks=7.8125, hours=12
+ex28: pump=7568.64, permit=3360
+ex32: per_pipe=152.97
+ex34: half=55545, cap=27000, short=28545, tank=1427.25
+ex38: per_pipe=1.73249, open=5.64506, n=11.2901
+ex39 97 1: passed=99.978, below=2.27501
+ex39 96 2: passed=51.739, below=30.8538
+ex39 95.5 2: passed=30.0545, below=40.1294
+ex39 94.5 1: passed=1.224, below=69.1462
+ex40: slope=0.544983, se=0.336457, z=0.728124, n=30, low=-0.144082, high=1.23405

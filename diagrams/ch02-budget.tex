@@ -1,0 +1,13 @@
+% Chapter 2: adding squares is Pythagoras. Legs 6.00 % (speed) and 0.69 % (density), 6.04 % total.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1.5cm, y=1.5cm]
+  \draw[cInk, line width=1.4pt] (0,0) -- (6,0.69);
+  \draw[cWind, line width=2pt] (0,0) -- (6,0);
+  \draw[cPV, line width=2pt, dash pattern=on 4pt off 2pt] (6,0) -- (6,0.69);
+  \draw[cInkB, line width=0.6pt] (5.88,0) -- (5.88,0.12) -- (6,0.12);
+  \node[text=cInk, anchor=north] at (3,-0.1) {سهم تندی: $6.00\,\%$};
+  \node[text=cInk, anchor=west]  at (6.1,0.34) {سهم چگالی: $0.69\,\%$};
+  \node[text=cInk, anchor=south] at (2.8,0.5) {نتیجه: $6.04\,\%$};
+\end{tikzpicture}}
+\end{document}

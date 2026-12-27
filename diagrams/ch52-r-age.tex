@@ -1,0 +1,14 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=64mm, xmin=1, xmax=12.6, ymin=0, ymax=1.7, xlabel={سن تعویض (سال)}, ylabel={هزینه در سال}]
+    \addplot[sWind, restrict y to domain=0:1.7] table[col sep=comma, x=t, y=wear] {data/ch52-r-age.csv};
+    \addplot[sLoss, restrict y to domain=0:1.7] table[col sep=comma, x=t, y=flat] {data/ch52-r-age.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cWind] coordinates {(3.35,0.461)};
+    \node[note, text=cInk, anchor=north] at (axis cs:3.6,0.42) {کمترین، حدود $3.3$ سال};
+    \node[note, text=cInk, anchor=west] at (axis cs:7.2,0.58) {باتری فرسوده می‌شود، $k=3$};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.2,1.02) {سن بی‌اثر است، $k=1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

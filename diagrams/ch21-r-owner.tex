@@ -1,0 +1,17 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/tables.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=126mm, height=70mm, ybar, bar width=2.7mm, xlabel={سال}, ylabel={میلیون واحد پول، اسمی},
+      xmin=-2, xmax=26, ymin=-34, ymax=25, xtick={-1,5,10,15,20,25}, ytick={-30,-20,-10,0,10,20}]
+    \addplot[draw=none, fill=cBESS!75, bar shift=0pt, restrict y to domain=0:100] table[x=y, y=cash, col sep=comma] {data/ch21-r-owner-s1.csv};
+    \addplot[draw=none, fill=cLoss!70, bar shift=0pt] coordinates {(-1,-19.67) (0,-29.50)};
+    \draw[cInkB, line width=0.6pt] (axis cs:-2,0) -- (axis cs:26,0);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:0.6,-24) {دو سال ساخت: سهام‌داران $49.2$ میلیون می‌پردازند};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:7,6) {سال‌های وام: پس از قسط};
+    \node[anchor=south east, text=cInk, font=\footnotesize] at (axis cs:15.2,9.8) {آزاد شدن اندوخته};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:18.2,19.0) {پس از پایان وام};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:23.4,12.4) {قیمت بازار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=124mm, height=56mm, ybar, bar width=9mm, xmin=0.4, xmax=4.6, ymin=0, ymax=0.4, ytick={0,0.1,0.2,0.3,0.4}, xtick={1,2,3,4}, xticklabels={ترانسفورماتور ولتاژ, مبدل اندازه‌گیری, کارت ورودی, ترکیب}, x tick label style={font=\footnotesize, text=cInk}, ylabel={عدم قطعیت، درصد خوانش}]
+    \addplot[draw=cWind, fill=cWind!35, bar shift=0pt] coordinates {(1,0.289) (2,0.131) (3,0.086)};
+    \addplot[draw=cInk, fill=cInkB!45, bar shift=0pt] coordinates {(4,0.329)};
+    \node[note, text=cInk, anchor=south] at (axis cs:1,0.289) {$0.289$};
+    \node[note, text=cInk, anchor=south] at (axis cs:2,0.131) {$0.131$};
+    \node[note, text=cInk, anchor=south] at (axis cs:3,0.086) {$0.086$};
+    \node[note, text=cInk, anchor=south] at (axis cs:4,0.329) {$0.329$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

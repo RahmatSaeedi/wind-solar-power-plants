@@ -1,0 +1,13 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, note/.append style={font=\small}]
+  \draw[cInkB, line width=1pt] (0,0)--(13.2,0);
+  \foreach \m in {12,16,20,24,28,32,36,40,44} {\draw[cInkB] ({(\m-12)*0.4},0.08)--({(\m-12)*0.4},-0.08); \node[note, text=cInk, anchor=north] at ({(\m-12)*0.4},-0.1) {$\m$};}
+  \node[note, text=cInk, anchor=north] at (6.4,-0.65) {ماه برنامه};
+  \draw[cWind, fill=cWind!18] (1.6,1.1) rectangle (11.2,1.8); \node[note, text=cInk] at (6.4,1.45) {ساخت ترانسفورماتور: $24$ ماه};
+  \draw[cPV, fill=cPV!18] (6.4,2.2) rectangle (11.2,2.9); \node[note, text=cInk] at (8.8,2.55) {ساخت پست: $12$ ماه};
+  \draw[cInkB, densely dotted] (1.6,0)--(1.6,3.3) (6.4,0)--(6.4,3.3) (11.2,0)--(11.2,3.3);
+  \node[note, text=cInk, anchor=south] at (1.6,3.3) {سفارش}; \node[note, text=cInk, anchor=south] at (6.4,3.3) {نهایی شدن تأمین مالی}; \node[note, text=cInk, anchor=south] at (11.2,3.3) {نیاز در پست};
+\end{tikzpicture}}
+\end{document}

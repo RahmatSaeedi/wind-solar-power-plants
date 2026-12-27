@@ -1,0 +1,209 @@
+year: expected=295.141, measured=290.587, ratio=0.984569, gap=4.5542
+feeders: exp_w=193.136, w=190.293, exp_pv=108.358, pv=106.7, rw=0.985276, rpv=0.984699
+october hides: exp=294.711, ratio=0.986004, hidden=0.429317
+solar: h_sensor=2141.9, h_true=2150.29, yf=1776.56, pr=0.829429, cf_ac=0.243607, cf_dc=0.202803, cf_wind=0.362048
+solar, october repaired: h=2150.66, pr=0.826052
+month Jan: exp=21.7901, net=21.4272, r=0.983345, rw=0.983308, rpv=0.987384, pr=0.876285, pr2=0.874157, pr_model=0.887136, pr25=0.869505, tcell=22.7722, H=118.811, Epv=6252.97
+month Feb: exp=25.0933, net=25.2223, r=1.00514, rw=1.0075, rpv=0.997508, pr=0.879344, pr2=0.880278, pr_model=0.88153, pr25=0.879668, tcell=25.1051, H=137.509, Epv=7262.3
+month Mar: exp=27.7261, net=27.6958, r=0.998907, rw=1.00383, rpv=0.987786, pr=0.848881, pr2=0.848128, pr_model=0.859202, pr25=0.866573, tcell=30.8329, H=198.817, Epv=10136.5
+month Apr: exp=24.4376, net=24.3563, r=0.996673, rw=1.02889, rpv=0.951529, pr=0.795462, pr2=0.795498, pr_model=0.837121, pr25=0.828665, tcell=36.4478, H=206.521, Epv=9866.63
+month May: exp=30.9254, net=30.4414, r=0.984349, rw=0.975934, rpv=0.9971, pr=0.820193, pr2=0.817888, pr_model=0.821253, pr25=0.874624, tcell=42.7811, H=209.339, Epv=10312.2
+month Jun: exp=18.9185, net=18.0308, r=0.953075, rw=0.941929, rpv=0.964608, pr=0.779571, pr2=0.781233, pr_model=0.809094, pr25=0.855076, tcell=50.2292, H=231.852, Epv=10855.5
+month Jul: exp=26.0174, net=25.5776, r=0.983094, rw=0.976205, rpv=0.991923, pr=0.800925, pr2=0.800747, pr_model=0.806858, pr25=0.880248, tcell=50.7468, H=238.15, Epv=11455.9
+month Aug: exp=19.4894, net=19.2346, r=0.986926, rw=0.998852, rpv=0.989734, pr=0.796813, pr2=0.796706, pr_model=0.805808, pr25=0.87279, tcell=49.8714, H=200.056, Epv=9574.01
+month Sep: exp=29.356, net=29.5331, r=1.00603, rw=1.01168, rpv=0.992112, pr=0.822851, pr2=0.822354, pr_model=0.829667, pr25=0.871091, tcell=40.8225, H=188.906, Epv=9335.8
+month Oct: exp=22.8076, net=21.8472, r=0.957893, rw=0.936496, rpv=0.990233, pr=0.884166, pr2=0.843952, pr_model=0.85187, pr25=0.922893, tcell=36.9894, H=176.056, Epv=9349.1
+month Nov: exp=18.8679, net=18.161, r=0.962536, rw=0.949665, rpv=0.989654, pr=0.861786, pr2=0.861671, pr_model=0.870459, pr25=0.875703, tcell=29.5404, H=137.742, Epv=7129.39
+month Dec: exp=29.7114, net=29.0592, r=0.97805, rw=0.975714, rpv=0.986623, pr=0.877036, pr2=0.876669, pr_model=0.888517, pr25=0.864145, tcell=20.7379, H=98.1454, Epv=5169.79
+one-year line: slope_raw=-19.224, slope_jan_jul=-0.131528, slope_year=1.06963, slope_jul_dec=-2.1342
+close: soil=0.34473, b04=0.367602, b07=0.338484, t07=0.244166, cap80=0.124827, cap100=0.204277, model_cap=0.226888, wind_out=3.9, wind_allow=3.74066, elec=5.5932, elec_model=3.29264, own=3.48, own_model=2.34347, cable=0.565334, unit_w=1.87483, pv_part=1.05053, main=1.34214, line=0.760374, grid=0.49451, pv_noise=-0.104718, pv_back=0.555202
+bridge: soil=0.34473, b04=0.367602, t07=0.244166, cap=0.102216, stops=-0.0573837, loss=2.30056, own=1.13653, noise=0.104718, sum=4.54314, gap=4.5542, rest=0.0110621, model_part=0.754707, corrected=291.704, ratio=0.99617
+T12 October: hours=456.093, mean=1.98837, mwh=906.881, share=0.0655733
+T12 November: hours=424.152, mean=1.7105, mwh=725.514, share=0.0601771
+T12 line: mwh=1632.39, model=1632.39, others=1673.95
+stops Jan: hours=77.3364, forced=0.112604, service=0, share=0.00706019, drawn=-0.0156201
+stops Feb: hours=0, forced=0, service=0, share=0, drawn=0.00124942
+stops Mar: hours=44.9333, forced=0.0913965, service=0, share=0.0049712, drawn=0.00186675
+stops Apr: hours=7.57134, forced=0.00150664, service=0, share=9.91378e-05, drawn=0.0219018
+stops May: hours=37.2363, forced=0.0393957, service=0, share=0.00187487, drawn=-0.0287531
+stops Jun: hours=167.058, forced=0.199861, service=0.593649, share=0.0925493, drawn=0.0317124
+stops Jul: hours=367.816, forced=0.488761, service=0, share=0.0317291, drawn=0.00470326
+stops Aug: hours=90.0035, forced=0.0997194, service=0, share=0.00950213, drawn=0.00589918
+stops Sep: hours=11.1693, forced=0.0198295, service=0, share=0.000932882, drawn=0.00818512
+stops Oct: hours=461.609, forced=0.906946, service=0, share=0.0644727, drawn=-0.00218256
+stops Nov: hours=424.152, forced=0.725514, service=0, share=0.0587054, drawn=0.00559419
+stops Dec: hours=184.341, forced=0.620815, service=0, share=0.0243948, drawn=-0.0045359
+T04 long stop: start=28 Jun, hours=311.999, system=generator
+April line: exp=10383.2, ref=0.991174, healthy=10291.6, got=9866.63, lost=421.695, mean=-0.0404748, weighted=-0.0409746
+B07 line: nine=3019.2, one=335.467
+cap line: order=122.558, contract=206.546, model=226.888, line=102.216
+line loss: gwh=2.30845, ku=161.592
+line own: gwh=1.13653, ku=79.5568
+line soil: gwh=0.421695, ku=29.5186
+line b04: gwh=0.357385, ku=25.0169
+line t07: gwh=0.229637, ku=16.0746
+line cap: gwh=0.102216, ku=7.15514
+line stops: gwh=-0.0604005, ku=-4.22804
+balance by hand: stops=4.23546, forced=3.30635, service=0.593649, b07=0.335467, allow=4.29586, allow_w=3.74066, allow_pv=0.555202, sum=4.49551, gap=4.5542, rest=0.0586906, known=3.44498, share=0.75644
+curve measured at 33 kV: omitted=1.58653, corrected=293.554, ratio=0.989891
+curve measured at tower foot: omitted=3.44498, corrected=291.696, ratio=0.996197
+curve measured at converter: omitted=4.63653, corrected=290.504, ratio=1.00028
+noise of a year: wind=0.00340798, pv=0.000989964, wind_gwh=0.658206, pv_gwh=0.10727, gwh=0.666889, ratio=0.00225956, sensor=1.95044
+noise of a month: wind=0.0122283, wind_max=0.0145752, pv=0.0032466
+cap: hours=40, binding=12, possible=2827.94, delivered=2703.11, lost=124.827, u=8737.87, model=2836.99, lost_model=129.346, days=16Aug 19Aug 20Aug 25Aug, aug=19234.6, aug_exp=19489.4, r_plain=0.986926, r_back=0.993331
+cap split: above100=2.26829, hours100=2, order=122.558
+cap hour: possible=102.248, hour=12, date=16 Aug
+gap: complete=0.83871, true=0.820193, energy_gone=0.693829, same_hours=0.822685, sun_gone=0.972517, e_m=10312.2, e_ok=8723.46, h_m=209.339, h_ok=176.551
+offset: night_hours=4191, kwh=16.764, share=0.0163593, night_share=0.00782668
+dark days: n=36, worst=-0.0637429, worst_day=14 Apr, energy=0.0188433
+residual: ref=0.991174, sd=0.0128193, first=96, date=07 Apr, april_last=-0.0708, april_mean=-0.0404748
+single day below -4 %: days=24, list=15Apr 16Apr 17Apr 18Apr 19Apr 20Apr 21Apr 22Apr 24Apr 25Apr 26Apr 27Apr 28Apr 29Apr
+hand: d90=-1.00251, d91=0.338885, d92=0.247867, d93=-0.46828, d94=-2.04342, d95=-3.59247, d96=-2.92358, s89=2.58207, s90=2.58458, s91=1.2457, s92=0, s93=0, s94=1.04342, s95=3.63588, s96=5.55947
+after April: restart_first=160, date=10 Jun
+october, dark days as zero: mean=0.0754979, dark=2
+october: mean=0.08438, pr_jump=0.0869565
+october on the second sensor: mean=-0.00452309
+two sensors: before=0.999621, during=0.918329, after=0.999927, sd=0.00703518
+rule single 3 %: between=104.645, censored=0, per_year=3.48799, d2=5.56475, d3=2.3915, d5=1.0815, d10=1, q90_2=12, q90_5=1
+rule single 4 %: between=980.634, censored=0.000666667, per_year=0.372208, d2=18.7692, d3=5.56475, d5=1.3805, d10=1, q90_2=42, q90_5=2
+rule cusum: between=237.303, censored=0, per_year=1.53812, d2=6.26475, d3=3.40175, d5=1.8725, d10=1.001, q90_2=11, q90_5=2
+rule cusum high: between=1312.56, censored=0.008, per_year=0.278083, d2=9.267, d3=4.9335, d5=2.59725, d10=1.2295, q90_2=16, q90_5=3
+rule ewma: between=1375.82, censored=0.0133333, per_year=0.265296, d2=9.5505, d3=4.90125, d5=2.53025, d10=1.17275, q90_2=17, q90_5=3
+false alarms, correlation 0.0: single=0.369116, cusum8=0.0635526, cusum5=0.203042, ewma=0.065289
+false alarms, correlation 0.7: single=0.307588, cusum8=1.7501, cusum5=3.7904, ewma=1.4604
+drop: mwh_day=8.90614, u_day=623.43
+threshold 1.00 %: false=80.6205, delay=1.06606, checks=40.3103, missed=3.98769, total=44.298
+threshold 1.25 %: false=61.3714, delay=1.09785, checks=30.6857, missed=4.10658, total=34.7923
+threshold 1.50 %: false=45.3628, delay=1.14192, checks=22.6814, missed=4.27144, total=26.9528
+threshold 1.75 %: false=32.5312, delay=1.20213, checks=16.2656, missed=4.49665, total=20.7622
+threshold 2.00 %: false=22.6183, delay=1.2835, checks=11.3091, missed=4.80102, total=16.1102
+threshold 2.25 %: false=15.2375, delay=1.39275, checks=7.61873, missed=5.20969, total=12.8284
+threshold 2.50 %: false=9.94085, delay=1.53908, checks=4.97042, missed=5.75705, total=10.7275
+threshold 2.75 %: false=6.27749, delay=1.73536, checks=3.13874, missed=6.49125, total=9.62999
+threshold 3.00 %: false=3.83547, delay=2, checks=1.91773, missed=7.48116, total=9.39889
+threshold 3.25 %: false=2.26653, delay=2.35988, checks=1.13326, missed=8.82731, total=9.96057
+threshold 3.50 %: false=1.29501, delay=2.85501, checks=0.647505, missed=10.6794, total=11.3269
+threshold 3.75 %: false=0.715203, delay=3.54615, checks=0.357602, missed=13.2647, total=13.6223
+threshold 4.00 %: false=0.381697, delay=4.52738, checks=0.190849, missed=16.935, total=17.1259
+threshold 4.25 %: false=0.196809, delay=5.9474, checks=0.0984043, missed=22.2467, total=22.3451
+threshold 4.50 %: false=0.0980203, delay=8.04624, checks=0.0490101, missed=30.0976, total=30.1466
+threshold 4.75 %: false=0.0471473, delay=11.22, checks=0.0235736, missed=41.9693, total=41.9929
+threshold 5.00 %: false=0.0218975, delay=16.1374, checks=0.0109488, missed=60.3632, total=60.3741
+threshold 5.25 %: false=0.00981903, delay=23.9541, checks=0.00490952, missed=89.6023, total=89.6072
+threshold 5.50 %: false=0.00425031, delay=36.7172, checks=0.00212515, missed=137.344, total=137.346
+threshold 5.75 %: false=0.00177582, delay=58.1443, checks=0.000887909, missed=217.493, total=217.494
+threshold 6.00 %: false=0.000716072, delay=95.1644, checks=0.000358036, missed=355.97, total=355.97
+one test: p2=0.0227501, p3=0.0013499, a_day2=4.77753, a_day3=0.283479, year3=103.47, any3=0.246985, bonf=-3.90241
+boxes z<-3 one day: false_year=101.267, delay=10.8801, d90=25, never=0
+boxes z<-2 three days: false_year=0.85, delay=30.1864, d90=66, never=0
+boxes cusum: false_year=0.15, delay=8.72633, d90=13, never=0
+blocks: B01=1788, B02=1797, B03=1796, B04=1727, B05=1785, B06=1784, B07=1736, B08=1787, B09=1793, B10=1774, med=1786.09, mad=8.31351
+block z: B01=0.122512, B02=0.891396, B03=0.813074, B04=-4.82772, B05=-0.0701582, B06=-0.20323, B07=-4.0985, B08=0.0701582, B09=0.535907, B10=-0.968858
+block classic: mean=1776.56, sd=24.9469, z4=-2.00307, z7=-1.64278
+B04 loss: pct=3.33155, mwh=357.385, u=25016.9
+T07 bin 3-5: n=819, ratio=0.951025, mwh=177.35, lost=8.68573
+T07 bin 5-6: n=458, ratio=0.951628, mwh=288.341, lost=13.9476
+T07 bin 6-7: n=484, ratio=0.952477, mwh=529.114, lost=25.1449
+T07 bin 7-8: n=440, ratio=0.950246, mwh=750.692, lost=37.3495
+T07 bin 8-9: n=332, ratio=0.951272, mwh=835.822, lost=40.7279
+T07 bin 9-10: n=328, ratio=0.953789, mwh=1109.3, lost=51.2617
+T07 bin 10-11: n=268, ratio=0.963335, mwh=1157.26, lost=42.4312
+T07 bin 11-25: n=657, ratio=0.996885, mwh=3238.01, lost=10.088
+T07 half year: ratio=0.971597, peers=8087.29, lost=229.637, plant_share=0.00239396
+queue loose: flags=40, true=3.2, ppv=0.08, hours=10, min_per_true=187.5
+queue middle: flags=12, true=3, ppv=0.25, hours=3, min_per_true=60
+queue tight: flags=4, true=2.4, ppv=0.6, hours=1, min_per_true=25
+queue very tight: flags=1, true=0.9, ppv=0.9, hours=0.25, min_per_true=16.6667
+monitoring: caught=1.92, value=336, visits=18, net=318
+PR uncertainty: u=2.06882, pr=0.826052, k1=0.0170895, k2=0.034179, sensor_share=0.757009
+PR limit 0.8: z=1.52446, p_below=0.0636971
+PR limit 0.82: z=0.354149, p_below=0.361614
+two months: u=0.707107
+soil step: before=-0.0618418, after=0.00878168, step=0.0752788, true=0.0634373, se=0.0106885
+soil slope: fit=-0.230111, true=0.21, lost=-0.00230111
+trend 2 y: half=0.977976, formula=0.697914, wrong_sign=0.203167, up_to=0.477498, low=-1.46715
+trend 3 y: half=0.569197, formula=0.379896, wrong_sign=0.0736667, up_to=0.0659509, low=-1.06218
+trend 4 y: half=0.366658, formula=0.24675, wrong_sign=0.0146667, up_to=-0.130322, low=-0.867074
+trend 5 y: half=0.271608, formula=0.17656, wrong_sign=0.00116667, up_to=-0.227495, low=-0.770843
+trend 6 y: half=0.204397, formula=0.134314, wrong_sign=0.000166667, up_to=-0.303785, low=-0.709977
+trend 8 y: half=0.131699, formula=0.0872393, wrong_sign=0, up_to=-0.367399, low=-0.636361
+trend 10 y: half=0.094877, formula=0.0624234, wrong_sign=0, up_to=-0.405344, low=-0.594441
+baseline trap: apr=0.951529, may=0.9971, may_after=1.04789, soil_hidden=0.0457042
+log: n=30, hours=1873.23, av=0.98218, mean=62.4409, turbines=11, longest=880.245
+raw: rows=35, hours=1921.1, av=0.981725, open=3
+clean: events=27, hours=1836.64, av=0.982528, lost_hours=36.5858, mean=68.0237
+system blade: n=1, hours=880.245, share_n=0.0333333, share_h=0.469908, wait=715.428
+system generator: n=1, hours=311.999, share_n=0.0333333, share_h=0.166557, wait=241.665
+system converter: n=5, hours=251.469, share_n=0.166667, share_h=0.134244, wait=144.571
+system control: n=12, hours=147.775, share_n=0.4, share_h=0.078888, wait=91.8754
+system pitch: n=6, hours=139.376, share_n=0.2, share_h=0.0744043, wait=112.698
+system yaw: n=2, hours=78.196, share_n=0.0666667, share_h=0.041744, wait=49.218
+system hydraulic: n=3, hours=64.1666, share_n=0.1, share_h=0.0342546, wait=46.0954
+waiting: wait=1401.55, repair=471.676, share=0.748201, half_wait=0.988847, half_repair=0.984424, half_count=0.99109
+definitions: all=0.976701, no_service=0.982082, no_service_wait=0.995427, hours_all=2449.23
+big one: turbine=12, start=12 Oct, hours=880.245, system=blade, av_t=0.899515, without=0.990554
+energy: lost=3306.35, possible=196877, av_e=0.983206, mean_out=1.76505, mean_year=1.87288, service=610.994, service_mw=1.06075
+big one energy: mwh=1632.39, u=114268
+window: h50_month=0.932796, h50_year=0.994292, farm_month=0.9944
+shared: rows=34, hours=1913.23, av=0.9818, mttr=56.2714
+concurrent: all=0.986559, grid_first=0.990553, fault_only_three=0.990591
+48 h in March: total=1532.1, low=12.9957, high=178.459, e_low=0.991518, e_high=0.88352, t=0.935484
+fan A: f=6, h=128947, rate=4.65307, lo=2.02642, hi=9.18391
+fan B: f=1, h=42048, rate=2.37823, lo=0.121987, hi=11.282
+fan ratio: calendar=3, operating=1.95652
+fan chance: share=0.754098, p=0.455213
+censored: naive=9650, total=178760, mtbf=44690, factor=4.63109, lo=19529.1, hi=130833, next_year=2.3522, survive=0.675681, exp_naive=10.047
+count 0: lo=0, hi=2.30259
+count 1: lo=0.0512933, hi=4.74386
+count 4: lo=1.36632, hi=9.15352
+count 10: lo=5.42541, hi=16.9622
+count 26: lo=18.2185, hi=36.0766
+lot L1: f=3, rate=1.80245, lo=0.491283, hi=4.65853
+lot L2: f=11, rate=6.60899, lo=3.70645, hi=10.9394
+lot L3: f=2, rate=1.60218, lo=0.284676, hi=5.04349
+lots chance: p_l2=0.00861426, any_lot=0.03073
+weibull: failed=20, k=2.89407, c=56180, k_lo=2.018, k_hi=3.98, mtbf=84427.4, first=15603.3
+share 10000: weibull=0.0067482, constant=0.111699, true=0.0112762
+share 20000: weibull=0.049088, constant=0.210922, true=0.0621357
+share 30000: weibull=0.150183, constant=0.299061, true=0.162033
+share 50000: weibull=0.510179, constant=0.446905, true=0.469501
+share 60000: weibull=0.701717, constant=0.508685, true=0.632121
+share 80000: weibull=0.938048, constant=0.612314, true=0.871625
+rate 10000: weibull=1.9596, constant=11.8445, next_year=0.0344445, next_const=0.0985564
+rate 30000: weibull=15.6988, constant=11.8445, next_year=0.163758, next_const=0.0985564
+rate 50000: weibull=41.3109, constant=11.8445, next_year=0.346262, next_const=0.0985564
+growth: beta=0.375791, half1=9, half2=2, lo=0.210751, hi=0.579477
+fleet years: hours_turbine=168, mean=0.980829, median=0.984713, sd=0.0137267, p10=0.962809, p90=0.993605, ours=0.417565
+guarantee 98.5: missed=0.510155, five=0.71685, common=0.49939, common5=0.641075
+guarantee 98.0: missed=0.356815, five=0.389175, common=0.36045, common5=0.39855
+guarantee 97.5: missed=0.247035, five=0.1699, common=0.257965, common5=0.2207
+guarantee 97.0: missed=0.17061, five=0.063975, common=0.184215, common5=0.11155
+guarantee 96.5: missed=0.117585, five=0.02185, common=0.12997, common5=0.05265
+double: mean=0.96166, pass_97=0.399915, pass_975=0.27489
+forecast: rmse=10.72, bias=0.230714, mae=7.26953, base=26.0964, skill=0.589215, n=2928
+forecast by month: Sep=9.72345, Oct=9.62761, Nov=11.9547, Dec=11.3916
+missing: hours=144, share=0.0491803, got=10.0913, all=11.4706, those=26.581, full=10.72, base_got=26.0711, skill_got=0.61293
+drift: sd_month=0.999242, max_quiet=2.0772, before=0.273325, after=2.29543, nov=3.77735, dec=6.10948, lost_mean=3.84701, dec_wind=33.7082, rmse_before=9.72345, rmse_after=11.7964, rmse_fixed=9.30383
+same months: rmse_healthy=11.0255, cov=0.780344, low=0.115942, high=0.103714
+bias over wind: oct=0.123485, nov=0.225583, dec=0.181246, w10=18.5888, w11=16.7449, w12=33.7082
+December, lead 1: rmse=8.48068, base=7.76281, skill=-0.0924745, ramps=84, hit=62, alarms=93, right=59
+December, lead 6: rmse=9.60953, base=18.7728, skill=0.488114, ramps=84, hit=54, alarms=98, right=54
+December, lead 24: rmse=11.3916, base=25.4309, skill=0.552055, ramps=84, hit=60, alarms=111, right=60
+quiet months: Jan=2.0772, Feb=-0.742763, Mar=-0.283936, Apr=0.54838, May=-1.43166, Jun=1.49154, Jul=0.160757, Aug=-0.213241, Sep=0.273325, Oct=-0.802698, Nov=0.98654, Dec=0.491444
+coverage: before=0.786885, after=0.766304, low_before=0.11168, low_after=0.17663, high_after=0.0570652
+trap: raw_fit=10.6453, raw_new=10.7464, cor_fit=10.213, cor_new=11.2282, per_number=15.25
+supplier A: rmse=8.41142, bias=3.28155, cost=844.556, corrected=681.309, rmse_c=7.75653, best=590.317, shift=-6.04878, learned=2.85703
+supplier B: rmse=9.20807, bias=-1.67442, cost=730.458, corrected=837.798, rmse_c=9.15389, best=725.316, shift=-0.231263, learned=-3.01936
+settle: t98=6.65924, err_first10=1.02321, rms_first10=1.7685
+call: t90=4.08414, t95=5.19317, rms=0.589501
+clock 0 s: t90=4.08414, rms=0.721988, energy=96.5825
+clock 2 s: t90=6.08414, rms=1.16387, energy=93.2491
+clock 4 s: t90=8.08414, rms=1.47917, energy=89.9158
+clock 6 s: t90=10.0841, rms=1.73818, energy=86.5825
+clock 8 s: t90=12.0841, rms=1.96331, energy=83.2491
+energy 9.4: can=5.0058, share=1, minutes=60
+energy 7.0: can=2.781, share=0.5562, minutes=33.372
+energy 5.0: can=0.927, share=0.1854, minutes=11.124
+recovery: grid=5.81849, at20=17.4555, at5=69.8219
+month gap 2.0: duty=120, ok=116.4, counted_out=0.986441, counted_bad=0.97, counted_good=0.986667
+month gap 5.0: duty=120, ok=113.4, counted_out=0.986087, counted_bad=0.945, counted_good=0.986667

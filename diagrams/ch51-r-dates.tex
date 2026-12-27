@@ -1,0 +1,11 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, ybar, bar width=6mm, xlabel={روز بازه}, ylabel={انرژی شش ساعت (MWh)}, xmin=0.4, xmax=5.6, xtick={1,...,5}, ymin=0, ymax=290, legend columns=2, nodes near coords, nodes near coords style={font=\scriptsize, text=cInk}, legend style={at={(0.5,-0.24)}, anchor=north}]
+
+    \addplot[draw=cWind, fill=cWind!35] table[col sep=comma, x=d, y=fc] {data/ch51-r-dates.csv}; \addlegendentry{پیش‌بینی}
+    \addplot[draw=cInk, fill=cInkB!55] table[col sep=comma, x=d, y=real] {data/ch51-r-dates.csv}; \addlegendentry{واقعیت}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,112 @@
+[rounding]
+exact start False, late False, promise in None: alarms=77 charge=59
+    charge_at_14=28 discharge=18 rev=14249 lost=0 per_mwh=0
+exact start False, late False, promise in controller: alarms=1147 charge=391
+    charge_at_14=356 discharge=756 rev=14191 lost=57.948 per_mwh=7.9381
+exact start False, late False, promise in plan: alarms=104 charge=70
+    charge_at_14=35 discharge=34 rev=14192 lost=57.705 per_mwh=7.9047
+exact start True, late False, promise in None: alarms=77 charge=59
+    charge_at_14=28 discharge=18 rev=14249 lost=0 per_mwh=0
+exact start True, late False, promise in controller: alarms=1100 charge=61
+    charge_at_14=28 discharge=1039 rev=14194 lost=55.606 per_mwh=7.6172
+exact start True, late False, promise in plan: alarms=93 charge=62
+    charge_at_14=31 discharge=31 rev=14197 lost=51.989 per_mwh=7.1218
+exact start True, late True, promise in None: alarms=84 charge=69
+    charge_at_14=22 discharge=15 rev=14245 lost=0 per_mwh=0
+exact start True, late True, promise in controller: alarms=805 charge=67
+    charge_at_14=22 discharge=738 rev=14189 lost=56.099 per_mwh=7.6848
+exact start True, late True, promise in plan: alarms=92 charge=64
+    charge_at_14=21 discharge=28 rev=14194 lost=51.134 per_mwh=7.0047
+missing room: mwh=0.39164 mw=0.42231
+alarms with the true production in the plan: all=41 discharge=0
+day 73, plan from forecast, surplus free False: h10_14=-1.1 -1.1 -1.1 -19.4
+    -11.9
+day 73, plan from forecast, surplus free True: h10_14=-0.0 -0.0 -2.2 -15.1
+    -17.3
+day 73, plan from true, surplus free False: h10_14=-1.1 -1.1 -1.1 -19.4 -11.9
+day 73, plan from true, surplus free True: h10_14=-0.0 -0.0 -0.0 -16.2 -18.3
+[surplus]
+surplus free False, forecast day: added=468.82 notice_worth=0 curt_told=389.89
+    curt_not=389.89
+surplus free False, forecast true: added=471.24 notice_worth=0
+    curt_told=389.89 curt_not=389.89
+surplus free True, forecast day: added=469.68 notice_worth=1.2574
+    curt_told=356.95 curt_not=396.25
+surplus free True, forecast true: added=472.63 notice_worth=1.8782
+    curt_told=346.6 curt_not=405.07
+[evidence]
+outages start at: hours=10 20 1 7 19 18
+calls start at: hours=21 21 18 20 21 19 20 18 18 20 21 19 20 21 19
+calls only: ready=1455 of=1460 answered=15
+outages only: ready=1455 of=1460 answered=0
+both: ready=1448 of=1460 answered=15
+all six at 18 h: ready=1448 of=1460 answered=0
+[delta]
+delta: lost_ku=445.75 hours=1019 lost_ku_ready=399.28 mwh=5692.6
+    per_mwh=78.367 per_mwh_all=87.487
+[deviations]
+deviations, same caps and wear: saved=387.87 value=-86.831 wear=93.185
+    net=207.85
+shifting: added=468.82 wear=107.8 net=361.03
+[island]
+battery's own load, kW: mild=14.8 peak=227.2 july=93.406
+80 kW and battery: worst24_mwh=5.358 mean_kw=223.25 floors=9.8 9.3 7.5 6.6 6.8
+    7.2 7.5 7.1 6.7 6.7 7.0 9.5
+  none: lost=0 meets_pct=36.712 least=4 most=4
+  11.8 all year: lost=111.96 meets_pct=100 least=11.764 most=11.764
+  11.8 in winter: lost=27.96 meets_pct=52.648 least=4 most=11.764
+  by month: lost=53.009 meets_pct=100 least=6.6359 most=9.7777
+  by month, +20 % and 30 kW: lost=73.991 meets_pct=100 least=7.9394 most=11.71
+battery only: worst24_mwh=3.438 mean_kw=143.25 floors=7.7 7.2 5.5 4.6 4.8 5.1
+    5.4 5.1 4.6 4.6 5.0 7.5
+  none: lost=0 meets_pct=40.285 least=4 most=4
+  11.8 all year: lost=111.96 meets_pct=100 least=11.764 most=11.764
+  11.8 in winter: lost=27.96 meets_pct=55.753 least=4 most=11.764
+  by month: lost=23.565 meets_pct=100 least=4.5655 most=7.7073
+  by month, +20 % and 30 kW: lost=39.006 meets_pct=100 least=5.455 most=9.2251
+mix with REQ-S01: lost=75.482
+no floor, 87 kW: h24=0.37032 empty=0.58893
+no floor, 300 kW: h24=0.33664 empty=0.58893
+87 kW for 24 h: load=2.088 battery=2.2515 floor=6.2515 h_from_floor=57.471
+    h_full=341.1
+123 kW for 24 h: load=2.952 battery=3.1832 floor=7.1832 h_from_floor=40.65
+    h_full=241.26
+200 kW for 24 h: load=4.8 battery=5.176 floor=9.176 h_from_floor=25
+    h_full=148.38
+220 kW for 24 h: load=5.28 battery=5.6936 floor=9.6936 h_from_floor=22.727
+    h_full=134.89
+300 kW for 24 h: load=7.2 battery=7.764 floor=11.764 h_from_floor=16.667
+    h_full=98.919
+765 kW for 24 h: load=18.36 battery=19.798 floor=23.798 h_from_floor=6.5359
+    h_full=38.792
+critical load in the heat, kW: hour=169.88 week=123.27
+170 kW from the service floor: h=29.412 h765=6.5359 h123=40.65
+[transformers]
+worst mix, battery even: mva=60.571 mw=56.42 wind=60
+worst mix, battery all on one half: mva=69.98 mw=66.42 wind=60
+this year, even split: worst_mva=57.054
+one transformer at 63 MVA, pf 0.95 at the POC: mw=56.89
+[voltage]
+900 MVA, X/R 6, 0.02: x=0.1096 v=0.010503 q=8.6651
+900 MVA, X/R 6, 0.03: x=0.1096 v=0.015755 q=12.998
+300 MVA, X/R 2, 100 MW: r=0.14907 x=0.29814 rise=14.907 q33=9.8387
+    factor=0.89443 q_to_cancel=50 p_at_3pc=86.125
+[recovery]
+refill at 5 MW, minutes: full=23.442 flat=16.633
+after a call at 19 h: floor=9.3916 back=21.163 minutes=69.767
+[promise_day]
+day 73, promise False: h18_23=19.5 9.3 0.9 0.0 0.0 0.0 evening=29.676 later=0
+    value=61.567 left_at_22=4 alarms=2
+day 73, promise True: h18_23=7.4 9.3 0.9 6.5 4.6 0.9 evening=24.111
+    later=5.5642 value=61.164 left_at_22=10 alarms=2
+[evening]
+alarm hours of a day: most=[((14, 20, 21), 109), ((14, 18, 20), 80), ((14, 19,
+    20), 37), ((14, 18, 21), 32), ((14, 18, 20, 21), 24)]
+evening of the figure: day=69
+  hour 17: plan=-0 done=0 left=36 alarm=0
+  hour 18: plan=18.547 done=15 left=19.825 alarm=1
+  hour 19: plan=10.201 done=9.6756 left=9.3916 alarm=1
+  hour 20: plan=0.92736 done=0 left=9.3916 alarm=1
+  hour 21: plan=-0 done=0 left=9.3916 alarm=0
+  hour 22: plan=-0 done=0 left=9.3916 alarm=0
+  hour 23: plan=-0 done=0 left=9.3916 alarm=0

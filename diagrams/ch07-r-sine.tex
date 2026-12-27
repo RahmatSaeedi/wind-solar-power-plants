@@ -1,0 +1,21 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=72mm, xlabel={زمان (ms)}, ylabel={ولتاژ (V)، جریان ($\times 0.1\,\text{A}$)},
+      xmin=0, xmax=42, ymin=-400, ymax=460, xtick={0,5,...,40}, ytick={-300,-200,-100,0,100,200,300}]
+    \addplot[cInkB, line width=0.6pt, domain=0:41, samples=2] {0};
+    \addplot[sWind, domain=0:40, samples=160] {325.3*sin(18*x)};
+    \addplot[sPV, domain=0:40, samples=160] {200*sin(18*x-30)};
+    \draw[dimline] (axis cs:5,0) -- (axis cs:5,325.3);
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:5.3,352) {$V_\text{m}=325\,\text{V}$};
+    \draw[dimline] (axis cs:5,395) -- (axis cs:25,395);
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:15,395) {دوره $T_1=20\,\text{ms}$};
+    \draw[cMuted, line width=0.4pt] (axis cs:5,325) -- (axis cs:5,410) (axis cs:25,325) -- (axis cs:25,410);
+    \draw[cMuted, line width=0.4pt] (axis cs:20,0) -- (axis cs:20,-355) (axis cs:21.667,0) -- (axis cs:21.667,-355);
+    \node[text=cInk, anchor=north, font=\footnotesize] at (axis cs:21,-340) {$1.67\,\text{ms}\;(30^\circ)$};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:27.3,290) {ولتاژ};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:30.6,130) {جریان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

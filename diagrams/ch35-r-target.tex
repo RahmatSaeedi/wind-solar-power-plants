@@ -1,0 +1,13 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xmin=0, xmax=8, ymin=50, ymax=106, xlabel={زمان (min)}, ylabel={سقف صادرات (MW)}, xtick={0,...,8}, ytick={60,70,...,100}]
+    \addplot[sBESS] coordinates {(0,100) (4,60) (8,60)};
+    \addplot[sLoss] coordinates {(0,100) (1,90) (8,90)};
+    \draw[cInkB, densely dotted] (axis cs:1,50) -- (axis cs:1,103); \node[note, text=cInk, anchor=south west] at (axis cs:1.05,99) {ارتباط قطع شد};
+    \node[note, text=cInk, anchor=south] at (axis cs:5.6,90.3) {پله‌ها فرستاده می‌شد}; \node[note, text=cInk, anchor=south] at (axis cs:6,60.3) {هدف فرستاده شده بود};
+    \draw[dimline] (axis cs:7.6,60) -- (axis cs:7.6,90); \node[note, text=cInk, anchor=east] at (axis cs:7.5,75) {$30\,\text{MW}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 3 (rewrite) - module power against voltage
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=64mm, xlabel={ولتاژ ماژول (V)}, ylabel={توان (W)},
+      xmin=0, xmax=52, ymin=0, ymax=610, xtick={0,10,...,50}, ytick={0,100,...,600}]
+    \addplot[sPV, solid] table[col sep=comma, x=v, y=p] {data/ch03-mpp.csv};
+    \addplot[sInk, dash pattern=on 5pt off 2pt, domain=32:49, samples=2] {521.7};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(40.7,521.7)};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:40.7,530) {شیب صفر};
+    \node[text=cInk, anchor=east, font=\footnotesize] at (axis cs:31,521.7) {$521.7\,\text{W}$ در $40.7\,\text{V}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

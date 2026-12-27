@@ -1,0 +1,33 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % one-line
+  \begin{scope}[shift={(0,3.6)}]
+    \draw[bus] (0,-0.7) -- (0,0.7); \node[note, text=cInk, anchor=south] at (0,0.75) {شینه پست};
+    \draw[line width=1pt] (0,0) -- (8.2,0);
+    \node[draw=cInk, fill=white, minimum width=13mm, minimum height=4.5mm, inner sep=1pt] at (3.2,0) {$\mathbf Z$};
+    \node[note, text=cInk] at (3.2,0.55) {$5\,\text{km}$};
+    \draw[bus] (8.2,-0.7) -- (8.2,0.7);
+    \node[note, text=cInk, anchor=west] at (8.4,0) {۴ توربین\\ $368\,\text{A}$};
+    \draw[flow, line width=1.2pt] (6.6,0.3) -- (5.2,0.3); \node[note,text=cInk] at (5.9,0.65) {$\mathbf I$};
+    \node[note,text=cInk,anchor=north] at (0,-0.75) {$\mathbf V_\text{end}$};
+    \node[note,text=cInk,anchor=north] at (8.2,-0.75) {$\mathbf V_\text{start}$};
+  \end{scope}
+  % phasors (drops enlarged)
+  \draw[cWind, line width=1.5pt, -{Stealth[length=2.5mm]}] (0,0) -- (5.6,0);
+  \node[note, text=cInk, anchor=north] at (4.2,-0.05) {$\mathbf V_\text{end}$};
+  \draw[cPV, line width=1.5pt, dash pattern=on 6pt off 2.5pt, -{Stealth[length=2.5mm]}] (0,0) -- (-18.2:3.0);
+  \node[note, text=cInk, anchor=north] at (-18.2:2.8) {$\mathbf I$};
+  \draw[cInk, line width=1.2pt, -{Stealth[length=2mm]}] (5.6,0) -- ++(-18.2:2.30) coordinate (p);
+  \draw[cInk, line width=1.2pt, -{Stealth[length=2mm]}] (p) -- ++(71.8:2.14) coordinate (q);
+  \draw[cBESS, line width=1.3pt, dash pattern=on 6pt off 2pt on 1.2pt off 2pt, -{Stealth[length=2.5mm]}] (0,0) -- (q);
+  \node[note, text=cInk, anchor=south east] at (5.0,0.95) {$\mathbf V_\text{start}$};
+  \node[note, text=cInk, anchor=north east] at (6.9,-0.42) {$R\mathbf I$};
+  \node[note, text=cInk, anchor=west] at (8.5,0.25) {$\text{j}X\mathbf I$};
+  \draw[cMuted, line width=0.4pt, densely dashed] (q) -- ({5.6+2.30*cos(18.2)+2.14*cos(71.8)},-1.25);
+  \draw[cMuted, line width=0.4pt, densely dashed] (5.6,0) -- (5.6,-1.25);
+  \draw[dimline] (5.6,-1.15) -- ({5.6+2.30*cos(18.2)+2.14*cos(71.8)},-1.15);
+  \node[note, text=cInk, anchor=north] at (7.0,-1.2) {تغییر اندازه ولتاژ};
+\end{tikzpicture}}
+\end{document}

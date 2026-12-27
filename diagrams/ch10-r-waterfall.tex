@@ -1,0 +1,13 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=74mm, xmin=0.3, xmax=7.7, ymin=1700, ymax=2230, ybar, bar width=9mm,
+      ytick={1700,1800,1900,2000,2100,2200}, xtick={1,...,7}, ylabel={انرژی برای هر کیلووات برچسب ($\text{kWh}$)},
+      xticklabel style={text width=15mm, align=center, text=cInk, font=\scriptsize},
+      xticklabels={تابش صفحه,پس از شیشه,پس از نور کم,پس از گرما,پس از کابل و ناهمسانی,پس از اینورتر,پس از غبار و سایه}]
+    \addplot[draw=cPV, fill=cPV!30, nodes near coords, every node near coord/.append style={text=cInk, font=\footnotesize}]
+      coordinates {(1,2150) (2,2086) (3,2078) (4,1986) (5,1927) (6,1882) (7,1854)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 50 (rewrite 2026-12) - reversed current transformer and load
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=128mm, height=62mm, xmin=0, xmax=0.3, ymin=0, ymax=0.65, clip=false,
+    xtick={0,0.1,0.2,0.3}, xlabel={بار ترانسفورماتور، بر واحد}, ylabel={جریان دیفرانسیل، بر واحد}]
+  \addplot[sLoss] table[col sep=comma, x=x, y=rev] {data/ch50-r-diff.csv};
+  \addplot[sLimit] table[col sep=comma, x=x, y=lim] {data/ch50-r-diff.csv};
+  \addplot[sBESS] coordinates {(0,0) (0.3,0.012)};
+  \node[note, text=cLoss, anchor=south east] at (axis cs:0.235,0.5) {سیم‌بندی وارونه}; \node[note, anchor=north] at (axis cs:0.25,0.265) {مرز قطع رله};
+  \node[note, text=cBESS, anchor=south] at (axis cs:0.24,0.02) {سیم‌بندی درست};
+  \fill[cLoss] (axis cs:0.0794,0.159) circle (2.2pt); \draw[flowinfo] (axis cs:0.045,0.36) -- (axis cs:0.077,0.178);
+  \node[note, anchor=south] at (axis cs:0.05,0.36) {پنج مگاوات: رله ساکت};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

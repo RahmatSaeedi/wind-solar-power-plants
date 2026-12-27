@@ -1,0 +1,27 @@
+night: a=32, b=16, mva=52.416, load=83.2, noon=33
+small plant: need=68.75, kw=64, direct=18.033, soft=12.429, litre=324
+fault 1500, 10 %: x=0.2416, mva=413.9, ka=7.2414
+e8: i33=108.47, i069=5187.8, ratio=2287.3
+e9: line=0.027548, t=0.15625, x=0.26713, mva=374.35, ka=6.5494
+e10: p=74.4, i=1399.6
+e11: i3=331.49, i2=221
+e12: j=4, j1000=2
+e13: rise=0.16479
+e14: kva=170, need=212.5, cf=0.625, df=1.6
+e15: i=76.414, need=95.518
+e16 direct: d200=15.254, smallest=204
+e16 soft: d200=10.405, smallest=131.61
+e16 market: soft160=12.676, direct250=12.587
+e17: litre=1555.2, tank=1866.2
+e18: raw=243.67, sized=371.9
+e19: low=189, high=251.64, pl=85.909, ph=114.38
+e20: n=34.641
+e21: r=38.49, mj=17.321
+e22: u=0.57446, mwh=1695.5
+e26: ours=0.63194, last=0.33542, both=0.82153, own=0.48611, other=0.04375, shared=0.29167
+e23: hidden=3.8462, weeks=2.08
+e24: peak=31.341
+e27: u=577.35, k=9.6225
+e25: yard=10, rooms=4, kw=14, flow=5, pump=0.981
+e36: all4=441.99, two=221, load=63.158
+self: i132=21.869, v132=76.21, i3_pf1=262.43, t10=363.72, double=1.0355, night_all=257, day_no_pump=177, ac400_4=14.434, fuel100=648, raw60=242.17, life35=3.5355, ner200=95.263, inf=18.37, ct05=0.57446, q500=6.58, gen100=80

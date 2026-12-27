@@ -1,0 +1,28 @@
+% Chapter 55 (rewrite 2026-12) - approvals, teaching durations in months
+% Numbers: companion/ch55/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    n/.style={minimum width=25mm, minimum height=16mm, text width=23.5mm, align=center}]
+  \node[n, blkBESS] (a) at (13.2,0) {صلاحیت و تضمین\\$2$};
+  \node[n, blkBESS] (b) at (10.2,0) {استعلام‌ها\\$0.5$};
+  \node[n, blkBESS] (c) at (7.2,0) {زمین دولتی\\$4$};
+  \node[n, blkWarn] (d) at (4.2,0) {پروانه احداث\\$2$};
+  \node[n, blkWarn] (e) at (1.2,0) {قرارداد فروش\\$3$};
+  \node[n, blkWarn] (f) at (10.2,2.5) {مطالعه اتصال\\$6$};
+  \node[n, blkWarn] (g) at (7.2,2.5) {موافقت‌نامه اتصال\\$2$};
+  \node[n, blkLoad] (h) at (4.2,-2.5) {پروانه آب\\$3$};
+  \node[n, blkBESS] (i) at (1.2,-2.5) {سفارش واردات\\$2$};
+  \foreach \x/\y in {a/b,b/c,c/d,d/e} \draw[flow, draw=cLoss, line width=1.3pt] (\x) -- (\y);
+  \draw[flow] (a.north) |- (f.east); \draw[flow] (f) -- (g);
+  \draw[flow] (c.south) |- (h.east);
+  \draw[flow] (d.south east) ++(-0.25,0) -- ++(0,-0.45) -| (i.north);
+  \draw[sLimit] (-0.6,3.3) -- (-0.6,-4.3);
+  \node[note, anchor=south] at (-0.6,3.3) {همه آماده: ماه $11.5$};
+  \draw[flowinfo] (g) -- (-0.6,2.5); \draw[flowinfo] (e) -- (-0.6,0);
+  \draw[flowinfo] (i) -- (-0.6,-2.5); \draw[flowinfo] (h.south) |- (-0.6,-3.8);
+  \node[note, anchor=south] at (2.4,2.55) {شناوری $1.5$};
+  \node[note, anchor=south] at (1.8,-3.8) {شناوری $2$};
+  \node[note, anchor=south west] at (-0.45,-2.35) {$1$};
+\end{tikzpicture}}
+\end{document}

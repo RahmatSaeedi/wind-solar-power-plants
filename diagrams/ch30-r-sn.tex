@@ -1,0 +1,18 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{loglogaxis}[plantp, width=112mm, height=56mm, xmin=1e5, xmax=1e9, ymin=18, ymax=200, xlabel={تعداد چرخه تا شکست}, ylabel={گستره تنش، $\text{MPa}$},
+      ytick={20,50,100,200}, yticklabels={$20$,$50$,$100$,$200$}]
+    \addplot[sInk, line width=1.5pt] table[col sep=comma, x=n, y=s] {data/ch30-r-sn.csv};
+    \addplot[sLimit, domain=5e6:9e7, samples=2] {71*(2e6/x)^(1/3)};
+    \addplot[only marks, mark=*, mark size=2.8pt, cLoss] coordinates {(1e7,50.0)};
+    \addplot[only marks, mark=square*, mark size=2.6pt, cBESS] coordinates {(1e7,44.6)};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.3e7,56) {دیواره $40\ \text{mm}$};
+    \node[note, text=cInk, anchor=east] at (axis cs:7.6e6,41) {دیواره $45\ \text{mm}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.5e5,130) {شیب $3$};
+    \node[note, text=cInk, anchor=west] at (axis cs:8e7,37) {شیب $5$};
+    \node[note, text=cInk, anchor=east] at (axis cs:3.3e7,24) {ادامه شیب $3$};
+  \end{loglogaxis}
+\end{tikzpicture}}
+\end{document}

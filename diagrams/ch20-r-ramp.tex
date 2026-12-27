@@ -1,0 +1,16 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=64mm, xmin=0, xmax=6.9, ymin=0, ymax=52, xtick={0,1,...,6}, ytick={0,10,...,50},
+      xlabel={زمان، دقیقه}, ylabel={توان، $\text{MW}$}]
+    \fill[cBESS!18] (axis cs:1,45) -- (axis cs:2.4,15) -- (axis cs:4,15) -- cycle;
+    \addplot[sPV] table[x=m, y=pv, col sep=comma] {data/ch20-r-ramp.csv}; \addlegendentry{خورشیدی}
+    \addplot[sInk] table[x=m, y=ex, col sep=comma] {data/ch20-r-ramp.csv}; \addlegendentry{صادرات مجاز}
+    \draw[dimline] (axis cs:2.4,15) -- (axis cs:2.4,31);
+    \node[note, anchor=north] at (axis cs:2.6,13) {بیشترین سهم باتری: $16\,\text{MW}$};
+    \node[note, anchor=east] at (axis cs:1.55,28) {لبه ابر، ۸۴ ثانیه};
+    \node[note, anchor=west] at (axis cs:3.1,29) {$10\,\text{MW}$ در دقیقه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

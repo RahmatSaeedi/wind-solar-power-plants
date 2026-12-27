@@ -1,0 +1,27 @@
+% Chapter 54 (rewrite 2026-12) - ranges that satisfy two rules
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=0.044cm, y=1cm]
+  % row 1: night noise, dB: 30..55 mapped to 0..250
+  \node[anchor=east, text width=44mm, align=center] at (-18,4.0) {\textbf{صدای شب}\\سه حد بالا، $\text{dB}(\mathrm{A})$};
+  \fill[cBESS!30] (0,3.75) rectangle (100,4.25);
+  \draw[cInkB] (0,3.75) -- (250,3.75);
+  \foreach \x/\t in {100/40,150/45,180/48} { \draw[cLoss, line width=1pt] (\x,3.6) -- (\x,4.4); \node[note] at (\x,4.6) {$\t$}; }
+  \node at (50,4.0) {مجاز};
+  % row 2: ramp
+  \node[anchor=east, text width=44mm, align=center] at (-18,2.0) {\textbf{شیب توان}\\دو حد بالا، درصد در دقیقه};
+  \fill[cBESS!30] (0,1.75) rectangle (160,2.25);
+  \draw[cInkB] (0,1.75) -- (250,1.75);
+  \foreach \x/\t in {160/8,200/10} { \draw[cLoss, line width=1pt] (\x,1.6) -- (\x,2.4); \node[note] at (\x,2.6) {$\t$}; }
+  \node at (80,2.0) {مجاز};
+  % row 3: fault
+  \node[anchor=east, text width=44mm, align=center] at (-18,0) {\textbf{ولتاژ صفر}\\زمان وصل ماندن، $\text{ms}$};
+  \draw[cInkB] (0,-0.25) -- (250,-0.25);
+  \draw[cLoss, line width=1pt] (100,-0.4) -- (100,0.4); \node[note] at (100,0.62) {$100$};
+  \draw[cLoss, line width=1pt] (150,-0.4) -- (150,0.4); \node[note] at (150,0.62) {$150$};
+  \draw[flow] (100,0) -- (40,0); \node[note] at (44,0.42) {قاعده شرکت برق};
+  \draw[flow] (150,0) -- (215,0); \node[note] at (212,0.42) {کد شبکه};
+  \fill[pattern=north east lines, pattern color=cLoss!60] (100,-0.25) rectangle (150,0.25);
+  \node[note, text=cLoss, anchor=north] at (125,-0.4) {هیچ عددی هر دو را برآورده نمی‌کند};
+\end{tikzpicture}}
+\end{document}

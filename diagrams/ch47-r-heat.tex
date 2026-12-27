@@ -1,0 +1,16 @@
+% Chapter 47 (rewrite 2026-12) - from the heat to the cans
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, p/.style={blk, minimum width=17mm, minimum height=9mm}]
+  \node[blkWarn, minimum width=34mm] (h) at (6,3.2) {ذوب \babelsublr{H5523}\\۱۱ ورق};
+  \node[p] (a) at (0,1) {\babelsublr{1-07}}; \node[p] (b) at (1.9,1) {\babelsublr{1-08}};
+  \node[p] (c) at (3.8,1) {\babelsublr{1-09}}; \node[p] (d) at (5.7,1) {\babelsublr{1-10}};
+  \node[blkPV, minimum width=36mm] (e) at (9.0,1) {سه حلقه جوش‌شده\\بخش $1$ برج \babelsublr{M2}};
+  \node[blkPV, minimum width=30mm] (f) at (13.0,1) {چهار ورق\\در انبار ورق};
+  \foreach \x in {a,b,c,d,e,f} \draw[flow] (h.south) -- (\x.north);
+  \node[blkWind, minimum width=74mm] (m) at (2.85,-1.1) {بخش $1$ برج \babelsublr{M1}: نگه داشته می‌شود};
+  \foreach \x in {a,b,c,d} \draw[flow] (\x.south) -- (\x.south |- m.north);
+  \node[note] at (11.2,-1.1) {این هفت قطعه هم تا پاسخ آزمون\\نگه داشته می‌شوند};
+  \draw[flowinfo] (e.south) -- (9.6,-0.65); \draw[flowinfo] (f.south) -- (12.4,-0.65);
+\end{tikzpicture}}
+\end{document}

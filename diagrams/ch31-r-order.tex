@@ -1,0 +1,13 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.0014cm, y=0.0014cm]
+    \draw[line width=3pt, cRule] (6100,870)--(4890,1690)--(4800,2700)--(4800,5700) (4800,2700)--(3600,2700) (3600,1500)--(3600,4500);
+    \foreach \y/\t/\k in {1500/01/4,2100/02/5,2700/03/6,3300/04/3,3900/05/2,4500/06/1} {\node[circle, draw=cWind, fill=white, inner sep=1.2pt, minimum size=6.5mm, text=cInk] at (3600,\y) {$\k$}; \node[note, text=cInk, anchor=east] at (3360,\y) {$\text{T\t}$};}
+    \foreach \y/\t/\k in {3300/08/7,3900/09/8,4500/10/9,5100/11/10,5700/12/11} {\node[circle, draw=cWind, fill=white, inner sep=1.2pt, minimum size=6.5mm, text=cInk] at (4800,\y) {$\k$}; \node[note, text=cInk, anchor=west] at (5040,\y) {$\text{T\t}$};}
+    \node[circle, draw=cLoss, line width=1.2pt, fill=cLoss!12, inner sep=1.2pt, minimum size=6.5mm, text=cInk] at (4800,2700) {$12$}; \node[note, text=cInk, anchor=west] at (5060,2700) {$\text{T07}$}; \node[note, text=cInk, anchor=west] at (5700,3300) {تأیید ۲: عبور جرثقیل برافراشته از کنار $\text{T07}$، پیش از روز ۷۵}; \node[note, text=cInk, anchor=west] at (5700,2700) {تأیید ۳: سکو، پیش از روز ۱۴۰};
+    \node[note, text=cInk, anchor=west] at (6200,900) {ورودی ساختگاه}; \node[note, text=cInk, anchor=west] at (5700,1800) {تأیید ۱: راه کاروان‌ها، پیش از نخستین کاروان}; \draw[flow, cLoss, line width=1.2pt] (5750,960)--(5030,1445); \draw[flow] (6500,4400)--(6500,5300); \node[note, text=cInk, anchor=west] at (6600,4850) {شمال};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

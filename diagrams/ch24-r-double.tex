@@ -1,0 +1,19 @@
+% new-r2 Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=2.4pt] (0,2.4) -- (0,-2.6); \node[note, text=cInk, anchor=south] at (0,2.45) {شینه پست};
+  \foreach \y in {1.5,-1.3} { \draw[fill=cPV!15, draw=none] (0.8,\y-0.32) rectangle (8.6,\y+0.32);
+    \draw[cLoss, line width=1.6pt] (0.8,\y-0.38) -- (8.6,\y-0.38); \draw[cInk, line width=1.4pt] (0,\y) -- (8.6,\y); }
+  \node[note, text=cInk, anchor=south] at (4.6,1.85) {فاز ۱، رشته یک}; \node[note, text=cInk, anchor=south] at (4.6,-0.95) {فاز ۲، رشته دو};
+  \draw[cLoss, line width=1.6pt] (7.2,1.5) -- (7.35,1.36) -- (7.15,1.26) -- (7.3,1.12); \draw[cLoss, line width=1.6pt] (6.2,-1.3) -- (6.35,-1.44) -- (6.15,-1.54) -- (6.3,-1.68);
+  \node[note, text=cInk, anchor=west] at (8.8,1.5) {خطای اول}; \node[note, text=cInk, anchor=west] at (8.8,-1.3) {خطای دوم};
+  \draw[cLoss, line width=1.6pt] (0.8,1.12) -- (0.8,-1.68); \draw[cLoss, line width=1.6pt] (0.8,-1.68) -- (0.8,-2.7) (0.5,-2.7) -- (1.1,-2.7) (0.6,-2.82) -- (1.0,-2.82); \node[note, text=cInk, anchor=west] at (1.2,-2.65) {شینه زمین};
+  \draw[flow, draw=cInk] (2.2,1.5) -- (3.4,1.5); \draw[flow, draw=cLoss] (4.4,0.85) -- (3.2,0.85); \draw[flow, draw=cLoss] (3.2,-1.95) -- (4.4,-1.95); \draw[flow, draw=cInk] (3.4,-1.3) -- (2.2,-1.3);
+  \draw[flow, draw=cLoss] (1.05,0.7) -- (1.05,-0.6);
+  \node[note, text=cInk, anchor=west] at (4.6,0.8) {برگشت از پرده}; \node[note, text=cInk, anchor=west] at (4.6,-2.0) {رفت از پرده دیگر};
+  \draw[cInk, line width=0.8pt] (0,0.1) -- (-1.4,0.1); \draw[cInk, line width=0.8pt, fill=white] (-2.0,0.1) circle (0.42) (-1.65,0.1) circle (0.42);
+  \draw[cInk, line width=0.8pt] (-2.42,0.1) -- (-3.0,0.1) -- (-3.0,-0.5); \draw[cInk, line width=0.8pt, fill=white] (-3.15,-1.3) rectangle (-2.85,-0.5); \draw[cInk, line width=0.8pt] (-3.0,-1.3) -- (-3.0,-1.7) (-3.25,-1.7) -- (-2.75,-1.7) (-3.15,-1.8) -- (-2.85,-1.8);
+  \node[note, text=cInk, anchor=north] at (-2.75,-1.95) {مقاومت ستاره:\\بیرون از مسیر};
+\end{tikzpicture}}
+\end{document}

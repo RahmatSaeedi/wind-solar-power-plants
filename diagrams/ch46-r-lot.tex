@@ -1,0 +1,16 @@
+% Chapter 46 (rewrite 2026-12) - metre marks of the four drums and the suspect compound lot
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=0.0024cm]
+  \fill[cLoss!20] (2300,-0.55) rectangle (5600,1.1);
+  \foreach \a/\b/\t in {0/1400/PVF3-W1,1400/2624/WS1-W2,2800/3667/PVF2-W1,4200/4812/WS2-W2,4812/5424/WS3-W2} {
+    \draw[draw=cInk, line width=0.7pt, fill=white] (\a,0) rectangle (\b,0.62); \node[text=cInk, font=\scriptsize] at ({(\a+\b)/2},0.31) {\babelsublr{\t}}; }
+  \foreach \a/\b in {2624/2797,3667/3960} \draw[draw=cInk, line width=0.7pt, fill=cPV!35] (\a,0) rectangle (\b,0.62);
+  \node[note, font=\scriptsize] (p) at (2560,-1.15) {\babelsublr{PVF1-W2}}; \draw[flowinfo] (p) -- (2710,-0.05);
+  \node[note, font=\scriptsize] (q) at (3820,-1.15) {\babelsublr{PVF3-W1}}; \draw[flowinfo] (q) -- (3815,-0.05);
+  \foreach \x/\t in {700/D411,1880/D412,3500/D413,4900/D414} \node[font=\small\bfseries, text=cInk] at (\x,1.45) {\babelsublr{\t}};
+  \draw[line width=1pt, cInk] (1400,-0.3) -- (1400,1.1) (2800,-0.3) -- (2800,1.1) (4200,-0.3) -- (4200,1.1);
+  \draw[flow] (2300,2.25) -- (2300,1.15); \node[note, text=cInk, anchor=south] at (2300,2.25) {آغاز \babelsublr{C-17}: نوشته شده، متر $2300$};
+  \node[note, text=cInk, anchor=south] at (4900,1.95) {پایان: نوشته نشده};
+\end{tikzpicture}}
+\end{document}

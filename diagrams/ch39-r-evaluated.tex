@@ -1,0 +1,21 @@
+% Chapter 39 (rewrite 2026-12) - evaluated price of the two offers that remain (lessons.py, prices)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=128mm, height=48mm, xbar stacked, xmin=0, xmax=2100, ymin=0.4, ymax=2.6,
+      ytick={1,2}, yticklabels={$\text{U-C}$, $\text{U-A}$}, yticklabel style={text=cInk}, xmajorgrids=true, ymajorgrids=false, bar width=8mm,
+      xlabel={هزار واحد پول، ده دستگاه}, legend style={at={(0.5,1.05)}, anchor=south}, legend cell align=right]
+    \addplot[draw=white, fill=cInkB!45] coordinates {(1100,1) (1160,2)};
+    \addplot[draw=white, fill=cLoad!45] coordinates {(12,1) (6,2)};
+    \addplot[draw=white, fill=cPV!75] coordinates {(741.9,1) (690.4,2)};
+    \addplot[draw=white, fill=cWind!55] coordinates {(79.2,1) (65,2)};
+    \legend{قیمت, عدول, تلفات عمر, ارز}
+    \node[text=cInk, anchor=west] at (axis cs:1940,1) {$1933$};
+    \node[text=cInk, anchor=west] at (axis cs:1928,2) {$1921$};
+    \node[text=cInk] at (axis cs:550,1) {$1100$};
+    \node[text=cInk] at (axis cs:580,2) {$1160$};
+    \node[text=cInk] at (axis cs:1483,1) {$742$};
+    \node[text=cInk] at (axis cs:1511,2) {$690$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

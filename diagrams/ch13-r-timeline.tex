@@ -1,0 +1,18 @@
+% Chapter 13 (rewrite 2026-12) - measure-correlate-predict on a time line.
+% Numbers: companion/ch13/expected/lessons_more.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[->, cInkB, line width=0.7pt] (0,0) -- (12.4,0);
+  \foreach \x/\y in {0/2004, 3/2009, 6/2014, 9/2019, 11.4/2023}{ \draw[cInkB] (\x,0.08) -- (\x,-0.08); \node[note, text=cInk, anchor=north] at (\x,-0.1) {$\y$}; }
+  \fill[cInkB!35] (0,1.9) rectangle (12,2.45);
+  \node[note, text=cInk] at (5.5,2.175) {منبع مرجع: بیست سال};
+  \fill[cWind] (11.4,0.85) rectangle (12,1.4);
+  \draw[cWind, line width=0.8pt, dash pattern=on 3pt off 2pt] (0,0.85) rectangle (11.4,1.4);
+  \node[note, text=cInk] at (5.5,1.125) {باد دکل در نوزده سال دیگر: پیش‌بینی};
+  \node[note, text=cInk, anchor=south] at (11.7,2.9) {سال مشترک: رابطه};
+  \draw[cInk, line width=0.7pt] (11.35,2.5) rectangle (12.05,0.8);
+  \draw[cInk, line width=0.6pt] (11.7,2.5) -- (11.7,2.9);
+  \node[note, text=cInk, anchor=west] at (12.15,1.125) {دکل};
+\end{tikzpicture}}
+\end{document}

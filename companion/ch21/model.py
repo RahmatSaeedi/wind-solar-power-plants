@@ -54,7 +54,8 @@ DEFAULT = {"energy_scale": 1.0, "tariff": T["tariff"], "price_scale": 1.0,
            "battery": True, "delay_years": 0, "rate": T["rate"],
            "debt": None, "fx_capex": 0.0, "default_months": 0.0,
            "sizing_price": 1.0, "energy_path": None, "dep_shares": None,
-           "sizing_energy": 1.0}     # another site's P50 (ch 22)
+           "sizing_energy": 1.0,     # another site's P50 (ch 22)
+           "size_on_case": False}    # True: the lenders size on this case
 
 
 # [start: cashflow]
@@ -78,10 +79,13 @@ def run(**over) -> dict:
     # debt: sized at financial close on the lenders' P50 and P90 cases
     # (CFADS proxy: EBITDA - replacements, less 7 % for tax and WC)
     cf_size = {}
+    size = dict(c, energy_scale=c["sizing_energy"],
+                price_scale=c["sizing_price"], curtail_extra=0.0,
+                opex_scale=1.0)
+    if c["size_on_case"]:       # the energy, price and costs of this run
+        size = dict(c)
     for case, k in (("P50", 1.0), ("P90 1-yr", src.P90_1Y)):
-        o = operating_lines(dict(c, energy_scale=k * c["sizing_energy"],
-                                 price_scale=c["sizing_price"],
-                                 curtail_extra=0.0, opex_scale=1.0))
+        o = operating_lines(dict(size, energy_scale=k * size["energy_scale"]))
         cf = o["revenue"] - o["opex"] - o["repl"]
         cf_size[case] = cf[:nd] * 0.93
     cost_est = capex * 1.06

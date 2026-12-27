@@ -76,13 +76,18 @@ def ac_from_dc(x, c):
 
 
 # ------------------------------------------------------------ plant end
+# The load-loss share `loadloss` is given at this power (MW). It belongs to
+# the cables and transformers, so it does not move with the export limit.
+LOSS_REF_MW = 100.0
+
+
 # [start: plantend]
 def plant_end(w_mv, pv_mv, cfg, outage):
     """MV to POC: electrical losses (no-load + load ~ P^2), own use,
     export limit and grid outages. Returns (poc, net), MW."""
     pv_mv = np.asarray(pv_mv, float)
     mv = np.asarray(w_mv, float) + pv_mv
-    load = cfg.loadloss * cfg.export_mw * (mv / cfg.export_mw) ** 2
+    load = cfg.loadloss * LOSS_REF_MW * (mv / LOSS_REF_MW) ** 2
     after_el = mv - (cfg.noload_mw + load)
     poc = after_el - (cfg.aux_wind_mw + cfg.aux_pv * pv_mv)
     delivered = np.minimum(poc, cfg.export_mw)

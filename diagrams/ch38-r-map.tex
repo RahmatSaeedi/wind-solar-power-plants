@@ -1,0 +1,21 @@
+% Chapter 38 (rewrite 2026-12) - the eight groups of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={minimum width=46mm, minimum height=13mm, text width=44mm}]
+  \node[c, blkLoad] (a) at (11.6,0) {\textbf{الف. دفتر سندها}\\وضعیت، تاریخچه، بلوغ};
+  \node[c, blkWarn] (b) at (5.8,0) {\textbf{ب. کدام عدد درست است؟}\\پنج علت، کارت مقدار};
+  \node[c, blk] (d) at (0,0) {\textbf{پ. از الزام تا رابط}\\ماتریس ردیابی، سند رابط};
+  \node[c, blkPV] (e) at (11.6,-2.3) {\textbf{ت. نقشه‌ها}\\ابهام، مقایسه دو بازنگری};
+  \node[c, blkWarn] (f) at (5.8,-2.3) {\textbf{ث. پیوندها و تغییر}\\اثر، تصمیم، خط‌مبنا};
+  \node[c, blkWind] (g) at (0,-2.3) {\textbf{ج. زمان و وارسی}\\پیشرفت، صف، نمونه، مسیر};
+  \node[c, blkLoad] (h) at (11.6,-4.6) {\textbf{چ. رابط با شبکه}\\برای هر مورد یک پاسخگو};
+  \node[c, blkBESS] (i) at (5.8,-4.6) {\textbf{ح. رهاسازی و تحویل}\\نسخه درست، داده درست};
+  \node[c, blkWind] (j) at (0,-4.6) {\textbf{پروژه}\\برگه \babelsublr{DOC-001}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.5) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \draw[flow] (g.south) -- ++(0,-0.5) -| (h.north);
+  \draw[flow] (h) -- (i); \draw[flow] (i) -- (j);
+\end{tikzpicture}}
+\end{document}

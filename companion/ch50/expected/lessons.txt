@@ -1,0 +1,151 @@
+# bands
+one module short: pct=3.8462
+band 3.0 sd 1.0: false=0.26998, alarms=11.339, missed=19.873
+band 2.0 sd 1.0: false=4.55, alarms=191.1, missed=3.2435
+band 2.0 sd 0.5: false=0.0063342, alarms=0.26604, missed=0.011111
+# instruments
+joint 20 uohm: u1=19, u4=16, r1=20, r4=5
+bank margin: ratio=0.5
+# strings
+voc by hand: stc=49.9, warm=47.205, a=1.9243, dv=-0.38188, v=46.824, string=1217.4, model=1217.1, stc_string=1297.4
+isc by hand: i=11.574, model=11.576
+one module: v=46.813
+record S01: v=1217, i=11.55, dv=-0.14342, modules=0.0030637, di=-0.2244, verdict=ok
+record S03: v=1172, i=11.57, dv=-45.143, modules=0.96433, di=-0.051624, verdict=about 1 module(s) short
+record S05: v=-1216, i=11.52, dv=-2433.1, modules=51.976, di=-0.48355, verdict=reversed polarity
+record S07: v=1215, i=10.52, dv=-2.1434, modules=0.045787, di=-9.1221, verdict=low current
+record S11: v=1125, i=11.5, dv=-92.143, modules=1.9683, di=-0.65632, verdict=about 2 module(s) short
+curve: p=10996, vm=1017.6, im=10.806, p_bad=10763, vm_bad=998.12, im_bad=10.783, loss=233.17, pct=2.1205, heat=232.54, voc=1217.1, isc=11.57
+to stc: fac=1.3113, p=14419, bad=14113, name=14300, share=100.83, share_bad=98.693, g_err=1.5, t_err=0.7, both=1.6553
+# family
+family: median=97.7, mad=0.15, worst=95.5, k=13, z=-9.8925, others=-1.7986, sd=0.53311
+# insulation
+cable A: now=2160, length=1080
+cable B: now=1018.2, length=1440
+cable B before: now=1612.2
+parallel strings: twenty=6, one_bad=2.0794
+insulation records: low=['S06', 'S13', 'S16'], n=20
+# relay
+relay x2: approved=1.0029, in_relay=2.5073, tol=0.060174, inc=-1
+relay x5: approved=0.42797, in_relay=1.0699, tol=0.03428, inc=1.8738
+relay x10: approved=0.29706, in_relay=0.74265, tol=0.032971, inc=0.72884
+bus fault: grid=5704.7, own=740.93, feeder=0.26687, wrong=0.66716, incomer=0.65238
+margins: right=0.38552, wrong=-0.014783
+# phases
+phase to earth: v=19.053
+across right: v=0.00/0.00/0.00
+across two swapped: v=33.00/33.00/0.00
+across all moved on: v=33.00/33.00/33.00
+across 30 deg: v=9.86/9.86/9.86
+across 60 deg: v=19.05/19.05/19.05
+across ratio +1.25 %: v=0.24/0.24/0.24
+across swap at 132 kV (1 0 2): v=38.11/19.05/19.05
+across swap at 132 kV (0 2 1): v=19.05/38.11/19.05
+across swap at 132 kV (2 1 0): v=19.05/19.05/38.11
+hidden: seen=0/0/0, real=33.0/33.0/33.0
+tap: ratio=3.95, pct=-1.25, volts=23.816
+# differential
+reversed ct: x=0.11765, mva=7.4118, twice=11.118
+diff at 2 MW: x=0.031746, seen=0.063492, limit=0.20952, trips=0
+diff at 5 MW: x=0.079365, seen=0.15873, limit=0.22381, trips=0
+diff at 20 MW: x=0.31746, seen=0.63492, limit=0.29524, trips=1
+# thermal
+survey at 0.25: rise=4.5, back=16, err=32, limit_like=1.4516
+survey at 0.5: rise=18, back=4, err=8, limit_like=5.8065
+survey at 0.75: rise=40.5, back=1.7778, err=3.5556, limit_like=13.065
+survey at 0.9: rise=58.32, back=1.2346, err=2.4691, limit_like=18.813
+joint limit rise: at_full=23.226, share_for=0.29345
+joint 20 uohm: full=23.226, quarter=1.4516
+joint 30 uohm: full=34.839, quarter=2.1774
+joint 62 uohm: full=72, quarter=4.5
+quarter reading carried: rise=72, err=32, least=40
+joint watts: w=108.52, limit=35.007
+factory to site: change=26.667, k=7
+# step
+loop delay 0.3: over=0.41355, t_peak=5.718, settle=3.304, t10=0.134, t90=2.16
+loop delay 0.5: over=1.2923, t_peak=3.596, settle=2.236, t10=0.134, t90=1.632
+loop delay 0.9: over=21.612, t_peak=2.354, settle=5.916, t10=0.134, t90=1.218
+loop delay 1.0: over=28.974, t_peak=2.404, settle=6.478, t10=0.134, t90=1.194
+two-second samples: lowest=8.5714, highest=21.573
+ramped: minutes=3, share=0.5, lag_mw=0.1
+# droop
+droop fit: slope=-53.036, se=1.3508, intercept=0.98214, dead=0.018519, droop=4.1481, factor=2.4469, u_slope=3.3053, u_dead=0.012671, lo=3.9048, hi=4.4239, xbar=0.2, ybar=-9.625, sxx=0.0672, sxy=-3.564
+droop design: slope=-55, at=-2.2;-4.4;-6.6;-8.8;-11.0;-13.2;-15.4;-17.6
+one point: droop=5.641, rms=0.44721
+# reactive
+needed: q=32.868
+day test: predicted=22.998, measured=22.6, diff=-0.39821, u=0.89443, v33=1.0369, tap=1.25
+61 voltages, none: least=22.432, at=0.905, need=32.868, below=61, short=10.437, terminal=1.0785
+61 voltages, none hot: least=20.096, at=0.92, need=32.868, below=61, short=12.772, terminal=1.0799
+61 voltages, none 83 MW: least=27.272, at=0.9025, need=27.281, below=1, short=0.0083395, terminal=1.0765
+61 voltages, none hot 83 MW: least=27.272, at=0.9025, need=27.281, below=1, short=0.0083395, terminal=1.0765
+61 voltages, one bank: least=27.396, at=0.9075, need=32.868, below=61, short=5.4727, terminal=1.0787
+61 voltages, banks new target: least=34.504, at=0.91, need=32.868, below=0, short=-1.6361, terminal=1.0835
+61 voltages, banks old target: least=34.187, at=0.905, need=32.868, below=0, short=-1.3188, terminal=1.0779
+61 voltages, banks aged hot new target: least=33.061, at=0.9, need=32.868, below=0, short=-0.1925, terminal=1.0835
+61 voltages, banks aged hot old target: least=31.228, at=0.9075, need=32.868, below=14, short=1.6402, terminal=1.0798
+retest at 1.01: right=35.582, v_right=1.0507, tap_right=1.25, old=34.919, v_old=1.0383, tap_old=2.5, can_out=34.524, v_can=1.0505
+retest at 1.0: right=35.016, v_right=1.0408, tap_right=1.25, old=35.016, v_old=1.0408, tap_old=1.25, can_out=34.276, v_can=1.0407
+retest at 0.995: right=35.402, v_right=1.0484, tap_right=0, old=34.73, v_old=1.0359, tap_old=1.25, can_out=34.348, v_can=1.0483
+same reading with both targets: n=36, of=61
+aged and hot at 1.01: new=34.945, old=32.417
+pf at what p: p=68.246
+# link
+scale -10: ma=4, shown=-10, err=0
+scale 0: ma=5.2308, shown=-0.76923, err=0.76923
+scale 25: ma=8.3077, shown=22.308, err=2.6923
+scale 60: ma=12.615, shown=54.615, err=5.3846
+scale 100: ma=17.538, shown=91.538, err=8.4615
+local limits: total=50
+# telemetry
+telemetry: share=98.363, missing=2475, hours=2.75, allowed_h=1.68, gap=1800, rest_min=45, without_gap=99.554
+one week: none=79.189, month=99.722, week_gap=98.81, weeks=12.839
+# ramp
+cloud: mw_per_min=21.429, export=16, half=60
+# pr_test
+pr days: raw=0.828;0.838;0.876;0.812;0.823;0.835;0.815;0.834;0.816, cor=0.831;0.823;0.833;0.824;0.829;0.823;0.830;0.828;0.826
+pr: e=2997.7, h=60.3, pr=0.82772, mean=0.83085, raw_scatter=2.3496, cor_scatter=0.44594, day6=0.80186, with6=0.82507, pr43=0.82741
+# how_many
+pr days: raw=0.828;0.838;0.876;0.812;0.823;0.835;0.815;0.834;0.816, cor=0.831;0.823;0.833;0.824;0.829;0.823;0.830;0.828;0.826
+pr: e=2997.7, h=60.3, pr=0.82772, mean=0.83085, raw_scatter=2.3496, cor_scatter=0.44594, day6=0.80186, with6=0.82507, pr43=0.82741
+thermometer 2 K: u=1.9545, low=0.81123
+thermometer 4 K: u=2.3, low=0.80838
+raw guarantee 0.81: margin=2.1413, days=16.422, low=0.80797
+guarantee 0.81: margin=2.1037, n0.45=0.68333, n2.35=18.636, n_better=0.27132
+raw guarantee 0.815: margin=1.5372, days=inf, low=0.80797
+guarantee 0.815: margin=1.4994, n0.45=inf, n2.35=inf, n_better=1.0024
+u of 1 days: u=5.0329, low=0.78576, better=2.0125
+u of 4 days: u=2.9602, low=0.80291, better=1.8554
+u of 9 days: u=2.3863, low=0.80766, better=1.8248
+u of 16 days: u=2.1496, low=0.80962, better=1.814
+u of 30 days: u=1.9941, low=0.81091, better=1.8075
+u of 100 days: u=1.8603, low=0.81201, better=1.8022
+# fire
+fire pairs base: n=13, tested=11, share=84.615, which=[('smoke; control room'; 'damper close'); ('smoke; cable cellar'; 'notify fire service')]
+fire pairs battery: n=4, tested=3, share=75, which=[('smoke; battery container'; 'notify fire service')]
+chain of four: p=92.237
+# drills
+drive: substation=7.44, far_corner_of_the_PV_block=11.76, T07=18.673, T02=22.993, T01=24.433, T12=25.873, tower_18_along_the_line=18.406, tower_18_by_the_public_road=30.125
+rescue: day=58.673, night=95, two=28, ambulance=55
+call tree: people=12, rounds=2, tree=24, alone=48, lost=4
+fire service: expected=57, measured=68, over=11
+# ups
+ups: new_at_25=60, expect_at_8=3.7075, measured=3.2, kwh=25.6, naive=61.44, carried=51.787, share=86.312
+transfer: mean=5.45, worst=9.6, p_seen=57.812, p_miss=42.188
+# punch
+punch net by week: three=23;19;17, weeks_at_last=4.4706
+punch: left=76, net=19.667, weeks=3.8644, closed3=31.667, naive=2.4
+# handover
+handover rows: n=8, out={'missing': 1; 'duplicate': 1; 'dangling': 2; 'revision': 1}
+restore: first=11.5, two=6.2, limit=8
+weighted: now=86.733, without_tests=80
+# rte
+round trip: in_mwh=41.8, out=35.4, aux=1.1, at_meter=84.689, with_aux=82.517, promised=86, short=3.4825
+reserve: room=32.104, half=16.052
+# earth
+earth grid: design=1.46, now=1.5903, by_design=1.4706, bound=1.74, bound_now=1.8816
+# requirements
+grid requirements: n=20, fail=G01/G17, pass=G02/G03/G04/G05/G06/G07/G08/G09/G12/G13/G15/G16/G19/G20/G23, None=G10/G14/G21
+conditions of energising: done=4, n=8, share=50
+# shifts
+one seat round the clock: people=4.8559

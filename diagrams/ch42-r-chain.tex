@@ -1,0 +1,23 @@
+% Chapter 42 (rewrite 2026-12) - the load's way from blade tip to foundation
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    p/.style={blk, minimum width=30mm, minimum height=9mm},
+    j/.style={note, font=\small, text=cInk, text width=52mm}]
+  \foreach \k/\t/\s in {0/پره/blkWind, 1/توپی/blkPV, 2/محور و یاتاقان اصلی/blkBESS, 3/شاسی/blk, 4/برج/blkLoad, 5/فونداسیون/blk}
+    \node[p, \s] (n\k) at (6.6,-1.45*\k) {\t};
+  \foreach \a/\b in {0/1,1/2,2/3,3/4,4/5} \draw[flow] (n\a) -- (n\b);
+  \node[j, anchor=west] at (8.6,-0.72) {بوش ریشه، پیچ، یاتاقان گام};
+  \node[j, anchor=west] at (8.6,-2.17) {پیچ توپی به محور};
+  \node[j, anchor=west] at (8.6,-3.62) {پیچ پایه یاتاقان};
+  \node[j, anchor=west] at (8.6,-5.07) {یاتاقان چرخش ناسل و کالیپرها};
+  \node[j, anchor=west] at (8.6,-6.52) {قفس مهار و گروت};
+  \foreach \y in {-0.72,-2.17,-3.62,-5.07,-6.52} \draw[cInkB, line width=0.4pt] (6.75,\y) -- (8.5,\y);
+  \node[j, anchor=east] at (4.8,-0.72) {گشتاور خمشی ریشه: $15.5\ \text{MN\,m}$};
+  \node[j, anchor=east] at (4.8,-2.17) {رانش سه پره: $931\ \text{kN}$};
+  \node[j, anchor=east] at (4.8,-5.07) {جرم بالای برج: $271\ \text{t}$};
+  \node[j, anchor=east] at (4.8,-6.52) {گشتاور خمشی پای برج: $93.1\ \text{MN\,m}$};
+  \node[p, blkBESS] (g) at (1.6,-2.9) {جعبه‌دنده و ژنراتور};
+  \draw[flowinfo] (n2.west) -- (g.east);
+\end{tikzpicture}}
+\end{document}

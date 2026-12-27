@@ -1,0 +1,16 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=8760, ymin=0, ymax=110, width=114mm, height=62mm, xtick={0,2000,4000,6000,8000},
+      scaled x ticks=false, xticklabel style={/pgf/number format/fixed, /pgf/number format/1000 sep={}},
+      xlabel={ساعت‌های سال، از پرتوان به کم‌توان}, ylabel={توان صادرشده، $\text{MW}$}]
+    \addplot[draw=none, fill=cLoss!18] table[x=h, y=p, col sep=comma, restrict expr to domain={\thisrow{p}}{57:110}] {data/ch28-r-oneout.csv} \closedcycle;
+    \fill[white] (axis cs:0,0) rectangle (axis cs:1870,57);
+    \addplot[sWind] table[x=h, y=p, col sep=comma] {data/ch28-r-oneout.csv};
+    \draw[sLimit] (axis cs:0,57) -- (axis cs:8760,57);
+    \node[note, anchor=south east] at (axis cs:8700,58) {یک ترانسفورماتور: $57\ \text{MW}$};
+    \node[note, text=cLoss, anchor=south west] at (axis cs:1500,85) {انرژی از دست رفته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

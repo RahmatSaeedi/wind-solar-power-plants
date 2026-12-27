@@ -1,0 +1,232 @@
+# family
+family 70: d=0.508924, h=3.94797, core=25.5545, copper=10.9049, p0=35.8529, pk=373.706, cost=738.681, tall=5.31582
+family 80: d=0.544063, h=3.25396, core=26.2849, copper=10.0803, p0=36.8777, pk=345.45, cost=715.304, tall=4.69208
+family 90: d=0.577066, h=2.74405, core=27.2607, copper=9.40929, p0=38.2467, pk=322.454, cost=700.928, tall=4.24819
+family 100: d=0.608281, h=2.35586, core=28.4338, copper=8.85026, p0=39.8926, pk=303.296, cost=693.346, tall=3.92242
+family 110: d=0.637971, h=2.05184, core=29.7715, copper=8.37586, p0=41.7695, pk=287.038, cost=691.086, tall=3.67778
+family 120: d=0.666339, h=1.80818, core=31.2508, copper=7.96719, p0=43.8448, pk=273.033, cost=693.124, tall=3.49086
+family 130: d=0.693547, h=1.60911, core=32.8544, copper=7.61074, p0=46.0947, pk=260.818, cost=698.725, tall=3.34621
+family 150: d=0.744989, h=1.30461, core=36.3862, copper=7.01723, p0=51.0499, pk=240.479, cost=718.561, tall=3.14459
+family 170: d=0.793102, h=1.08376, core=40.2949, copper=6.54122, p0=56.5338, pk=224.166, cost=747.595, tall=3.01997
+base: e_t=110, a_net=0.291468, d=0.637971, h=2.05, a1=0.065, a2=0.11, d1=0.752971, dm=0.892971, d2=1.07797, centres=1.21797, core=29.762, copper=8.37711, p0=41.7561, ohmic=243.289, pk=287.081, ux=12.0163, cost=691.019, tall=3.67594, ni=190909
+limb constant: k110=0.759072, k170=1.17311
+density 2.0: copper=15.647, ohmic=148.382, pk=175.091, core=34.401, p0=48.2646, h=2.55488, cost=714.475, only_copper=276.292
+density 2.5: copper=12.1774, ohmic=180.438, pk=212.917, core=32.3746, p0=45.4215, h=2.33319, cost=691.821, only_copper=286
+density 3.0: copper=9.93675, ohmic=212.021, pk=250.185, core=30.9012, p0=43.3544, h=2.17345, cost=686.481, only_copper=304.503
+density 3.5: copper=8.37586, ohmic=243.253, pk=287.038, core=29.7715, p0=41.7695, h=2.05184, cost=691.086, only_copper=328.032
+density 4.0: copper=7.22891, ohmic=274.211, pk=323.569, core=28.8722, p0=40.5078, h=1.9556, cost=701.942, only_copper=354.702
+density 4.5: copper=6.35204, ohmic=304.951, pk=359.843, core=28.136, p0=39.4748, h=1.87721, cost=716.991, only_copper=383.465
+density optimum alone: j=1.91183
+# turns
+lead 7 two turns late, tap -8.75: good=630, late=630, design=-0.373599, error=-0.373599, read=-0.333599
+lead 7 two turns late, tap -1.25: good=684, late=686, design=-0.0493178, error=0.242936, read=0.282936
+lead 7 two turns late, tap +0.00: good=693, late=693, design=0, error=0, read=0.04
+lead 7 two turns late, tap +8.75: good=756, late=758, design=0.31348, error=0.578859, read=0.618859
+taps at 100 V, 9 turns: nl=330, nh=762, low=0.612423, high=-0.501074
+taps at 100 V, 10 turns: nl=330, nh=762, low=-0.554097, high=0.453352
+taps at 105 V, 9 turns: nl=314, nh=725, low=0.0766284, high=-0.0626959
+taps at 120 V, 8 turns: nl=275, nh=635, low=-0.0874891, high=0.071582
+turns: lv=300, hv=692.82, step=8.6625, i_hv=275.554, i_lv=636.364, i_line=1102.21
+tap step 8: worst=0.849768, at=-10, low=0.849768, high=-0.695264
+tap step 9: worst=-0.4329, at=-10, low=-0.4329, high=0.354191
+ratio T1 -10.0: turns=621, design=-0.4329, measured=-0.39, diff=0.0429004
+ratio T1 -5.0: turns=657, design=-0.205058, measured=-0.17, diff=0.0350581
+ratio T1 0.0: turns=693, design=0, measured=0.04, diff=0.04
+ratio T1 5.0: turns=729, design=0.185529, measured=0.22, diff=0.0344712
+ratio T1 8.75: turns=756, design=0.31348, measured=0.62, diff=0.30652
+ratio T1 10.0: turns=765, design=0.354191, measured=0.39, diff=0.0358087
+ratio extra: turns=2.0412, whole_step=1.19048, two=0.26455
+step volts: good=990, long=1210, short=770, kva=272.798, kva120=327.358
+# core
+steps 1: fill=0.63662, half_heights=0.707
+steps 2: fill=0.786905, half_heights=0.526/0.851
+steps 3: fill=0.851001, half_heights=0.424/0.707/0.906
+steps 5: fill=0.907897, half_heights=0.314/0.534/0.707/0.846/0.949
+steps 7: fill=0.933668, half_heights=0.254/0.435/0.583/0.707/0.813/0.900/0.967
+steps 9: fill=0.948273, half_heights=0.216/0.372/0.500/0.610/0.707/0.792/0.866/0.928/0.976
+steps 13: fill=0.961177, half_heights=-0.111/0.179/0.309/0.417/0.511/0.596/0.672/0.741/0.803/0.859/0.909/0.951/0.984
+widths 9: mm=623/592/553/505/451/389/319/237/138
+core: net=0.291468, gross=0.300482, d=0.637971
+steel conventional GO: p0=41.7561, gain=-4.86011e-14, extra=0
+steel high-permeability GO: p0=30.0001, gain=80.4111, extra=17.8572
+steel domain-refined HGO: p0=26.6668, gain=103.211, extra=35.7144
+two cores: a=41.7533, b=42.021, light_c25=34.8
+sheet: eddy27=0.235945, eddy23=0.171214
+sheets: count=2172.89
+burr 0: k=0.985401, b=1.67343, p0=41.1035
+burr 10: k=0.967742, b=1.70397, p0=41.8536
+burr 20: k=0.950704, b=1.7345, p0=42.6036
+burr 40: k=0.918367, b=1.79558, p0=44.1038
+joint step lap: path=7.23594, steel=180.899, air=81.169, i0=0.097067
+joint single lap: path=7.23594, steel=180.899, air=405.845, i0=0.217324
+core earthed twice: amp=750, kw=1.125
+# leakage
+ux: base=12.0163, ka=0.961182, plain=12.5016
+ux gap +10: u=13.0411
+ux gap -10: u=11.0084
+ux height +50: u=11.7415
+ux height -50: u=12.3043
+ux gap +6: u=12.6292
+ux gap +9: u=12.9379
+ux 2d: u=11.8674
+gap field: rms=0.117026, peak=0.1655
+strand 1.0: pct=0.688433
+strand 1.2: pct=0.991343
+strand 1.5: pct=1.54897
+strand 2.0: pct=2.75373
+strand 2.5: pct=4.3027
+strand 3.0: pct=6.19589
+strand 5.0: pct=17.2108
+strand 10.0: pct=68.8433
+disc: strands=79.2, j=3.47921, discs=57.75, build=105.6
+losses: r_lv=0.0823558, r_hv=0.628977, ohmic=243.289, eddy=14.5973, stray=29.1947, pk=287.081, best=0.38138, k_half=99.6355, k_one=99.4536
+shunts: without=29.196, saved=14.598, money=12.8462
+# size
+size: copper_mm2=54545.5, share_lv=0.409347, share_hv=0.241887, d1=0.752971, dm=0.892971, d2=1.07797, copper=8.37711, window=2.4, centres=1.21797, yoke=3.07391, steel_m=13.3478, core=29.762
+start volts: k63=0.43825, k40=0.4755
+small h=1.0: e=44.1031, n_hv=748, a_net=0.11686, d=0.403961, ni=75580.4, a_mm2=25193.5, a1=0.0614475, a2=0.0629837, d1=0.505408, dm=0.601856, d2=0.699839, kr=0.949251, width=0.076477, u=9.28654, centres=0.792823, core=6.64159, copper=2.54698, p0=9.31815, ohmic=54.3451, pk=64.1272
+small h=1.1: e=44.1031, n_hv=748, a_net=0.11686, d=0.403961, ni=75580.4, a_mm2=25193.5, a1=0.0558613, a2=0.0572579, d1=0.499822, dm=0.590683, d2=0.682941, kr=0.957138, width=0.0727064, u=7.94253, centres=0.770199, core=6.82888, copper=2.49946, p0=9.58092, ohmic=53.3313, pk=62.9309
+# insulation
+gap: bare=1.33333, oil=1.41844, board=0.70922, strength75=2.43, strength16=4.25, m0=1.8225, m1=2.99625, exponent=0.369208
+bushing: bare=2.74833, mean=1.27, outer=0.687084
+layers: n=21.3636
+void: e=17.6
+creep: straight=25, along=100
+# forces
+sc: i_hv=2296.28, i_lv=5303.03, ni=4.27478, b=2.62041, p=2.73212, hoop_hv=55.3299, hoop_lv=38.6584, d1=0.752971, d2=1.07797
+buckling 1.2: free=0.279382, span=0.0985636, held=53.6414
+buckling 1.5: free=0.436535, span=0.0985636, held=83.8147
+buckling 2.5: free=1.2126, span=0.0985636, held=232.819
+buckling 10.0: free=19.4016, span=0.0985636, held=3725.1
+impedance 12.6: ratio=0.907029
+grid 1500: ratio=0.548697
+axial 0: lv=-3.0745e-13, hv=6.56999e-13, squeeze_lv=826.304, squeeze_hv=194.302
+axial 1.0: lv=-32.1141, hv=30.9066, squeeze_lv=810.599, squeeze_hv=222.136
+axial 5.5: lv=-176.62, hv=169.999, squeeze_lv=748.206, squeeze_hv=348.667
+axial 11.0: lv=-353.196, hv=339.981, squeeze_lv=686.779, squeeze_hv=505.568
+axial 18.0: lv=-577.796, hv=556.3, squeeze_lv=624.608, squeeze_hv=707.94
+axial 20.0: lv=-641.929, hv=618.1, squeeze_lv=609.287, squeeze_hv=766.215
+axial T1: lv=176.797, hv=-169.783
+axial estimate: kn=172.836, b_r=0.0144123
+clamp 0: left=2
+clamp 0.5: left=1.625
+clamp 1: left=1.25
+clamp 2: left=0.5
+clamp 2.5: left=0.125
+clamp 2.67: left=0
+thermal: j=29.1667, dt=10.4056, dt8=23.4126
+bracing along: mn=1.32729
+bracing across: mn=0.442431
+bracing vertical: mn=0.884862
+proof: none=175, review=82.5, test=220, p_review=0.0122449, p_test=0.180952, fault=0.244898
+HV 11 mm short: u=12.0238
+# heat
+oil flow: onan=224.666, kg=5.91225, litre=6.79569, onaf=8.73684, drive_pa=256.041
+PV plate 45: k=0.955072, plate=5.75873
+PV plate 45 1200: k=0.945924, plate=5.81442
+PV plate 45 1200 sun: k=0.922745, plate=5.96048
+T1 hot spot: h=1.2439, rise=82.5, site=131, factor=0.664276
+site T1 +1.0: full=128.5, k=0.909069, mva=57.2714
+site T1 +3.5: full=131, k=0.886552, mva=55.8528
+site on the guarantee +1.0: full=128.1, k=0.911614, mva=57.4317
+site on the guarantee +3.5: full=130.6, k=0.888876, mva=55.9992
+site chapter 25 +1.0: full=124, k=0.945924, mva=59.5932
+site chapter 25 +3.5: full=126.5, k=0.922803, mva=58.1366
+allowed at 20: k=1.09786, mva=69.1649
+allowed at 25: k=1.05778, mva=66.6403
+allowed at 30: k=1.01672, mva=64.0535
+allowed at 35: k=0.974577, mva=61.3984
+allowed at 40: k=0.931233, mva=58.6677
+allowed at 45: k=0.886552, mva=55.8528
+year A: kmax=0.943294, hs=114.854, over118=0
+year B: kmax=0.91946, hs=112.025, over118=0
+year one left: kmax=1, hs=126.7, over118=140
+one unit +1.0: fixed=11406.3, fixed_ku=798.444, moving=60.586, moving_ku=4.24102, hours=67
+one unit +3.5: fixed=14653, fixed_ku=1025.71, moving=180.621, moving_ku=12.6435, hours=143
+cap 62.0: mwh=1738.5, ku=121.695, hours=2056
+three hours: moving=0.113448, fixed=0.226896, hs=89.9291, hs30=116, loss=829.88
+# flux_states
+limit k: k=0.984503, mva=62.0237
+main rated: b=1.7, mag=1, i0=0.2, left=19.4118
+main target 1.04: b=1.768, mag=1.72288, i0=0.344577, left=14.819
+main target 1.05: b=1.785, mag=1.97388, i0=0.394776, left=13.7255
+main ten per cent: b=1.87, mag=3.89619, i0=0.779239, left=8.55615
+main return, 33 kV bus: b=1.9567, mag=7.79592, i0=1.55918, left=3.7461
+main old 1.10/0.95: b=1.96842, mag=8.5623, i0=1.71246, left=3.12834
+energise -10 at 1.0: n=621, b=1.8971
+energise -10 at 1.05: n=621, b=1.99196
+energise -10 at 1.1: n=621, b=2.08681
+energise -8.75 at 1.0: n=630, b=1.87
+energise -8.75 at 1.05: n=630, b=1.9635
+energise -8.75 at 1.1: n=630, b=2.057
+energise 0 at 1.0: n=693, b=1.7
+energise 0 at 1.05: n=693, b=1.785
+energise 0 at 1.1: n=693, b=1.87
+energise 10 at 1.0: n=765, b=1.54
+energise 10 at 1.05: n=765, b=1.617
+energise 10 at 1.1: n=765, b=1.694
+PV B=1.5: at104=1.56, at118=1.77, left=14.6893, mag=8.67114
+PV B=1.55: at104=1.612, at118=1.829, left=10.9896, mag=9.31848
+PV B=1.6: at104=1.664, at118=1.888, left=7.52119, mag=10.0142
+PV B=1.65: at104=1.716, at118=1.947, left=4.26297, mag=10.7618
+PV B=1.7: at104=1.768, at118=2.006, left=1.19641, mag=11.5652
+PV most B: b=1.72034, with_5=1.63842
+# pv_unit
+PV turns 14: e_t=24.7436, hv=1333.68, whole=1334, err=0.0240596, a_net=0.069661
+PV turns 15: e_t=23.094, hv=1428.94, whole=1429, err=0.00406481, a_net=0.0650169
+PV turns 16: e_t=21.6506, hv=1524.2, whole=1524, err=-0.0134307, a_net=0.0609534
+PV turns 17: e_t=20.3771, hv=1619.47, whole=1619, err=-0.0288678, a_net=0.0573679
+PV turns 18: e_t=19.245, hv=1714.73, whole=1715, err=0.0157285, a_net=0.0541808
+PV design 1.55: e_t=21.6506, i_lv=5292.38, j=2.55819, d=0.298003, a_net=0.0629196, h=1.5956, a1=0.0319153, a2=0.0518624, dm=0.403834, core=3.81268, copper=2.29788, p0=4.44686, p0_good=3.19489, pk=41
+PV design 1.6: e_t=21.6506, i_lv=5292.38, j=2.58738, d=0.29331, a_net=0.0609534, h=1.57705, a1=0.0319266, a2=0.0518807, dm=0.399163, core=3.65456, copper=2.24633, p0=4.54187, p0_good=3.26315, pk=41
+PV design 1.7: e_t=21.6506, i_lv=5292.38, j=2.64364, d=0.284552, a_net=0.0573679, h=1.54244, a1=0.0319484, a2=0.0519161, dm=0.390449, core=3.37115, copper=2.15174, p0=4.72972, p0_good=3.39812, pk=41
+PV tap: step=38.1, whole=38, err=-0.0124984
+PV dc: i=5292.38, amp=26.4619, at=423.39, mag=161.169, ratio=2.62699
+PV no 3: noload=1.4364, load=1.9, all=3.3364, ten=33.364, p0_pct=5.12195, pk_pct=4.63415, total=4.67849
+# mass
+mass: core=29.762, copper=8.37711, shipped=62.2, full=85.2, weighed=62.7, active=44.2, margin=9.3
+copper of ch 25: at3=12.3728, at35=9.09024
+money: all=691.019, steel=77.3813, copper=75.394, p0=285.612, pk=252.631, one10_p0=28.5612, one10_pk=25.2631
+offer: all=2242.48, tested=2250.89, cut=8.408
+# factory
+schedule: design_release=6, core_steel_delivered=20, core_cut_and_stacked=24, copper_(CTC)_delivered=16, windings=22, tank_and_radiators=14, active_part_assembly=27, drying_tanking_oil=29, tests=31, preparation_for_shipment=32
+water 0: sat=20.2369, rs18=88.9466, rs10=49.4148
+water 20: sat=52.8759, rs18=34.042, rs10=18.9122
+water 40: sat=122.206, rs18=14.7292, rs10=8.18291
+water 60: sat=255.413, rs18=7.04741, rs10=3.91523
+water 80: sat=491.056, rs18=3.66557, rs10=2.03643
+water in oil: kg=0.3492, paper=40
+drying law: tau=22.6676, removed=612.026, at48=3.24878, at60=1.91342, left48=73.6421, left102=6.80029
+lead joint 2: w=0.809917, pct=0.00242718
+lead joint 50: w=20.2479, pct=0.0606796
+delta: ab=0.666667, high=1.3245, others=0.331126, spread=0.990099
+settle: tau=23.7154, one=1.82023, tenth=2.73034, hundredth=3.64045
+# bay
+noload: d=-0.03, p0=42.195, i_line=1.1022
+load loss: ohm25=207.15, rest=60.85, k=1.19231, ohm75=246.986, rest75=51.0355, all=298.022, wrong=319.538, mva=7.938, pf=0.0375409
+r check: hv75=0.638455, lv75=0.0835914, design_hv=0.6288, design_lv=0.0824
+half current: ratio=4.13315
+noload powers: low=2.10667, high=2.60637
+cooling: r0=0.664276, tau=7.9414, a=0.622031, b=0.042245, theta=87.5374, rise=66.5374, late=61.9847
+cooling line: early=65.5777, half=3.59305
+cooling four: rise=66.831
+hand: q=0.77027, r0=0.664507, rise=66.6494
+chance: p=96.9604
+sound: lw=87.2428, order=86.0206
+waveform: extra=1.03045, p0=42.2146
+pd: per=200, q=120, back=116.19
+gas H2: up=5, ml=110
+gas CH4: up=2, ml=44
+gas C2H6: up=0.7, ml=15.4
+gas C2H4: up=1.2, ml=26.4
+gas C2H2: up=0.8, ml=17.6
+gas CO: up=22, ml=484
+gas CO2: up=80, ml=1760
+diverter litres: v=8.8
+tan delta: a=0.003149, b=0.00281624
+breakdown A: mean=66.5, sd=5.95819, cv=8.95968
+breakdown B: mean=61.5, sd=16.6943, cv=27.1452
+late: mwh=1284.87, money=89.9408
+extra loss: mwh=12.0538
+guard band: band=0.4
+spill: low=0.111111, high=0.0909091, four=0.444444

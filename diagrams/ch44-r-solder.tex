@@ -1,0 +1,16 @@
+% Chapter 44 (rewrite 2026-12) - cycles to failure of joints on a log scale
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, xmode=log, width=112mm, height=70mm, xmin=1500, xmax=600000, ymin=0.4, ymax=6.8,
+    xlabel={چرخه تا ترک خوردن (مقیاس لگاریتمی)}, ytick={1,...,6}, xmajorgrids=true, ymajorgrids=false,
+    yticklabels={پردازنده $17$ میلی‌متری,مقاومت \babelsublr{2512},خازن سرامیکی \babelsublr{2220},کنترل‌گر $7$ میلی‌متری,مقاومت \babelsublr{1206},مقاومت \babelsublr{0603}},
+    yticklabel style={text=cInk, font=\footnotesize}, legend style={at={(0.5,-0.24)}}]
+  \addplot[only marks, mark=*, mark size=2.4pt, cBESS] coordinates {(13285,1) (13978,2) (18908,3) (44974,4) (67066,5) (321790,6)};
+  \addplot[only marks, mark=square*, mark size=2.2pt, cLoss] coordinates {(2769,1) (2913,2) (3941,3) (9373,4) (13978,5) (67066,6)};
+  \legend{نوسان $20$ درجه, نوسان $40$ درجه}
+  \draw[sLimit] (axis cs:9125,0.4) -- (axis cs:9125,6.5);
+  \node[note, text=cInk, anchor=south] at (axis cs:9125,6.45) {$25$ سال، روزی یک چرخه};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

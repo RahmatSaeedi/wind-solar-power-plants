@@ -1,0 +1,16 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{m/.style={minimum width=36mm, text width=34mm, minimum height=15mm}}
+  \node[blkBESS, m] (a) at (9.6,0) {\textbf{سلول}\\ولتاژ، توان، بازده};
+  \node[blkBESS, m] (b) at (4.8,0) {\textbf{حالت}\\چقدر پر، چقدر پیر};
+  \node[blkBESS, m] (c) at (0,0) {\textbf{کانتینر}\\رک، حفاظت، گرما};
+  \node[blkLoad, m] (d) at (0,-2.6) {\textbf{اندازه و کار}\\انرژی، سال، پول};
+  \node[blk, m] (e) at (4.8,-2.6) {\textbf{کیفیت}\\کارخانه، آزمون، ردیابی};
+  \node[blkWarn, m] (f) at (9.6,-2.6) {\textbf{آتش}\\گسترش، آشکارسازی، مسئول‌ها};
+  \node[blk, m] (g) at (9.6,-5.2) {\textbf{پروژه}\\برگه پیشنهاد باتری};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (d) -- (e); \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+\end{tikzpicture}}
+\end{document}

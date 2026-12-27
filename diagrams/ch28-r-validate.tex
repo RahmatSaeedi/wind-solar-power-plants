@@ -1,0 +1,14 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=600, restrict x to domain=0:600, ymin=-0.15, ymax=1.2, width=116mm, height=62mm, xlabel={زمان، $\text{ms}$}, ylabel={توان راکتیو، $\text{pu}$}]
+    \fill[cBESS!10] (axis cs:100,-0.15) rectangle (axis cs:250,1.2);
+    \addplot[sWind] table[x=t, y=sim, col sep=comma] {data/ch28-r-validate.csv};
+    \addplot[cLoss, line width=0.6pt] table[x=t, y=meas, col sep=comma] {data/ch28-r-validate.csv};
+    \node[note] at (axis cs:175,1.12) {هنگام خطا};
+    \node[note, anchor=west, text=cLoss] at (axis cs:330,0.55) {ثبت};
+    \node[note, anchor=west, text=cWind] at (axis cs:330,0.4) {مدل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

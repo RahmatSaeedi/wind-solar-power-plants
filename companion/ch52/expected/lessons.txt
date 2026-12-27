@@ -1,0 +1,121 @@
+dates: sensor=31 May, four=02 Jun, seen=22 Jun, cleaned=24 Jun, washed=30 Jun, nine=10 Jul, others=16 Jul, box=03 Aug, read=10 Aug, fixed=13 Aug
+ratio before: own=99.7491, peer=99.9834
+ratio june: own=101.004, peer=99.0226
+ratio clean sensor: own=99.1976, peer=99.1278
+ratio washed: own=100.131, peer=99.9863
+ratio washed, nine: own=99.166, peer=99.0215
+ratio others washed: own=97.9564, peer=97.824
+ratio box off: own=95.3482, peer=95.1915
+ratio fixed: own=99.9564, peer=100.064
+sensor: on22june=2.64, four=0.952381, nine=2.14286, all=4.7619, own_expected=101.733
+cusum: peers=12 Jun, own=16 Jul, combiner=03 Jun
+waiting: d4=38, d9=24, d20=10, string_days=568, mwh4=13.5314, mwh9=19.1956, mwh20=9.71133, total=42.4383, ku=2.97068, per_string_day=0.0747153, early=2.16626, avoidable=40.272, share=0.948955, june_string=0.090261
+stages: undetected=69, repair=3, share=0.958333, late_share=0.228834
+currents 22 june: median=192.182, cb14=154.4, ratio=0.803405, cb07=0.974516, block=0.991932
+accept: one_box_days=5, full_z=3.96825, mid=0.47619, box_z=8.33333, one_day_wrong=0.213699
+accept box: dead_passes_95=0.5, dead_passes_975=0.0141543, sound_fails_975=0.0186104
+survey: quarter=3.75, full=60
+sampling: miss=0.885714, blank=11, of=210
+strategy cabinet fan: wait=1.32, calendar=3.212, condition=nan
+strategy gearbox bearing: wait=105, calendar=196.5, condition=78
+gearbox energy: hours=1440, ku=188.786
+three marks: fire=60, fan=72
+age by hand: survive=0.882497, cost=1.35251, cycle=2.9095, rate=0.464859
+age: mean=5.35788, best=3.35, rate=0.460652, wait=0.746564, at2=0.559667, at4=0.474706, flat3=0.995241, flat12=0.768809, fleet=10.2929
+age equal cost: at3=0.343701, wait=0.186641
+look every 13 weeks: chances=0, miss=1, naive=0.16
+look every 6 weeks: chances=2, miss=0.16, naive=0.0256
+look every 4 weeks: chances=3, miss=0.064, naive=0.004096
+look every 2 weeks: chances=6, miss=0.004096, naive=6.71089e-06
+window need: n=4, weeks=3, with_part=5.5, n_part=5, miss_part=0.01024
+vibration: base=1.592, sd=0.039101, last=3.52, slope=0.103214, growth=3.69807, line=9.64014, curve=6.40131, soon=5.85712, first=22, warn=34
+vibration readings: v=1.56 1.61 1.52 1.63 1.65 1.58 1.62 1.61 1.58 1.56 1.50 1.81 1.87 2.19 2.26 2.41 2.53 2.92 2.99 3.44 3.52
+hidden detector: years=0.5, weeks=26
+hidden relay: years=1, weeks=52
+hidden diesel: years=0.08, weeks=4.16
+diesel: monthly=0.0208333, seen=0.0145833, unseen=0.075, true=0.0895833, quarter=0.0333333, weekly=0.0783654
+diesel load test: unseen_quarter=0.01875, needed_years=0.0722222, needed_weeks=3.75556, only_load_4_weeks=0.0192308
+wash at 50: days=23.7607, loss=7.50338
+wash at 70: days=20.0815, loss=6.34152
+wash water: wash=156, other=91.25, left=58.75, washes=4.51923, months=2.65532
+one wash: dust=8, gain_day=1.862, pays=8.79699
+soiling, trigger 4 %: washes=14, share=1.52003, over_model=99.9735
+soiling, trigger 8 %: washes=6, share=2.74729, over_model=1462.72
+soiling, trigger 10 %: washes=5, share=3.4788, over_model=2275
+soiling, trigger 12 %: washes=4, share=3.79427, over_model=2625.3
+soiling, 4 washes, 300 years: found=282, share=3.48145, low=1694.67, mid=2239.81, high=2918.97
+soiling, 5 washes, 300 years: found=268, share=3.04932, low=1290.98, mid=1772.96, high=2296.11
+mtbf claim: hours=500000, years=57.0776, unit_hours=0.114155
+mtbf fans: catalogue=0.38544, ours=2.2
+mtbf survive: twenty=0.367879, one=0.951229, first_fail_22=0.909091
+mtbf zero: upper=2.99573, inverter=5.99146, inverter_ten=0.599146, trafo=299.573, trafo_ten=29.9573
+three failures: low=0.272564, high=2.58455
+mtbf young: year3=0.117503, year8=0.906554, flat3=0.428747, flat8=0.775331
+three: up=8592, down=168, inherent=0.997214, achieved=0.995366, operational=0.980822, mtbf=4296, mttr=12, half_repair=0.982192, half_wait=0.987671
+two transformers: q=0.005, need_one=2.5e-05, need_one_h=0.219, need_two=0.009975, need_two_h=87.381
+ten inverters: one=0.99589, all=0.959656, nine=0.999256, eight=0.999992, days_one_out=14.7256
+share a target: hours=87.6, wind=40, rest=5.28889
+pair and crew: two=4.36464, one=8.72493, cold=4.46201, start_fails=4
+twelve turbines: all=0.792651, eleven=0.978636, ten=0.998637
+pumps: one=0.0125, manager=80, square=0.000208333, independent=0.00016875, common=0.00125, pair=0.00141875, ratio=6.81, against_one=8.81057, share=0.881057
+pumps staggered: independent=0.000105469, common=0.000625, pair=0.000730469, better=1.94225
+pumps better: half_rate=0.000667188, half_beta=0.000813021
+cut sets: n=5, sets=bay | common | dc | line | T1+T2
+export: line=1.22112, bay=0.48, dc=0.24, both=0.219, common=2.19, total=4.35012, common_share=0.503434, line_share=0.280709
+common share 1 %: common=0.438, total=2.59812, largest=line
+common share 2 %: common=0.876, total=3.03612, largest=line
+common share 5 %: common=2.19, total=4.35012, largest=common
+common share 10 %: common=4.38, total=6.54012, largest=common
+common turning point: beta=2.78795, with_pool=0.36
+export exact: hours=4.34942, one_away=47.9311
+allowance: wind=3740.66, sun=1094.53, total=4835.19, wind_share=0.019
+budget spares: turbine_faults=3775.72, turbine_transformers=75.5145, turbine_service=554.025, PV_blocks=672.209, combiners=11.9948, main_transformers=223.2, wind_cables_line_busbar=139
+against the model, spares: total=5451.67, over=616.478, share=0.00208876, ku=43.1534
+budget no spares: turbine_faults=3775.72, turbine_transformers=1132.72, turbine_service=554.025, PV_blocks=1259.45, combiners=11.9948, main_transformers=223.2, wind_cables_line_busbar=139
+against the model, no spares: total=7096.11, over=2260.93, share=0.00766052, ku=158.265
+path of chapter 18: inverters=445, rest=363, total=808
+outside the budget: bay_dc_common=98.2707, service_t1_t2=622
+one rate doubled: gearbox=1618.17, control=215.756, main_transformers=223.2, gearbox_half=809.084
+years base: mean=4909.9, p50=3989.95, p90=8847.18, p99=17575.8, above=0.367218
+years two crews: mean=4894.44, p50=3970.72, p90=8827.71, p99=17537.5, above=0.364918
+years crane: mean=3571.05, p50=2985.39, p90=5696.69, p99=13597.3, above=0.153608
+years no spare transformers: mean=6568.67, p50=4932.06, p90=13336.9, p99=24473.7, above=0.502375
+two years above 8 GWh: base=0.0223022, one=0.130357
+years five: p90=6822.84, p50=4620.23
+years ratio: p90_p50=2.21736, ku=340.006
+spare power supply: price=0.6, year_cost=0.0514863, gain=45.92, ratio=891.888
+spare power module pair: price=1.8, year_cost=0.154459, gain=14.77, ratio=95.6241
+spare gate driver: price=0.25, year_cost=0.0214526, gain=6.93, ratio=323.037
+spare PV transformer: price=136, year_cost=11.6702, gain=40.768, ratio=3.49333
+spare turbine transformer: price=136, year_cost=11.6702, gain=74.0042, ratio=6.34128
+spare whole stack: price=27.4, year_cost=2.35121, gain=1.11588, ratio=0.474598
+spare small three: price=2.65, gain=67.62
+crane contract: hours=432, mwh=809.084, ku=56.6358, per_turbine=36
+pool: saved_h=3660, mwh=186.44, ku=13.0508
+annuity: factor=0.0858105
+power supply: rate=0.53, stop=1008, mwh=655.95, each=1237.64, check=656.388
+service month: low=6, low_mwh=554.025, high=12, high_mwh=1649.33, mean=1079.39, june=554.025, per_low=46.1688, per_high=137.444, diff=1095.31, ku=76.6714
+transformer five days: zero=18, of=360, mean=311.002, worst=1472.13, worst_day=07 Dec, june_zero=5, june_n=30
+two mtbf: hours=103247, events=30, by_events=3441.57, orders=21, by_orders=4916.52, better=0.428571, clean=5735.94
+repeat: one=0.0349896, year=0.163126, third=0.00122427, year3=0.0061064
+ratio: p=0.0327148, before=1.5, after=0.333333
+two lists: orders=58, total=271.3, bearing=0.645042, fuse=0.015481, other=0.275862
+crew: prevent=4683, corrective=592.32, have=11726, load=0.449882
+crew alone: away=0.173993, nights=0.794064
+line repair: plain=8, mean=12, saved=5.72739, ku=0.400917, event=405.24, no_part=945.56
+cable: feeder_mw=7.49151, saved_h=21, mwh=157.322, ku=11.0125, rate=0.133, year=1.46467
+project strings: loss=1.42857, own=101.099, box=0.7
+project energy: string_days=300, mwh=26.4286, ku=1.85
+project accept: mid=0.714286, days=2
+project hidden: t=0.2, weeks=10.4, true=0.046
+ex age: survive=0.778801, cost=3.76959, cycle=3.69025, rate=1.0215, wait=1.41047
+ex window: chances=4, miss=0.0625
+ex wash: days=23.9046
+ex three: up=8660, i=0.997696, a=0.996548, o=0.988584
+ex kofn: all=0.903921, four=0.996158
+ex pair: q=0.02, square=0.000533333, common=0.0016, pair=0.00205141
+ex zero: years=59.9146
+ex spare: m=0.384615, zero=0.680712, one=0.942525, gain=70
+ex repeat: p=0.0789047, year=0.627046
+ex sample: miss=0.358486
+ex oil: weeks=19.8193

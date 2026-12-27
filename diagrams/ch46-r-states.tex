@@ -1,0 +1,11 @@
+% Chapter 46 (rewrite 2026-12) - permitted states of a panel and the path opened by a missing rule
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, c/.style={minimum width=24mm, minimum height=13mm, text width=22mm, font=\footnotesize}]
+  \node[c, blk] (o) at (6.4,0) {۱: همه باز،\\ارابه بیرون}; \node[c, blkPV] (i) at (9.8,0) {۲: ارابه درون}; \node[c, blkBESS] (n) at (13.2,0) {۳: کلید بسته}; \node[c, blk] (e) at (3.0,0) {۴: کلید زمین\\بسته}; \node[c, blk] (d) at (-0.4,0) {۵: در باز};
+  \foreach \x/\y in {o/i,i/n,o/e,e/d} \draw[flow, {Stealth[length=2mm]}-{Stealth[length=2mm]}] (\x) -- (\y);
+  \node[c, blkWarn] (f) at (6.4,-2.7) {کلید زمین بسته،\\ارابه درون}; \node[c, blkWarn] (g) at (11.4,-2.7) {کلید زمین بسته،\\کلید بسته};
+  \draw[flow, draw=cLoss, densely dashed] (e.south) |- (f.west); \draw[flow, draw=cLoss, densely dashed] (f) -- (g);
+  \node[note, text=cInk] at (3.0,-3.2) {قاعده گم‌شده};
+\end{tikzpicture}}
+\end{document}

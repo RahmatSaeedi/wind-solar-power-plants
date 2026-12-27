@@ -1,0 +1,15 @@
+% Chapter 39 (rewrite 2026-12) - one, two and five packages and the interfaces between them
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{pk/.style={circle, draw=cInkB, fill=cFill, minimum size=6mm, inner sep=0pt}}
+  \node[pk] at (11.4,0) {};
+  \node[pk] (p) at (6.6,0.0) {}; \node[pk] (q) at (8.4,0.0) {};
+  \draw[cLoss, line width=0.9pt] (p) -- (q);
+  \foreach \i in {0,...,4} \node[pk] (v\i) at ({2+1.45*cos(90+72*\i)},{1.45*sin(90+72*\i)}) {};
+  \foreach \i/\j in {0/1,0/2,0/3,0/4,1/2,1/3,1/4,2/3,2/4,3/4} \draw[cLoss, line width=0.9pt] (v\i) -- (v\j);
+  \node at (11.4,-2.1) {یک بسته، بی رابط};
+  \node at (7.5,-2.1) {دو بسته، یک رابط};
+  \node at (2,-2.1) {پنج بسته، ده رابط};
+\end{tikzpicture}}
+\end{document}

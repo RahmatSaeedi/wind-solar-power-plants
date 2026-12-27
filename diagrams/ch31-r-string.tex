@@ -1,0 +1,15 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (0,-0.25) rectangle (15,0); \draw[cInk] (0,0)--(15,0);
+  \foreach \x in {2.6,12.4} \draw[cInk, line width=1.6pt] (\x-0.3,0)--(\x,2.7)--(\x+0.3,0) (\x-0.45,2.5)--(\x+0.45,2.5);
+  \foreach \x in {5.9,9.1} \draw[cInkB, line width=0.9pt] (\x-0.22,0)--(\x,2.7)--(\x+0.22,0) (\x-0.4,2.5)--(\x+0.4,2.5);
+  \draw[cWind, line width=1.3pt] (0.9,0.45)--(2.6,2.5) .. controls (4.2,1.95) .. (5.9,2.5) .. controls (7.5,1.95) .. (9.1,2.5) .. controls (10.7,1.95) .. (12.4,2.5)--(14.1,0.45);
+  \draw[cInk, fill=cLoad!25] (0.35,0) rectangle (1.15,0.5) (13.85,0) rectangle (14.65,0.5);
+  \draw[cLoss, line width=1.2pt] (6.95,0)--(6.95,1.35)--(8.05,1.35)--(8.05,0); \fill[cInkB!55] (7.15,-0.12) rectangle (7.85,0.03);
+  \node[note, text=cInk, anchor=north] at (0.9,-0.3) {دستگاه ترمز}; \node[note, text=cInk, anchor=north] at (14.1,-0.3) {دستگاه کشش};
+  \node[note, text=cInk, anchor=south] at (2.6,2.8) {دکل کششی}; \node[note, text=cInk, anchor=south] at (12.4,2.8) {دکل کششی}; \node[note, text=cInk, anchor=south] at (7.5,2.8) {دکل‌های آویزی};
+  \node[note, text=cInk, anchor=north] at (7.5,-0.3) {سازه محافظ روی راه}; \draw[dimline] (2.6,-1.05)--(12.4,-1.05) node[midway, below, note, text=cInk] {یک بخش سیم‌کشی};
+\end{tikzpicture}}
+\end{document}

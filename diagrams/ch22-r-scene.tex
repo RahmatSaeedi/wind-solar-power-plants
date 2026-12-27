@@ -1,0 +1,18 @@
+% Chapter 22 - opening: three sites, energy (GWh a year) and NPV today (k u). Numbers: companion/ch22/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\n/\e/\h/\v/\c/\t in {9.6/P-North/330/3.30/{4\,169}/cWind/{پرندگان، شبکه، شش خانوار},
+      4.8/P-Central/295/2.95/{4\,253}/cBESS/{مجوز، دو قطعه زمین},
+      0/P-South/262/2.62/{-5\,908}/cPV/{شبکه $70\ \text{MW}$، آب}} {
+    \draw[cInkB, rounded corners=2pt] (\x-2.2,-1.9) rectangle (\x+2.2,4.6);
+    \node[font=\small\bfseries] at (\x,4.2) {\n};
+    \fill[\c!35] (\x-0.7,0) rectangle (\x+0.7,\h);
+    \draw[\c, line width=0.9pt] (\x-0.7,0) rectangle (\x+0.7,\h);
+    \draw[cInk] (\x-1.7,0) -- (\x+1.7,0);
+    \node[text=cInk] at (\x,\h/2) {$\e\ \text{GWh}$};
+    \node[text=cInk] at (\x,-0.55) {ارزش امروز: $\v$};
+    \node[note, text=cInk] at (\x,-1.35) {\t};
+  }
+\end{tikzpicture}}
+\end{document}

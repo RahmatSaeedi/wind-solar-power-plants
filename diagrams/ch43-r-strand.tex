@@ -1,0 +1,14 @@
+% Chapter 43 (rewrite 2026-12) - one bar against eleven strands
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=112mm, height=66mm, xmin=0, xmax=5.3, ymin=0, ymax=19,
+    xlabel={ضخامت شعاعی رشته (\babelsublr{mm})}, ylabel={تلفات گردابی به اهمی (\babelsublr{\%})}]
+  \addplot[sLoss] table[x=t, y=p, col sep=comma] {data/ch43-r-strand.csv};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(1.2,0.99) (2.5,4.30) (5.0,17.21)};
+  \node[note, anchor=south, text=cInk] at (axis cs:1.05,1.4) {رشته ما، $1.2$};
+  \node[note, anchor=south east, text=cInk] at (axis cs:2.45,4.5) {$2.5$};
+  \node[note, anchor=east, text=cInk] at (axis cs:4.85,17.2) {$5.0$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

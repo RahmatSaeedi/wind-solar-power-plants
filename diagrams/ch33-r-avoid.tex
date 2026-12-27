@@ -1,0 +1,10 @@
+% Chapter 33 (rewrite 2026-12): own emissions and two assumptions on the grid. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=48mm, xbar, bar width=7mm, xmin=0, xmax=4.3, ymin=0.4, ymax=3.6, ytick={1,2,3}, yticklabel style={text=cInk}, yticklabels={انتشار خود نیروگاه, {پرهیزشده، شبکه پاک‌تر}, {پرهیزشده، شبکه بی‌تغییر}}, ymajorgrids=false, xmajorgrids=true, xlabel={میلیون تن در ۲۵ سال}]
+    \addplot[draw=cInkB, fill=cRule!70] coordinates {(0.084,1) (2.53,2) (3.61,3)};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.12,1) {$0.08$}; \node[note, text=cInk, anchor=west] at (axis cs:2.55,2) {$2.5$}; \node[note, text=cInk, anchor=west] at (axis cs:3.63,3) {$3.6$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

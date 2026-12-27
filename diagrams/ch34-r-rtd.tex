@@ -1,0 +1,25 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, ln/.style={draw=cInk, line width=0.8pt}, r/.style={draw=cInk, line width=0.8pt, fill=white}]
+  \begin{scope}
+    \draw[ln] (0,0) -- (4.6,0) -- (4.6,1.6) -- (0,1.6);
+    \draw[r] (4.4,0.3) rectangle (4.8,1.3);
+    \draw[r, fill=cLoss!14] (1.7,1.45) rectangle (2.9,1.75); \draw[r, fill=cLoss!14] (1.7,-0.15) rectangle (2.9,0.15);
+    \node[blk, minimum width=15mm, minimum height=22mm] at (-0.75,0.8) {کارت\\ورودی};
+    \node[note, text=cInk, anchor=west] at (4.95,0.8) {حس‌گر\\$136.6\,\Omega$};
+    \node[note, text=cInk] at (2.3,2.05) {سیم رفت $1.17\,\Omega$};
+    \node[note, text=cInk] at (2.3,0.45) {سیم برگشت $1.17\,\Omega$};
+    \node[note, text=cInk] at (2.3,-0.65) {دوسیمه: مقاومت هر دو سیم با حس‌گر جمع می‌شود};
+  \end{scope}
+  \begin{scope}[yshift=-4.1cm]
+    \draw[ln] (0,0) -- (4.6,0) -- (4.6,1.6) -- (0,1.6);
+    \draw[ln] (4.6,0.12) -- (4.1,0.12) -- (4.1,0.8) -- (0,0.8); \fill[cInk] (4.6,0.12) circle (0.05);
+    \draw[r] (4.4,0.3) rectangle (4.8,1.3);
+    \draw[r, fill=cBESS!18] (1.7,1.45) rectangle (2.9,1.75); \draw[r, fill=cBESS!18] (1.7,-0.15) rectangle (2.9,0.15); \draw[r, fill=cBESS!18] (1.7,0.65) rectangle (2.9,0.95);
+    \node[blk, minimum width=15mm, minimum height=22mm] at (-0.75,0.8) {کارت\\ورودی};
+    \node[note, text=cInk, anchor=west] at (4.95,0.8) {حس‌گر};
+    \node[note, text=cInk] at (2.3,-0.65) {سه‌سیمه: سیم سوم مقاومت سیم را جدا نشان می‌دهد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

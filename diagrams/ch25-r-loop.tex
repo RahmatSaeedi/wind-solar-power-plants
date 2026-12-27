@@ -1,0 +1,14 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{z/.default={}}
+  \draw[bus] (0,3) -- (7,3); \draw[bus] (0,0) -- (7,0);
+  \draw[line width=0.9pt] (1.5,3) -- (1.5,2.2) (1.5,0.8) -- (1.5,0) (5.5,3) -- (5.5,2.2) (5.5,0.8) -- (5.5,0);
+  \draw[cInk, line width=1pt] (1.5,1.75) circle (0.45) (1.5,1.25) circle (0.45) (5.5,1.75) circle (0.45) (5.5,1.25) circle (0.45);
+  \node[note, text=cInk, anchor=east] at (0.95,1.5) {تپ $0$\\ $12\,\%$}; \node[note, text=cInk, anchor=west] at (6.05,1.5) {تپ $+2.5\,\%$\\ $12\,\%$};
+  \draw[flow, cLoss, line width=1.3pt] (2.5,2.6) -- (4.5,2.6); \draw[flow, cLoss, line width=1.3pt] (4.5,0.4) -- (2.5,0.4);
+  \draw[flow, cLoss, line width=1.3pt] (4.7,2.3) -- (4.7,0.7); \draw[flow, cLoss, line width=1.3pt] (2.3,0.7) -- (2.3,2.3);
+  \node[note, text=cInk] at (3.5,1.5) {جریان گردشی\\ $10.4\,\%$ نامی}; \node[note, text=cInk, anchor=south] at (3.5,3.1) {شینه $132\,\text{kV}$}; \node[note, text=cInk, anchor=north] at (3.5,-0.1) {شینه $33\,\text{kV}$ با کلید میان‌بخش بسته};
+\end{tikzpicture}}
+\end{document}

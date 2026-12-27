@@ -1,0 +1,17 @@
+% Chapter 47 (rewrite 2026-12) - pull that opens a wavy flange
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}\begin{axis}[plantp, width=118mm, height=64mm, xmin=0, xmax=2.0, ymin=1100, ymax=1750, xtick={0,0.4,0.8,1.2,1.6,2.0},
+    xticklabels={$0$,$0.4$,$0.8$,$1.2$,$1.6$,$2.0$},
+    xlabel={موج فلنج پس از برداشتن کجی ($\text{mm}$)}, ylabel={کششی که اتصال را باز می‌کند ($\text{kN}$)}]
+  \addplot[sWind] table[col sep=comma, x=g, y=opens] {data/ch47-r-flange.csv};
+  \addplot[sLoss] coordinates {(0,1375) (2,1375)};
+  \addplot[sLimit] coordinates {(1.2,1100) (1.2,1650)};
+  \addplot[only marks, mark=*, mark size=2.6pt, color=cInk] coordinates {(1.1,1418.6) (1.6,1302.3)};
+  \node[note, text=cInk, anchor=east] at (axis cs:0.9,1438) {فلنج فصل ۳۰};
+  \node[note, text=cInk, anchor=south west] at (axis cs:1.6,1305) {فلنج \babelsublr{M2}};
+  \node[note, text=cInk, anchor=north west] at (axis cs:0.03,1370) {کشش طراحی پیچ: $1375\ \text{kN}$};
+  \node[note, text=cInk, anchor=south] at (axis cs:1.2,1655) {حد آموزشی};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

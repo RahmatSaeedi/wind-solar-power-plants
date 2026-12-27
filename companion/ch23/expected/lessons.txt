@@ -1,0 +1,111 @@
+drawing base: buses=68, branches=68, breaker=15, disconnector=4, line=1, transformer=26, cable=22, isolation=15, zones=37, status_provisional=57, status_open=3, faults=0
+drawing with battery: buses=78, branches=78, breaker=17, disconnector=4, line=1, transformer=30, cable=26, isolation=17, zones=43, status_provisional=65, status_open=3, faults=0
+breakers between zones: n=14, inside==G1-Q1
+trace PVF1-1: steps=15, test=4, isolation=7, voltage=3, protection=6, meter=2, owner=2, tags==PVF1-1-S01-W1 =PVF1-1-CB01-Q1 =PVF1-1-U1 =PVF1-1-T1 =PVF1-W1 =PVF1-Q1 =T2-Q2 =T2 =T2-Q1 =T2-Q9 =E1-Q1 =E1-Q9 =E1-W1 =G1-Q9 =G1-Q1
+trace WS3-4: steps=15, crossings=18
+loop rule: closed=67, buses=68
+no status: fields=180, without=123
+5 MW at 0.6 kV: a=4811.25, loss_ratio=3025
+5 MW at 0.69 kV: a=4183.7, loss_ratio=2287.33
+5 MW at 33 kV: a=87.4773, loss_ratio=1
+5 MW at 132 kV: a=21.8693, loss_ratio=0.0625
+5 MW 1 km 240 mm2: loss33=3.67309, loss06=11.1111
+export: a132=437.387, a33=1749.55
+parts pu: grid1000=0.1, grid1500=0.0666667, line=0.0162075, t=0.190476, unit=1.09091
+33 kV fault grid 900 open: x=0.317795, mva=314.668, ka=5.50527
+33 kV fault grid 900 open no line: x=0.301587, mva=331.579, ka=5.80113
+33 kV fault grid 900 closed: x=0.222557, mva=449.324, ka=7.86112
+33 kV fault grid 900 closed no line: x=0.206349, mva=484.615, ka=8.47857
+33 kV fault grid 1000 open: x=0.306684, mva=326.069, ka=5.70472
+33 kV fault grid 1000 open no line: x=0.290476, mva=344.262, ka=6.02303
+33 kV fault grid 1000 closed: x=0.211446, mva=472.935, ka=8.27421
+33 kV fault grid 1000 closed no line: x=0.195238, mva=512.195, ka=8.96109
+33 kV fault grid 1500 open: x=0.27335, mva=365.831, ka=6.40038
+33 kV fault grid 1500 open no line: x=0.257143, mva=388.889, ka=6.80379
+33 kV fault grid 1500 closed: x=0.178112, mva=561.444, ka=9.82271
+33 kV fault grid 1500 closed no line: x=0.161905, mva=617.647, ka=10.806
+33 kV fault T 10 %: x=0.274938, mva=363.719, ka=6.36343
+path regional bus: x=0.1, mva=1000, ka=4.37387
+path plant 132 kV: x=0.116208, mva=860.529, ka=3.76384
+path 33 kV half: x=0.306684, mva=326.069, ka=5.70472
+path last turbine 33 kV: r=0.0396657, x=0.0455904, z=0.355077, mva=281.629, ka=4.92723
+path last turbine 0.69 kV: z=1.44387, mva=69.2583, ka=57.9512
+unit bus 0.69 kV grid 1000 open, near end: mva=71.5516, ka=59.8701, own=5.06227
+unit bus 0.6 kV grid 1000 open, near end: mva=71.5516, ka=68.8506, own=5.82162
+unit bus 0.69 kV grid 1500 closed, near end: mva=78.8009, ka=65.9358, own=5.06227
+unit bus 0.6 kV grid 1500 closed, near end: mva=78.8009, ka=75.8262, own=5.82162
+converters: half_mva=77.55, half_ka=1.35677, both_ka=2.71355, no_batt_ka=2.32865
+duty open: grid=6.40038, all=7.75715, of25=31.0286, no_battery=7.5647, factor11=8.39719
+duty closed: grid=9.82271, all=12.5363, of25=50.145, no_battery=12.1514, factor11=13.5185
+tower worst: grid=65.9358, own=5.06227, all=70.9981, times=14.3274
+half: limit=57.6923, rated=55, rated_mva=60.06, with_batt=65, with_batt_mva=70.98, pf=0.915751
+incomer: rated=1102.21, over10=1212.44, one33=0.881771, aux400=6.99819
+4 units: mm2=630, a95=368.326, a_unit=389.504, rating=445.5, pct=87.4308, pct240=140.742
+3 units: mm2=400, a95=276.244, a_unit=292.128, rating=351, pct=83.2274, pct240=105.557
+2 units: mm2=240, a95=184.163, a_unit=194.752, rating=276.75, pct=70.3712, pct240=70.3712
+1 units: mm2=240, a95=92.0814, a_unit=97.3761, rating=276.75, pct=35.1856, pct240=35.1856
+rise WS1 pf 1: pct=0.22 0.39 0.47 0.52
+rise WS1 unit pf: pct=0.42 0.68 0.79 0.85
+rise WS2 pf 1: pct=0.20 0.28 0.46 0.50
+rise WS2 unit pf: pct=0.38 0.51 0.75 0.81
+rise WS3 pf 1: pct=0.23 0.31 0.40 0.53
+rise WS3 unit pf: pct=0.44 0.57 0.69 0.85
+cable: wind=13.26, pv=5.21, total=18.47, low=15.6995, high=21.2405, joints_wind=22, joints_pv=10, terminations=44, first630=5.56, sec400=2.4, sec240=5.3
+connected: kw=322
+mean normal: kw=171, kvar=79.057, kva=188.391, with09=153.9, kva09=169.552
+mean degraded: kw=171, kvar=79.057, kva=188.391, with09=153.9, kva09=169.552
+mean emergency: kw=82.3, kvar=39.9595, kva=91.488, with09=74.07, kva09=82.3392
+mean maintenance: kw=166.1, kvar=76.5037, kva=182.872, with09=149.49, kva09=164.584
+together day: kw=217, kvar=113.957, kva=245.103, margin=306.378, pick=315, load400=61.2757
+together emergency: kw=113, kvar=56.7636, kva=126.456, margin=158.07, pick=160, load400=31.614
+together maintenance: kw=203, kvar=96.4617, kva=224.753, margin=280.941, pick=315, load400=56.1882
+outage mean: kw=75.4, kvar=35.6442, kva=83.4007, reserve=4.6, both=82
+continuous: kw=44.5
+critical feeder: kw=113, a=182.523, need=228.154, ratio=2.52
+robots feeder: a=91.1606, need=113.951, ratio=5.04
+margins of 315: usable=297.675, with25=306.378, margin=21.4491
+SST 250: load=98.041, i_n=360.844, fault_ka=5.94634, dip=2.80465, k236=236.25
+SST 400: load=61.2757, i_n=577.35, fault_ka=9.45029, dip=1.77154, k236=378
+ch17: kva400=298.611, kva800=743.056
+battery aux: all=444.444, half=222.222
+oil plant: before=224.753, kva=295.009, pct400=73.7523, pct378=78.0447
+one SST: hours=7.2, event_days=30, years25=22.2179
+K-factor: k=2.36, usable400=377.6
+starts: direct=120.233, soft_starter_4x=77.5695, star-delta=40.0776, drive=23.2708
+dip 100: direct=19.3851, soft_starter_4x=13.4303, star-delta=7.42071, drive=4.44719
+dip 125: direct=16.1336, soft_starter_4x=11.0408, star-delta=6.026, drive=3.58968
+dip 150: direct=13.8162, soft_starter_4x=9.37317, star-delta=5.07261, drive=3.0094
+dip 160: direct=13.0655, soft_starter_4x=8.83913, star-delta=4.7707, drive=2.82663
+dip 200: direct=10.7328, soft_starter_4x=7.19856, star-delta=3.85333, drive=2.27416
+smallest: direct=136.264, soft_starter_4x=87.9121, star-delta=45.4212, drive=26.3736
+diesel: mean_kw=80, mean_kva=91.488, need=114.36, peak_kw=96.5, peak_kva=107.136, kw_of_125=100, pct_kw=96.5, pct_kva=85.7084, mean_pct=80, both_kw=113, both_kva=126.456, peak_need=133.919, derate=3.5
+diesel 24 h average 70 %: kw=114.286, kva=142.857
+fuel 80 kW 24 h: mwh=1.92, litre=518.4, tank=622.08
+fuel 75 kW 24 h: mwh=1.8096, litre=488.592, tank=586.31
+test every 2 weeks: hidden_pct=0.961538, exact=0.955404
+test every 4 weeks: hidden_pct=1.92308, exact=1.89866
+test every 13 weeks: hidden_pct=6.25, exact=5.99752
+test every 26 weeks: hidden_pct=12.5, exact=11.5203
+with battery load: need=420.833, kw_left=20, kva_all=378.75
+battery block: floor=7.65591, worst24=3.4, all_year=11.7419, kva_block=5000, load_pct=4.46
+dc: raw=162.833, sized=248.524, charger=67.5, low=96.25, float=122.65, high=128.15, low_pct=87.5, high_pct=116.5
+ups: kva=32.8947, kwh=27.1739
+shed at 60 kW: keep=53.5, with_vent=73.5, with_light=68.5, with_drain=61.5, shed=43
+dc 24 h: raw=962.967, sized=1469.73
+ner: v=19052.6, r=47.6314, mj=76.2102, kg=211.695, et_mva=7.62102
+capacitive earth fault half A: uf=2.64265, a=47.453, resistor=8.42939
+capacitive earth fault half B: uf=2.026, a=36.3801, resistor=10.995
+bridge: kwh_ups=0.416667, kwh15=0.104167
+hours: own=4.5, feeder=8, both=0.00410959, diesel=0.09
+meter: pct=0.34641, mwh=1022.39, money=71.5676, two_pct=0.489898, line_pct=0.255472
+shared: alone=0.486111, third=0.0777778, both=0.952778, pro=0.680556, pro3=0.272222, last3=0.466667, last=0.875, cross=0.388889
+night CT: own_a=1.05673, all_a=2.62432, pct=0.437387
+line 140 MW: a=612.341, of=1
+grid 1000, Q 32.9: dv=4.26871
+grid 1000, Q 0: dv=0.995037
+grid 1000, Q -9.95: dv=0.00497519
+grid 1000, Q -20: dv=-0.995037
+grid 1000, Q -32.9: dv=-2.27864
+exact Q 0: dv=0.338994, simple=0.995037, line_mvar=1.59487, line_term=-0.158695, square_term=-0.49505
+export voltage: r=0.00995037, x=0.0995037, q0=-10
+alternatives: capital=3177, loss=52.78, upkeep=31.77

@@ -1,0 +1,17 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=40, ymin=48.4, ymax=51.6, width=118mm, height=68mm, xlabel={زمان، $\text{s}$}, ylabel={بسامد، $\text{Hz}$},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1}]
+    \addplot[sLoss] table[x=t, y=none, col sep=comma] {data/ch28-r-freq.csv};
+    \addplot[sBESS] table[x=t, y=batt, col sep=comma] {data/ch28-r-freq.csv};
+    \addplot[sLoss] table[x=t, y=up0, col sep=comma] {data/ch28-r-freq.csv};
+    \addplot[sWind] table[x=t, y=up1, col sep=comma] {data/ch28-r-freq.csv};
+    \node[note, anchor=south west, text=cLoss] at (axis cs:13,50.95) {بدون کمک نیروگاه};
+    \node[note, anchor=north west, text=cWind] at (axis cs:10,50.52) {با کاهش توان نیروگاه};
+    \node[note, anchor=south, text=cBESS] at (axis cs:22,49.42) {با باتری $20\ \text{MW}$};
+    \node[note, anchor=north west, text=cLoss] at (axis cs:12,48.95) {توان کامل، بدون باتری: هیچ کمکی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

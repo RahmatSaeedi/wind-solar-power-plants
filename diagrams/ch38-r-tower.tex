@@ -1,0 +1,16 @@
+% Chapter 38 (rewrite 2026-12) - one name, several numbers: the masses of the tower (chapters 30, 31)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={blk, minimum width=36mm, minimum height=13mm, text width=34mm, font=\footnotesize}]
+  \node[note, text=cInk] at (11.0,1.2) {پوسته تنها};
+  \node[note, text=cInk] at (5.5,1.2) {با فلنج‌ها و قطعه‌های درون};
+  \node[note, text=cInk] at (0,1.2) {کمیت دیگر};
+  \node[c, blkLoad] (a) at (11.0,0) {دیواره نخست، کهنه\\$341\ \text{t}$};
+  \node[c, blkWind] (d) at (11.0,-2.6) {دیواره تازه\\$373\ \text{t}$};
+  \node[c, blkWind] (e) at (5.5,-2.6) {برج کامل، دیواره تازه\\$417\ \text{t}$};
+  \node[c, blkPV] (m) at (0,-2.6) {جرم مؤثر برای بسامد\\$371\ \text{t}$};
+  \draw[flow] (d) -- node[note, above] {$\times1.12$} (e);
+  \draw[flow] (a) -- node[note, right] {$+32\ \text{t}$ فولاد} (d);
+\end{tikzpicture}}
+\end{document}

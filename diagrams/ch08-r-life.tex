@@ -1,0 +1,14 @@
+% Chapter 8 (rewrite) - relative insulation life against hot-spot temperature, 100 kJ/mol
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, ymode=log, log basis y=2, xmin=90, xmax=150, ymin=0.125, ymax=32, xlabel={دمای نقطه داغ، $^\circ\text{C}$}, ylabel={عمر نسبی},
+  ytick={0.125,0.25,0.5,1,2,4,8,16,32}, yticklabels={$1/8$,$1/4$,$1/2$,$1$,$2$,$4$,$8$,$16$,$32$}]
+  \addplot[sInk, domain=90:150, samples=60] {exp(100000/8.3145*(1/(x+273.15)-1/403.15))};
+  \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(130,1) (120,2.136) (110,4.746)};
+  \node[note, text=cInk, anchor=south west] at (axis cs:130.6,1.05) {مرجع};
+  \node[note, text=cInk, anchor=south west] at (axis cs:120.6,2.2) {$10\,\text{K}$ خنک‌تر: $2.1$ برابر};
+  \node[note, text=cInk, anchor=south west] at (axis cs:110.6,4.9) {$20\,\text{K}$ خنک‌تر: $4.7$ برابر};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

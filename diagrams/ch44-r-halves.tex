@@ -1,0 +1,18 @@
+% Chapter 44 (rewrite 2026-12) - two halves of the DC link in series
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[line width=1.6pt] (0,4.4) -- (9,4.4); \draw[line width=1.6pt] (0,0) -- (9,0);
+  \draw[line width=1pt] (0,2.2) -- (9,2.2);
+  \foreach \x in {1,2,3,6.2}{
+    \draw[line width=0.8pt] (\x,4.4) -- (\x,3.42) (\x,3.18) -- (\x,2.2) (\x,2.2) -- (\x,1.22) (\x,0.98) -- (\x,0);
+    \draw[cBESS, line width=1.4pt] (\x-0.32,3.42) -- (\x+0.32,3.42) (\x-0.32,3.18) -- (\x+0.32,3.18)
+      (\x-0.32,1.22) -- (\x+0.32,1.22) (\x-0.32,0.98) -- (\x+0.32,0.98);}
+  \node at (4.6,3.3) {$\cdots$}; \node at (4.6,1.1) {$\cdots$};
+  \node[anchor=west] at (9.2,4.4) {قطب مثبت}; \node[anchor=west] at (9.2,2.2) {نقطه میانی}; \node[anchor=west] at (9.2,0) {قطب منفی};
+  \draw[dimline] (7.4,2.25) -- (7.4,4.35); \draw[dimline] (7.4,0.05) -- (7.4,2.15);
+  \node[note, anchor=west, text=cInk] at (7.5,3.3) {حداکثر $750\,\text{V}$}; \node[note, anchor=west, text=cInk] at (7.5,1.1) {حداکثر $750\,\text{V}$};
+  \draw[dimline] (-0.6,0) -- (-0.6,4.4); \node[note, anchor=east, text=cInk] at (-0.7,2.2) {$1500\,\text{V}$};
+  \node[note, text=cInk] at (3.6,5.0) {هر نیمه دوازده خازن، $24\,\text{mF}$}; \node[note, text=cInk] at (3.6,-0.55) {دو نیمه با هم: $12\,\text{mF}$};
+\end{tikzpicture}}
+\end{document}

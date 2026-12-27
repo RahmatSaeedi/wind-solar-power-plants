@@ -1,0 +1,20 @@
+% Chapter 42 (rewrite 2026-12) - blade on two load cells
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cWind, fill=cWind!9, line width=0.8pt] (0.36,0.42) .. controls (3,0.95) and (5,0.75) .. (13.5,0.1) .. controls (6,-0.15) and (3,-0.3) .. (0.36,-0.32) -- cycle;
+  \draw[cInkB, dash pattern=on 5pt off 2pt on 1pt off 2pt] (0,-2.7) -- (0,1.5);
+  \node[anchor=south] at (0,1.5) {محور روتور};
+  \foreach \x/\y in {0.36/-0.32, 6.75/-0.08}{
+    \draw[cInkB, fill=cFill] (\x,\y) -- (\x-0.3,-0.9) -- (\x+0.3,-0.9) -- cycle;
+    \draw[cInkB, fill=cBESS!15] (\x-0.36,-1.2) rectangle (\x+0.36,-0.9);}
+  \node[anchor=west] at (0.85,-1.05) {$9.6\ \text{t}$};
+  \node[anchor=west] at (7.25,-1.05) {$12.4\ \text{t}$};
+  \draw[dimline] (0,-1.75) -- (0.36,-1.75);
+  \node[anchor=west] at (0.45,-1.75) {$2.0\ \text{m}$};
+  \draw[dimline] (0.36,-2.4) -- (6.75,-2.4);
+  \node[fill=white, inner sep=2pt] at (3.6,-2.4) {$35.5\ \text{m}$};
+  \draw[flow, line width=1.2pt] (3.96,1.75) -- (3.96,0.3);
+  \node[anchor=west] at (4.1,1.5) {مرکز جرم};
+\end{tikzpicture}}
+\end{document}

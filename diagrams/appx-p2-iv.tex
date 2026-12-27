@@ -1,0 +1,18 @@
+% Appendix X, Part II test - I-V curves of four strings of one combiner
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=70mm, xlabel={ولتاژ رشته (V)}, ylabel={جریان (A)},
+      xmin=600, xmax=1300, ymin=0, ymax=13, xtick={600,700,...,1300}, ytick={0,2,...,12},
+      unbounded coords=discard]
+    \addplot[draw=cPV, very thick] table[col sep=comma, x=v1, y=i] {data/appx-p2-iv.csv};
+    \addplot[draw=cWind, thick, dashed] table[col sep=comma, x=v2, y=i] {data/appx-p2-iv.csv};
+    \addplot[draw=cLoss, thick, dash dot] table[col sep=comma, x=v3, y=i] {data/appx-p2-iv.csv};
+    \addplot[draw=cBESS, thick, dotted] table[col sep=comma, x=v4, y=i] {data/appx-p2-iv.csv};
+    \draw[cPV, ->] (axis cs:1120,10.4) node[right, font=\small]{\textbf{1}} -- (axis cs:1043,10.25);
+    \draw[cWind, ->] (axis cs:1085,3.0) node[left, font=\small]{\textbf{2}} -- (axis cs:1133,3.0);
+    \draw[cLoss, ->] (axis cs:880,8.4) node[left, font=\small]{\textbf{3}} -- (axis cs:1030,8.4);
+    \draw[cBESS, ->] (axis cs:925,9.5) node[below, font=\small]{\textbf{4}} -- (axis cs:925,10.35);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

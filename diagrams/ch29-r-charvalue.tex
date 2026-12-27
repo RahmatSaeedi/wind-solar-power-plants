@@ -1,0 +1,16 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=34mm, xmin=26.5, xmax=37, ymin=0, ymax=2, ytick=\empty, axis y line=none,
+      xlabel={زاویه اصطکاک (deg)}, xtick={27,28,...,37}, ymajorgrids=false]
+    \addplot[only marks, mark=*, mark size=2.6pt, color=cInkB] coordinates {(29,0.4)(30,0.4)(31,0.4)(32,0.4)(33,0.4)(34,0.4)(35,0.4)(36,0.4)};
+    \draw[cInk, line width=1pt] (axis cs:32.5,0) -- (axis cs:32.5,1.3);
+    \draw[cWind, line width=1.2pt] (axis cs:30.86,0) -- (axis cs:30.86,1.3);
+    \draw[cLoss, line width=1.2pt] (axis cs:27.58,0) -- (axis cs:27.58,1.3);
+    \node[note, text=cInk, anchor=south] at (axis cs:33.3,1.3) {میانگین $32.5$};
+    \node[note, text=cInk, anchor=south] at (axis cs:30.3,1.3) {توده بزرگ $30.8$};
+    \node[note, text=cInk, anchor=south] at (axis cs:27.9,1.3) {یک نقطه $27.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

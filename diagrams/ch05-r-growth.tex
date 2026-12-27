@@ -1,0 +1,15 @@
+% Chapter 5 (rewrite) - comparisons needed to find duplicates
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmode=log, ymode=log, xlabel={تعداد سطرها}, ylabel={تعداد مقایسه یا خواندن},
+      xmin=10, xmax=100000, ymin=10, ymax=1e10, ytick={1e2,1e4,1e6,1e8,1e10}]
+    \addplot[sLoss, domain=10:100000, samples=30] {x*(x-1)/2};
+    \addplot[sBESS, domain=10:100000, samples=30] {x};
+    \draw[cInkB, line width=0.6pt, densely dotted] (axis cs:8760,10) -- (axis cs:8760,3.836e7);
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:4000,3e7) {هر سطر با همه سطرها};
+    \node[text=cInk, anchor=north west, font=\footnotesize] at (axis cs:300,200) {یک بار خواندن};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:10000,120) {یک سال};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

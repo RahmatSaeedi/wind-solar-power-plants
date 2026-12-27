@@ -1,0 +1,19 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=70mm, xlabel={ساعت‌هایی که بار از این مقدار بیشتر بوده است}, ylabel={بار (MW)},
+      xmin=0, xmax=9000, ymin=0, ymax=60, xtick={0,2000,...,8000}, ytick={0,10,...,50}]
+    \addplot[draw=none, fill=cLoad!14] table[x=h, y=p, col sep=comma] {data/ch17-r-ldc.csv} \closedcycle;
+    \addplot[sLoad, solid] table[x=h, y=p, col sep=comma] {data/ch17-r-ldc.csv};
+    \addplot[sLimit, domain=0:8760, samples=2] {27.99};
+    \addplot[cInkB, line width=0.6pt, densely dotted] coordinates {(4730,0) (4730,51.83) (0,51.83)};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:4800,54) {مستطیل با همان انرژی: $4730$ ساعت};
+    \node[anchor=south east, text=cInk, font=\footnotesize] at (axis cs:8760,28.4) {میانگین: $28.0$};
+    \addplot[only marks, mark=*, mark size=1.8pt, draw=cInk, fill=cInk] coordinates {(142,45)};
+    \draw[cInkB, line width=0.5pt] (axis cs:180,45) -- (axis cs:1000,46.5);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:950,47) {بیش از $45$: فقط $142$ ساعت};
+    \node[text=cInk, font=\footnotesize] at (axis cs:2400,14) {مساحت: انرژی سال};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

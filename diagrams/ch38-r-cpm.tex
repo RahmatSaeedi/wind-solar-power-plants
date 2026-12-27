@@ -1,0 +1,32 @@
+% Chapter 38 (rewrite 2026-12) - from the signature of C-017 to the order of the unit transformers (lessons.py, order_path)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=15mm, y=-7mm,
+    crit/.style={fill=cLoss!55, draw=cLoss}, flo/.style={fill=cWind!45, draw=cWind},
+    again/.style={fill=cPV!35, draw=cPV, dash pattern=on 3pt off 2pt},
+    lab/.style={anchor=west, text=cInk, font=\footnotesize}]
+  \foreach \w in {40,41,...,46} {
+    \draw[cGridline] (\w-40,0.4) -- (\w-40,5.7);
+    \node[text=cInkB, font=\footnotesize] at (\w-40,6.1) {\w};
+  }
+  \node[text=cInkB, font=\footnotesize] at (3,6.8) {پایان هفته};
+  \draw[cInk, line width=1.1pt] (4,0.1) -- (4,5.7);
+  \node[note, text=cInk] at (4,-0.25) {موعد سفارش};
+  \draw[crit] (0,0.75) rectangle (1,1.25);
+  \draw[crit] (1,1.75) rectangle (3,2.25);
+  \draw[flo] (1,2.75) rectangle (2,3.25);
+  \draw[flo] (1,3.75) rectangle (2,4.25);
+  \draw[cWind, line width=0.9pt, dash pattern=on 3pt off 2pt] (2,4) -- (3,4);
+  \draw[cWind, line width=0.9pt] (3,3.75) -- (3,4.25);
+  \node[note, text=cInk, anchor=center] at (2.55,3.55) {یک هفته شناوری};
+  \draw[crit] (3,4.75) rectangle (4,5.25);
+  \draw[again] (2,0.75) rectangle (3,1.25);
+  \draw[again] (3,1.75) rectangle (5,2.25);
+  \draw[again] (5,4.75) rectangle (6,5.25);
+  \node[lab] at (6.25,1) {امضا و اصلاح مشخصات};
+  \node[lab] at (6.25,2) {پیشنهاد سه سازنده};
+  \node[lab] at (6.25,3) {وارسی اتصال کوتاه و حفاظت};
+  \node[lab] at (6.25,4) {امضای سند رابط};
+  \node[lab] at (6.25,5) {ارزیابی و ثبت سفارش};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 40 (rewrite 2026-12) - share of failed factory tests, by week
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=115mm, height=62mm, ymin=0, ymax=0.55, xmin=0.4, xmax=12.2, xtick={1,...,10},
+    ylabel={سهم آزمون ناموفق}, xlabel={هفته}, yticklabel style={/pgf/number format/fixed}]
+  \addplot[sLimit, const plot mark mid] table[col sep=comma, x=week, y=ucl] {data/ch40-r-pchart.csv};
+  \addplot[sWind, mark=*, mark size=2pt] table[col sep=comma, x=week, y=share] {data/ch40-r-pchart.csv};
+  \addplot[only marks, mark=o, mark size=4pt, line width=1pt, color=cLoss] coordinates {(9,0.4615)};
+  \draw[cInkB, line width=0.5pt] (axis cs:0.5,0.115) -- (axis cs:10.5,0.115);
+  \node[note, anchor=west, text=cInk] at (axis cs:10.3,0.40) {حد بالا};
+  \node[note, anchor=west, text=cInk] at (axis cs:10.6,0.115) {میانگین};
+  \node[note, anchor=east, text=cInk] at (axis cs:8.7,0.47) {$6$ از $13$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

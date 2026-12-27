@@ -1,0 +1,10 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xbar stacked, bar width=5.5mm, xmin=0, xmax=300, ymin=0.4, ymax=5.6, ytick={1,...,5}, yticklabels={همه $630$, {$630/630/240/240$}, {$630/400/240/240$}, {$630/240/240/240$}, همه $240$}, xlabel={هزینه سال (هزار واحد پول)}, ymajorgrids=false, yticklabel style={text=cInk}, legend style={at={(0.5,-0.34)}, anchor=north}, legend entries={سرمایه و نگهداری, ارزش تلفات}]
+    \addplot[draw=white, fill=cInkB!50] coordinates {(133.3,5) (174.5,4) (182.1,3) (192.2,2) (231.5,1)}; \addplot[draw=white, fill=cLoss!70] coordinates {(79.8,5) (45.2,4) (39.9,3) (36.8,2) (31.9,1)};
+    \node[note, text=cInk, anchor=west] at (axis cs:214,5) {$213$، غیرمجاز}; \node[note, text=cInk, anchor=west] at (axis cs:221,4) {$220$، بدون حاشیه}; \node[note, text=cInk, anchor=west] at (axis cs:223,3) {$222$، انتخاب ما}; \node[note, text=cInk, anchor=west] at (axis cs:230,2) {$229$}; \node[note, text=cInk, anchor=west] at (axis cs:264,1) {$263$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

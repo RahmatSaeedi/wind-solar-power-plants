@@ -1,0 +1,18 @@
+% Chapter 48 (rewrite 2026-12) - three scale settings of one input card (companion/ch48/lessons.py, scale)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=72mm, xmin=4, xmax=20.6, ymin=-15, ymax=125, xtick={4,8,12,16,20},
+      ytick={-10,0,50,100,120}, xlabel={جریان حلقه $(\text{mA})$}, ylabel={عدد صفحه $(\text{MW})$}]
+    \addplot[sInk] table[x=ma, y=right, col sep=comma] {data/ch48-r-lines.csv};
+    \addplot[sLoss] table[x=ma, y=scene, col sep=comma] {data/ch48-r-lines.csv};
+    \addplot[sPV] table[x=ma, y=studio, col sep=comma] {data/ch48-r-lines.csv};
+    \legend{کارت درست, کارت صحنه, کارت فصل ۳۷}
+    \fill[cInk] (axis cs:17.538,100) circle (1.7pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:17.3,101) {آزمون یک‌نقطه‌ای};
+    \fill[cLoss] (axis cs:5.169,8.636) circle (1.7pt);
+    \draw[cInkB, line width=0.4pt] (axis cs:5.169,12) -- (axis cs:5.169,40);
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.25,40) {شب بی‌باد: \babelsublr{8.6 MW}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

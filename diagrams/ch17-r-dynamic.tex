@@ -1,0 +1,16 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=70mm, xlabel={ساعت، از آغاز چهار روز پرتولید}, ylabel={توان (MW)},
+      xmin=0, xmax=117, ymin=0, ymax=110, xtick={0,24,...,96}, ytick={0,20,...,100}]
+    \addplot[draw=none, fill=cWind!30] table[x=h, y=u, col sep=comma] {data/ch17-r-dynamic.csv} -- (axis cs:95,65.1) -- (axis cs:0,65.1) -- cycle;
+    \addplot[sInk] table[x=h, y=g, col sep=comma] {data/ch17-r-dynamic.csv};
+    \addplot[sLoad] table[x=h, y=dyn, col sep=comma] {data/ch17-r-dynamic.csv};
+    \addplot[sLimit, domain=0:96, samples=2] {65.1};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:96.5,65.1) {سقف ثابت};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:96.5,78) {سقف متغیر};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:96.5,42.01) {تولید};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

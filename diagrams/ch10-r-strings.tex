@@ -1,0 +1,18 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\def\MyBar#1/#2/#3\relax{%
+  \draw[cPV, line width=5pt, opacity=0.45] (axis cs:#1,#2) -- (axis cs:#1,#3);
+  \node[note, text=cInk, anchor=west] at (axis cs:#1+0.08,{#3+(#1>27.5 ? 14 : -28)}) {$#3$};
+  \node[note, text=cInk, anchor=west] at (axis cs:#1+0.08,{#2+(#1>26.5 ? 34 : -8)}) {$#2$};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=74mm, xmin=23.4, xmax=29.3, ymin=770, ymax=1600, xtick={24,25,26,27,28},
+      ytick={933,1100,1300,1500}, xlabel={تعداد ماژول در رشته}, ylabel={ولتاژ رشته ($\text{V}$)}]
+    \addplot[sLimit, domain=23.4:29.3, samples=2] {1500};
+    \addplot[sLimit, domain=23.4:29.3, samples=2] {933};
+    \pgfplotsinvokeforeach{24/830/1327,25/865/1382,26/900/1438,27/935/1493,28/970/1548} {\MyBar#1\relax}
+    \node[note, text=cInk, anchor=south west] at (axis cs:23.45,1503) {بیشینه ولتاژ سامانه};
+    \node[note, text=cInk, anchor=north east] at (axis cs:29.3,900) {کمینه ولتاژ اینورتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 42 (rewrite 2026-12) - groups of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={minimum width=46mm, minimum height=13mm, text width=44mm}]
+  \node[c, blkLoad] (a) at (11.6,0) {\textbf{الف. مسیر بار}\\اتصال‌ها، گواهی، سابقه};
+  \node[c, blkWind] (b) at (5.8,0) {\textbf{ب. پوسته و کلاهک}\\الیاف، رزین، پخت، بازرسی};
+  \node[c, blkWind] (d) at (0,0) {\textbf{پ. پره کامل}\\وزن، بسامد، دو آزمون};
+  \node[c, blkPV] (e) at (11.6,-2.3) {\textbf{ت. ریشه، توپی، فلنج}\\پیش‌بار، ریخته‌گری، ترک};
+  \node[c, blkBESS] (f) at (5.8,-2.3) {\textbf{ث. پیشرانه}\\دنده، طیف، فاصله هوایی};
+  \node[c, blk] (g) at (0,-2.3) {\textbf{ج. ناسل}\\وزن‌کشی، حمل و نگهداری};
+  \node[c, blkWarn] (h) at (8.7,-4.6) {\textbf{چ. تصمیم}\\طرح کیفیت، عدم‌انطباق};
+  \node[c, blkLoad] (i) at (2.9,-4.6) {\textbf{پروژه}\\برگه \babelsublr{WM-001}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.5) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \draw[flow] (g.south) -- ++(0,-0.5) -| (h.north);
+  \draw[flow] (h) -- (i);
+\end{tikzpicture}}
+\end{document}

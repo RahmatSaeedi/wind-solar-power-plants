@@ -1,0 +1,16 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{tr/.style={blk, minimum width=31mm, text width=29mm, minimum height=13mm}}
+  \node[blkWarn, minimum width=31mm, text width=29mm, minimum height=13mm] (l) at (12,0) {نامه بهره‌بردار شبکه: سقف $85\,\text{MW}$};
+  \node[tr] (r) at (8,0) {$\text{REQ-001}$\\سقف تحویل};
+  \node[tr] (m) at (4,1.9) {مدل انرژی\\نسخه $15.1$};
+  \node[tr] (c) at (4,0) {تنظیم کنترل‌گر نیروگاه};
+  \node[tr] (t) at (4,-1.9) {آزمون سقف تحویل};
+  \node[tr] (e) at (0,1.9) {$\text{REQ-002}$\\بیانیه انرژی};
+  \node[tr] (f) at (0,0) {درآمد و وام};
+  \draw[flow] (l) -- (r); \draw[flow] (r.west) -- (m.east); \draw[flow] (r) -- (c); \draw[flow] (r.west) -- (t.east);
+  \draw[flow] (m) -- (e); \draw[flow] (e) -- (f);
+\end{tikzpicture}}
+\end{document}

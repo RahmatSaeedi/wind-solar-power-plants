@@ -1,0 +1,17 @@
+% Chapter 11 - the bending blade and the tower, side view (tip 17.3 m from the tower when unloaded).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cInkB!35] (5.0,-3.9) -- (5.55,-3.9) -- (5.45,0.3) -- (5.1,0.3) -- cycle;
+  \draw[cInkB, line width=0.8pt, fill=cFill, rounded corners=3pt] (3.2,0.3) rectangle (6.6,1.0);
+  \draw[cInkB, fill=white] (3.0,0.65) circle (0.32);
+  \draw[cWind, line width=2.6pt] (3.0,0.35) .. controls (2.6,-1.2) and (2.1,-2.5) .. (1.0,-3.5);
+  \draw[cBESS, line width=1.4pt, dash pattern=on 6pt off 2.5pt] (3.0,0.35) .. controls (2.8,-1.2) and (2.65,-2.5) .. (2.75,-3.5);
+  \draw[cLoss, line width=1.4pt, dash pattern=on 3pt off 2pt] (3.0,0.35) .. controls (3.05,-1.2) and (3.6,-2.6) .. (5.0,-3.45);
+  \foreach \y in {-0.4,-1.4,-2.4} \draw[->, cInk, line width=1pt] (-0.9,\y) -- (0.3,\y);
+  \draw[dimline] (1.0,-4.2) -- node[note, below] {فاصله بی‌بار $17.3\ \text{m}$} (5.0,-4.2);
+  \node[note, text=cInk, anchor=east] at (0.9,-3.4) {بدون بار};
+  \node[note, text=cInk, anchor=west] at (6.0,-1.6) {خط‌چین سبز: بیشترین رانش عادی، $9\ \text{m}$};
+  \node[note, text=cInk, anchor=west] at (6.0,-2.5) {خط‌چین سرخ: بار حدی، $18\ \text{m}$؛ برخورد به برج};
+\end{tikzpicture}}
+\end{document}

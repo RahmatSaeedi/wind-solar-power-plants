@@ -1,6 +1,8 @@
 """Chapter 38 - synthetic design registers of Plant P (teaching values
 A-417 to A-424). Nothing here is a real project's record; the defects are
-planted so the checks can find them.
+planted so the checks can find them. Ratings, cables and requirement
+numbers follow chapters 9, 17, 23, 24, 25 and 26. The data of the first draft
+are kept in sources_first.py.
 
 DOCS        master document register (MDR) of 120 deliverables at the
             status date, week 40 of the detailed design
@@ -8,10 +10,10 @@ HISTORY     status changes of a few documents (two illegal ones planted)
 REFS        cross-references between documents with the revision used
 ONE_LINE, EQUIPMENT, CABLES, PROTECTION
             four registers that should agree on ratings and tags
-REQS        requirements with design, verification and evidence links
-ICD_INV     interface items of the PV inverter skid (inverter + unit
+REQ_ROWS    demands of tbl-ch17-register: design document, method, evidence
+ICD         interface items of the PV inverter skid (inverter + unit
             transformer + MV switchgear)
-DEPENDS     which documents use the data of which (change impact)
+ARROWS      from, to, quantity carried (change impact of C-017)
 TQS         technical queries with days open
 HANDOVER    handover package items with weight and share complete
 """
@@ -72,12 +74,12 @@ def _docs(seed: int = 381):
 
 DOCS = _docs()
 
-HISTORY = {   # status changes recorded in the CDE (two illegal ones planted)
-    "PLP-ELE-DWG-0105": ["WIP", "IFR", "IFA", "APP", "IFC"],
+HISTORY = {   # status changes; each ends at the status in DOCS (two illegal planted)
+    "PLP-ELE-DWG-0104": ["WIP", "IFR", "IFA", "APP", "IFC"],
     "PLP-ELE-CAL-0101": ["WIP", "IFR", "IFC"],          # skipped the approval
-    "PLP-CIV-DWG-0102": ["WIP", "IFR", "WIP", "IFR", "IFA", "APP"],
-    "PLP-CTL-DWG-0103": ["WIP", "IFI", "IFC"],          # issued for information, then built
-    "PLP-MEC-DWG-0100": ["WIP", "IFR", "IFA", "APP", "IFC", "ASB"],
+    "PLP-ELE-DWG-0119": ["WIP", "IFR", "WIP", "IFR", "IFA", "APP"],
+    "PLP-CTL-DWG-0104": ["WIP", "IFI", "IFC"],          # issued for information, then built
+    "PLP-CIV-DWG-0104": ["WIP", "IFR", "IFA", "APP", "IFC"],
 }
 
 # current revision of the documents the cross-references point to
@@ -85,7 +87,7 @@ CURRENT = {"PLP-ELE-DWG-0005": "2", "PLP-ELE-LST-0004": "1", "PLP-ELE-LST-0005":
            "PLP-ELE-CAL-0011": "1", "PLP-CTL-LST-0001": "2", "PLP-CIV-DWG-0101": "0",
            "PLP-ELE-SPC-0007": "1", "PLP-CTL-DWG-0001": "1"}
 REFS = [  # (from, to, revision used)
-    ("PLP-ELE-LST-0005", "PLP-ELE-DWG-0005", "2"),   # cable schedule -> one-line
+    ("PLP-ELE-LST-0005", "PLP-ELE-DWG-0005", "2"),   # equipment list -> one-line
     ("PLP-ELE-CAL-0011", "PLP-ELE-DWG-0005", "1"),   # protection study used rev 1
     ("PLP-ELE-SPC-0007", "PLP-ELE-CAL-0011", "1"),
     ("PLP-CTL-LST-0001", "PLP-ELE-DWG-0005", "2"),
@@ -98,15 +100,15 @@ REFS = [  # (from, to, revision used)
 ONE_LINE = {   # PLP-ELE-DWG-0005 rev 2 (after ch 26: incomers 1,600 A)
     "=T1-Q2": dict(a=1600, ka=25), "=T2-Q2": dict(a=1600, ka=25),
     "=WS1-Q1": dict(a=630, ka=25), "=PVF2-Q1": dict(a=630, ka=25),
-    "=PVF2-3-T1": dict(mva=5.5, vector="Dyn11"), "=WS1-2-T1": dict(mva=5.6, vector="Dyn11"),
+    "=PVF2-3-T1": dict(mva=5.5, vector="Dyn11"), "=WS1-2-T1": dict(mva=5.5, vector="Dyn11"),
     "=PVF2-W1": dict(mm2=240, km=0.6),
 }
-EQUIPMENT = {   # PLP-ELE-LST-0004 rev 1
+EQUIPMENT = {   # PLP-ELE-LST-0005 rev 1
     "=T1-Q2": dict(a=1250, ka=25), "=T2-Q2": dict(a=1600, ka=25),
     "=WS1-Q1": dict(a=630, ka=25), "=PVF2-Q1": dict(a=630, ka=25),
-    "=PVF2-3-T1": dict(mva=5.0, vector="Dyn11"), "=WS1-2-T1": dict(mva=5.6, vector="Dyn5"),
+    "=PVF2-3-T1": dict(mva=5.0, vector="Dyn11"), "=WS1-2-T1": dict(mva=5.5, vector="Dyn5"),
 }
-CABLES = {   # PLP-ELE-LST-0005 rev 1
+CABLES = {   # PLP-ELE-LST-0006 rev 1, length from the route survey
     "=PVF2-W1": dict(mm2=240, km=0.9),
 }
 PROTECTION = {   # PLP-ELE-SPC-0007 rev 1, CT ratios used in the settings
@@ -116,58 +118,73 @@ CT_LIST = {   # CT ratios on the switchgear data sheets
     "=WS1-Q1": dict(ct=600), "=PVF2-Q1": dict(ct=600),
 }
 
-REQS = {   # requirement -> (text, design links, verification method, evidence)
-    "REQ-001": ("export cap 100 MW at POC", ["PLP-CTL-SPC-0001"], "test", []),
-    "REQ-004": ("reactive capability at POC", ["PLP-ELE-CAL-0014"], "analysis", []),
-    "REQ-G03": ("fault ride-through", ["PLP-ELE-REP-0011"], "test", []),
-    "REQ-G07": ("power quality emissions", ["PLP-ELE-CAL-0013"], "measurement", []),
-    "REQ-S01": ("frequency service", ["PLP-CTL-SPC-0001"], "test", []),
-    "REQ-007": ("auxiliary autonomy 4 h", ["PLP-ELE-CAL-0008"], "test", []),
-    "REQ-009": ("SCADA retention 10 years", ["PLP-CTL-SPC-0003"], "inspection", []),
-    "REQ-010": ("fire detection, BESS area", [], "inspection", []),
-    "REQ-011": ("noise at the camp", ["PLP-GEN-REP-0011"], "", []),
-    "REQ-012": ("water use within permit", [], "", []),
-    "REQ-003": ("time stamps to 1 ms", ["PLP-CTL-SPC-0003"], "test",
-                ["FAT record F-112"]),
-    "REQ-002": ("protection clearing time", ["PLP-ELE-CAL-0011"], "test",
-                ["FAT record F-087"]),
-}
-
-ICD_INV = [   # interface items of the PV inverter skid (A-419); owner A = inverter maker,
-              # B = EPC; value None = open
-    ("mechanical", "skid footprint and bolt pattern", "A", "6.1 x 2.4 m, 8 x M24"),
-    ("mechanical", "MV cable entry from below", "B", "3 x 240 mm2 Al"),
-    ("electrical", "AC rating at 0.6 kV", "A", "5.0 MVA"),
-    ("electrical", "unit transformer rating", "B", "5.5 MVA Dyn11"),
-    ("electrical", "short-circuit level at the RMU", "B", None),
-    ("protection", "boundary: inverter / LV breaker / MV RMU", "B", "settings file"),
-    ("thermal", "heat rejected at full load, 45 C", "A", None),
-    ("thermal", "air inlet and outlet clearances", "A", "1.5 m"),
-    ("controls", "set points and limits over the plant network", "A", "point list rev 2"),
-    ("controls", "time synchronisation", "B", "PTP from the plant clock"),
-    ("civil", "foundation load and drainage", "B", "28 t, falls 1 %"),
-    ("grid", "fault ride-through and reactive capability", "A", None),
+REQ_ROWS = [   # number, demand, design document, method, approved evidence in week 40
+    ("001", "export at the POC shall not exceed 100 MW (quarter-hour mean)", "PLP-CTL-SPC-0001", "test", False),
+    ("002", "yearly energy shall be at least 97 % of the agreed model", "PLP-GEN-CAL-0006", "analysis", False),
+    ("003", "power factor 0.95 at 100 MW shall be reached both ways", "PLP-ELE-CAL-0014", "test", False),
+    ("004a", "POC voltage shall stay in the operator's range", "PLP-ELE-CAL-0014", "test", False),
+    ("004b", "voltage rise along the line shall be below 1.1 %", "PLP-ELE-CAL-0009", "analysis", True),
+    ("005", "plant shall stay connected inside the ride-through curve", "PLP-ELE-REP-0011", "test", False),
+    ("006a", "diesel shall feed 80 kW for 24 h", "PLP-ELE-CAL-0008", "demonstration", False),
+    ("006b", "battery, if built, shall keep its temperature for 24 h", "PLP-ELE-CAL-0007", "demonstration", False),
+    ("007a", "power shall reach the ordered value within 60 s", "PLP-CTL-SPC-0001", "test", False),
+    ("007b", "order and response shall be recorded", "PLP-CTL-SPC-0003", "", False),
+    ("008", "sold and bought energy shall be metered separately", "", "inspection", False),
+    ("009a", "day-ahead forecast shall be sent by 12:00", "", "", False),
+    ("009b", "forecast error shall be below persistence", "PLP-GEN-REP-0008", "analysis", False),
+    ("010", "mean inverter repair time shall be below 24 h", "", "analysis", False),
+    ("011a", "water taken shall not exceed the permit", "PLP-CIV-REP-0002", "inspection", False),
+    ("011b", "water shall be metered every month", "", "", False),
+    ("012", "noise at the camp shall not exceed the permit", "PLP-GEN-REP-0011", "test", False),
 ]
 
-DEPENDS = {   # data of the key -> documents that use it (change impact, A-420)
-    "unit transformer rating": ["equipment list", "transformer data sheet",
-                                "one-line diagram"],
-    "equipment list": ["skid foundation drawing", "LV cable schedule"],
-    "transformer data sheet": ["protection study", "losses calculation"],
-    "one-line diagram": ["SCADA point list", "protection study"],
-    "protection study": ["relay settings file"],
-    "relay settings file": ["FAT procedure"],
-    "SCADA point list": ["HMI displays", "FAT procedure"],
-    "skid foundation drawing": ["civil bill of quantities"],
-    "LV cable schedule": ["cable pulling plan"],
-    "losses calculation": [], "HMI displays": [], "FAT procedure": [],
-    "civil bill of quantities": [], "cable pulling plan": [],
-}
-REWORK_H = {"equipment list": 4, "transformer data sheet": 6, "one-line diagram": 6,
-            "skid foundation drawing": 16, "LV cable schedule": 8, "protection study": 24,
-            "losses calculation": 6, "SCADA point list": 4, "relay settings file": 8,
-            "FAT procedure": 6, "HMI displays": 4, "civil bill of quantities": 6,
-            "cable pulling plan": 4}
+# interface items of the PV inverter skid (A-419): field, item, owner (A inverter
+# maker, B contractor), agreed value, what is missing for signature
+ICD = [
+    ("mechanical", "skid size and bolt pattern", "A", "6.1 x 2.4 m, 8 x M24", ""),
+    ("mechanical", "33 kV cable entry from below", "B", "one circuit, section of the circuit list rev 2", ""),
+    ("electrical", "inverter rating at 600 V", "A", "5.5 MVA, 5292 A, 9 cables a phase", "temperature and altitude"),
+    ("electrical", "block transformer rating", "B", "5.5 MVA at 45 C, 1200 m, sun (draft)", "signature of C-017"),
+    ("electrical", "fault current at the 33 kV switch", "B", "13.5 kA provisional", "owner: may the bus section be closed?"),
+    ("protection", "boundary: inverter, LV breaker, 33 kV switch", "B", "drawing of the boundary", ""),
+    ("thermal", "heat to be carried away", "A", "83.8 kW, own estimate", "maker's figure"),
+    ("thermal", "free distance at air inlet and outlet", "A", "1.5 m", ""),
+    ("controls", "points and commands", "A", "point list rev 2", ""),
+    ("controls", "common time", "B", "plant clock over the data network", ""),
+    ("civil", "foundation load and drainage", "B", "28 t, fall 1 %", ""),
+    ("grid", "ride-through and reactive power", "A", "", "maker's written limit"),
+]
+
+# change impact of C-017 (A-420): from, to, which quantity the arrow carries.
+# The walk starts at the source of truth of the changed value.
+ROOT = "block transformer specification"
+ARROWS = [
+    (ROOT, "one-line diagram", "rating with its condition, vector group"),
+    (ROOT, "equipment list", "rating with its condition"),
+    (ROOT, "transformer data sheet", "losses, impedance, mass, size"),
+    (ROOT, "interface document", "rating, mass, size on the skid"),
+    (ROOT, "purchase request", "text of the site clause"),
+    ("equipment list", "LV cable schedule", "terminal current and position"),
+    ("transformer data sheet", "protection study", "impedance, inrush current"),
+    ("transformer data sheet", "losses calculation", "no-load and load loss"),
+    ("one-line diagram", "protection study", "circuits and ratings"),
+    ("one-line diagram", "SCADA point list", "tags, limits for alarms"),
+    ("interface document", "skid foundation drawing", "mass, bolt pattern"),
+    ("protection study", "relay settings file", "settings"),
+    ("relay settings file", "FAT procedure", "values to be tested"),
+    ("SCADA point list", "HMI displays", "tags, scales"),
+    ("SCADA point list", "FAT procedure", "points to be tested"),
+    ("skid foundation drawing", "civil bill of quantities", "concrete volume"),
+    ("LV cable schedule", "cable pulling plan", "number, length"),
+]
+LOOK_H = 1                       # hours to open a document and answer in writing
+CORRECT_H = {ROOT: 4, "one-line diagram": 6, "equipment list": 4, "transformer data sheet": 6,
+             "interface document": 3, "purchase request": 3, "LV cable schedule": 7,
+             "protection study": 24, "losses calculation": 6, "SCADA point list": 4,
+             "skid foundation drawing": 16, "relay settings file": 8, "FAT procedure": 6,
+             "HMI displays": 4, "civil bill of quantities": 6, "cable pulling plan": 4}
+# signed "no effect": the inverter sets the current (5292 A), not the transformer
+NO_EFFECT = {"LV cable schedule"}
 
 
 def _tqs(seed: int = 382):

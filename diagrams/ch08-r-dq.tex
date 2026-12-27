@@ -1,0 +1,15 @@
+% Chapter 8 (rewrite) - d and q axes on a two-pole rotor; torque comes from the q current
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=5pt, opacity=.35] (0,0) circle (2.5);
+  \draw[cInkB, line width=0.6pt] (0,0) circle (2.1);
+  \begin{scope}[rotate=25]
+    \fill[cLoss!35, draw=cLoss] (-28:2.0) arc (-28:28:2.0) -- (28:1.6) arc (28:-28:1.6) -- cycle;
+    \fill[cWind!35, draw=cWind] (152:2.0) arc (152:208:2.0) -- (208:1.6) arc (208:152:1.6) -- cycle;
+    \draw[->, line width=1.6pt, cInk] (0,0) -- (3.3,0) node[right, text=cInk] {محور $d$: شار آهنربا};
+    \draw[->, line width=1.6pt, cLoad] (0,0) -- (0,3.2) node[above, text=cInk] {محور $q$: جریان گشتاورساز};
+  \end{scope}
+  \draw[->, line width=0.8pt, cInkB] (-60:1.1) arc (-60:-10:1.1) node[note, anchor=north west] at (-58:1.2) {چرخش};
+\end{tikzpicture}}
+\end{document}

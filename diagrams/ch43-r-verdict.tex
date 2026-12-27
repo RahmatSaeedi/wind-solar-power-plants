@@ -1,0 +1,16 @@
+% Chapter 43 (rewrite 2026-12) - from finding to decision
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={minimum width=33mm, minimum height=12mm, text width=31mm}]
+  \node[c, blk] (a) at (10.5,0) {عدد از خوانش خام دوباره ساخته شد};
+  \node[c, blkWarn] (r) at (6.0,2.0) {\textbf{توقف}\\کار دوباره، آزمون دوباره};
+  \node[c, blkLoad] (o) at (6.0,0) {\textbf{امتیاز کتبی}\\با حد و دلیل};
+  \node[c, blkBESS] (m) at (6.0,-2.0) {\textbf{پذیرش با کسر از قیمت}\\فقط درون رواداری};
+  \node[c, blk] (x) at (1.2,2.0) {سازنده رفع می‌کند؛ خریدار شاهد است};
+  \node[c, blk] (y) at (1.2,0) {مالک امضا می‌کند};
+  \node[c, blk] (z) at (1.2,-2.0) {خریدار حساب می‌کند};
+  \draw[flow] (a.west) -- ++(-0.4,0) |- (r); \draw[flow] (a) -- (o); \draw[flow] (a.west) -- ++(-0.4,0) |- (m);
+  \draw[flow] (r) -- (x); \draw[flow] (o) -- (y); \draw[flow] (m) -- (z);
+\end{tikzpicture}}
+\end{document}

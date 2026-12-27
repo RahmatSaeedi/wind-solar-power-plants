@@ -1,0 +1,27 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % 1 mm per 2.5 million: 170.2 -> 68 mm
+  \begin{scope}[x=1mm, y=0.4mm]
+    \fill[cWind!18, draw=cWind] (0,0) rectangle (34,156.45);
+    \fill[cLoad!22, draw=cLoad] (0,156.45) rectangle (34,162.615);
+    \fill[cLoss!22, draw=cLoss] (0,162.615) rectangle (34,164.43);
+    \fill[cBESS!28, draw=cBESS] (0,164.43) rectangle (34,170.19);
+    \node at (17,78) {هزینه ساخت $156.5$};
+    \node[anchor=west, font=\footnotesize] (n1) at (41,146) {بهره دوره ساخت $6.2$};
+    \node[anchor=west, font=\footnotesize] (n2) at (41,164) {کارمزد وام $1.8$};
+    \node[anchor=west, font=\footnotesize] (n3) at (41,182) {اندوخته شش‌ماهه $5.8$};
+    \draw[cRule] (34,159.5) -- (41,146); \draw[cRule] (34,163.5) -- (41,164); \draw[cRule] (34,167.5) -- (41,182);
+    \node[anchor=north] at (17,-4) {\textbf{مصارف}};
+    \fill[cLoad!14, draw=cLoad] (92,0) rectangle (126,121.03);
+    \fill[cPV!18, draw=cPV] (92,121.03) rectangle (126,170.19);
+    \node at (109,60) {وام $121.0$};
+    \node at (109,146) {آورده سهام‌داران $49.2$};
+    \node[anchor=north] at (109,-4) {\textbf{منابع}};
+    \draw[cInkB, dash pattern=on 4pt off 3pt] (34,170.19) -- (92,170.19);
+    \node[anchor=south] at (109,171) {$170.2$};
+    \node[anchor=south] at (17,171) {$170.2$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

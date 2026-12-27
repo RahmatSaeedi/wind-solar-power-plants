@@ -1,0 +1,20 @@
+% Chapter 42 (rewrite 2026-12) - static bending and the clearance to the tower
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % tower at x=0 ; undeflected tip at 17.3 (scale 0.6 cm/m)
+  \draw[cInkB, fill=cFill] (-0.9,-0.6) rectangle (0,4.0);
+  \node[rotate=90, text=cInkB] at (-0.45,1.7) {برج};
+  \draw[dash pattern=on 4pt off 2pt, cInkB] (10.38,3.7) -- (10.38,-0.6);
+  \node[note] at (10.0,4.0) {نوک پره بی‌بار};
+  \foreach \y/\x/\c/\t/\s in {3.0/3.12/cInk/طرح/12.1, 1.9/2.76/cWind/پره آزمون‌شده/12.7, 0.8/2.22/cLoss/B-20/13.6}{
+    \draw[flow, draw=\c] (10.38,\y) -- (\x,\y);
+    \draw[dimline] (0,\y) -- (\x,\y);
+    \node[note, fill=white, inner sep=1pt] at (7.0,\y+0.28) {\babelsublr{\t}، خیز $\s\ \text{m}$};}
+  \node[note, fill=white, inner sep=1pt] at (1.5,3.28) {$5.2\ \text{m}$};
+  \node[note, fill=white, inner sep=1pt] at (1.35,2.18) {$4.6\ \text{m}$};
+  \node[note, fill=white, inner sep=1pt] at (1.1,1.08) {$3.7\ \text{m}$};
+  \draw[sLimit] (3.114,-0.6) -- (3.114,3.6);
+  \node[note, anchor=west] at (3.3,-0.35) {حد: سی درصد فاصله باز بماند};
+\end{tikzpicture}}
+\end{document}

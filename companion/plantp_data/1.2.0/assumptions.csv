@@ -1,0 +1,576 @@
+id,quantity,value,unit,status,source,introduced_in,note,state,replaced_by,history
+A-001,Site latitude,34.0,deg N,assumed,data pack 1.0.0,ch01,fictional; no longitude is defined (non-geolocated),current,real site survey,
+A-002,Site elevation,1200,m,assumed,data pack 1.0.0,ch01,fictional,current,real site survey,
+A-003,Time zone of all timestamps,UTC+04:00,-,assumed,data pack 1.0.0,ch01,fixed offset; no daylight saving; site meridian = zone meridian,current,real site,
+A-004,Nominal grid frequency,50,Hz,assumed,data pack 1.0.0,ch01,teaching value,current,grid operator,
+A-005,Wind turbine count and rating,12 x 5,MW,assumed,data pack 1.0.0,ch01,fictional turbine WT-5.0-150,current,turbine purchase contract,
+A-006,Wind turbine hub height,100,m,assumed,data pack 1.0.0,ch01,equals the top measurement height,current,turbine purchase contract,
+A-007,PV module,PVM-550,-,synthetic,data pack 1.0.0,ch01,fictional 550 Wp module,current,module purchase contract,
+A-008,PV DC/AC ratio,1.2,-,assumed,derived from SR-01 and SR-02,ch01,60 MWp / 50 MW,current,array design (ch 10),
+A-009,BESS usable state-of-charge window (S1),10 to 90,percent,assumed,scenario S1,ch01,usable 32 MWh at beginning of life,current,cell maker and warranty,
+A-010,BESS round-trip efficiency AC to AC (S1),86,percent,assumed,scenario S1,ch01,one-way 92.7 percent,current,acceptance test of the battery,
+A-011,BESS capacity fade (S1),2.0,percent per year,assumed,scenario S1,ch01,linear teaching model,current,capacity tests; fade laws of A-292 (ch 19),
+A-012,BESS charging source (S1),on-site PV and wind only,-,assumed,scenario S1,ch01,grid charging NOT permitted unless a scenario says so,current,connection agreement,
+A-013,Hourly resource data,synthetic 8760 h,-,synthetic,generate_release.py seed 20260101,ch01,generated with seed 20260101,current,measuring campaign at the site,
+A-014,Strings per combiner box,24,-,assumed,chapter 6 text,ch06,,superseded,array design of ch 10 (D-013),the project value is 20 strings (D-013); 24 stays for the calculations of ch 6
+A-015,Modules per string,26,-,assumed,chapter 6 text,ch06,D-002,current,"array design of ch 10, which confirms it",
+A-016,Minimum cell temperature for the voltage check,-10,degC,assumed,chapter 6 text,ch06,,superseded,"long-term climate statistics (ch 12; U-006, U-038)","the design value is -15 degC (A-190, ch 10); -10 degC stays for the calculations of ch 6"
+A-017,Maximum DC system voltage,1500,V,assumed,chapter 6 text,ch06,,current,data sheet of module PVM-550,
+A-018,Combiner-box-to-inverter feeder,180 m aluminium,-,assumed,chapter 6 text,ch06,"D-003 chooses 400 mm2, subject to the thermal check",current,real route from the layout (ch 14; U-010),
+A-019,Conductor temperature for DC loss calculations,50,degC,assumed,chapter 6 text,ch06,,current,installation method (U-007),
+A-020,Inverter MPPT voltage range,933 to 1300,V,assumed,chapter 6 text,ch06,,current,"data sheet of the chosen inverter (U-008, U-030)",850 to 1300 V until D-012 (ch 9)
+A-021,Feeder voltage-drop target at STC,1,percent,assumed,chapter 6 text,ch06,"a design target, not a rule",current,owner's requirement (U-012),
+A-022,Mean one-way string cable,70 m copper 4 mm2,-,assumed,chapter 6 text,ch06,,superseded,layout (ch 14; U-010),"the project string cable is 6 mm2 (D-028, ch 24); 4 mm2 stays for the calculations of ch 6"
+A-023,Wind direction convention,"from geographic north, clockwise, direction FROM",deg,assumed,chapter 2 text,ch02,D-005,current,a convention: changed only by a decision,
+A-024,Active-power sign,export at the point of connection positive; battery discharge positive,-,assumed,chapter 2 text,ch02,D-005; reactive power and internal loads in D-010,current,a convention: changed only by a decision,
+A-025,Interval label,start of interval; interval-ending data shifted on import,-,assumed,chapter 2 text,ch02,D-005; see the raw/ files,current,a convention: changed only by a decision,
+A-026,Data units,SI; unit in the column header; MWp is a label only,-,assumed,chapter 2 text,ch02,D-005,current,a convention: changed only by a decision,
+A-027,Capacity-factor basis,own AC rating per technology; plant on the connection limit; hours from the data,-,assumed,chapter 2 text,ch02,D-005,current,a convention: changed only by a decision,
+A-028,Air density in the screening model,"power curve at 1.225 kg/m3, uncorrected",-,assumed,chapter 2 text,ch02,screening only (D-006),superseded,maker's power curve at site density (U-013),density-equivalent wind speed since D-008 (ch 4)
+A-029,Resource uncertainty (teaching),speed 3; annual irradiation 4; independent,percent,assumed,chapter 2 text,ch02,,superseded,"uncertainty budget of ch 16 (A-277, A-278)","budgets of ch 12, 13 and 16 hold the project values"
+A-030,Document numbering and revision scheme,PLP-DIS-TYP-NNNN,-,assumed,chapter 2 text,ch02,tbl-ch02-doc-scheme,current,document control (ch 38),
+A-031,PV table geometry,slope 4.6 m; tilt 25 deg; facing south,-,assumed,chapter 3 text,ch03,,current,detailed design; see A-183,
+A-032,"33 kV cable impedance, 240 mm2 aluminium",0.125 + j0.116,ohm/km,assumed,chapter 3 text,ch03,at 20 degC; three sizes in A-321,current,cable maker's data sheet (U-094),"reactance 0.110 until the chapters settled on 0.116 (ch 3, 7, 24)"
+A-033,Cable thermal model,"sheath 40 K above soil at 369 A; time constant 3 h in soil, 0.5 h in air",-,assumed,chapter 3 text,ch03,,current,"cable maker and soil survey (U-093, U-094)",40 K at 552.5 A in release 1.1.0
+A-034,Transformer two-state thermal model,matrix of the eigenvalue lesson: time constants 4.9 min and 3.1 h,-,assumed,chapter 3 text,ch03,winding and oil,current,maker's heat-run test,heat capacities and conductances of release 1.1.0 (2e5 and 4e6 J/K; 4000 and 2500 W/K) dropped
+A-035,Hourly price profile,27 to 78,u/MWh,synthetic,chapter 3 text,ch03,fictional currency unit u,current,real market or contract prices (U-017),release 1.1.0: synthetic u/MWh
+A-036,Annual maxima of 10-min mean wind,"30 values, Gumbel, fixed seed",m/s,synthetic,chapter 3 text,ch03,"mu 26, beta 2.5 in the generator",current,long-term record; method of ch 13,"release 1.1.0: 30 values, Gumbel mu 26, beta 2.5 m/s"
+A-037,Plant costs,"those of ch 21 (A-304, A-305)",u,assumed,chapter 3 text,ch03,fictional money,superseded,contractors' prices (U-084),100 million u and 2.75 million u/yr in release 1.1.0 dropped
+A-038,Cable cost and value of losses,"95, 125, 165 thousand u/km for 240, 400, 630 mm2; energy 70 u/MWh",u,assumed,chapter 3 text,ch03,"fictional money; as ch 18, 21 and 24",current,cable offers; sales contract (U-081),60 000 + 300 A u/km and 40 u/MWh in release 1.1.0
+A-039,Turbine MTBF and MTTR,2000; 60,h,assumed,chapter 3 text,ch03,,current,operating records; rates of ch 52,
+A-040,Inverter current harmonics,5th 4; 7th 3,percent,assumed,chapter 3 text,ch03,also used in ch 7,current,maker's test report,release 1.1.0: 5th 0.04; 7th 0.03 pu
+A-041,"Local coordinates of three turbines, mast and substation",relative to a reference meridian,deg,synthetic,chapter 3 text,ch03,not geolocated,current,site survey,
+A-042,Gearbox condition-monitoring rates,prior 2; sensitivity 90; false alarm 5,percent,assumed,chapter 3 text,ch03,,current,operating records,
+A-043,Soil thermal diffusivity and cable depth,0.5e-6 m2/s; 0.8 m,-,assumed,chapter 3 text,ch03,the project depth is 1.0 m (A-322),current,soil survey (U-093),
+A-044,"Availability of breaker, transformer, export line",0.999; 0.995; 0.997,-,assumed,chapter 3 text,ch03,,current,failure statistics; A-288 (ch 18),
+A-045,Uncertain factors of the simple energy model,3; 2; 4; 2,percent,assumed,chapter 3 text,ch03,one standard deviation each,current,uncertainty budget of ch 16,
+A-046,Thrust coefficient and rotor-nacelle mass,C_T 0.852 at 10 m/s; 271 t,-,assumed,chapter 4 text,ch04,,current,turbine maker (U-019),C_T 0.8 and 350 t until aligned with ch 11
+A-047,"Rotor speed, gearbox ratio, drivetrain efficiency",11.5 rpm; generator 1155 rpm; 0.94,-,assumed,chapter 4 text,ch04,,current,"turbine maker (U-019, U-027)",10.5 rpm and 1:110 until aligned with ch 11
+A-048,Blade mass,22 t; mass tapering to the tip,-,assumed,chapter 4 text,ch04,,current,blade maker,20 t until aligned with ch 11
+A-049,Gust and force coefficient on a PV table,30 m/s; 1.2,-,assumed,chapter 4 text,ch04,,current,wind code and wind-tunnel test,
+A-050,Tower foot,4.5 m diameter; wall 46 mm,-,assumed,chapter 4 text,ch04,,current,turbine maker,5.0 m and 40 mm uniform tube until aligned with ch 30
+A-051,Sample busbar and heat-transfer coefficient,80 x 10 mm; h 10 W/(m2 K),-,assumed,chapter 4 text,ch04,,current,switchgear maker,release 1.1.0: 80 x 10 mm; h 10 W/m2K; 40 C
+A-052,Cable geometry and dielectric,"conductor radius 10 mm, insulation radius 18 mm; 0.21 uF/km in ch 7",-,assumed,chapter 4 text,ch04,,current,cable maker (U-094),release 1.1.0: r 10/18 mm; eps_r 2.3; tan d 4e-4
+A-053,Main transformer: volts per turn,110,V,assumed,chapter 4 text,ch04,,current,transformer maker (U-124),core 0.5 m2 at 1.7 T until aligned with ch 43
+A-054,Fault peak current and busbar spacing,32 kA; 0.25 m,-,assumed,chapter 4 text,ch04,,current,"short-circuit study (ch 26, 28)","21.9 kA rms, factor 1.8 and 0.3 m in release 1.1.0"
+A-055,Sound power level per turbine,106,dB(A),assumed,chapter 4 text,ch04,spreading over a half sphere,current,maker's guaranteed level,105 dB(A) until aligned with ch 11 and 33
+A-056,Bolt of the busbar joint,M12 at 70 N m; nut factor 0.15 to 0.25,-,assumed,chapter 4 text,ch04,,current,torque-tension test,M36 sample bolt in release 1.1.0
+A-057,PV table rail,29.5 m,-,assumed,chapter 4 text,ch04,,current,structure supplier,tracker torque tube 140 x 4 mm in release 1.1.0; Plant P has fixed tables
+A-058,Fatigue and fracture data,"detail category 71 MPa; toughness 100, 50 and 30",-,assumed,chapter 4 text,ch04,,current,tests of the ordered steel,"release 1.1.0: e.g. 71 MPa at 2e6, m 3"
+A-059,Material properties and selection scores,indicative,-,assumed,chapter 4 text,ch04,,current,certified supplier data,
+A-060,Process costs and process-control data,"moulded or machined part: 19 u each, or mould 25 000 u and 1.6 u each; process-control data in the lesson",-,assumed,chapter 4 text,ch04,fictional money,current,supplier quotations,release 1.1.0: Cu 9.0 u/kg; Al 2.6 u/kg
+A-061,Switchgear room and busbar temperature limit,air + 15 K; 90,degC,assumed,chapter 4 text,ch04,,current,type test of the panel; ventilation (U-020),release 1.1.0: air + 15 K; 90 C
+A-062,Contact-resistance growth model,8 percent a year at 40 degC; 70 kJ/mol; 1.5 W/K to the busbar; limit 105 degC,-,assumed,chapter 4 text,ch04,,current,thermography records,1.2 W/K in release 1.1.0
+A-063,Main transformer: turns,300 (33 kV) and 693 (132 kV),-,assumed,chapter 4 text,ch04,,current,transformer maker (U-124),175 turns until aligned with ch 43
+A-064,Inverter efficiency for cooling; cell resistance,efficiency 98.5 percent; cell 0.25 milliohm at 157 A,-,assumed,chapter 4 text,ch04,,current,makers' data,release 1.1.0: 0.25 mOhm; 4.2 MW; 0.985
+A-065,Insulation ageing,70 kJ/mol in the worked example; 80 kJ/mol near 105 degC in the exercise,-,assumed,chapter 4 text,ch04,,current,insulation maker,release 1.1.0: Ea 100 kJ/mol; reference 90 C
+A-066,Foundation concrete,380 kg/m3 cement; 330 kJ/kg,-,assumed,chapter 4 text,ch04,,current,mix design and trial block,
+A-067,Embodied-energy intensities,steel and iron 25; composite 100; copper 60; concrete 1.5,MJ/kg,assumed,chapter 4 text,ch04,,current,environmental product declarations,release 1.1.0: steel 25; composite 100; Cu 60; concrete 1.5 MJ/kg
+A-068,PV mounting tolerance chain,pile 20; bracket 3; rail hole 2; clamp 1.5 (each plus or minus),mm,assumed,chapter 4 text,ch04,,current,erection survey,release 1.1.0: 20; 3; 2; 1.5 mm
+A-069,Blade section,r 50 m; chord 2 m; C_L 1.0; C_D 0.01; a 1/3,-,assumed,chapter 4 text,ch04,,current,blade maker,release 1.1.0: r 50 m; chord 2 m; Cl 1.0; Cd 0.01; a 1/3
+A-070,Power-module thermal resistances,case 0.028; interface 0.0156; cold plate 0.016,K/W,assumed,chapter 4 text,ch04,,current,module maker,release 1.1.0: 2 kW; 0.020; 0.010; 0.015 K/W
+A-071,Corrosion and cathodic protection,protection current 0.5 A for 20 years,-,assumed,chapter 4 text,ch04,,current,soil corrosion survey (U-018),release 1.1.0: 0.5 A for 20 years
+A-072,Glass strength: Weibull modulus,scale 50 MPa (ordinary) and 150 MPa (tempered); modulus 7,-,assumed,chapter 4 text,ch04,,current,glass maker's tests,release 1.1.0: 50 and 150 MPa; m 7
+A-073,Solidification constant (Chvorinov),2.5,min/cm2,assumed,chapter 4 text,ch04,,current,foundry records,
+A-074,Main transformer: winding sample,110 V a turn; 300 and 693 turns,-,assumed,chapter 4 text,ch04,shares the values of A-053 and A-063,current,transformer maker (U-124),175 turns of 2.5 m in release 1.1.0
+A-075,Resistivity of materials,orders of magnitude,ohm m,assumed,chapter 4 text,ch04,indicative,current,certified supplier data,
+A-076,Tower drag,gust 30 m/s; force coefficient 1.2 as A-049,-,assumed,chapter 4 text,ch04,,current,turbine maker,11 m/s and Cd 0.6 in release 1.1.0
+A-077,Cable geometry for the screen-fault lesson,as A-052,-,assumed,chapter 4 text,ch04,,current,cable maker (U-094),release 1.1.0: 35 mm2 Cu; 2 kA for 1 s from 70 C
+A-078,Tower flange bolts,120,-,assumed,chapter 4 text,ch04,,current,turbine maker,140 x M36 until aligned with ch 11 and 30
+A-079,Resin infusion,one metre fills in 58 min; time grows with the square of the length,-,assumed,chapter 4 text,ch04,,current,blade maker's process records,release 1.1.0: mu 0.25 Pa s; phi 0.5; K 2e-10 m2; dP 0.9e5 Pa
+A-080,Thermography camera setting and emissivities,"camera set to 0.95; joint 80 degC, room 30 degC; surfaces 0.95, 0.6, 0.2 and 0.05",-,assumed,chapter 4 text,ch04,,current,emissivity check on site,release 1.1.0: joint 80 C; room 30 C; camera eps 0.95
+A-081,Cable sheath in sun,absorption 0.6; diameter 80 mm; 1000 W/m2,-,assumed,chapter 4 text,ch04,,current,cable maker,release 1.1.0: D 50 mm; absorptance 0.6; 1000 W/m2
+A-082,Ultraviolet share of sunlight,5 percent; test chamber 60 W/m2,-,assumed,chapter 4 text,ch04,,current,test-chamber certificate,release 1.1.0: 5 %; 60 W/m2
+A-083,Faying-surface friction coefficient,0.35; 4 x M12 at 29.2 kN,-,assumed,chapter 4 text,ch04,,current,slip test,8 x M36 in release 1.1.0
+A-084,Rain-erosion speed exponent,7,-,assumed,chapter 4 text,ch04,,current,erosion test,
+A-085,Chemical composition of two steel heats,"set of values, in the lessons of ch 4",-,assumed,chapter 4 text,ch04,,current,mill certificates,release 1.1.0: see chapter 4
+A-086,Process FMEA scores,1 to 10,-,assumed,chapter 4 text,ch04,,current,quality team with its own records,
+A-087,Round foundation bases compared,20 and 24,m,assumed,chapter 4 text,ch04,,current,"foundation design (ch 30, D-034)",square base of 20 m in release 1.1.0
+A-088,Flange flatness survey,heights round the flange,-,synthetic,chapter 4 text,ch04,,current,real survey,release 1.1.0: 16 points on 4.7 m; seed 20260304
+A-089,Raw met-mast logger file,three days; 10 min; interval-END labels,-,synthetic,raw/met_mast_10min_raw.csv,ch05,raw/met_mast_10min_raw.csv; defects in the key file,current,real logger file,release 1.1.0: 10 min; interval-END labels; UTC+04:00 not written
+A-090,PV meter export,hourly; universal time; one hour missing on purpose,-,synthetic,raw/pv_scada_export.csv,ch05,raw/pv_scada_export.csv,current,real SCADA export (U-021),release 1.1.0: hourly kWh; UTC with Z; semicolon and decimal comma
+A-091,Collector system for the loss calculator,"six 33 kV lines, three wind and three PV, each equivalent to 6 km; 70 degC",-,assumed,chapter 5 text,ch05,"first estimate, before the layout",superseded,route of ch 14 and circuit basis of ch 24 (D-028),4 feeders of 6 km in release 1.1.0; six feeders with 21 km together in ch 7
+A-092,Main transformer losses,2 x 63 MVA; 42 kW no-load and 290 kW load each,-,assumed,chapter 5 text,ch05,,current,"factory test (ch 25, 43)",one unit of 120 MVA with 60 and 400 kW in release 1.1.0
+A-093,Cash-flow inputs,tbl-ch05-finance; no tax,-,assumed,chapter 5 text,ch05,fictional money,superseded,financial model of ch 21 (D-025),50 u/MWh in release 1.1.0; project values in A-304 to A-310
+A-094,Asset register,teaching tag scheme,-,synthetic,assets/asset_register_rev_A.csv,ch05,assets/; not a published designation standard,current,real asset register,release 1.1.0: teaching tag scheme PLP-SYS-nn[-XXX]
+A-095,Mock maintenance system,40-character text field,-,synthetic,chapter 5 text,ch05,no vendor implied,current,owner's maintenance system,release 1.1.0: fixed field names; 40-character text field
+A-096,Spreadsheet model sample,monthly irradiation and two factors,-,synthetic,chapter 5 text,ch05,,current,yield model of ch 15,release 1.1.0: cell formulas of a yield sheet
+A-097,PV model of chapter 5,eq-ch05-pv with horizontal irradiance,-,assumed,chapter 5 text,ch05,,superseded,PV model of ch 10 and energy model 15.1 (D-019),refined in ch 10 and 15
+A-098,Measured first tower frequency,0.208,Hz,synthetic,chapter 5 text,ch05,invented commissioning value,current,commissioning measurement,0.221 Hz in release 1.1.0
+A-099,"Warranty, test and work-order records","generator, gearbox, inverter 5 years; transformers 2 years",-,synthetic,chapter 5 text,ch05,assets/ registers,current,signed contracts,"release 1.1.0: GEN, GBX, INV 5 years; transformers 2 years"
+A-100,Fault level at the 33 kV bus,344 with the bus coupler open (normal); 512 closed,MVA,assumed,chapter 7 text,ch07,,current,grid operator's data (U-024) and study of ch 28,500 MVA in the first draft
+A-101,Inverter of each 5 MW unit,5.5,MVA,assumed,chapter 7 text,ch07,,current,inverter maker (ch 9; U-030),
+A-102,Main and unit transformers,2 x 63 MVA with 12 percent; unit 5.5 MVA with 6 percent,-,assumed,chapter 7 text,ch07,,current,makers' offers (ch 25; U-090),one 120 MVA unit in the first draft
+A-103,Auxiliary load list and transformer,tbl-ch07-loads,-,assumed,chapter 7 text,ch07,,superseded,real load list (U-026),the project list is A-317 (ch 23)
+A-104,Instrument-transformer ratios,400/5 A; 33/0.11 kV,-,assumed,chapter 7 text,ch07,teaching example of ch 7,current,ch 34 and 48,
+A-105,Current spectrum of the LED lamp,exm-ch07-harmonics,-,assumed,chapter 7 text,ch07,,current,maker's test report (U-026),
+A-106,One-day record of the auxiliary board,seed 7,-,synthetic,chapter 7 text,ch07,,current,real measurement,
+A-107,Turbine converter and filter of each unit,5.5 MVA; 0.2 Mvar,-,assumed,chapter 7 text,ch07,,current,"turbine maker (ch 9, 11)",5.26 MVA in the first draft
+A-108,Power factor at the point of connection,0.95,-,assumed,chapter 7 text,ch07,,current,connection agreement (U-025),
+A-109,Grid at the point of connection,1000 MVA; X/R 10,-,assumed,chapter 7 text,ch07,first estimate; 900 and 1500 MVA are the low and high cases (A-341),current,grid operator's data (U-024),
+A-110,Low-voltage copper cables,240 and 2.5 mm2,-,assumed,chapter 7 text,ch07,,current,cable maker,
+A-111,Generator of the turbine,"permanent magnet, 6 poles, 690 V, 5.4 MVA; efficiency 0.975; fixed share of losses 35 percent; speed exponent 1.5",-,assumed,chapter 8 text,ch08,,current,turbine maker (U-027),efficiency 0.970 in the first draft
+A-112,Air-gap shear stress,40,kPa,assumed,chapter 8 text,ch08,,current,generator maker,
+A-113,Backup generator,"200 kVA; x_d 2.5, x_d' 0.20, x_d'' 0.12 pu",-,assumed,chapter 8 text,ch08,teaching machine; the project diesel is 125 kVA (D-027),current,maker (U-028),
+A-114,Equivalent circuit of the 30 kW motor,"set of values, in the lessons of ch 8",ohm,assumed,chapter 8 text,ch08,,current,motor maker's data sheet,
+A-115,Rotor mass and balance grade,3 t; G 2.5,-,assumed,chapter 8 text,ch08,,current,generator maker,
+A-116,Bearing geometry and vibration record,seed 8,-,synthetic,chapter 8 text,ch08,,current,condition-monitoring system (U-029),
+A-117,Fault current of a converter unit,1.1,pu,assumed,chapter 8 text,ch08,,current,converter maker,
+A-118,"Lamination, magnet and DC-link data",magnet 1.2 T with -0.12 percent per K; other data in the lessons of ch 8,-,assumed,chapter 8 text,ch08,,current,generator maker,
+A-119,Winding-temperature record with a planted change,seed 11,-,synthetic,chapter 8 text,ch08,,current,condition-monitoring system (U-029),the record was made with the losses of the first draft and is kept: it teaches the method only
+A-120,Temperature rise of the coolant,air 20 K; liquid 8 K,K,assumed,chapter 8 text,ch08,,current,maker,
+A-121,Factory-test results and thermal model,winding to coolant 0.8 K/kW; coolant 40 degC; other results in the lessons of ch 8,-,synthetic,chapter 8 text,ch08,,current,real test report,
+A-122,Stage efficiencies and matrix weights of the drivetrains,"set of values, in the lessons of ch 8",-,assumed,chapter 8 text,ch08,D-011,current,makers' offers; owner's weights,
+A-123,Time constants and inertia of the backup generator,"set of values, in the lessons of ch 8",-,assumed,chapter 8 text,ch08,,current,maker,
+A-124,Fan motor and its running hours,15 kW,-,assumed,chapter 8 text,ch08,,current,load list of ch 23,
+A-125,Magnet materials and stator slots,54 slots,-,assumed,chapter 8 text,ch08,,current,generator maker,
+A-126,Reliability and shaft diameters,0.05 failures a year; 20 days out for each failure,-,assumed,chapter 8 text,ch08,,current,maker,
+A-127,Motor-current record,seed 13,-,synthetic,chapter 8 text,ch08,,current,real measurement,
+A-128,Fixed-loss shares of the drivetrains,"limited speed range of the doubly-fed drive costs 0.8 percent of wind energy, 0.2 percent net",-,assumed,chapter 8 text,ch08,,current,makers' offers,the first draft left the speed range out
+A-129,Essential loads on the backup generator,"set of values, in the lessons of ch 8",kW,assumed,chapter 8 text,ch08,,current,load list of ch 23 (U-028),
+A-130,Inductances for generator control,0.10 mH (0.41 pu) for the surface-magnet generator of Plant P,-,assumed,chapter 8 text,ch08,,current,turbine maker (U-027),0.20 mH in the first draft; that value belongs to an interior-magnet machine
+A-131,Voltage limit of the converter,"set of values, in the lessons of ch 8",V,assumed,chapter 8 text,ch08,,current,converter maker,
+A-132,Two-node thermal model,"set of values, in the lessons of ch 8",-,assumed,chapter 8 text,ch08,,current,heat-run test,
+A-133,Insulation-resistance record,seed 17,-,synthetic,chapter 8 text,ch08,,current,real tests,
+A-134,Load sharing of the bearings,"set of values, in the lessons of ch 8",-,assumed,chapter 8 text,ch08,,current,maker,
+A-135,Nameplate and tests of the motor,"30 kW, 400 V",-,synthetic,chapter 8 text,ch08,,current,real test report,
+A-136,Factors and prices of the sizing chain,air-gap shear stress 40 kPa; 0.9 T; gap 4 mm; prices in the lessons of ch 8,-,assumed,chapter 8 text,ch08,,current,maker,
+A-137,Unbalanced magnetic pull,"set of values, in the lessons of ch 8",-,assumed,chapter 8 text,ch08,,current,maker,
+A-138,Tower cable at two voltages,5 MW over 110 m; 690 V compared with 3300 V,-,assumed,chapter 8 text,ch08,,current,turbine maker,
+A-139,Start-up vibration record,seed 19,-,synthetic,chapter 8 text,ch08,,current,commissioning record,
+A-140,Deep-bar effect of the motor,rotor resistance doubled at 100 Hz,-,assumed,chapter 8 text,ch08,,current,motor maker,
+A-141,Inertia and load torque of compressor and fan,compressor starting torque 40 N m,-,assumed,chapter 8 text,ch08,,current,equipment makers,
+A-142,Slot and pole combinations,"set of values, in the lessons of ch 8",-,assumed,chapter 8 text,ch08,,current,generator maker,
+A-143,Stability margin and UPS filters,load angle up to 70 deg,-,assumed,chapter 8 text,ch08,,current,maker,
+A-144,Switch position of the turbine converter,"1700 V class, parallel modules",-,assumed,chapter 9 text,ch09,,current,converter maker,
+A-145,Stack of the 5 MW PV inverter,four NPC stacks of 1.375 MVA; 1200 V class,-,assumed,chapter 9 text,ch09,,current,inverter maker (U-030),
+A-146,Switching frequencies,2.5 (turbine) and 3 (PV inverter),kHz,assumed,chapter 9 text,ch09,,current,makers,
+A-147,Efficiency points and derating curve,"full power to 40 degC, then 2 percent a degree; above 1000 m 1 percent for each 100 m",-,assumed,chapter 9 text,ch09,,current,inverter data sheet (U-030),
+A-148,Sample components and thermal network,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,component makers,
+A-149,Boost stage of a string inverter,50 kW,-,assumed,chapter 9 text,ch09,,current,maker,
+A-150,Margin of the DC-link voltage,10,percent,assumed,chapter 9 text,ch09,,current,inverter maker,
+A-151,Failures and mismatch of two inverter architectures; tracker step time,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,makers and operating records,
+A-152,DC-link film capacitor,12 mF a stack,-,assumed,chapter 9 text,ch09,,current,inverter maker,
+A-153,Simple annual array model of the first draft,horizontal irradiance,-,assumed,chapter 9 text,ch09,,superseded,array model of ch 10 and model 15.1 (D-019),"replaced by the model of ch 10 (plane-of-array irradiance, fitted diode model)"
+A-154,Filter targets and current-loop circuit,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,maker and ch 27,
+A-155,"Current slope, gate charge, dead time, carrier phase",carriers of the stacks in phase; worst link ripple 801 A,-,assumed,chapter 9 text,ch09,,current,inverter maker,carriers shifted in the first draft
+A-156,Heat shares of the stack and coolant data,glycol +6 K; air +15 K,-,assumed,chapter 9 text,ch09,,current,maker,
+A-157,Module current against coolant temperature,"1400 A at 25, 1150 A at 40 and 950 A at 50 degC",-,assumed,chapter 9 text,ch09,,current,module maker,
+A-158,Bandwidths of the phase-locked loop and the current loop,"set of values, in the lessons of ch 9",Hz,assumed,chapter 9 text,ch09,,current,inverter maker,
+A-159,Single-node system for the frequency event,60 percent synchronous; loss of ten percent of the generation,-,assumed,chapter 9 text,ch09,,current,grid operator's model (ch 28),
+A-160,Weaker grids,"set of values, in the lessons of ch 9",MVA,assumed,chapter 9 text,ch09,,current,grid operator (U-031),
+A-161,Teaching settings of the operating modes,4 percent droop with a dead band of 0.2 Hz; other settings in the lessons of ch 9,-,assumed,chapter 9 text,ch09,,current,inverter maker,
+A-162,Teaching settings of fault ride-through,gain 2; current limit 1.1 pu,-,assumed,chapter 9 text,ch09,,current,grid code and operator (U-031),
+A-163,"Stray capacitance, station yields and failure rates",100 m of cable about 30 nF; 5 kV per microsecond; seven stations with their yields,-,assumed,chapter 9 text,ch09,,current,maker,
+A-164,Cloud edge and shading case,seed 23,-,synthetic,chapter 9 text,ch09,,current,site measurement,
+A-165,Loss budget and thermal resistance of the inverter,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,inverter maker,
+A-166,Pre-charge and dual-active bridge,"dual-active bridge 800/800 V, 20 kHz, 20 microhenry; pre-charge in the lesson",-,assumed,chapter 9 text,ch09,,current,maker,
+A-167,Battery converter,battery voltage 1000 to 1450 V,-,assumed,chapter 9 text,ch09,,current,maker,
+A-168,DC link and chopper of the turbine,"30 mF; 1150 V, chopper at 1250 V; 5.32 MW",-,assumed,chapter 9 text,ch09,,current,turbine maker,
+A-169,Interleaving of four stacks,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,inverter maker,
+A-170,Thermal year of the module,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,operating records,
+A-171,Repair time of ten inverters over 25 years,seed 29,-,synthetic,chapter 9 text,ch09,,current,service contract and records,
+A-172,String potential and DC fault,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,maker,
+A-173,Harmonics of one stack behind its filter,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,maker's test report,
+A-174,Resonance of the filter with the grid,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,grid data (ch 27),
+A-175,Uninterruptible supply,12 kW; efficiency 94 percent,-,assumed,chapter 9 text,ch09,,current,maker,
+A-176,Life law of the film capacitor,"set of values, in the lessons of ch 9",h,assumed,chapter 9 text,ch09,,current,capacitor maker,
+A-177,Accuracy of the power meters,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,calibration certificates,
+A-178,Export limit over the year,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,energy model 15.1 (ch 15),
+A-179,Factory heat run of a module,seed 31,-,synthetic,chapter 9 text,ch09,,current,factory test,
+A-180,DC component from current sensors,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,factory test (ch 44),
+A-181,Unbalanced voltage dip,"set of values, in the lessons of ch 9",pu,assumed,chapter 9 text,ch09,,current,grid code (U-031),
+A-182,Sensitivity of the thermal year and of the voltage window,"set of values, in the lessons of ch 9",-,assumed,chapter 9 text,ch09,,current,model of ch 10,
+A-183,Array geometry and DC losses,tilt 25 deg; ground cover ratio 0.40; albedo 0.2; cable and mismatch loss 3 percent,-,assumed,chapter 10 text,ch10,,current,survey and detailed design (U-016),
+A-184,Black-body spectrum and rounded absorption coefficients,"set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,reference spectrum and material data,
+A-185,Power tolerance and flash uncertainty,"set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,data sheet and calibration certificate,
+A-186,Faiman coefficients; wind at the module,25 and 6.84,-,assumed,chapter 10 text,ch10,,current,module temperature measured at the site (U-037),
+A-187,Rear irradiance and bifaciality,rear 12 percent of the horizontal irradiance; bifaciality 0.70,-,assumed,chapter 10 text,ch10,,current,measurement and data sheet,
+A-188,Reverse curves of a sound and a leaky cell,string current 12.5 A; one cell with 20 percent light; two shunt resistances,-,assumed,chapter 10 text,ch10,,current,cell test,
+A-189,Warranty line and sample degradation path,"98 percent at the end of year 1, then 0.55 percentage points a year",-,assumed,chapter 10 text,ch10,,current,purchase contract,
+A-190,Design temperatures of the string,-15 and 72,degC,assumed,chapter 10 text,ch10,replaces A-016 in the design,current,long-term statistics (ch 12; U-038),
+A-191,Combiner-box size and factor 1.25,21 boxes of 20 strings in each block,-,assumed,chapter 10 text,ch10,D-013,current,governing standard and real route,
+A-192,Electrical model of row shading,"set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,field test,
+A-193,Scatter of new modules,seed 37,-,synthetic,chapter 10 text,ch10,,current,flash data,
+A-194,Study of the DC/AC ratio,"set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,energy model of ch 15 and prices,
+A-195,Soiling-station year,seed 41,-,synthetic,chapter 10 text,ch10,,current,"two soiling stations, at least one year (U-035)",
+A-196,"Cost, water and recovery of cleaning methods","set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,"offers (U-033, U-034)",
+A-197,Cleaning policies,none; truck every 14 or 30 days; threshold; see the policy table,-,assumed,chapter 10 text,ch10,D-014,current,soiling station,
+A-198,Flash data of a delivery,seed 43,-,synthetic,chapter 10 text,ch10,,current,maker's flash file,
+A-199,Packing and basis of acceptance sampling,"set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,maker's document and contract,
+A-200,Cell interconnect resistance,"set of values, in the lessons of ch 10",ohm,assumed,chapter 10 text,ch10,,current,maker's document,
+A-201,Teaching sampling plans,n 50 with c 1; n 200 with c 5,-,assumed,chapter 10 text,ch10,,current,contract,
+A-202,String-fuse factor and fuse,1.5; 25 A,-,assumed,chapter 10 text,ch10,as ch 6 and 26,current,governing standard and module limit (U-011),
+A-203,Length and section of DC cables,"set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,real route,
+A-204,Snow events,"five, two days each",-,assumed,chapter 10 text,ch10,,current,snow data of the site (U-038),
+A-205,Scatter of aged modules,"set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,field test,
+A-206,Rotation of a tracker,up to 55 deg,-,assumed,chapter 10 text,ch10,comparison only: Plant P has fixed tables,current,tracker maker,
+A-207,Production yields and mass shares of the module,glass 70 percent of 28 kg; station yields in the lesson,-,assumed,chapter 10 text,ch10,,current,maker's data,
+A-208,Connector failures and insulation of each module,400 megohm a module; connector failure rate in the lesson,-,assumed,chapter 10 text,ch10,,current,maker's data and operating records,
+A-209,Weights and scores of the cleaning matrix; robot capital,"set of values, in the lessons of ch 10",-,assumed,chapter 10 text,ch10,,current,owner's decision and offers (U-033),
+A-210,Field reading and sensor errors,"850 W/m2 and 48 degC, 433.0 W read; sensor errors in the lesson",-,synthetic,chapter 10 text,ch10,,current,calibration of the instruments,
+A-211,"Rotor speed limits, efficiency, cut-in and cut-out",5 to 11.5 rpm; 0.94,-,assumed,chapter 11 text,ch11,,current,turbine maker (U-013),
+A-212,Aerofoil and blade,fictional,-,synthetic,chapter 11 text,ch11,,current,blade maker,
+A-213,Power loss with yaw error,power with the square of the cosine; the cube as the simple upper estimate,-,assumed,chapter 11 text,ch11,,current,power-curve test,
+A-214,Component masses and centre of mass of the blade,blade 22 t; hub 45 t; nacelle 160 t,-,assumed,chapter 11 text,ch11,"tower mass: see A-216 and ch 30, 47",current,turbine maker,
+A-215,Blade-root load signal,seed 53,-,synthetic,chapter 11 text,ch11,,current,load measurement,
+A-216,Equivalent tower,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,turbine maker (U-041),
+A-217,Masses of three blades and pitch error,"22.00, 22.10 and 21.95 t with the centre at 22 m; pitch error in the lesson",-,assumed,chapter 11 text,ch11,,current,weighing certificates,
+A-218,Tower sections and paint system,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,turbine maker,
+A-219,Lightning density,see ch 11; project value 2 per km2 and year (A-334),1/(km2 yr),assumed,chapter 11 text,ch11,,current,lightning data of the site (U-099),
+A-220,Icing screen and list of serial-numbered parts,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,icing measurement (U-040); maker,
+A-221,Density methods,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,maker's curve at site density (U-013),
+A-222,Three layouts and wake constant,k_w 0.05,-,assumed,chapter 11 text,ch11,D-015,current,wake study,
+A-223,Bearing signal,"set of values, in the lessons of ch 11",-,synthetic,chapter 11 text,ch11,,current,condition-monitoring system,
+A-224,Quality plan of the tower,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,ch 47,
+A-225,Loss share of the gearbox,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,gearbox maker,
+A-226,Wind shear and tower shadow,tower radius 2.2 m; clearance 6.5 m near the root,-,assumed,chapter 11 text,ch11,,current,turbine maker,
+A-227,Eroded aerofoil,"set of values, in the lessons of ch 11",-,synthetic,chapter 11 text,ch11,,current,inspection and maker,
+A-228,"Drivetrain inertia, turbulent wind, pitch-loop targets",rotor 58.6e6 and with the generator 62.6e6 kg m2,-,assumed,chapter 11 text,ch11,,current,turbine maker,36e6 kg m2 in the first draft
+A-229,Gear teeth,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,gearbox maker,
+A-230,Main-bearing factors and rating,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,bearing maker,
+A-231,Own consumption of the turbine,"set of values, in the lessons of ch 11",kW,assumed,chapter 11 text,ch11,,current,maker's data,
+A-232,"Blade cap, allowable strain, load factor, tip clearance","set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,blade maker,
+A-233,Records of the power-curve test,seed 71,-,synthetic,chapter 11 text,ch11,,current,real test,
+A-234,"Sound power, houses, night mode",106 dB(A); nearest house 600 m; layout of ch 14,dB(A),assumed,chapter 11 text,ch11,"106 dB(A), as A-055",current,maker's guaranteed level,
+A-235,Section of the tower foot and load factor,diameter 4.5 m; wall 46 mm,-,assumed,chapter 11 text,ch11,,current,turbine maker,
+A-236,"Bolts, preload and load factor of the flange",120 bolts on 4.3 m; load share 0.12,-,assumed,chapter 11 text,ch11,,current,turbine maker,
+A-237,"Yaw dead band, rate and cable twist limit","set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,turbine maker,
+A-238,Failure rates and durations,seed 83,-,assumed,chapter 11 text,ch11,,current,operating records (ch 52),
+A-239,Scaling rule for a larger rotor,"set of values, in the lessons of ch 11",-,assumed,chapter 11 text,ch11,,current,turbine maker,
+A-240,Hourly series of the satellite source,made from the station data; seed 121,-,synthetic,chapter 12 text,ch12,,current,real source (U-044),
+A-241,Twenty-year solar series,seed 122; 2023 sunnier than the mean is an input,-,synthetic,chapter 12 text,ch12,long-term factor 0.9859 (D-016),current,real source (U-044),
+A-242,One-minute days with planted faults,seed 123; 21 June and 10 April,-,synthetic,chapter 12 text,ch12,,current,station logger,
+A-243,Horizon profile,"up to 6 in the east, 3 in the west",deg,synthetic,chapter 12 text,ch12,,current,horizon survey (U-045),
+A-244,Clear-sky model and acceptance limits,eq-ch12-haurwitz and eq-ch12-qclimits,-,assumed,chapter 12 text,ch12,"not tested by the station data, which were made with the same relation",current,fit to site data,
+A-245,Sensor drift and uncertainty budget,0.06 percent a week; tbl-ch12-budget,-,assumed,chapter 12 text,ch12,,current,certificate and source report,
+A-246,Faulty year,five faults; seed 131,-,synthetic,chapter 12 text,ch12,,current,real raw file,
+A-247,Sensor-cleaning schedules,tbl-ch12-prbias,-,assumed,chapter 12 text,ch12,,current,station log,
+A-248,Sensor errors,tbl-ch12-sensorparts,-,assumed,chapter 12 text,ch12,,current,certificate of each serial number (U-046),
+A-249,"Transposition, decomposition, ground reflection, aerosol, side-by-side test",transposition 1.5 and decomposition 1.0 percent; rest in each lesson,percent,assumed,chapter 12 text,ch12,,current,plane-of-array sensor and two ground pyranometers,
+A-250,Ten-minute mast year,"daily shear and veer, turbulence; seed 141",-,synthetic,chapter 13 text,ch13,,current,real campaign (U-047),
+A-251,Planted mast faults,"tower shadow and wear at 80 m, ice at 100 m, logger outage",-,synthetic,chapter 13 text,ch13,,current,real campaign (U-047),
+A-252,Synthetic lidar,"scatter, bias 0.5 percent, data loss; seed 142",-,synthetic,chapter 13 text,ch13,,current,verified lidar,
+A-253,Twenty-year wind reference,"2023 is 2.0 percent below the mean; yearly scatter set to 3.5 percent, 2.6 percent came out; seed 143",-,synthetic,chapter 13 text,ch13,,current,real long-term source (U-048),2023 was given as 2.5 percent below the mean in the first draft
+A-254,Speed uncertainties,"year-to-year 2.6 percent from the twenty years of A-253, cautious case 3.5 percent; farm sensitivity 1.82",percent,assumed,chapter 13 text,ch13,,current,"real campaign and long-term source (U-047, U-048)",
+A-255,Anemometer errors and certificate coefficients,"set of values, in the lessons of ch 13",-,assumed,chapter 13 text,ch13,,current,calibration certificates,
+A-256,Correction and scatter of the yearly maxima,1.08; 6 percent,-,assumed,chapter 13 text,ch13,,current,long-term record of 10-min data (U-039),
+A-257,Values of the further lessons,"temperatures, one-second record, mast power, reference step, storms",-,synthetic,chapter 13 text,ch13,,current,real campaign,
+A-258,Design turbulence curve,fictional,-,synthetic,chapter 13 text,ch13,,current,turbine maker (U-041),
+A-259,Fictional site,"terrain, roads, houses, spring, nest, ownership",-,synthetic,chapter 14 text,ch14,,current,surveys (U-050 to U-052),
+A-260,"Setbacks, slope limits, noise level, matrix weights, road and pad sizes","set of values, in the lessons of ch 14",-,assumed,chapter 14 text,ch14,,current,"authorities, makers, owner",
+A-261,"Spring flow, people's use, construction water","set of values, in the lessons of ch 14",-,assumed,chapter 14 text,ch14,,current,hydrogeological survey (U-053),
+A-262,Cost raster and corridor margin,5 percent margin (D-018),-,assumed,chapter 14 text,ch14,,current,route survey (U-054),
+A-263,Land users and their seasons,"set of values, in the lessons of ch 14",-,synthetic,chapter 14 text,ch14,,current,survey with the users (U-052),
+A-264,"Temporary land, low-noise mode, herd routes","set of values, in the lessons of ch 14",-,assumed,chapter 14 text,ch14,,current,layout and consultation,
+A-265,Uncertainty of cross-prediction to the ridge,"set of values, in the lessons of ch 14",-,assumed,chapter 14 text,ch14,,current,second mast (U-049),
+A-266,Weights of cable and line in the substation search,"set of values, in the lessons of ch 14",-,assumed,chapter 14 text,ch14,,current,offers,
+A-267,Forecast archive,size and persistence of the errors,-,synthetic,chapter 15 text,ch15,,current,real provider (U-056),
+A-268,"Prices of sale, shortfall and surplus in the forecast lessons",50; 100; 25,u/MWh,assumed,chapter 15 text,ch15,"not the sales price of the project, which is 70 (A-307)",current,market rule or contract (U-059),
+A-269,Spring rule of the grid; temperature factor of the performance ratio,"set of values, in the lessons of ch 15",-,assumed,chapter 15 text,ch15,,current,grid operator (U-057),
+A-270,Twenty-member ensemble; unlabelled outages,"set of values, in the lessons of ch 15",-,synthetic,chapter 15 text,ch15,,current,real provider and SCADA,
+A-271,First operating year with three failures,"set of values, in the lessons of ch 15",-,synthetic,chapter 15 text,ch15,,current,real operation,
+A-272,"Bat and noise rules, failure pattern, prices of two sources, sensitivity ranges","set of values, in the lessons of ch 15",-,assumed,chapter 15 text,ch15,,current,permit (U-060) and contracts,
+A-273,"Hourly prices, power factor, ramp limit, settings of the review model",power factor 0.95,-,assumed,chapter 15 text,ch15,,current,"market, grid operator",
+A-274,Ageing of the wind farm,zero,percent per year,assumed,chapter 15 text,ch15,ch 53 studies the trend after 18 years,current,operating records,
+A-275,"PV availability, first-year loss, hours of grid outage","set of values, in the lessons of ch 15",-,assumed,chapter 15 text,ch15,,current,guarantee (U-058) and grid records (U-057),
+A-276,Simplifications of model 15.1,outages as a factor; the same soiling in every hour,-,assumed,chapter 15 text,ch15,D-019,current,later model version,
+A-277,Wind parts of the uncertainty budget,sensitivity 1.82; ridge layout 1.53,-,assumed,chapter 16 text,ch16,,current,second mast year or lidar (U-062); maker's guaranteed curve (U-064),
+A-278,PV and plant parts of the uncertainty budget,sensitivity to irradiance 0.83 for level errors and 1.05 for years; PV long term 3.09 percent,-,assumed,chapter 16 text,ch16,,current,station data and makers,sensitivity 1.0 and 3.54 percent in the first draft
+A-279,Independence of the long-term errors of wind and sun; shapes of the distributions,independent,-,assumed,chapter 16 text,ch16,,current,common long-term data (U-063),
+A-280,Effect of better measuring,"second mast year, lidar, station cleaning, power-curve test",-,assumed,chapter 16 text,ch16,,current,real campaign (U-062),
+A-281,Lending terms of the uncertainty lessons,"70 u/MWh; 4000 k u; 6 percent; 15 years; ratios 1.30, 1.20 and 1.05",-,assumed,chapter 16 text,ch16,fictional money,current,lender (U-061),price 50 u/MWh in the first draft
+A-282,"Mast months, wind trend, error of the ageing rate, failure model, updating with operation","set of values, in the lessons of ch 16",-,assumed,chapter 16 text,ch16,,current,real data,
+A-283,"Common error of the power curve, six-month reserve, two consultants, battery efficiency","set of values, in the lessons of ch 16",-,assumed,chapter 16 text,ch16,,current,lender and independent engineer,
+A-284,"Regional load, own loads, factory",hourly noise 3 percent plus independent quarter-hour noise 4 percent; power factor 0.92; the year starts on a Monday; own loads tbl-ch17-ownloads; factory 167 GWh,-,synthetic,chapter 17 text,ch17,the real year 2023 started on a Sunday,current,substation meter data (U-066); final load list,only the 3 percent hourly noise in the first draft; the battery's own use now comes from ch 19
+A-285,"Export line, fault level, upstream limit, duties and costs of the connection","0.12 + j0.40 ohm/km, 7.06 km, 140 MVA; first estimate 1000 MVA with X/R 10, lowest 900 and highest 1500 MVA; upstream 90 MW; tbl-ch17-matrix, tbl-ch17-cost",-,assumed,chapter 17 text,ch17,,current,"grid operator (U-065, U-066, U-068); ch 24 and 28",1500 MVA as the single value in the first draft
+A-286,"Conversion efficiencies, cables, line, water","exm-ch18-chains; cable 0.160, 0.0997 and 0.064 ohm/km at working temperature for 240, 400 and 630 mm2; line 0.12 ohm/km; well 1500 m3 a month; five inverter stations on each side of the public track",-,assumed,chapter 18 text,ch18,,current,makers' data sheets (U-070); water authority (U-053),"two cable sizes, and block centres on the public track, in the first draft"
+A-287,Screening costs,"wind 1300 and PV 720 k u/MW; connection 15 000; transformer 1900 and 3100; cable 95, 125, 165 and line 450, 680, 1600 k u/km",k u,assumed,chapter 18 text,ch18,fictional money; base of A-304,current,purchase offers; ch 21,
+A-288,Failures and repair,"transformer 0.01 a year, 4380 h; 33 kV cable 0.01 per km and year, 120 h; each bus half 0.01 a year, 48 h; fallen tower one tenth of the line rate, 168 h",-,assumed,chapter 18 text,ch18,,current,makers' statistics and ch 52,
+A-289,Basis of the environmental rating,40 degC; 1000 m; 2 percent for each degree,-,assumed,chapter 18 text,ch18,,current,makers' data sheets,
+A-290,Battery cell and build-up,314 Ah; 52 x 8 x 12 x 8 = 39 936 cells,-,assumed,chapter 19 text,ch19,scenario S1,current,chosen product (U-126),
+A-291,Heat model of the container,coefficient of performance 3; resistance growth up to 1.8 times,-,assumed,chapter 19 text,ch19,,current,integrator,
+A-292,Calendar and cycle fade laws and their scatter,"set of values, in the lessons of ch 19",-,assumed,chapter 19 text,ch19,,current,warranty curve (U-075),
+A-293,"Need, prices, discount rate, warranty limits",25 MWh; 7 percent,-,assumed,chapter 19 text,ch19,the project discount rates are in A-310,current,offers and warranty (U-075),
+A-294,"Leakage, balancing, alarm limit, propagation chances and times, masses","set of values, in the lessons of ch 19",-,assumed,chapter 19 text,ch19,,current,propagation test report (U-073),
+A-295,"Current limit with temperature, cost of power and energy, pre-charge","set of values, in the lessons of ch 19",-,assumed,chapter 19 text,ch19,,current,cell maker,
+A-296,"Temperature spread, converter window, transport, container size and mass",6.1 x 2.4 m; 38 t,-,assumed,chapter 19 text,ch19,,current,integrator's drawing,12.2 x 2.5 m in the first draft
+A-297,"Reversible heat, frequency signal, detector failure, isolation time","set of values, in the lessons of ch 19",-,assumed,chapter 19 text,ch19,,current,makers,
+A-298,"Parallel racks, two offers, availability, power reserve, factory","set of values, in the lessons of ch 19",-,assumed,chapter 19 text,ch19,,current,offers,
+A-299,Limits and settings of the plant controller,"loop gains, time constants, cycles; one hour of hold after a loss of the link",-,assumed,chapter 20 text,ch20,D-024,current,study of ch 28; grid operator (U-079),
+A-300,Service REQ-S01,"5 MW for one hour, 18 to 22 h, 95 percent of the hours",-,assumed,chapter 20 text,ch20,not a real service,current,grid operator's service rule (U-077),
+A-301,Imbalance charges,shortfall 30; surplus 10,u/MWh,assumed,chapter 20 text,ch20,,current,settlement rule (U-078),
+A-302,Operator's caps,80 MW on forty sunny days; evening cap; requested power factor,-,synthetic,chapter 20 text,ch20,,current,grid operator,
+A-303,"Island, converter droop, inrush, synchronising window, delay budget, failure rate","set of values, in the lessons of ch 20",-,assumed,chapter 20 text,ch20,,current,makers and grid operator (U-080),
+A-304,Capital cost and contingency,tbl-ch21-capex; base A-287,k u,assumed,chapter 21 text,ch21,the 5 percent contingency is below the P80 of ch 22,current,contractors' prices (U-084),
+A-305,Operating cost,tbl-ch21-opex; water 3 u/m3; robot upkeep 4 percent of its price a year; washing 140 k u a year,k u per year,assumed,chapter 21 text,ch21,"known shortfall: the washing method of ch 15 costs about 234 k u a year, 94 more; the base case is unchanged (with it: equity return 10.05 percent, net present value 4178 k u)",current,service contract,
+A-306,Replacements and decommissioning,"years 8, 12, 13, 15 and 25",-,assumed,chapter 21 text,ch21,decommissioning studied again in ch 53,current,makers; land owner,
+A-307,Sales contract,"70 u/MWh, indexed 2 percent a year, 20 years; then 45 real; 1 percent curtailed without pay",-,assumed,chapter 21 text,ch21,fictional money,current,signed contract (U-081),
+A-308,"Loan, damages, covenants, insurance","6 percent, 15 years, fee 1.5 percent; target ratios 1.30 and 1.20; gearing at most 75 percent; lock-up 1.10; default 1.05",-,assumed,chapter 21 text,ch21,,current,term sheet (U-082),
+A-309,"Inflation, tax, working capital",2.5 percent; 25 percent; straight line over 20 years; 45 and 30 days,-,assumed,chapter 21 text,ch21,,current,tax adviser of the project country (U-083),
+A-310,Discount rates and foreign share,7.5 percent; equity 10 percent; foreign share 70 percent,-,assumed,chapter 21 text,ch21,,current,financial adviser,
+A-311,Three sites at month 14,"tbl-ch22-sites; the row of P-Central follows ch 14: line 7.06 km, five herding families",-,synthetic,chapter 22 text,ch22,,current,"surveys and grid offers (U-065, U-085)",line 12 km in the first draft
+A-312,Criteria and three sets of weights,tbl-ch22-scores,-,assumed,chapter 22 text,ch22,the community's weights are the team's guess,current,"owner, lender, community",
+A-313,Uncertainty of each site and timing of value,"9, 5.1 and 6.5 percent; 54, 32 and 42 months to operation, of which 18, 18 and 16 are construction; P-South without its grid limit 275 GWh",-,assumed,chapter 22 text,ch22,,current,site measurements,
+A-314,"Development network, durations, budget, risks, gate chances, estimate classes, lead times, partner, line, permits",tables of ch 22,-,assumed,chapter 22 text,ch22,,current,"real plan, authorities, makers (U-087)",
+A-315,Social and environmental data,tables of ch 22; tbl-ch22-restoration,-,assumed,chapter 22 text,ch22,,current,"impact assessment (U-086, U-088)",
+A-316,Feeder allocation and grid,"fig-ch23-oneline; grid 900, 1000 and 1500 MVA; impedance 12 percent for the main and 6 percent for unit and auxiliary transformers",-,assumed,chapter 23 text,ch23,,current,connection offer (U-089); maker's sheet (U-090),
+A-317,Auxiliary loads,exm-ch23-register; margin 25 percent; fan motor 15 kW with efficiency 0.91; one air unit while the diesel runs; starting current 6.2 times rated,-,assumed,chapter 23 text,ch23,,current,equipment sheets,
+A-318,DC supply and backup,currents of fig-ch23-dc; four hours and one hour; fuel 0.27 L/kWh; one hidden diesel failure in two years; tbl-ch23-cause,-,assumed,chapter 23 text,ch23,,current,owner's requirement (U-091); makers,first estimates of fuel and hidden failures replaced
+A-319,Interfaces,"tbl-ch23-interfaces, with the row of the battery's own supply",-,assumed,chapter 23 text,ch23,,current,interface register (U-092),
+A-320,"Boundary, fault and metering",earthing 400 A; breaker 25 kA; class 0.2; line 450 k u/km with 1 percent upkeep; auxiliary transformer failure 1 percent a year; outages 4.5 and 8 h,-,assumed,chapter 23 text,ch23,,current,connection offer and studies,
+A-321,33 kV cables,"240, 400, 630 mm2: 0.125, 0.0778, 0.0469 ohm/km at 20 degC; reactance of 400 mm2 0.108 ohm/km; 410, 520, 660 A; diameter 92, 106, 121 mm; 95, 125, 165 k u/km",-,assumed,chapter 24 text,ch24,,current,cable maker (U-094),"values of the first draft aligned with ch 7, 18 and 21"
+A-322,Installation conditions,"tbl-ch24-factors; soil 1.5 K m/W, ground 30 degC, depth 1.0 m, spacing 0.4 m, one neighbour; duct 0.35 K m/W; solar absorption 0.7 (PV string cable) and 0.6 (riser)",-,assumed,chapter 24 text,ch24,,current,soil test (U-093),
+A-323,400 V cables,35 mm2 158 A; 95 mm2 298 A; resistance at 70 degC; drop limit 3 percent; clearing 0.1 s,-,assumed,chapter 24 text,ch24,,current,maker (U-095),
+A-324,132 kV line conductor,"diameter 24.5 mm; 0.10 ohm/km at 20 degC; 11 N/m; tension 19 kN; limit 75 degC; absorption and emission 0.5; half of the 10 m wind, across the wire",-,assumed,chapter 24 text,ch24,,current,line designer,
+A-325,Nameplates of the boards,tbl-ch24-duties; 0.4 kV 15 kA with 30 kA peak; 132 kV 80 kA peak,-,assumed,chapter 24 text,ch24,"the 33 kV boards: 25 kA, 63 kA peak, incomer 1600 A (D-028)",current,maker's offer,
+A-326,Main transformer,"63 MVA continuous at the site (45 degC, 1200 m, sun); 12 percent; YNd11; 95 t; 22 m3 oil; oil +52 and hot spot +26 K; time constants 3 h and 7 min",-,assumed,chapter 25 text,ch25,,current,maker's offer,rating without site conditions in the first draft
+A-327,Two bids and their loss factors,tbl-ch25-bids; 6.84 and 0.88 k u/kW,-,assumed,chapter 25 text,ch25,,current,real tender,
+A-328,Unit transformers,"5.5 MVA, 6 percent; PV 4.5/45 kW, turbine 7/50 kW; amorphous core 1.4 kW",-,assumed,chapter 25 text,ch25,rated at the site conditions,current,maker's data sheet,PV unit 5.6 MVA or a written reactive limit in the first draft
+A-329,Records and contract,"tolerances, impact and oil limits, gases, series of ten, payment plan",-,assumed,chapter 25 text,ch25,,current,test report and contract,
+A-330,"Failures, spares, substation","failure 1 percent a year; tbl-ch25-ways, tbl-ch25-spares, exm-ch25-buses",-,assumed,chapter 25 text,ch25,,current,owner's statistics and studies,1.5 percent a year in the first draft; now as A-288
+A-331,Protection settings and margins,"tbl-ch26-settings; margin 0.30 s, unit stage 0.25 s",s,assumed,chapter 26 text,ch26,,current,coordination study,margin 0.3 s everywhere in the first draft
+A-332,Grid and circuit data,"900, 1000, 1500 MVA; zero-sequence reactance 1.4 (grid) and 3 (line) times the positive one; converter 1.1 times rated",-,assumed,chapter 26 text,ch26,,current,grid operator and makers (U-089),
+A-333,Soil and earth grid,150 ohm m; 7000 m2; 2400 m; soil share 40 percent; turbine base 5 ohm,-,assumed,chapter 26 text,ch26,,current,soil resistivity survey (U-098) and earthing study,
+A-334,Lightning,2 flashes per km2 and year; rolling sphere 45 m,-,assumed,chapter 26 text,ch26,,current,site data (U-099) and risk study,
+A-335,"Ride-through curve, events, test limits",fig-ch26-frt; tbl-ch26-events; tbl-ch26-injection,-,assumed,chapter 26 text,ch26,,current,grid code and makers,
+A-336,Emission of the units,tbl-ch27-emission; summation exponents 1.4 and 2,percent,assumed,chapter 27 text,ch27,,current,makers' test reports,
+A-337,Grid and bus for power quality,"900, 1000, 1500 MVA with X/R 6, 10 and 8; capacitor 0.2 Mvar a unit; resistance goes with the square root of the order; two faults a year per 100 km",-,assumed,chapter 27 text,ch27,,current,grid operator (U-024) and ch 28,
+A-338,Week of measurements and the factory's letter,plant share 0.80 percent at 100 MW,-,synthetic,chapter 27 text,ch27,,current,real measurement (U-101),
+A-339,Records of the services,"step, frequency, telemetry, power recovery, availability",-,synthetic,chapter 27 text,ch27,,current,commissioning tests (ch 50),
+A-340,Filter and instrument,"tolerances, costs, quality factor; active damping 0.25 MW a unit; reactive limit 33 percent",-,assumed,chapter 27 text,ch27,,current,maker's offer,
+A-341,Weakest grid,"900 MVA with X/R 6; first estimate 1000, strongest 1500 MVA",MVA,assumed,chapter 28 text,ch28,,current,grid operator's data (U-103),
+A-342,Model of units and cable,one node a unit; unit transformer 6 percent; cable at 70 degC; terminal 0.9 to 1.1 pu; maker's reactive limit 33 percent of rated apparent power; hot day 10 percent less,-,assumed,chapter 28 text,ch28,,current,final model and factory test,grouped feeders without the maker's limit in the first draft
+A-343,Fault case,source at 0.20 and 0.50 for 150 ms; gain 2; current limit 1.1; delay 20 ms; recovery 2 pu/s,-,assumed,chapter 28 text,ch28,,current,grid code (U-102) and maker's model,
+A-344,Two grids for the frequency event,2 and 20 GVA; inertia 3 and 4 s; plant control 6 s; 20 percent of the grid answers with 5 percent droop,-,assumed,chapter 28 text,ch28,,current,grid operator's model (U-103),the share that answers was not stated in the first draft
+A-345,Weather of the line,method of ch 24 with the data-pack year,-,assumed,chapter 28 text,ch28,,current,measurement on the route,
+A-346,Zero sequence,grid 1.4 and line 3 times the positive reactance,-,assumed,chapter 28 text,ch28,as A-332,current,utility,
+A-347,Connection options and impedance locus,X/R 5 to 12; costs and rates in the lesson,-,assumed,chapter 28 text,ch28,,current,connection offer,
+A-348,Other values of the grid studies,"neighbours, loop delays, ramp in a gust, island load, channel availability, prices, workshop limits, 5 percent less capacitor",-,assumed,chapter 28 text,ch28,,current,makers and grid operator,
+A-349,Boreholes and tests,"ten boreholes, two seismic lines; foundation level 3.5 m; clay strength 20 kPa",-,synthetic,chapter 29 text,ch29,,current,final geotechnical report,
+A-350,Thirty-year climate record,"rain, temperature and wind maxima; trend 0.3 degC a decade",-,synthetic,chapter 29 text,ch29,,current,weather station and climate study,
+A-351,Wells,"0.40 and 0.25 L/s; transmissivity, storage, summer drop",-,assumed,chapter 29 text,ch29,,current,pumping test (U-104),
+A-352,Water use and work rates,dust suppression 1.5 L/m2; 70 L a day for each worker,-,assumed,chapter 29 text,ch29,,current,meter and contractor's offer,values of the first draft changed with the water plan of ch 29
+A-353,Runoff and erosion,"runoff factor 0.35; roughness, erosion factors, speed limit in the channel",-,assumed,chapter 29 text,ch29,,current,hydrology study (U-107),
+A-354,"Acceptance rules, concrete mix, provisional fire numbers, estimate rates","set of values, in the lessons of ch 29",-,assumed,chapter 29 text,ch29,,current,"specification, fire strategy (U-105), tender",
+A-355,Line spans and wadi,"span 300 m; tower weight, access, three wadi flows, plant cover",-,assumed,chapter 29 text,ch29,,current,"line designer, flood study (U-107), owners",
+A-356,Loads at the tower foot,design 184.6; characteristic 136.7; production 92.3; damage-equivalent 30,MN m,assumed,chapter 30 text,ch30,,current,maker's load document (U-108),
+A-357,Gravity foundation,base at 3.5 m; soil cover with a mound of about 1 m; water; factors 0.9 and 1.35,-,assumed,chapter 30 text,ch30,,current,structural engineer's design basis,cover without the mound in the first draft
+A-358,Soil factor and shear modulus,"1.25; 80, 25 and 20 MPa at working strain",-,assumed,chapter 30 text,ch30,,current,geotechnical report,
+A-359,Frequency margin,10 percent from both groups of pulses,-,assumed,chapter 30 text,ch30,,current,maker's load document (U-108),12 percent studied in the first draft
+A-360,PV table,2 x 26; force factor 1.2; edge factor 1.5; safety factor 2,-,assumed,chapter 30 text,ch30,,current,wind-tunnel test of the table maker,
+A-361,Site actions,gust 41.1 m/s at 10 m; earthquake spectrum; snow 0.4 kPa,-,assumed,chapter 30 text,ch30,,current,building code and site study,
+A-362,"Tolerances, corrosion, sections, wire tension, prices",wire tension 19 kN a phase and 8.1 kN in the earth wire on a calm day at 15 degC; design storm 38.3 and 16.4 kN; tower-body load 8 kN,-,assumed,chapter 30 text,ch30,the calm-day value is that of A-324,current,specification and offers,"35 and 15 kN were the first estimate, before the sag calculation"
+A-363,Transport loads,tbl-ch31-loads; blade supports; axle limit 120 kN,-,assumed,chapter 31 text,ch31,,current,weighbridge; maker's drawing,
+A-364,"Route, bridges, heights, speeds, port","tbl-ch31-route, tbl-ch31-bridges, tbl-ch31-port",-,synthetic,chapter 31 text,ch31,,current,survey; owner of road and bridge (U-109),
+A-365,"Crane, wind limits, 10 working and 3 moving days, costs","tbl-ch31-lifts, tbl-ch31-days, tbl-ch31-cost",-,assumed,chapter 31 text,ch31,,current,"crane company, maker, contract",
+A-366,"Store, damage, preservation, spares, nacelle delay","fig-ch31-yard, tbl-ch31-desiccant, tbl-ch31-spares",-,assumed,chapter 31 text,ch31,,current,maker's instruction; transport records,
+A-367,"Drums and their width, pulling, skidding, order of the substation","tbl-ch31-drum, tbl-ch31-pull, tbl-ch31-substation",-,assumed,chapter 31 text,ch31,,current,cable and transformer makers,
+A-368,"Working hours, incidents, matrix","tbl-ch32-plant, tbl-ch32-nearmiss; scores 1 to 5",-,synthetic,chapter 32 text,ch32,,current,real records; owner's method,
+A-369,Fire areas and scenarios,"tbl-ch32-register, tbl-ch32-matrix",-,assumed,chapter 32 text,ch32,,current,fire strategy (U-110),
+A-370,"Fire flow, storage, arrival time",3000 and 1500 L/min; 180 m3; median 57 min,-,assumed,chapter 32 text,ch32,"placeholders, not a design",current,"responsible authority, fire service (U-105, U-110)",
+A-371,Inputs of the hazard models,"rope, ventilation, friction, noise, body resistance, smoke",-,assumed,chapter 32 text,ch32,,current,makers and site measurement,
+A-372,"Evidence, failure rate, drills","0.02 a year; tbl-ch32-evidence, tbl-ch32-drills",-,assumed,chapter 32 text,ch32,,current,records of maker and site,
+A-373,Scores of the job hazard analysis,tbl-ch32-jha,-,assumed,chapter 32 text,ch32,,current,work crew and supervisor,
+A-374,"Workforce, accommodation, road, complaints",from ch 22; 70 L a person and day; 0.5 crashes per million km,-,assumed,chapter 32 text,ch32,,current,contractor's plan; local statistics,
+A-375,"Emergency, medical point, coverage, security, exercise","medical point assumed at 6500, 2900 m; 25 km/h; tbl-ch32-rescue, tbl-ch32-assets, tbl-ch32-injects",-,assumed,chapter 32 text,ch32,,current,drill; medical provider (U-111),position of the medical point and road speed changed since the first draft
+A-376,"Screening scores, study areas, permit review times","set of values, in the lessons of ch 33",-,assumed,chapter 33 text,ch33,,current,authority (U-112),
+A-377,"Background noise, provisional limit, measuring uncertainty, neighbouring wind farm","set of values, in the lessons of ch 33",-,assumed,chapter 33 text,ch33,,current,noise survey and permit,
+A-378,"Bird passages, strike chance, avoidance; bats; carcass search","set of values, in the lessons of ch 33",-,assumed,chapter 33 text,ch33,,current,bird and bat surveys (U-113),
+A-379,Habitat offset ratios,"set of values, in the lessons of ch 33",-,assumed,chapter 33 text,ch33,,current,authority and ecologist,
+A-380,"Meetings, land register, heritage buffer and chance finds","set of values, in the lessons of ch 33",-,synthetic,chapter 33 text,ch33,,current,survey and consultation,
+A-381,"Herds, income, fodder share, options, clinic load, supplier weights","set of values, in the lessons of ch 33",-,assumed,chapter 33 text,ch33,,current,household survey,
+A-382,"Register rows, indicators, complaints, deadlines, change triggers, yearly budget","set of values, in the lessons of ch 33",-,assumed,chapter 33 text,ch33,triggers of D-037,current,monitoring plan,
+A-383,"Emission factors and their scatter, grid factor, gas leakage, size of the decommissioning works, quantities after a fire","set of values, in the lessons of ch 33",-,assumed,chapter 33 text,ch33,,current,suppliers' declarations; ch 53,without the size of the decommissioning works in the first draft
+A-384,"Village and spring use, catchment, infiltration, salinity, drought triggers",catchment 20 km2 in the first round and 45 km2 in the second; spring users 80 000 m3 a year,-,assumed,chapter 33 text,ch33,,current,aquifer study (U-114),one catchment size in the first draft
+A-385,"Voltage chain, current loop, current transformer, thermometer","set of values, in the lessons of ch 34",-,assumed,chapter 34 text,ch34,,current,makers' data (U-116),
+A-386,"Clocks, noise and filter, drift and calibration","set of values, in the lessons of ch 34",-,assumed,chapter 34 text,ch34,,current,calibration records,
+A-387,"Controller times, message loss, common cause, repair times, plausibility","set of values, in the lessons of ch 34",-,assumed,chapter 34 text,ch34,,current,makers' data (U-116) and tests,
+A-388,"Points, cards, panel heat, defects, test effort","set of values, in the lessons of ch 34",-,assumed,chapter 34 text,ch34,,current,panel builder,
+A-389,"24 V loads, needed voltages, hold-up time, steps of return","set of values, in the lessons of ch 34",-,assumed,chapter 34 text,ch34,,current,makers' data (U-116),
+A-390,Fire interface and its battery,"set of values, in the lessons of ch 34",-,assumed,chapter 34 text,ch34,,current,fire designer,
+A-391,Grid interface,"range, sum of increases in 15 min, deadline, telemetry delay, provisional tolerance",-,assumed,chapter 34 text,ch34,,current,grid operator (U-115),
+A-392,"Calibration chain, burn-in, wiring sample","set of values, in the lessons of ch 34",-,assumed,chapter 34 text,ch34,,current,panel builder,
+A-393,Number of points and message size,20 bytes a value; 66 bytes overhead,-,assumed,chapter 35 text,ch35,,current,makers' point lists,
+A-394,"Link rates, serial line, optical losses",limit 10 dB; radio link,-,assumed,chapter 35 text,ch35,,current,component sheets; telecom offer,
+A-395,Failure and repair of links and switches,"set of values, in the lessons of ch 35",h,assumed,chapter 35 text,ch35,,current,operating records,
+A-396,"Errors of the time loops, drift, holdover","set of values, in the lessons of ch 35",-,assumed,chapter 35 text,ch35,,current,clock and device sheets,
+A-397,"Register maps, quality, delay to the gateway, profiles","set of values, in the lessons of ch 35",-,assumed,chapter 35 text,ch35,,current,"makers' and operator's documents (U-115, U-116)",
+A-398,"Synthetic series, alarms, buffer, retention, recovery times, roles, test times","set of values, in the lessons of ch 35",-,synthetic,chapter 35 text,ch35,,current,alarm philosophy and test plan,
+A-399,"Cut of the asset register, maintenance messages, planted errors","set of values, in the lessons of ch 35",-,synthetic,chapter 35 text,ch35,,current,real register,
+A-400,"Times and drift at the fire boundary, baseline, spares","set of values, in the lessons of ch 35",-,assumed,chapter 35 text,ch35,,current,"fire designer, maker",
+A-401,"Allowed conversations, zones, target levels","set of values, in the lessons of ch 36",-,synthetic,chapter 36 text,ch36,,current,final logical diagram and project assessment (U-117),
+A-402,Firewall rules,nine rules with one week of counters; ageing of the list,-,synthetic,chapter 36 text,ch36,,current,project firewall file,
+A-403,"Accounts, roles, sessions, headcount","set of values, in the lessons of ch 36",-,synthetic,chapter 36 text,ch36,,current,staff list and contracts,
+A-404,"Asset inventory, baseline, documents, media","set of values, in the lessons of ch 36",-,synthetic,chapter 36 text,ch36,,current,real register,
+A-405,"Recovery times and steps, targets, failed backups",deadline 8 h,h,assumed,chapter 36 text,ch36,,current,recovery exercise,
+A-406,"Supplier scores, weights, support periods","set of values, in the lessons of ch 36",-,synthetic,chapter 36 text,ch36,,current,offers,
+A-407,"Review topology, shared supply and panel, failure interval, common cause, two repair times","set of values, in the lessons of ch 36",-,synthetic,chapter 36 text,ch36,,current,physical drawings and device sheets,
+A-408,"Risk scores, losses, local limits, log volume, alarms, windows",local limit 27.3 MW wind and 22.7 MW PV,-,assumed,chapter 36 text,ch36,D-040,current,assessment team; records,
+A-409,Training year of operation,"model 15.1 scaled, with noise and planted events (one of them in block B04)",-,synthetic,chapter 37 text,ch37,,current,real operation,inverter outage in block B07 in the first draft
+A-410,Data defects; cost of a visit,500 u a visit; six failures of 3 percent a year,-,assumed,chapter 37 text,ch37,,current,operating records,
+A-411,"Peers, power curve, review queue, ageing trend","yearly scatter of the trend 0.4 percent, common to the plant",percent,assumed,chapter 37 text,ch37,,current,operating records,independent scatter in the first draft
+A-412,Outage log,rates of ch 11; waiting is on average 70 percent of each outage,-,synthetic,chapter 37 text,ch37,,current,real log,
+A-413,"Failure data of fans, pumps, bearings, controllers, three production batches","set of values, in the lessons of ch 37",-,synthetic,chapter 37 text,ch37,,current,operating records,
+A-414,"Forecast archive, stop of two turbines, two providers",archive of ch 15 (A-267),-,synthetic,chapter 37 text,ch37,,current,real providers,
+A-415,Prices of the monitoring lessons,"70, 50, 100 and 25",u/MWh,assumed,chapter 37 text,ch37,as A-268 and A-307,current,contract,
+A-416,"Battery response, clock offset, assumed acceptance of the service","set of values, in the lessons of ch 37",-,synthetic,chapter 37 text,ch37,,current,operator's service specification (U-118),
+A-417,"Document register, due dates, progress credit","120 documents; tbl-ch38-register, tbl-ch38-maturity, tbl-ch38-ev",-,synthetic,chapter 38 text,ch38,,current,real register,
+A-418,"References, linked registers, state of the requirements","tbl-ch38-stale, tbl-ch38-rvtm",-,synthetic,chapter 38 text,ch38,,current,real documents,
+A-419,Interface document of the skid,cable rating 620 A; tbl-ch38-icd,-,assumed,chapter 38 text,ch38,,current,approved interface document,
+A-420,"Dependencies, checking and correcting hours","tbl-ch38-arrows, exm-ch38-change, tbl-ch38-c018",h,assumed,chapter 38 text,ch38,,current,design team's records,
+A-421,"Handover package, weights, limit",98 percent; tbl-ch38-handover,-,assumed,chapter 38 text,ch38,,current,owner's requirement (U-022),
+A-422,Technical queries and price of a change,15 a week; 95 u an hour; 6 k u a transformer; 9 k u for the battery,-,assumed,chapter 38 text,ch38,,current,makers and contract,
+A-423,"Responsibility matrix, change on the grid side, asset records, transmittals","tbl-ch38-raci, tbl-ch38-gridchange, tbl-ch38-info, tbl-ch38-transmit",-,synthetic,chapter 38 text,ch38,,current,parties of the project (U-119),
+A-424,"Baselines, release gate, risk review, loops, review queue, error paths",24 fan failures a year; due week 44; tables of ch 38,-,assumed,chapter 38 text,ch38,,current,project records,
+A-425,Packages and base of the evaluation,ten units; due week 34 with two weeks of float; price step 6 k u a unit; rate 7.5 percent,-,assumed,chapter 39 text,ch39,,current,signed contracts,
+A-426,"Audit scores, weights, floors",tbl-ch39-audit,-,synthetic,chapter 39 text,ch39,,current,real audit,
+A-427,"Three offers, losses, clarifications","set of values, in the lessons of ch 39",-,synthetic,chapter 39 text,ch39,,current,real tender,
+A-428,Award rule,"critical requirements, evaluated price, tie band 2 percent, then delivery",-,assumed,chapter 39 text,ch39,,current,owner,
+A-429,"Damages, currency, delivery, service, inspection","damages 0.5 percent a week, cap 10; currency reserve 8 percent, scatter 10 percent; delivery sigma 0.15; block target 99 percent; module 0.9 k u, two spare power modules; inspection 5 and 60 percent, 400 and 1.2 k u",-,assumed,chapter 39 text,ch39,,current,contracts and offers,fewer spares and other inspection values in the first draft
+A-430,"Labour screen, timesheets, complaints",tbl-ch39-labour,-,synthetic,chapter 39 text,ch39,,current,independent visit (U-120),
+A-431,"Six contracts, outage windows, guarantees, delay claim","guarantees of 300, 120 and 90 h; claim 9.5 k u a week, 45 u an hour, productivity 80 percent",-,assumed,chapter 39 text,ch39,,current,signed contracts,
+A-432,"Data schedule, due dates, ten asset rows",tbl-ch39-data to tbl-ch39-timely,-,synthetic,chapter 39 text,ch39,,current,supplier's data,
+A-433,Factors for the footprint of a purchase,"material, recycling, manufacture, transport",-,synthetic,chapter 39 text,ch39,,current,supplier's verified declaration,
+A-434,"Integrator, ten skids, bill of materials, delivery times",tbl-ch40-bom,-,synthetic,chapter 40 text,ch40,,current,contract with the integrator (U-121),
+A-435,"Route, times, yields, demand, learning, competence","learning 85 percent; 4.5 min a cable end; 4 min a measurement; 0.06 k u a man-hour; tbl-ch40-route, tbl-ch40-recover",-,assumed,chapter 40 text,ch40,,current,integrator's time study (U-121),shorter measuring times in the first draft
+A-436,"Joint resistances, gauge study, uncertainty, crimps, kappa, 2 x 2 trial",gauge budget 0.235 micro-ohm; tbl-ch40-msa2,-,synthetic,chapter 40 text,ch40,,current,integrator's measurements,smaller gauge budget in the first draft
+A-437,"FMEA scores and their meaning in chance and money, control plan","tbl-ch40-fmea, tbl-ch40-rpnrisk, tbl-ch40-control",-,assumed,chapter 40 text,ch40,,current,integrator and owner,
+A-438,"Genealogy, wrench checks, certificates, files, concession, receipt",wrench-tester uncertainty 2.8 N m; a wrench drifts out of tolerance after 400 days on average,-,synthetic,chapter 40 text,ch40,,current,calibration records,drift time and uncertainty changed since the first draft
+A-439,"Trial failures, faulty boards, returns, screening, stress and strength","fig-ch40-growth, fig-ch40-burnin, tbl-ch40-stress",-,synthetic,chapter 40 text,ch40,,current,test and field records,
+A-440,"Consequence of a defect in the plant, detection and cost at each stage","63.4 k u (9 days out, capacity factor 0.27, 8 k u to check the other skids); prevention 3 k u; failure share one quarter",k u,assumed,chapter 40 text,ch40,,current,operating records and contract,other outage time and cost in the first draft
+A-441,"Skid mass, paint, waste, humidity, store","tbl-ch40-sling, tbl-ch40-voc",-,assumed,chapter 40 text,ch40,,current,integrator's drawings,
+A-442,"Cell recombination, series resistance, emitter, fingers, cell types, bill of materials","0.64 ohm cm2; fig-ch41-leak, tbl-ch41-bom",-,assumed,chapter 41 text,ch41,,current,module maker (U-122),
+A-443,"Ingot, wafer, cracks, firing window, cell scatter, line speed","set of values, in the lessons of ch 41",-,assumed,chapter 41 text,ch41,,current,module maker,
+A-444,"Glass and gap light, shading, gel, peel, humidity, test acceleration, load",2400 Pa; tbl-ch41-ctm,-,assumed,chapter 41 text,ch41,,current,module maker's tests,
+A-445,"Diode heat, insulation, defects, transport, repair, two imaging gates","tbl-ch41-defects, tbl-ch41-placement",-,assumed,chapter 41 text,ch41,,current,maker,
+A-446,File of delivery L-17,"planted drift, cracks, diode and bad rows",-,synthetic,chapter 41 text,ch41,,current,maker's flash file,
+A-447,Control plan of the line and receiving evidence,"tbl-ch41-control, tbl-ch41-evidence",-,assumed,chapter 41 text,ch41,,current,maker's control plan,
+A-448,"Connector, clamp, earthing, loop, spares, string monitoring",tbl-ch41-checks,-,assumed,chapter 41 text,ch41,,current,makers and operator,
+A-449,"Reference chain, scatter after ten years, light-induced loss, sheet MA-001","fig-ch41-chain, fig-ch41-claim",-,assumed,chapter 41 text,ch41,,current,independent laboratory,
+A-450,"Turbine interfaces, certificate comparison, supply chain, crane","tbl-ch42-interfaces, tbl-ch42-match",-,assumed,chapter 42 text,ch42,,current,maker's certificates (U-123),
+A-451,Blade root,"96 inserts on 3.2 m; load share 0.15; preload 320 kN; 12 inserts tested; design load twice the working load with the factor 1.35 inside, characteristic 1.48 times",-,assumed,chapter 42 text,ch42,,current,blade maker (U-123),basis of the root load left open in the first draft
+A-452,"Blade materials and process, casting, crack growth, shrink fit, mould","set of values, in the lessons of ch 42",-,assumed,chapter 42 text,ch42,,current,makers,
+A-453,"Back-to-back test, machine losses, oil, filter, cooler, insulation life",tbl-ch42-fouling,-,assumed,chapter 42 text,ch42,,current,makers' test reports,
+A-454,"Gear contact and HT lots, planet sharing, air gap, balance, alignment, welds, brake, pitch","set of values, in the lessons of ch 42",-,assumed,chapter 42 text,ch42,,current,makers,
+A-455,Run-in signals of ten gearboxes and unit T-9,baseline from the seven released units; tbl-ch42-runin,-,synthetic,chapter 42 text,ch42,,current,gearbox maker's records,baseline from other units in the first draft
+A-456,"Quality plan, defect scores, report deadlines, cap thickness","tbl-ch42-qplan, tbl-ch42-ncr",-,assumed,chapter 42 text,ch42,,current,makers,
+A-457,"Bolt interaction, settling, store, shocks, blade damage, serial-defect clause, prices","tbl-ch42-settle, tbl-ch42-shocks, tbl-ch42-serial",-,assumed,chapter 42 text,ch42,,current,erection records and contract,
+A-458,Reviewer's preliminary design of 63 MVA,110 V a turn; 1.7 T; 3.5 A/mm2; also designs of 10 and 16 MVA,-,assumed,chapter 43 text,ch43,,current,maker's design data (U-124),
+A-459,"Core steels, building factor, prices, burr, joint gap","tbl-ch43-steels, tbl-ch43-joints",-,assumed,chapter 43 text,ch43,,current,steel certificates,
+A-460,"Requirements, clauses, tests and state; technical queries","tbl-ch43-reqs, tbl-ch43-review",-,synthetic,chapter 43 text,ch43,,current,real review,
+A-461,"Route sheet of T1, durations, scores, visits, drying curve","tbl-ch43-traveler, fig-ch43-route",-,synthetic,chapter 43 text,ch43,,current,maker's records,
+A-462,Test report of T1 and its limits,hot-spot limit 118 degC; sound power 86 dB(A); partial-discharge limit; tolerances,-,synthetic,chapter 43 text,ch43,,current,real test report,88 dB(A) in the first draft
+A-463,"Gases, water in oil, strength of oil and surface","tbl-ch43-gases, tbl-ch43-water",-,assumed,chapter 43 text,ch43,,current,laboratory,
+A-464,"Clamping, shrinkage, short-circuit proof, transport shocks","limit 80 MPa; strand 2.5 mm, not bonded; 24 sticks; one severe fault in the life",-,assumed,chapter 43 text,ch43,,current,maker's calculation (U-124),
+A-465,PV unit transformer,16 turns; 1.6 T; direct current 0.5 percent; sheet TRF-001,-,assumed,chapter 43 text,ch43,,current,maker's design,
+A-466,Inverter PCI-5500,"product tree, part prices, battery and turbine converters",-,synthetic,chapter 44 text,ch44,,current,inverter maker (U-125),
+A-467,Heat path,three resistances; effective area 78 cm2; paste and its ageing; healthy life 45 years; fan model,-,assumed,chapter 44 text,ch44,,current,inverter maker (U-125),
+A-468,"Capacitor bank, derating, creepage, solder, busbar, gate protection, heater, repair","set of values, in the lessons of ch 44",-,assumed,chapter 44 text,ch44,,current,inverter maker,
+A-469,"Board-line defects, paste limits, route, type tests, small controls, open-market parts",tbl-ch44-typetest,-,assumed,chapter 44 text,ch44,,current,inverter maker (U-125),
+A-470,Configuration items,"approved set, ten sets read back, release of a version",-,synthetic,chapter 44 text,ch44,,current,maker's release records (U-125),
+A-471,"Genealogy, module mounting, temperatures of 48 modules, bench, sensor offsets",fig-ch44-lots,-,synthetic,chapter 44 text,ch44,,current,maker's records,
+A-472,Sequence and tracker simulators,with planted faults,-,synthetic,chapter 44 text,ch44,,current,maker's test records,
+A-473,"Device interfaces, requirement trace, costs, random module life, spares, sheet CNV-001",shape 4; tbl-ch44-interfaces,-,assumed,chapter 44 text,ch44,,current,makers and operating records,
+A-474,"Cell of ch 19, layout, container sections, example of the halls",tbl-ch45-levels,-,assumed,chapter 45 text,ch45,scenario S1,current,cell maker (U-126),
+A-475,Lot data,three days of rest; noise 0.12 mV; 0.1 mV a degree; sample of 50; 2000 cells a day,-,synthetic,chapter 45 text,ch45,,current,cell maker's lot file (U-126),
+A-476,Weld resistances and cell resistance,limit 30 micro-ohm,-,synthetic,chapter 45 text,ch45,,current,integrator's records,
+A-477,"Settings and versions of the racks, sensors, winter heat, test time",0.4 degC for each cell of distance; 38 h test,-,assumed,chapter 45 text,ch45,,current,integrator's records (U-126),
+A-478,Cell L4507-0412 and its trail,leak 35 mA; scatter of sound cells 0.2 mA; current error 0.05 A; 51 rejects in 34 000; cost at each stage,-,synthetic,chapter 45 text,ch45,,current,real records,
+A-479,"FMEA scores, specific heat, share of energy in the propagation example, tray hours",1 kJ/(kg K); one half,-,assumed,chapter 45 text,ch45,,current,cell maker's test reports,
+A-480,Waiting and replacement,60 days; board drain 50 mA; lowest charge 5 percent; voltmeter 2 mV with factor three,-,assumed,chapter 45 text,ch45,,current,integrator,
+A-481,"Simulator, planted error, growth over six months, insulation, 70 percent rule","tbl-ch45-prop, tbl-ch45-extrap",-,synthetic,chapter 45 text,ch45,,current,integrator's tests,
+A-482,"Cable list with six errors, drum cuts, as-laid lengths",22 cables; tbl-ch46-schedule,-,synthetic,chapter 46 text,ch46,,current,project cable list,26 cables in the first draft
+A-483,"Drums: resistance, temperature, conductor mass, wall, background noise, compound lot",limit 10 pC; drums D411 to D414,-,synthetic,chapter 46 text,ch46,,current,cable maker's records,
+A-484,"Pull forces, heat cycles, contact spots",at least 16 kN,kN,synthetic,chapter 46 text,ch46,,current,lug maker's type test (U-127),another lowest force in the first draft
+A-485,"Panel test report, exponent, contacts, times, bending, gas leak, coil and spring motor",report 1250 A with 55 K; exponent 1.8; 12 diameters in 1300 mm; at most 0.5 percent a year,-,assumed,chapter 46 text,ch46,,current,type-test report of the same panel (U-127),exponent 2 in the first draft
+A-486,Wiring of a panel,one error in a thousand; earths of the secondary circuits; terminals,-,synthetic,chapter 46 text,ch46,,current,panel builder's records,
+A-487,"Relay files, trip matrix with one wrong line",relay 12 ms; tbl-ch46-digest,-,synthetic,chapter 46 text,ch46,,current,files read from the relays,
+A-488,Chain of symbols and missing evidence,tbl-ch46-mapping,-,synthetic,chapter 46 text,ch46,,current,real files,
+A-489,"Inspection plan, punch list, lot K-23","tbl-ch46-itp, tbl-ch46-punch",-,synthetic,chapter 46 text,ch46,,current,real records,
+A-490,"Plate order, seven heats, genealogy of the cans, impact rule","tbl-ch47-certs, tbl-ch47-genealogy",-,synthetic,chapter 47 text,ch47,,current,mill certificates,
+A-491,"Welders, weld map, film accuracy, waiting time, repair log","30 cm short weld; 1.5 percent; tbl-ch47-weldlog, tbl-ch47-repairs",-,synthetic,chapter 47 text,ch47,,current,fabricator's records (U-128),
+A-492,Zinc and soil; tracker of the alternative design,torque factor 0.1,-,assumed,chapter 47 text,ch47,Plant P has fixed tables,current,wind-tunnel test (U-128); galvaniser,
+A-493,"Bar bending schedule with three errors, bar certificates","tbl-ch47-bbs, tbl-ch47-rebar",-,synthetic,chapter 47 text,ch47,,current,workshop and mill records,
+A-494,"Delivery tickets of F05, water factor, two-part acceptance, seven-day ratio, core rule",tbl-ch47-tickets,-,synthetic,chapter 47 text,ch47,,current,project specification and laboratory (U-128),
+A-495,Queue of non-conformance reports,fig-ch47-open,-,synthetic,chapter 47 text,ch47,,current,real register,
+A-496,"Can steps, ovality, flange waviness, section records",200 kN/mm; tool scatter 10 percent; bolt share 0.14,-,assumed,chapter 47 text,ch47,,current,fabricator and turbine maker (U-128),
+A-497,"Weighbridge, anchor cage, grout, steel of a PV table, piles, pace of the works",120 piles; one tower every 17 days; the crane needs 13 days (ch 31),-,assumed,chapter 47 text,ch47,,current,fabricator and erection plan,crane pace and tower pace not separated in the first draft
+A-498,Certificates and drift of the instruments,six certificates; reading 2.8 percent off after 730 days,-,synthetic,chapter 48 text,ch48,,current,calibration certificates (U-129),
+A-499,"Meter chain, meter test, missing intervals, seals, balance year",class 0.2; noise 0.05 percent; drift 0.0112 percent a day,-,synthetic,chapter 48 text,ch48,,current,meter records,
+A-500,"Cabinet losses, solar heat, bonding, inductance, arrester, condensation",12 and 3 degC of solar heat; limit 0.1 ohm; 1 micro-H/m,-,assumed,chapter 48 text,ch48,,current,panel builder,
+A-501,"Ports, fibre links, copper, two drawings",0.22 dB/km at 1550 nm; rule 0.75 dB; copper at most 90 m,-,synthetic,chapter 48 text,ch48,,current,as-built network files (U-129),
+A-502,"Power supplies, inrush, budget, start times",10 A; replaced within three days; 60 W,-,assumed,chapter 48 text,ch48,,current,makers' data,
+A-503,"Versions, backups, clock offsets, installation files, secure settings","tbl-ch48-pairs, tbl-ch48-backup, tbl-ch48-clock",-,synthetic,chapter 48 text,ch48,,current,integrator's records (U-129),
+A-504,"Station cards, night use, planted faults, point counts, tag rows, register map",0.5 MW; eight faults; 48 points a turbine and 36 an inverter,-,synthetic,chapter 48 text,ch48,,current,project tag database,
+A-505,"Switch-over results, 35 staged devices, four panel files, sheet HW-001, further lessons","tbl-ch48-failover, tbl-ch48-release; isolator 4 V; gust 19.1 m/s; anemometer failure 10 percent",-,synthetic,chapter 48 text,ch48,,current,integrator's tests,
+A-506,Work packages of a PV block,"16 packages, durations, holds, crews; field start in week 27; permits",-,assumed,chapter 49 text,ch49,,current,contractor's plan (U-130),
+A-507,"Cut pile, cable, trench, earth ring, clamps, store visit","tbl-ch49-post, exm-ch49-torque",-,synthetic,chapter 49 text,ch49,,current,site records,
+A-508,"Sheets of six systems, defects, credit weights, six-week count",tbl-ch49-credit,-,synthetic,chapter 49 text,ch49,,current,site records,
+A-509,"Field survey with three errors, file stages, warranty clause","tbl-ch49-asbuilt, tbl-ch49-stages",-,synthetic,chapter 49 text,ch49,,current,site records and contracts,
+A-510,"Weekly module count, crew prices, work limits, two causes of delay",crews arrive two weeks after the decision; 9 m/s and 38 degC,-,assumed,chapter 49 text,ch49,,current,contractor (U-130),
+A-511,"Fire stopping, impairments, stored equipment, water of a month, pond","tbl-ch49-impair, tbl-ch49-aux",-,synthetic,chapter 49 text,ch49,,current,site records,
+A-512,"Line towers without permission, crossings, handover sections, joint, training log","tbl-ch49-crossings, tbl-ch49-sections",-,synthetic,chapter 49 text,ch49,,current,owners and site records,
+A-513,"Local share, beds, complaints, school hours, chance find","set of values, in the lessons of ch 49",-,synthetic,chapter 49 text,ch49,,current,contractor and community,
+A-514,"Authority register, requests, conditions, notice, instrument certificates",notice 15 days,-,assumed,chapter 50 text,ch50,,current,approved commissioning procedure (U-131),
+A-515,"String and cable readings, bands, joints",limit 40 megohm; ten-kelvin rule; 20 percent drop,-,synthetic,chapter 50 text,ch50,,current,real tests,
+A-516,"Step record, droop points, reactive readings, telemetry gaps",eight droop points; harmonic limit 3 percent,-,synthetic,chapter 50 text,ch50,,current,real tests,
+A-517,"Days of the performance ratio, guarantee, defects, training, spares, warranty dates",guarantee 0.81; thermometer error 2 K,-,synthetic,chapter 50 text,ch50,,current,contract and real tests,
+A-518,"UPS test, source transfer, station battery, other loops, return",exponent 1.15,-,synthetic,chapter 50 text,ch50,,current,real tests,
+A-519,Fire pairs and their tests,13 pairs in the base design and 4 for the battery,-,synthetic,chapter 50 text,ch50,,current,fire contractor's tests,
+A-520,"State of the grid tests, phasing, sheath, intertrip, two meters, earth resistance",0.93 ohm,-,synthetic,chapter 50 text,ch50,,current,network operator's acceptance (U-131),
+A-521,"Handover rows, retention, restore, numbers, drills, muster, sheet COM-001",eight data rows,-,synthetic,chapter 50 text,ch50,,current,real handover,
+A-522,"Hours of one person, shift list, ten handovers","set of values, in the lessons of ch 51",-,assumed,chapter 51 text,ch51,,current,operator's staffing plan (U-132),
+A-523,Caps and deadlines of the operating day,80 MW from 11 to 15 h with notice at 10; stored energy 33 MWh; plan at 10 h; two hours for a correction,-,assumed,chapter 51 text,ch51,,current,grid operator's instructions (U-132),
+A-524,"Estimate error, planted causes of the week, missing data, energy classes, provider B",3 percent; block 4 held to 2 MW from 13 h,-,synthetic,chapter 51 text,ch51,,current,real operation,
+A-525,"Compensation rule, charges, payment curve, service rate",30 and 10 u/MWh; 8 u,-,assumed,chapter 51 text,ch51,,current,contract or market rule (U-132),
+A-526,"Permits, shelved alarms, cable trench, inverter messages, return times","set of values, in the lessons of ch 51",-,synthetic,chapter 51 text,ch51,,current,real operation,
+A-527,"Work durations, deadlines, eight outages, share of waiting","set of values, in the lessons of ch 51",-,synthetic,chapter 51 text,ch51,,current,real operation,
+A-528,"Answer and mast chances, date of the numbers, drill times, heat limit, heat model of the control room","set of values, in the lessons of ch 51",-,assumed,chapter 51 text,ch51,,current,drills and room test,
+A-529,Rows of the monthly registers and the change table,"set of values, in the lessons of ch 51",-,synthetic,chapter 51 text,ch51,,current,real registers,
+A-530,Failure rates and times of the equipment,tbl-ch52-budget; failures cleared by a remote restart; the turbine transformer,-,assumed,chapter 52 text,ch52,,current,makers' data (U-133) and operating records,
+A-531,Fan and bearing: cost and rate; plan hours; crew of ten; skills,tbl-ch52-skills,-,assumed,chapter 52 text,ch52,,current,operating records,
+A-532,"Vibration readings, P-F interval, chance of detection, limits","set of values, in the lessons of ch 52",-,assumed,chapter 52 text,ch52,,current,condition-monitoring records,
+A-533,Case of PVF2-3,"dates, scatter, effect of washing",-,synthetic,chapter 52 text,ch52,,current,real case,
+A-534,"Battery life, hidden failures, common cause, crew queue, spare prices",beta 5 percent for the transformers; half of the crane time,-,assumed,chapter 52 text,ch52,,current,makers' data (U-133),
+A-535,"Washing methods, cost, recovery, permit","150 m3; tbl-ch52-soiling, tbl-ch52-wash",-,assumed,chapter 52 text,ch52,,current,operating records; water authority,
+A-536,"Export path: part shares, cable-fault location, boundary register",tbl-ch52-boundary,-,assumed,chapter 52 text,ch52,,current,network owner (U-133),
+A-537,"Work orders, codes, costs, outages","set of values, in the lessons of ch 52",-,synthetic,chapter 52 text,ch52,,current,real maintenance system,
+A-538,Energy of year 18 and its causes; stop hours; cost of three improvements,"tbl-ch53-loss, tbl-ch53-actions, tbl-ch53-bad; performance ratio with a step in year 9",-,synthetic,chapter 53 text,ch53,,current,operating records,
+A-539,Inverter cards; repowering turbine,failure 0.35; last ten sets; 30 weeks; 420 k u; 6.2 MW with a 115 m tower,-,assumed,chapter 53 text,ch53,,current,maker's support dates (U-134),
+A-540,"Material masses, receivers, concrete cost, scrap share, guard and manager",150 k u a year; tbl-ch53-materials,-,assumed,chapter 53 text,ch53,,current,local receivers (U-134),
+A-541,Gearbox life and repair,"Weibull k 2.5, c 20 years; repair restores 40 percent of the age; planned repair 120 k u; tbl-ch53-ages, tbl-ch53-ways, tbl-ch53-early",-,assumed,chapter 53 text,ch53,,current,operating records,
+A-542,"Tower-foot load and its error, two-slope curve, borescope accuracy, permit times","error 5 percent; tbl-ch53-towerband, fig-ch53-clock",-,assumed,chapter 53 text,ch53,,current,"maker's load document (U-108, U-134)",
+A-543,Running cost of the old and the new farm,overhaul 550 k u; new farm 25 years; prices 45 and 64 u/MWh; tbl-ch53-alive,-,assumed,chapter 53 text,ch53,,current,offers and market,
+A-544,"Dismantling time, two springs, people and their leaving",fig-ch53-calendar,-,assumed,chapter 53 text,ch53,,current,contractor; land owners (U-134),
+A-545,"Files, emission factors, distances; day-and-night forecast of the workshop","threshold 4 MW; letter of the structural engineer by the end of year 20; fig-ch53-foot, sec-ch53-studio",-,assumed,chapter 53 text,ch53,,current,suppliers' declarations; real data,
+A-546,"Country Z: bodies, texts, editions, requirements",sec-ch54-register,-,synthetic,chapter 54 text,ch54,fictional country,current,official texts of the real country (U-135),
+A-547,"Line ownership, search records, translation, register columns, duties, two revisions","set of values, in the lessons of ch 54",-,synthetic,chapter 54 text,ch54,,current,project register,
+A-548,"Interpretations, inquiries, late battery, yearly reading rule",deadline 30 days,-,synthetic,chapter 54 text,ch54,,current,written answers of the authorities,
+A-549,Rate of rule changes; durations of the approval network; four gates,half a change a year,-,assumed,chapter 54 text,ch54,,current,regulatory watch; authorities,only the rate of change in the first draft
+A-550,Finance items of Country Z,premium 5 u; depreciation over five years; currency 2 percent weaker a year; costs in the loan currency; dividends held two years; withholding tax 10 percent,-,synthetic,chapter 54 text,ch54,,current,qualified local adviser,
+A-551,"Data of sheet CMP-001, examples and exercises",sec-ch54-project,-,synthetic,chapter 54 text,ch54,,current,real project,hours and prices of the first draft's cases dropped
+A-552,"Iran: durations of the approval steps, financial close, contractor's arrival","steps S1 to S9: 2, 0.5, 4, 2, 6, 2, 3, 3, 2 months; loan 4 and contractor 1 month",-,assumed,chapter 55 text,ch55,"the requirements themselves are sourced statements, not assumptions",current,"compliance manager, after each written answer (U-136)",
+A-553,Iran: site conditions of the equipment check,50 degC; 1500 m,-,assumed,chapter 55 text,ch55,,current,"civil engineer, with the data of the chosen site",
+A-554,Iran: sample inverter certificate,sec-ch55-d-cert,-,synthetic,chapter 55 text,ch55,,current,"purchasing manager, with the maker's real certificate",
+A-555,Iran: grid data asked for,"twelve items, from ch 28",-,assumed,chapter 55 text,ch55,,current,"grid engineer, with the answer to the letter (U-136)",
+A-556,Iran: 132 kV connection of the teaching design,132,kV,assumed,chapter 55 text,ch55,,current,"grid engineer, with the connection offer (U-136)",
+A-557,"Afghanistan: durations and order of the approval steps; loan, contractor, construction","steps S0 to S9: 2, 2, 2, 3, 2, 4, 4, 2, 3, 2 months; loan 4, contractor 1, construction 18 months",-,assumed,chapter 56 text,ch56,,current,"project manager, after the first answer of the committee (U-137)",
+A-558,Afghanistan: two sites and the fall of temperature with altitude,low 48 degC at 900 m; high 42.2 degC at 1800 m,-,assumed,chapter 56 text,ch56,,current,"site engineer, after one year of station data",
+A-559,Afghanistan: delivery time of spares and repair ability of the local team,"12, 26 and 40 weeks; sec-ch56-d-spares",-,assumed,chapter 56 text,ch56,,current,"purchasing manager, with each new freight offer",
+A-560,Afghanistan: risks and their order,sec-ch56-d-risks,-,assumed,chapter 56 text,ch56,,current,"project manager, every three months",
+A-561,"Afghanistan: size of the grid sections, inertia, answer of the generators, frequency limit, voltage-drop limit","300, 600 and 1000 MW; inertia 3 s; one fifth answers with 5 percent droop and 6 s; 49 Hz; voltage drop 5 percent",-,assumed,chapter 56 text,ch56,,current,"grid engineer, with the answer of the power company (U-137)",
+A-562,"Tajikistan: durations of the steps and their scatter; loan, contractor, construction","factor 0.8 to 2; loan 4, contractor 1, construction 18 months; land runs beside the assessment",-,assumed,chapter 57 text,ch57,,current,written answers of the bodies (U-138),
+A-563,"Tajikistan: site conditions, equipment options, route geometry",44 degC; -25 degC; 600 m,-,assumed,chapter 57 text,ch57,,current,real site; makers,
+A-564,"Tajikistan: high-water months, dam, permitted interruption, summer cut in the offer price",May to September; 200 m; 2 percent; one fifth of the summer energy,-,assumed,chapter 57 text,ch57,,current,grid operator and contract (U-138),
+A-565,"Tajikistan: purchase price, exchange rate, extra investment cost",40 US dollars; dollar rate grows 3 and 6 percent a year; investment 10 percent dearer,-,assumed,chapter 57 text,ch57,,current,contract and market,
+A-566,Tajikistan: week of voltage data; three decision rules,sec-ch57-c-standards,-,synthetic,chapter 57 text,ch57,,current,real measurement,
+A-567,"Badly drafted clause, specification sentences, national-document clause of Country Z","sec-ch58-a-verbal, sec-ch58-a-adoption",-,synthetic,chapter 58 text,ch58,,current,author of the specification,
+A-568,"Papers of the folder, scope of the test hall, sister unit, relay and inverter certificates","tbl-ch58-papers, tbl-ch58-scope, tbl-ch58-gap",-,synthetic,chapter 58 text,ch58,,current,owner's quality engineer,
+A-569,Watch intervals and change model of the standards,"monthly for documents in ballot, half-yearly for the rest; constant rate; independent documents",-,assumed,chapter 58 text,ch58,,current,keeper of the watch,
+A-570,Next edition of the heat-run standard; five matrix rows,"edition 4 in eleven months, as the publisher's page forecasts",-,assumed,chapter 58 text,ch58,,current,keeper of the watch and owner's engineer,
+A-571,Durations of the plan to operation,first foundations 2; test of the last turbine 1; turbines arrive 10 after today; transformer built in 24; places of both reserved,months,assumed,chapter 59 text,ch59,,current,makers and contractor,other durations in the first draft
+A-572,Prior belief of the inverter failure rate; record of a neighbour plant,0.5 a year with the weight of four unit-years,-,assumed,chapter 59 text,ch59,,current,"reliability engineer, with operating records",a common-cause share belonged to this number in the first draft; the finished chapter does not use it
+A-573,Likely shifts of loan rate and yearly cost; scatter of the construction cost; dust rule of the hard case,loan rate 1 percentage point; yearly cost 10 percent,-,assumed,chapter 59 text,ch59,,current,finance manager and operations manager,change cases and document dependencies in the first draft
+A-574,Water permit and fixed water use,permit from 180 to 150 m3 a month; fixed use 1095 m3 a year,-,assumed,chapter 59 text,ch59,,current,water authority,withdrawn meaning: indicators and targets of the social monitoring (first draft); the finished chapter gives the number to the water permit
+A-575,Three letters of sheet DEF-001; buyer's letter and certificate of the workshop,sec-ch59-studio,-,synthetic,chapter 59 text,ch59,,current,"buyer, contractor, bird specialist, maker",withdrawn meaning: rows of the asset register and retention periods (first draft); the finished chapter gives the number to the letters

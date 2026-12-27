@@ -1,0 +1,15 @@
+% Chapter 39 (rewrite 2026-12) - hours lost by ten inverters in simulated years, two service contracts (lessons.py, service)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=62mm, xmin=0, xmax=900, ymin=0, ymax=36, restrict x to domain=0:900,
+      xlabel={ساعت ازکارافتادگی ده اینورتر در یک سال}, ylabel={سهم سال‌ها ($\%$)},
+      legend style={at={(0.5,1.05)}, anchor=south}, legend cell align=right]
+    \addplot[sBESS] table[x=h, y=site, col sep=comma] {data/ch39-r-service.csv};
+    \addplot[sLoss] table[x=h, y=order, col sep=comma] {data/ch39-r-service.csv};
+    \legend{قطعه در ساختگاه, قطعه با سفارش}
+    \draw[sLimit] (axis cs:587,0) -- (axis cs:587,34);
+    \node[note, text=cInk, anchor=west] at (axis cs:593,31) {بودجه، $587$ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

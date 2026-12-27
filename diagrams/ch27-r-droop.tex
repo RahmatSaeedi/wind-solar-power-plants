@@ -1,0 +1,14 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=50, xmax=50.55, ymin=62, ymax=82, width=112mm, height=62mm,
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1}, xtick={50,50.1,50.2,50.3,50.4,50.5},
+      xlabel={بسامد، $\text{Hz}$}, ylabel={توان نیروگاه، $\text{MW}$}]
+    \addplot[only marks, mark=*, mark size=1pt, cWind] table[x=f, y=p, col sep=comma] {data/ch27-r-droop.csv};
+    \addplot[sInk] coordinates {(50,80) (50.2,80) (50.52,64)};
+    \node[note, anchor=south, text=cInk] at (axis cs:50.1,80.8) {باند مرده};
+    \node[note, anchor=west, text=cInk] at (axis cs:50.36,74.5) {افت مشخصه ۴ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

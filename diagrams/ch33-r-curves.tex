@@ -1,0 +1,13 @@
+% Chapter 33 (rewrite 2026-12): difference of two counts of 20 days, no change and 30 percent fewer. sd sqrt(120), sqrt(102)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=60mm, xmin=-32, xmax=52, ymin=0, ymax=1.28, ytick=\empty, xtick={-30,-20,...,50}, ymajorgrids=false, xlabel={شمارش پیش از ساخت منهای شمارش پس از آن}, domain=-32:52, samples=150]
+    \addplot[draw=none, fill=cPV!30, domain=18:52] {exp(-(x-18)^2/(2*102))} \closedcycle;
+    \addplot[sWind, line width=1.6pt] {exp(-x^2/(2*120))}; \addplot[sPV, line width=1.6pt] {exp(-(x-18)^2/(2*102))};
+    \draw[sLoss, line width=1.4pt] (axis cs:18,0) -- (axis cs:18,1.13);
+    \node[note, text=cInk, anchor=south] at (axis cs:-4,1.02) {بدون تغییر}; \node[note, text=cInk, anchor=south west] at (axis cs:27,0.72) {کاهش سی‌درصدی}; \node[note, text=cInk, anchor=south] at (axis cs:20,1.13) {آستانه، $18$};
+    \node[note, text=cInk] at (axis cs:28,0.22) {دیده می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

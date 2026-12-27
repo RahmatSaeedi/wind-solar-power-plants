@@ -1,0 +1,15 @@
+% Chapter 13 (rewrite 2026-12) - share of time and share of energy by wind speed.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xmin=0, xmax=22, ymin=0, ymax=15.5, clip=true, restrict x to domain=0:22, xtick={0,3,...,21},
+      xlabel={تندی باد ($\text{m/s}$)}, ylabel={سهم هر بازه (\,\%)}]
+    \addplot[ybar, bar width=1.5mm, bar shift=-0.8mm, fill=cInkB!45, draw=none, area legend] table[x=v, y=time, col sep=comma] {data/ch13r-share.csv};
+    \addplot[ybar, bar width=1.5mm, bar shift=0.8mm, fill=cWind, draw=none, area legend] table[x=v, y=energy, col sep=comma] {data/ch13r-share.csv};
+    \legend{سهم زمان, سهم انرژی}
+    \node[note, text=cInk, anchor=south] at (axis cs:5.6,11.7) {باد پرتکرار};
+    \node[note, text=cInk, anchor=west] at (axis cs:12.2,13.2) {باد پرانرژی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 5 (rewrite) - wide table against tidy table
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{c/.style={draw=cRule, minimum width=16mm, minimum height=6.5mm, font=\footnotesize, text=cInk, inner sep=1pt}, h/.style={c, fill=cFill}}
+  \foreach \i/\t in {0/{$\text{T02}$},1/{$\text{T01}$},2/{ساعت}} {\node[h] at (6.9+1.6*\i,0) {\t};}
+  \foreach \r/\a/\b/\t in {1/{2.10}/{1.80}/{08{:}00},2/{2.40}/{1.95}/{09{:}00}} {
+    \node[c] at (6.9,-0.65*\r) {$\a$}; \node[c] at (8.5,-0.65*\r) {$\b$}; \node[c] at (10.1,-0.65*\r) {$\t$};}
+  \node[text=cInk, font=\small\bfseries] at (8.5,0.75) {پهن: نام توربین در سرستون};
+  \foreach \i/\t in {0/{توان (MW)},1/{توربین},2/{ساعت}} {\node[h] at (0.2+1.6*\i,0) {\t};}
+  \foreach \r/\a/\b/\t in {1/{1.80}/{T01}/{08{:}00},2/{2.10}/{T02}/{08{:}00},3/{1.95}/{T01}/{09{:}00},4/{2.40}/{T02}/{09{:}00}} {
+    \node[c] at (0.2,-0.65*\r) {$\a$}; \node[c] at (1.8,-0.65*\r) {$\text{\b}$}; \node[c] at (3.4,-0.65*\r) {$\t$};}
+  \node[text=cInk, font=\small\bfseries] at (1.8,0.75) {مرتب: هر سطر یک مشاهده};
+  \draw[flow] (5.9,-0.7) -- (4.5,-0.7);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 55 (rewrite 2026-12) - groups of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={minimum width=44mm, minimum height=14mm, text width=42mm}]
+  \node[c, blkLoad] (a) at (11.2,0) {\textbf{الف. ارزش یک متن}\\هنوز نافذ است؟ چه را ثابت می‌کند؟};
+  \node[c, blkLoad] (b) at (5.6,0) {\textbf{ب. آستانه ظرفیت}\\یک نیروگاه یا دو؟};
+  \node[c, blkWind] (d) at (0,0) {\textbf{پ. زمان و زمین}\\کدام گام اول؟};
+  \node[c, blkPV] (e) at (11.2,-2.4) {\textbf{ت. ولتاژ اتصال}\\چند حالت و یک نامه};
+  \node[c, blkWarn] (f) at (5.6,-2.4) {\textbf{ث. تجهیزات}\\کدام گواهی لازم است؟};
+  \node[c, blkBESS] (g) at (0,-2.4) {\textbf{ج. فروش و پول}\\درآمد بدون قرارداد};
+  \node[c, blk] (h) at (8.4,-4.8) {\textbf{چ. پرونده به‌روز}\\اثر متن تازه بر سطرها};
+  \node[c, blk] (i) at (2.8,-4.8) {\textbf{پروژه و دفتر کامل}\\برگه \babelsublr{IRN-001}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.5) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \draw[flow] (g.south) -- ++(0,-0.5) -| (h.north);
+  \draw[flow] (h) -- (i);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 59 (rewrite 2026-12). Numbers: companion/ch59/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, clip=true, width=125mm, height=84mm, xmin=276, xmax=295, ymin=66.5, ymax=73, xlabel={انرژی سال اول (GWh)}, ylabel={قیمت فروش (u/MWh)}, xmajorgrids=true]
+    \addplot[sLoss, line width=1.6pt] table[x=e, y=ten, col sep=comma, restrict expr to domain={\thisrow{e}}{260:300}] {data/ch59-r-line.csv};
+    \addplot[sLimit] coordinates {(276,70) (295,70)};
+    \node[anchor=south west, font=\footnotesize, text=cInk] at (axis cs:276.2,70) {قیمت فرضی: $70$};
+    \node[font=\small, text=cInk] at (axis cs:289,72) {بازده بیشتر از ده درصد};
+    \node[font=\small, text=cInk] at (axis cs:280,67.6) {بازده کمتر از ده درصد};
+    \fill[cBESS] (axis cs:286.49,70) circle (3pt); \node[anchor=south, font=\footnotesize, text=cInk] at (axis cs:287,70.1) {حالت کمیته};
+    \fill[cLoad] (axis cs:283.62,70) circle (2.6pt); \node[anchor=south, font=\footnotesize, text=cInk] at (axis cs:283.9,70.1) {الف};
+    \fill[cLoad] (axis cs:286.49,69.3) circle (2.6pt); \node[anchor=west, font=\footnotesize, text=cInk] at (axis cs:286.7,69.35) {ب};
+    \fill[cLoss] (axis cs:283.62,69.3) circle (3pt); \node[anchor=north, font=\footnotesize, text=cInk] at (axis cs:283.3,69.2) {هر دو};
+    \draw[cInkB, densely dotted, line width=0.8pt] (axis cs:286.49,70) -- (axis cs:283.62,70) -- (axis cs:283.62,69.3) -- (axis cs:286.49,69.3) -- cycle;
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

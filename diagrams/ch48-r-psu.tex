@@ -1,0 +1,21 @@
+% Chapter 48 (rewrite 2026-12) - two power supplies: one source and two sources
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=21mm, minimum height=9mm, text width=19mm}]
+  \foreach \o/\ttl/\two in {7.4/{یک تابلوی برق}/0,0/{دو تابلوی برق}/1} {
+    \begin{scope}[shift={(\o,0)}]
+      \node[c, blkBESS] (p1) at (1.2,0) {تغذیه ۱};
+      \node[c, blkBESS] (p2) at (4.0,0) {تغذیه ۲};
+      \node[c, blkWind] (l) at (2.6,-1.9) {بار تابلو};
+      \draw[flow] (p1) -- (l); \draw[flow] (p2) -- (l);
+      \ifnum\two=0
+        \node[c, blkWarn] (s) at (2.6,1.9) {تابلوی برق ۱};
+        \draw[flow] (s) -- (p1); \draw[flow] (s) -- (p2);
+      \else
+        \node[c, blk] (s1) at (1.2,1.9) {تابلوی برق ۱}; \node[c, blk] (s2) at (4.0,1.9) {تابلوی برق ۲};
+        \draw[flow] (s1) -- (p1); \draw[flow] (s2) -- (p2);
+      \fi
+      \node[note, text=cInk] at (2.6,2.95) {\ttl};
+    \end{scope}}
+\end{tikzpicture}}
+\end{document}

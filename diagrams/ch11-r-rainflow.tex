@@ -1,0 +1,15 @@
+% Chapter 11 - a load record and its cycles: one small cycle inside one large one.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=100mm, height=52mm, xmin=0, xmax=4.4, ymin=0, ymax=4.8,
+      xlabel={زمان}, ylabel={گشتاور، $\text{MN\,m}$}, xtick=\empty, ytick={0,1,2,3,4}]
+    \addplot[sWind, line width=1.6pt] coordinates {(0,0) (1,3) (2,1) (3.3,4) (4.2,0)};
+    \fill[cInk] (axis cs:0,0) circle (2pt) (axis cs:1,3) circle (2pt) (axis cs:2,1) circle (2pt) (axis cs:3.3,4) circle (2pt) (axis cs:4.2,0) circle (2pt);
+    \draw[dimline, cLoss] (axis cs:1.55,1) -- (axis cs:1.55,3);
+    \node[note, text=cInk, anchor=south] at (axis cs:1.5,3.1) {چرخه کوچک، گستره ۲};
+    \draw[dimline, cLoss] (axis cs:3.95,0) -- (axis cs:3.95,4);
+    \node[note, text=cInk, anchor=south east] at (axis cs:4.3,4.15) {چرخه بزرگ، گستره ۴};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

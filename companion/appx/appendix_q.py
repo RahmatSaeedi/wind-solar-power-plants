@@ -1,6 +1,9 @@
 """Appendix Q - the Plant P Reference Data Pack read from its own files:
 manifest, scenario cards, data dictionary, expected-results checks
-recomputed from the hourly file, and the release history with checksums.
+recomputed from the hourly file, and the checksums of every release.
+
+The release printed is plantp.DATA_RELEASE; the history covers every release
+in plantp.RELEASES. A new release therefore needs no change here.
 
 Run from the project root:   python -m companion.appx.appendix_q
 Writes companion/appx/expected/appq_*.txt.
@@ -14,10 +17,10 @@ from pathlib import Path
 import yaml
 
 from companion.appx.common import emit
-from plantp import datapack
+from plantp import DATA_RELEASE, RELEASES, datapack
 
 ROOT = Path(__file__).resolve().parents[1] / "plantp_data"
-REL = "1.1.0"
+REL = DATA_RELEASE
 
 
 def manifest() -> dict:
@@ -29,7 +32,8 @@ def manifest() -> dict:
              f"  site: {s['latitude_deg_n']} N, {s['elevation_m']:.0f} m, UTC{s['utc_offset']};"
              f" year label {s['calendar_year_label']}",
              f"  time stamps: {s['timestamp_convention']}",
-             f"  supersedes {m['supersedes']}: {m['compatibility']}",
+             f"  release before this one: {m['supersedes']}",
+             f"  change: {m['compatibility']}",
              f"  files: {len(m['files'])} (first 10 hex digits of the SHA-256, bytes)"]
     for name, f in sorted(m["files"].items()):
         lines.append(f"    {name:50s} {f['sha256'][:10]}  {f['bytes']:>8,d}")
@@ -38,7 +42,7 @@ def manifest() -> dict:
 
 
 def cards() -> None:
-    lines = ["scenario cards (every BESS exercise states these or the ones it changes)"]
+    lines = [f"scenario cards of release {REL}"]
     for name in ("S0-no-bess.yml", "S1-bess.yml"):
         c = yaml.safe_load((ROOT / REL / "scenarios" / name).read_text(encoding="utf-8"))
         lines.append(f"  {c['id']} {c['name']} ({c['status']}): PV {c['pv']['dc_mwp']} MWp DC /"
@@ -49,7 +53,7 @@ def cards() -> None:
         if b is None:
             lines.append("      battery: none")
         else:
-            lines += [f"      battery {b['power_mw']} MW / {b['energy_mwh_nominal_bol']} MWh nominal,"
+            lines += [f"      battery (alternative plan) {b['power_mw']} MW / {b['energy_mwh_nominal_bol']} MWh rated,"
                       f" window {b['soc_window_pct'][0]}-{b['soc_window_pct'][1]} %,"
                       f" usable {b['usable_energy_mwh_bol']} MWh",
                       f"      round trip {b['roundtrip_efficiency_ac_pct']} % AC, fade"
@@ -68,7 +72,7 @@ def dictionary() -> None:
         if f != last:
             lines.append(f"  {f}")
             last = f
-        lines.append(f"      {r['column'][:30]:30s} {r['unit'][:12]:12s} {r['status']}")
+        lines.append(f"      {r['column']:28s} {r['unit']:16s} {r['status']}")
     emit("appq_dictionary", lines)
 
 
@@ -89,7 +93,8 @@ def expected() -> dict:
            "mean_ws_100m_ms": sum(col("ws_100m_ms")) / len(rows),
            "max_ws_100m_ms": max(col("ws_100m_ms")),
            "mean_p_hpa": sum(col("p_hpa")) / len(rows)}
-    lines = ["expected results recomputed from the hourly file (tolerance 0.05 %)",
+    lines = [f"release {REL}: values recomputed from the hourly file",
+             "(allowed difference 0.05 % or 0.01, whichever is larger)",
              f"  {'quantity':22s} {'expected':>10s} {'computed':>10s}  check"]
     ok = 0
     for k, v in got.items():
@@ -97,23 +102,31 @@ def expected() -> dict:
         good = abs(v - e) <= max(abs(e) * 5e-4, 0.01)
         ok += good
         lines.append(f"  {k:22s} {e:10.2f} {v:10.2f}  {'pass' if good else 'FAIL'}")
-    lines.append(f"  {ok} of {len(got)} pass; a failed check means the file or the reader changed")
+    lines.append(f"  {ok} of {len(got)} pass; FAIL: the file, or the way it is read, changed")
     emit("appq_expected", lines)
     return dict(ok=ok, n=len(got))
 
 
-def history() -> None:
-    lines = ["releases and their checksum verification"]
-    for rel in ("1.0.0", "1.1.0"):
-        probs = datapack.verify(rel)
-        lines.append(f"  {rel}: {'all checksums match' if not probs else f'{len(probs)} problems'}")
-    log = (ROOT / REL / "CHANGELOG.md").read_text(encoding="utf-8").splitlines()
-    heads = [x[3:].replace(" — ", " of ") for x in log if x.startswith("## ")]
-    lines.append("  change log entries: " + "; ".join(heads))
-    lines += ["  rule in the change log: additions only, backwards compatible ->",
-              "  minor release; each entry states its reason and the dependent",
-              "  artefacts (ch 5)"]
+def history() -> dict:
+    """Checksums of every release, and what changed against the one before."""
+    lines = ["releases, their checksums and their changed files"]
+    problems, before = {}, None
+    for rel in RELEASES:
+        problems[rel] = datapack.verify(rel)
+        files = datapack.load_manifest(rel)["files"]
+        n = len(problems[rel])
+        lines.append(f"  {rel}: {len(files)} files, "
+                     + ("all checksums match" if not n else f"{n} PROBLEMS"))
+        if before is not None:
+            data = {k: v["sha256"] for k, v in files.items()}
+            old = {k: v["sha256"] for k, v in before.items()}
+            changed = sorted(k for k in data if k in old and data[k] != old[k])
+            lines.append(f"      new files {len(set(data) - set(old))}, removed"
+                         f" {len(set(old) - set(data))}, changed {len(changed)}:")
+            lines += [f"        {k}" for k in changed]
+        before = files
     emit("appq_history", lines)
+    return problems
 
 
 def main() -> None:

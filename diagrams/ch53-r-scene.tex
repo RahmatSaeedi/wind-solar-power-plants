@@ -1,0 +1,11 @@
+% Chapter 53 (rewrite 2026-12) - three letters and one sheet
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\c/\t/\b in {10.4/cPV/سازنده اینورتر/{پس از سال ۲۱ دیگر\\کارت و نرم‌افزار نداریم}, 5.2/cWind/بیمه‌گر/{دوازده جعبه‌دنده شما\\چند سال دیگر می‌مانند؟}, 0/cBESS/صاحب زمین/{فونداسیون‌ها را چه کسی می‌برد\\و زمین کی تحویل می‌شود؟}}
+   {\draw[draw=\c, fill=\c!7, line width=0.8pt] (\x,0) rectangle ++(4.7,2.9); \draw[draw=\c, line width=0.6pt] (\x,2.9) -- ++(2.35,-0.75) -- ++(2.35,0.75);
+    \node[font=\small\bfseries, text=cInk] at (\x+2.35,1.65) {\t}; \node[note, text=cInk, text width=42mm] at (\x+2.35,0.75) {\b};}
+  \draw[draw=cInkB, fill=cFill, line width=0.7pt] (2.6,-2.3) rectangle (12.5,-0.6);
+  \node[text=cInk, align=center] at (7.55,-1.45) {\textbf{برگه انرژی}\\کمبود سال هجدهم در برابر انتظار: ۲۳ گیگاوات‌ساعت\\«سالی \mbox{$0.46\,\%$}؛ درست همان پیری کاتالوگ»};
+\end{tikzpicture}}
+\end{document}

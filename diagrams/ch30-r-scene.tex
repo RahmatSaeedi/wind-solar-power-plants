@@ -1,0 +1,28 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % ground
+  \draw[cInk, line width=0.9pt] (-0.4,0) -- (13.4,0);
+  % turbine
+  \draw[cInk, fill=cFill, line width=0.8pt] (2.25,0) -- (2.75,0) -- (2.62,4.4) -- (2.38,4.4) -- cycle;
+  \draw[cInk, fill=cWind!20, line width=0.8pt] (2.2,4.4) rectangle (3.0,4.7);
+  \foreach \a in {90,210,330} {\draw[cWind, line width=2pt] (2.15,4.55) -- ++(\a:1.5);}
+  \draw[cInk, fill=cRule, line width=0.8pt] (0.9,-0.95) -- (4.1,-0.95) -- (4.1,-0.7) -- (2.95,-0.4) -- (2.95,0) -- (2.05,0) -- (2.05,-0.4) -- (0.9,-0.7) -- cycle;
+  \draw[cLoss, line width=1.2pt] (2.5,0.75) circle (0.42);
+  \draw[cLoss, line width=1.2pt] (2.5,-0.82) ellipse (1.9 and 0.35);
+  % table
+  \draw[cPV, line width=2.4pt] (6.3,1.0) -- (8.5,2.0);
+  \draw[cInk, line width=1.3pt] (6.8,1.2) -- (6.8,-0.85) (8.0,1.75) -- (8.0,-0.85);
+  \draw[cLoss, line width=1.2pt] (6.8,-0.4) ellipse (0.32 and 0.62);
+  % line tower
+  \draw[cInk, line width=0.9pt] (11.2,0) -- (11.6,3.6) -- (12.0,0) (11.27,0.65) -- (11.93,0.65) (11.35,1.4) -- (11.84,1.4) (11.44,2.2) -- (11.76,2.2)
+     (10.9,2.9) -- (12.3,2.9);
+  \draw[cLoad, line width=1pt] (10.9,2.75) .. controls (10.3,2.3) .. (9.7,2.35) (12.3,2.75) .. controls (12.8,2.3) .. (13.3,2.5);
+  \draw[cLoss, line width=1.2pt] (11.6,2.9) circle (0.45);
+  \node[note, text=cInk, anchor=west] at (3.05,0.85) {دیواره: ضخیم‌تر};
+  \node[note, text=cInk] at (2.5,-1.55) {فونداسیون: پهن‌تر};
+  \node[note, text=cInk] at (7.4,-1.55) {شمع: عمیق‌تر};
+  \node[note, text=cInk] at (11.6,-1.0) {دکل زاویه: قوی‌تر};
+\end{tikzpicture}}
+\end{document}

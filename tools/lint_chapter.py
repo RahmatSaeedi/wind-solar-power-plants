@@ -24,6 +24,8 @@ import os
 import re
 import sys
 
+from pathlib import Path
+
 import booklib
 
 REF_RE = re.compile(r"(?<![\w/.-])@((?:sec|fig|tbl|eq|exm|exr|thm|def|lst)-[A-Za-z0-9_-]+)")
@@ -44,6 +46,9 @@ def strip_display_math(text: str) -> str:
     return DISPLAY_MATH_RE.sub(lambda m: "\n" * m.group(0).count("\n"), text)
 
 
+UNNUMBERED: set[str] = set()   # labels of {.unnumbered} headings: Quarto cannot cite them
+
+
 def lint_file(path: str, defined: set[str]) -> tuple[list[str], list[str]]:
     errors, warnings = [], []
     name = booklib.rel(path)
@@ -55,6 +60,21 @@ def lint_file(path: str, defined: set[str]) -> tuple[list[str], list[str]]:
     raw = booklib.read(path)
     text = strip_display_math(raw)
     figures: dict[str, set[str]] = {}
+
+    open_divs: list[int] = []         # an unclosed box swallows the rest of the chapter
+    in_code = False
+    for number, line in enumerate(raw.splitlines(), 1):
+        if line.lstrip().startswith("```"):
+            in_code = not in_code
+        elif not in_code and re.match(r":{3,}\s*[{\w]", line):
+            open_divs.append(number)
+        elif not in_code and re.match(r":{3,}\s*$", line):
+            if open_divs:
+                open_divs.pop()
+            else:
+                errors.append(f"{name}:{number}: closing ::: without an open block")
+    for number in open_divs:
+        errors.append(f"{name}:{number}: block opened with ::: is never closed")
 
     in_ltr = False                    # inside a `::: {.ltr}` block (English text)
     for number, line in booklib.prose_lines(text):
@@ -81,6 +101,8 @@ def lint_file(path: str, defined: set[str]) -> tuple[list[str], list[str]]:
         for label in REF_RE.findall(bare):
             if label not in defined:
                 errors.append(f"{where}: reference to undefined label @{label}")
+            elif label in UNNUMBERED:
+                errors.append(f"{where}: reference to an unnumbered heading @{label} (prints as ?@)")
         for base, ext in FIG_RE.findall(line):
             figures.setdefault(base, set()).add(ext)
         # Latin words left in Persian prose
@@ -128,6 +150,7 @@ def main() -> int:
     defined: dict[str, str] = {}
     errors: list[str] = []
     for path in booklib.all_source_files(outline):
+        UNNUMBERED.update(re.findall(r"(?m)^#+ .*\{#(sec-[\w-]+)[^}]*\.unnumbered", Path(path).read_text(encoding="utf-8")))
         for label, number in booklib.labels_in(path):
             here = f"{booklib.rel(path)}:{number}"
             if label in defined:

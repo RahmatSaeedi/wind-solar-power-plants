@@ -1,0 +1,19 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=130mm, height=74mm, ybar stacked, bar width=3.4mm, xlabel={سال بهره‌برداری}, ylabel={میلیون واحد پول در سال},
+      xmin=0.2, xmax=25.8, ymin=-3, ymax=32, xtick={1,5,10,15,20,25}, ytick={0,10,20,30}, legend style={at={(0.5,-0.22)}}]
+    \addplot[draw=none, fill=cMuted!70] table[x=y, y=opex, col sep=comma] {data/ch21-r-years.csv};
+    \addplot[draw=none, fill=cPV!75] table[x=y, y=tax, col sep=comma] {data/ch21-r-years.csv};
+    \addplot[draw=none, fill=cLoad!65] table[x=y, y=ds, col sep=comma] {data/ch21-r-years.csv};
+    \addplot[draw=none, fill=cBESS!80] table[x=y, y=eq, col sep=comma] {data/ch21-r-years.csv};
+    \legend{هزینه‌ها, مالیات, قسط وام, سهام‌داران}
+    \draw[cInkB, line width=0.6pt] (axis cs:0.2,0) -- (axis cs:25.8,0);
+    \node[note] at (axis cs:15.5,31) {پایان وام};
+    \node[note, anchor=west] at (axis cs:20.7,28.6) {پایان قرارداد فروش};
+    \draw[cInkB, dash pattern=on 3pt off 2pt] (axis cs:15.5,0) -- (axis cs:15.5,30);
+    \draw[cInkB, dash pattern=on 3pt off 2pt] (axis cs:20.5,0) -- (axis cs:20.5,29);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 57 (rewrite 2026-12) - one teaching week of voltage and two ways to judge it
+% Numbers: companion/ch57/lessons.py (quality)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=60mm, xmin=0, xmax=7, ymin=-6, ymax=8.5, xtick={0,...,7},
+      xlabel={روز}, ylabel={انحراف ولتاژ، $\%$}]
+    \addplot[color=cWind, line width=0.5pt] table[x=day, y=v, col sep=comma] {data/ch57-r-week.csv};
+    \draw[sLoss] (axis cs:0,5) -- (axis cs:7,5); \draw[sLoss] (axis cs:0,-5) -- (axis cs:7,-5);
+    \node[note, anchor=south west, text=cLoss] at (axis cs:0.05,5.1) {حد: پنج درصد};
+    \node[note, anchor=south west] at (axis cs:5.45,6.1) {یک شب کم‌بار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

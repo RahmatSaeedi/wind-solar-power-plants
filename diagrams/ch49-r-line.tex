@@ -1,0 +1,12 @@
+% Chapter 49 (rewrite 2026-12) - minutes from the medical point to each line tower (reach)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=114mm, height=66mm, xmin=0.4, xmax=29, ymin=0, ymax=37, xtick={1,5,10,15,20,25,28}, xlabel={شماره دکل}, ylabel={زمان رسیدن امدادگر (دقیقه)}]
+  \draw[sLimit] (axis cs:0.4,30) -- (axis cs:28.6,30); \node[note, text=cInk, anchor=west] at (axis cs:0.8,32) {هدف: ۳۰};
+  \addplot[sPV, mark=square*, mark size=1.5pt, mark options={solid}] table[x=n, y=road, col sep=comma] {data/ch49-r-line.csv};
+  \addplot[sWind, mark=*, mark size=1.5pt] table[x=n, y=beside, col sep=comma] {data/ch49-r-line.csv};
+  \node[note, text=cInk] at (axis cs:10,27.4) {از راه عمومی}; \node[note, text=cInk] at (axis cs:19.5,13.5) {از راه کنار خط، اگر قابل عبور باشد};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

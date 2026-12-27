@@ -1,0 +1,20 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{t/.style={blk, minimum width=21mm, minimum height=9mm, font=\footnotesize}}
+  \node[t] (p) at (6.6,0) {نیروگاه P};
+  \foreach \x/\n/\k in {13/w/بخش بادی,9.9/v/بخش خورشیدی,6.6/b/باتری,3.3/g/جمع‌آوری و تحویل,0/o/کنترل، آب، عمران} {\node[t] (\n) at (\x,-1.8) {\k}; \draw[line width=0.6pt, cInkB] (p.south) -- ++(0,-0.4) -| (\n.north);}
+  \node[t, draw=cWind, fill=cWind!9] (w2) at (13,-3.6) {توربین\\$\times12$};
+  \node[t, draw=cWind, fill=cWind!9] (w3) at (13,-5.4) {روتور\\$\times1$};
+  \node[t, draw=cWind, fill=cWind!9] (w4) at (13,-7.2) {پره\\$\times3$};
+  \node[t, draw=cPV, fill=cPV!9] (v2) at (9.9,-3.6) {بلوک\\$\times10$};
+  \node[t, draw=cPV, fill=cPV!9] (v3) at (9.9,-5.4) {جعبه تجمیع\\$\times21$};
+  \node[t, draw=cPV, fill=cPV!9] (v4) at (9.9,-7.2) {فیوز رشته\\$\times40$};
+  \node[t, draw=cBESS, fill=cBESS!10] (b2) at (6.6,-3.6) {کانتینر\\$\times8$};
+  \node[t, draw=cBESS, fill=cBESS!10] (b3) at (6.6,-7.2) {رک\\$\times12$};
+  \node[t] (g2) at (3.3,-3.6) {پست\\$\times1$}; \node[t] (g3) at (3.3,-5.4) {ترانسفورماتور\\$\times2$};
+  \foreach \a/\b in {w/w2,w2/w3,w3/w4,v/v2,v2/v3,v3/v4,b/b2,b2/b3,g/g2,g2/g3} \draw[line width=0.6pt, cInkB] (\a) -- (\b);
+  \foreach \y/\t in {0/نیروگاه,-1.8/سامانه,-3.6/زیرسامانه,-5.4/تجهیز,-7.2/واحد تعویض‌پذیر} \node[note, anchor=west] at (14.5,\y) {\t};
+\end{tikzpicture}}
+\end{document}

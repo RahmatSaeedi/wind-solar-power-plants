@@ -1,0 +1,19 @@
+% Chapter 45 (rewrite 2026-12) - what the balancer hides and what its log shows (lessons.py, hide)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=a, width=118mm, height=46mm, xmin=11, xmax=40, ymin=0, ymax=2.6, ytick={0,1,2}, xtick={11,19.3,35}, xticklabels=\empty,
+      ylabel={کار متعادل‌ساز، $\text{h}$ در روز}, ylabel style={text width=24mm, align=center}]
+    \addplot[sBESS, solid] table[x=ma, y=hours, col sep=comma] {data/ch45-r-hide.csv};
+    \draw[draw=cInkB, densely dotted] (axis cs:19.33,0) -- (axis cs:19.33,2.6);
+    \node[note, text=cInk] at (axis cs:15,2.25) {پنهان در ولتاژ};
+    \node[note, text=cInk] at (axis cs:29.5,2.33) {متعادل‌ساز دیگر نمی‌رسد};
+  \end{axis}
+  \begin{axis}[plantp, at={(a.south west)}, anchor=north west, yshift=-6mm, width=118mm, height=46mm, xmin=11, xmax=40, ymin=0, ymax=5, ytick={0,2,4}, xtick={11,19.3,35},
+      xticklabels={\babelsublr{11},\babelsublr{19.3},\babelsublr{35}},
+      xlabel={نشت ضعیف‌ترین سلول، $\text{mA}$}, ylabel={عقب‌ماندگی در ماه، $\%$}, ylabel style={text width=24mm, align=center}]
+    \addplot[sLoss] table[x=ma, y=net, col sep=comma] {data/ch45-r-hide.csv};
+    \draw[draw=cInkB, densely dotted] (axis cs:19.33,0) -- (axis cs:19.33,5);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

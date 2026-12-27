@@ -1,0 +1,22 @@
+% Chapter 43 (rewrite 2026-12) - factory network with the critical path
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize,
+    c/.style={minimum width=25mm, minimum height=10mm, text width=23mm, font=\footnotesize}]
+  \node[c, blkWarn] (a) at (12.4,0) {طراحی\\هفته $0$ تا $6$};
+  \node[c, blkWarn] (b) at (9.3,1.6) {فولاد\\هفته $6$ تا $20$};
+  \node[c, blkWarn] (d) at (6.2,1.6) {برش و چیدن هسته\\هفته $20$ تا $24$};
+  \node[c, blk] (e) at (9.3,0) {هادی مسی\\هفته $6$ تا $16$};
+  \node[c, blk] (f) at (6.2,0) {سیم‌پیچی\\هفته $16$ تا $22$};
+  \node[c, blk] (g) at (9.3,-1.6) {مخزن\\هفته $6$ تا $14$};
+  \node[c, blkWarn] (h) at (3.1,0.8) {بخش فعال\\هفته $24$ تا $27$};
+  \node[c, blkWarn] (i) at (3.1,-1.6) {خشک کردن، روغن\\هفته $27$ تا $29$};
+  \node[c, blkWarn] (j) at (0,-1.6) {آزمون\\هفته $29$ تا $31$};
+  \node[c, blkWarn] (k) at (0,0.8) {آماده‌سازی حمل\\هفته $31$ تا $32$};
+  \draw[flow, draw=cLoss] (a) |- (b); \draw[flow] (a) -- (e); \draw[flow] (a) |- (g);
+  \draw[flow, draw=cLoss] (b) -- (d); \draw[flow] (e) -- (f);
+  \draw[flow, draw=cLoss] (d.west) -- ++(-0.25,0) |- (h.east); \draw[flow] (f.west) -- ++(-0.25,0) |- ([yshift=-2mm]h.east);
+  \draw[flow] (g) -- (i); \draw[flow, draw=cLoss] (h) -- (i);
+  \draw[flow, draw=cLoss] (i) -- (j); \draw[flow, draw=cLoss] (j) -- (k);
+\end{tikzpicture}}
+\end{document}

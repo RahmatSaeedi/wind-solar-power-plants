@@ -1,0 +1,15 @@
+% Chapter 2 (rewrite): a number crosses an interface without its unit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    b/.style={blk, minimum width=40mm, minimum height=20mm, align=center, inner sep=3pt}]
+  \node[b] (g1) at (0,0) {گروه نخست\\[2pt]اثر موتور را حساب می‌کند\\[2pt]$1\,\text{lbf}\cdot\text{s}$};
+  \node[b] (g2) at (9.6,0) {گروه دوم\\[2pt]مسیر را حساب می‌کند\\[2pt]$1\,\text{N}\cdot\text{s}$};
+  \draw[flow, line width=1.2pt] (g1.east) -- node[above=3pt, text=cInk, font=\Large\bfseries] {$1$}
+        node[below=3pt, note, text=cLoss] {فقط عدد، بدون یکا} (g2.west);
+  \draw[cLoss, dashed, line width=0.8pt] (4.8,-1.9) -- (4.8,-0.95);
+  \draw[cLoss, dashed, line width=0.8pt] (4.8,1.0) -- (4.8,1.6);
+  \node[note, text=cLoss, anchor=south] at (4.8,1.6) {مرز میان دو گروه};
+  \node[note, text=cInk, anchor=north] at (4.8,-1.95) {مقدار واقعی: $1\,\text{lbf}\cdot\text{s}=4.45\,\text{N}\cdot\text{s}$};
+\end{tikzpicture}}
+\end{document}

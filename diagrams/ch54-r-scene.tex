@@ -1,0 +1,13 @@
+% Chapter 54 (rewrite 2026-12) - four papers, one number
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={minimum width=35mm, minimum height=27mm, text width=32mm, align=center}]
+  \node[s, blkLoad] (a) at (12,0) {کد شبکه کشور\\\babelsublr{Z}، بند $6.2$\\[5pt]{\large $0.95$}};
+  \node[s, blkWarn] (b) at (8,0) {قرارداد اتصال\\پیش‌نویس ۳\\[5pt]{\large $0.93$}};
+  \node[s, blkWind] (c) at (4,0) {مشخصات مالک\\بازنگری \babelsublr{C}\\[5pt]{\large $0.95$}};
+  \node[s, blk] (d) at (0,0) {ایمیل پیمانکار\\دیروز عصر\\[5pt]{\large $0.95$}};
+  \node[blkPV, minimum width=150mm] (q) at (6,-3.0) {سفارش دو بانک خازن، ۵۶۰ هزار واحد پول: امضا؟};
+  \foreach \n in {a,b,c,d} \draw[flowinfo] (\n.south) -- (q.north -| \n.south |- q.north);
+\end{tikzpicture}}
+\end{document}

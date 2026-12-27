@@ -1,0 +1,17 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=64mm, xlabel={توان خورشیدی (MW)}, ylabel={هزینه غربالگری (u/MWh)},
+      xmin=22, xmax=118, ymin=43, ymax=51, xtick={25,50,75,100}, ytick={44,46,48,50}]
+    \addplot[sWind, mark=*, mark size=1.6pt] coordinates {(25,50.03) (50,46.74) (75,44.82) (100,44.30)};
+    \addplot[sPV, mark=square*, mark size=1.6pt, mark options={solid}] coordinates {(25,48.39) (50,46.15) (75,45.21) (100,45.26)};
+    \addplot[sBESS, mark=triangle*, mark size=2pt, mark options={solid}] coordinates {(25,47.47) (50,46.27) (75,45.92) (100,46.28)};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:101,44.3) {۸ توربین};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:101,45.26) {۱۲ توربین};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:101,46.28) {۱۶ توربین};
+    \draw[cInk, line width=0.8pt] (axis cs:50,46.15) circle (2.6mm);
+    \node[anchor=south west, text=cInk, font=\footnotesize] at (axis cs:51,47.2) {نیروگاه P};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

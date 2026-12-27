@@ -1,0 +1,20 @@
+% Chapter 45 (rewrite 2026-12) - time line of the story cell, right to left; distances are not to scale
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    e/.style={note, text=cInk, text width=31mm, align=center},
+    k/.style={circle, draw=cWind, fill=cWind!12, line width=0.8pt, minimum size=6mm, inner sep=0pt, text=cInk}]
+  \draw[flow] (14.4,0) -- (-1.2,0);
+  \node[k] at (13.2,0) {۱}; \node[k] at (7.8,0) {۲}; \node[k] at (6.0,0) {۳}; \node[k] at (3.4,0) {۴}; \node[k] at (1.7,0) {۵};
+  \node[k, draw=cInkB, fill=cFill] at (10.6,0) {};
+  \node[k, draw=cLoss, fill=cLoss!25] at (-0.3,0) {};
+  \node[e, anchor=south] at (13.2,0.45) {\textbf{آزمون استراحت}\\سه روز به جای هفت روز\\افت \babelsublr{0.91 mV}};
+  \node[e, anchor=north] at (10.6,-0.45) {\textbf{آزمون پذیرش کارخانه}\\۳۸ ساعت\\زمان کافی نداشت};
+  \node[e, anchor=south] at (7.8,0.45) {\textbf{پیش از نخستین شارژ}\\اختلاف \babelsublr{21 mV}\\کسی مقایسه نکرد};
+  \node[e, anchor=north] at (6.0,-0.45) {\textbf{پایان نخستین شارژ}\\اختلاف \babelsublr{30 mV}\\هشدار آمد و پاک شد};
+  \node[e, anchor=south] at (3.4,0.45) {\textbf{نخستین متعادل‌سازی}\\۱۹ روز\\نوشتند «تمام شد»};
+  \node[e, anchor=north] at (1.7,-0.45) {\textbf{روز ۸ کار}\\اختلاف \babelsublr{9 mV}\\دفتر خوانده نشد};
+  \node[e, anchor=south, text width=26mm] at (-0.3,0.45) {\textbf{شب ۲۲ کار}\\اختلاف \babelsublr{31 mV}\\هشدار};
+  \node[note, fill=white, inner sep=1.5pt] at (9.2,0) {۶۰ روز};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 13 (rewrite 2026-12) - extrapolation error against hub height.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=56mm, xmin=100, xmax=180, ymin=0, ymax=3.2, xtick={100,120,...,180},
+      xlabel={ارتفاع توپی ($\text{m}$)}, ylabel={عدم قطعیت تندی (\,\%)}]
+    \addplot[sLoss] table[x=z, y=u05, col sep=comma] {data/ch13r-lever.csv};
+    \addplot[sWind] table[x=z, y=u03, col sep=comma] {data/ch13r-lever.csv};
+    \draw[sLimit] (axis cs:100,0.8) -- (axis cs:180,0.8);
+    \node[note, text=cInk, anchor=south east] at (axis cs:166,2.75) {$u(\alpha)=0.05$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:158,1.35) {$u(\alpha)=0.03$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:101,0.82) {لیدار: $0.8$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

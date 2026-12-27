@@ -1,0 +1,14 @@
+% Chapter 5 (rewrite) - three parts of a small tool
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=36mm, minimum height=15mm] (d) at (10.4,0) {\textbf{خواندن}\\ فایل، زمان، پرچم};
+  \node[blkBESS, minimum width=36mm, minimum height=15mm] (m) at (5.4,0) {\textbf{مدل}\\ فقط تابع‌های محض};
+  \node[blk, minimum width=36mm, minimum height=15mm] (r) at (0.4,0) {\textbf{گزارش}\\ جدول و یادداشت};
+  \draw[flow] (d.west) -- (m.east); \draw[flow] (m.west) -- (r.east);
+  \node[blkLoad, minimum width=60mm, minimum height=9mm] (c) at (5.4,1.9) {فایل تنظیم: ظرفیت، نسخه داده، سقف تحویل};
+  \draw[flowinfo] (c.south) -- (m.north);
+  \node[blkWarn, minimum width=60mm, minimum height=9mm] (t) at (5.4,-1.9) {آزمون‌ها: بی‌نیاز به فایل};
+  \draw[flowinfo] (t.north) -- (m.south);
+\end{tikzpicture}}
+\end{document}

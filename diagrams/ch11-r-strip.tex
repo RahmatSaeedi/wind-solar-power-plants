@@ -1,0 +1,22 @@
+% Chapter 11 - one metre of blade before and after bending: strains +eps and -eps on the caps.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (0,0) rectangle (4.4,1.4);
+  \draw[cInkB, line width=2.2pt] (0,1.4) -- (4.4,1.4) (0,0) -- (4.4,0);
+  \draw[cInkB, line width=0.6pt] (0,0) -- (0,1.4) (4.4,0) -- (4.4,1.4);
+  \draw[dimline] (0,-0.45) -- node[note, below, text=cInk] {طول $1\ \text{m}$} (4.4,-0.45);
+  \draw[dimline] (-0.4,0) -- node[note, left, text=cInk] {$h$} (-0.4,1.4);
+  \node[note, text=cInk] at (2.2,2.35) {پیش از خمش};
+  \begin{scope}[shift={(9.6,-4.0)}]
+    \fill[cFill] (116:4.4) arc[start angle=116, end angle=64, radius=4.4] -- (64:5.8) arc[start angle=64, end angle=116, radius=5.8] -- cycle;
+    \draw[cWind, line width=2.4pt] (116:5.8) arc[start angle=116, end angle=64, radius=5.8];
+    \draw[cLoss, line width=2.4pt] (116:4.4) arc[start angle=116, end angle=64, radius=4.4];
+    \draw[cInkB, line width=0.6pt] (116:5.8) -- (116:2.6) (64:5.8) -- (64:2.6);
+    \node[note, text=cInk] at (90:6.35) {کشیده: طول $1+\varepsilon$};
+    \node[note, text=cInk] at (90:3.85) {فشرده: طول $1-\varepsilon$};
+    \draw[<->, cInkB, line width=0.6pt] (116:2.7) arc[start angle=116, end angle=64, radius=2.7];
+    \node[note, text=cInk] at (90:1.95) {تغییر شیب $\kappa=2\varepsilon/h$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

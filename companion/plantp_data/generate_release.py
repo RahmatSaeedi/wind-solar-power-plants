@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Generate the Plant P Reference Data Pack (releases 1.0.0 and 1.1.0).
+"""Generate the Plant P Reference Data Pack (releases 1.0.0, 1.1.0 and 1.2.0).
 
     python companion/plantp_data/generate_release.py --release 1.1.0          # writes 1.1.0/
     python companion/plantp_data/generate_release.py --release 1.0.0 --check  # compare hashes
 
 Release 1.1.0 (chapter 5) keeps every 1.0.0 time series byte-identical and adds the full
 assumptions ledger, raw sample files with documented defects, and a synthetic asset register.
+
+Release 1.2.0 (end of the rewrite) keeps every 1.1.0 file except the texts and the ledger
+byte-identical. Its three registers (assumptions, unknowns, decisions) are read from
+plantp_data/ledger/*.txt: edit a row there, run --release 1.2.0, then the tests.
 
 Everything in the pack is SYNTHETIC teaching data for the fictional Plant P.
 It describes no real site, no real grid and no real product. The generator is
@@ -35,7 +39,7 @@ from datetime import datetime, timedelta
 
 import numpy as np
 
-RELEASES = {"1.0.0": "2026-11-14", "1.1.0": "2026-11-15"}
+RELEASES = {"1.0.0": "2026-11-14", "1.1.0": "2026-11-15", "1.2.0": "2026-12-24"}
 RELEASE = "1.0.0"           # set by main() from --release
 CREATED = RELEASES[RELEASE]
 SEED = 20260101
@@ -588,6 +592,66 @@ def ledger_csv() -> str:
     return ASSUMPTIONS_CSV + buf.getvalue()
 
 
+# ---- release 1.2.0: three registers, one source file each -----------------------------
+LEDGER_DIR = os.path.join(HERE, "ledger")
+LEDGER_COLUMNS = ["id", "quantity", "value", "unit", "status", "source", "introduced_in",
+                  "note", "state", "replaced_by", "history"]
+UNKNOWN_COLUMNS = ["id", "subject", "introduced_in", "closed_by", "state", "note"]
+DECISION_COLUMNS = ["id", "subject", "decision", "introduced_in", "state", "later_change"]
+
+
+def read_register(name: str, width: int) -> list[list[str]]:
+    """Rows of ledger/<name>.txt: fields separated by " | "; "-" means empty."""
+    rows = []
+    with open(os.path.join(LEDGER_DIR, name + ".txt"), encoding="utf-8") as fh:
+        for number, line in enumerate(fh, 1):
+            if not line.strip() or line.startswith("#"):
+                continue
+            fields = [f.strip() for f in line.rstrip("\n").split(" | ")]
+            if len(fields) != width:
+                raise ValueError(f"{name}.txt line {number}: {len(fields)} fields, not {width}")
+            rows.append(fields)
+    return rows
+
+
+def register_csv(columns: list[str], rows: list[list[str]]) -> str:
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(columns)
+    w.writerows(rows)
+    return buf.getvalue()
+
+
+def blank(text: str) -> str:
+    return "" if text == "-" else text
+
+
+def ledger_1_2_csv() -> str:
+    """The ledger. Rows of 1.1.0 keep their source; a changed value names the old one."""
+    old = {r[0]: r for r in csv.reader(io.StringIO(ledger_csv()))}
+    rows = []
+    for i, quantity, value, unit, status, chapter, state, by, history, note in read_register(
+            "assumptions", 10):
+        source = old[i][5] if i in old else f"chapter {chapter} text"
+        if history == "-" and i in old and old[i][2:4] != [value, unit]:
+            history = f"release 1.1.0: {old[i][2]}" + ("" if old[i][3] == "-" else f" {old[i][3]}")
+        rows.append([i, quantity, value, unit, status, source, f"ch{int(chapter):02d}",
+                     blank(note), state, blank(by), blank(history)])
+    return register_csv(LEDGER_COLUMNS, rows)
+
+
+def unknowns_csv() -> str:
+    return register_csv(UNKNOWN_COLUMNS, [
+        [i, subject, f"ch{int(ch):02d}", by, state, blank(note)]
+        for i, subject, ch, by, state, note in read_register("unknowns", 6)])
+
+
+def decisions_csv() -> str:
+    return register_csv(DECISION_COLUMNS, [
+        [i, subject, text, f"ch{int(ch):02d}", state, blank(later)]
+        for i, subject, text, ch, state, later in read_register("decisions", 6)])
+
+
 RAW_START = 92 * 24          # 3 April 2023 00:00 local (hour index)
 RAW_HOURS = 72               # three days
 
@@ -830,6 +894,47 @@ CHANGELOG_MD_1_1 = """\
 """
 
 
+DATA_DICTIONARY_1_2 = """\
+assumptions.csv,state,-,"current; superseded (a later row or chapter holds the project value, the row stays for its lesson); withdrawn (no chapter uses it)",-,assumed
+assumptions.csv,replaced_by,-,person or evidence that replaces the assumption in a real project,-,assumed
+assumptions.csv,history,-,value of an earlier release or draft and why it changed,-,assumed
+unknowns.csv,(6 fields),-,data the project does not have yet: U-number; subject; chapter; who or what closes it; state; note,U-001 to U-140,assumed
+decisions.csv,(6 fields),-,decisions of the project: D-number; subject; decision; chapter; state; later change,D-001 to D-063,assumed
+"""
+
+README_MD_1_2 = README_MD_1_1.replace("release 1.1.0", "release 1.2.0").replace(
+    "| `assumptions.csv` | the assumptions ledger: id, value, unit, status, source, chapter |",
+    "| `assumptions.csv` | the assumptions ledger A-001 to A-575: value, unit, status, source, "
+    "chapter, state, what replaces it, history |\n"
+    "| `unknowns.csv` | the unknowns U-001 to U-140 and who or what closes each |\n"
+    "| `decisions.csv` | the decisions D-001 to D-063 and what changed them later |").replace(
+    "Timestamps mark the START",
+    "States of a ledger row: `current`, `superseded`, `withdrawn` "
+    "(see `data_dictionary.csv`).\n"
+    "If a chapter and an older release differ, this ledger follows the chapter.\n"
+    "Timestamps mark the START").replace(
+    "generate_release.py [--check]", "generate_release.py --release 1.2.0 [--check]")
+
+CHANGELOG_1_2_ENTRY = """\
+## 1.2.0 — 2026-12-24
+- Added: ledger rows A-100..A-575; three ledger columns (state, replaced_by, history);
+  unknowns.csv (U-001..U-140); decisions.csv (D-001..D-063); data-dictionary rows.
+- Corrected: ledger rows of 1.1.0 that disagreed with the finished chapters; the column
+  `history` of each such row names the earlier value. No row was removed.
+- Unchanged: every time series, subset, equipment file, scenario, raw file, asset file and
+  seed rating is byte-identical to 1.1.0 (same SHA-256): no result changes.
+- Reason: end of the rewrite of the book; the ledger follows the chapters.
+- Version rule: additions; the ledger is a record about the data, and its corrected rows
+  change no data file and no column -> minor release. A program that reads values from
+  the ledger must name its release.
+- Known difference: the asset register (chapter 5 exercise) still lists one export
+  transformer of 120 MVA; the plant has two of 63 MVA (A-102).
+- Dependent artefacts: chapters that cite 1.0.0 or 1.1.0 stay valid.
+
+"""
+CHANGELOG_MD_1_2 = CHANGELOG_MD_1_1.replace("## 1.1.0 ", CHANGELOG_1_2_ENTRY + "## 1.1.0 ", 1)
+
+
 # ------------------------------------------------------------------- assembly
 def daily_ghi_kwh(data: dict[str, np.ndarray]) -> np.ndarray:
     return data["ghi_wm2"].reshape(365, 24).sum(axis=1) / 1000.0
@@ -876,6 +981,7 @@ def expected_results(data: dict[str, np.ndarray]) -> dict:
 def build_files() -> dict[str, str]:
     data = generate_hourly()
     new = RELEASE != "1.0.0"
+    latest = RELEASE == "1.2.0"
     files = {
         "README.md": README_MD_1_1 if new else README_MD,
         "CHANGELOG.md": CHANGELOG_MD_1_1 if new else CHANGELOG_MD,
@@ -905,6 +1011,15 @@ def build_files() -> dict[str, str]:
                                          if line[:1].isdigit())
         results["raw_met_defects"] = len(key.splitlines()) - 1
         results["register_rev_A_records"] = len(asset_register("A").splitlines()) - 1
+    if latest:
+        files["README.md"] = README_MD_1_2
+        files["CHANGELOG.md"] = CHANGELOG_MD_1_2
+        files["data_dictionary.csv"] += DATA_DICTIONARY_1_2
+        files["assumptions.csv"] = ledger_1_2_csv()
+        files["unknowns.csv"] = unknowns_csv()
+        files["decisions.csv"] = decisions_csv()
+        for name in ("assumptions", "unknowns", "decisions"):
+            results[f"{name}_rows"] = files[f"{name}.csv"].count("\n") - 1
     files["expected_results.json"] = json.dumps(results, indent=2) + "\n"
 
     ts = timestamps()
@@ -921,7 +1036,10 @@ def build_files() -> dict[str, str]:
         "scenarios": ["S0", "S1"],
         **({"supersedes": "1.0.0", "compatibility": "minor release: additions only; all "
             "1.0.0 time series, subsets, equipment files and scenarios byte-identical"}
-           if new else {}),
+           if new and not latest else {}),
+        **({"supersedes": "1.1.0", "compatibility": "minor release: additions and corrected "
+            "ledger rows; all 1.1.0 time series, subsets, equipment files, scenarios, raw and "
+            "asset files byte-identical"} if latest else {}),
         "subsets": {path: {"description": desc, "first": ts[rows[0]], "last": ts[rows[-1]]}
                     for path, (desc, rows) in subsets.items()},
         "files": {path: {"sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),

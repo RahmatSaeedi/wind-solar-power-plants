@@ -1,0 +1,196 @@
+packages 1: interfaces 0
+packages 2: interfaces 1
+packages 5: interfaces 10
+packages 6: interfaces 15
+chain: on_time 0.8583, late 0.1417, sum_of_misses 0.15
+chain with core steel at 0.99: on_time 0.8944
+chain with copper wire at 0.99: on_time 0.876
+chain with bushings at 0.99: on_time 0.8851
+chain with taps at 0.99: on_time 0.867
+two suppliers: independent 0.01, shared_mill 0.0617, own 0.04255, simulated
+    0.0619, ratio 6.17
+lead U-A: quoted 30, on_time 0.798, sim 0.7986, with_float 0.8879, mean_late
+    0.6207, sim_late 0.618, p90 36.36, late_cost 90.54, late_cost_float 45.69
+lead U-B: quoted 38, on_time 0.2292, sim 0.2292, with_float 0.3593, mean_late
+    5.062, sim_late 5.053, p90 46.05, late_cost 738.4, late_cost_float 532
+lead U-C: quoted 33, on_time 0.5789, sim 0.58, with_float 0.7191, mean_late
+    1.716, sim_late 1.71, p90 39.99, late_cost 250.3, late_cost_float 148.6
+eight past orders: sigma 0.1395, low 0.09224, high 0.2839
+spread at which U-C equals U-A: sigma 0.03578
+both spreads 0.05: A 0.9938, C 0.7248
+both spreads 0.1: A 0.8946, C 0.6174
+both spreads 0.15: A 0.798, C 0.5789
+both spreads 0.3: A 0.6617, C 0.5396
+tail U-A: w34_38 0.1445, w38_42 0.04508, w42_46 0.01026, later 0.002189, rough
+    0.6927, exact 0.6207
+tail U-C: w34_38 0.2476, w38_42 0.1195, w42_46 0.04054, later 0.01341, rough
+    1.806, exact 1.716
+U-C ordered two weeks later: on_time 0.4187, mean_late 2.717, cost 396.3, more
+    146
+a quarter of the lateness gap: k_u 39.95
+U-A lead P50%: weeks 30, earlier -4
+U-A lead P80%: weeks 34.04, earlier 0.03663
+U-A lead P90%: weeks 36.36, earlier 2.359
+U-A lead P95%: weeks 38.4, earlier 4.395
+factory U-A: before 0.6667, after 0.7278, wait_before 4, wait 5.347
+factory U-C: before 0.68, after 0.9, wait_before 4.25, wait 18
+queue at 0.9: formula 18, simulated 17.92
+transport chain: sum_medians 42, median 43.35, p90 55.14, extra 11.78,
+    sum_of_extras 20.8, mean 44.66, sd 8.443, sim_mean 44.66, sim_sd 8.49
+type report U-A: rating 5.6, difference 0.01818
+type report U-B: rating 4, difference -0.2727
+type report U-C: rating 6.3, difference 0.1455
+plate 5.6: site 5.17, short 0.33, share 0.94
+U-C load loss at 5.5: kw 43.41
+matrix U-A: rows 18, critical 9, first 0.8889, first_missed none, after
+    0.8889, missed none
+matrix U-B: rows 18, critical 9, first 0.7222, first_missed T06/T07/T14, after
+    0.7222, missed T06/T07/T14
+matrix U-C: rows 18, critical 9, first 0.8333, first_missed T01, after 0.8889,
+    missed none
+load factor: own 0.1455, B 0.9952, main 0.1287
+factors: annuity 11.15, A 6.835, B_over_A 0.1462, week 145.9, block_day 2.078
+evaluated U-A: price 1,160, deviations 6, no_load 280.4, load 410, late 0,
+    currency 64.96, total 1,921
+evaluated U-B: price 1,010, deviations 28, no_load 355.7, load 520, late
+    583.5, currency 16.16, total 2,513
+evaluated U-C: price 1,100, deviations 12, no_load 307.8, load 434.1, late 0,
+    currency 79.2, total 1,933
+U-B with lateness at the damages rate: late 20.2, total 1,950
+gap C minus A: k_u 11.67, share 0.006075
+losses U-A by the year: mwh 884.2, k_u_year 61.9, present 690
+losses U-C by the year: mwh 950.1, k_u_year 66.51, present 741.4
+flip: energy_price 54.11, load_factor_B 0.5151, currency 0.01443
+equal level price: growing_then_45_real 80.84, flat_then_45 67.86, year_21
+    73.74
+gap at 80.8: C_minus_A 19.61, share 0.009669
+spread of the gap: sd 12.1, share 0.006298
+gap at the main transformers' B: C_minus_A 8.783, flip 57.33
+flip by hand: fixed 39.76, saved 51.43, price 54.11
+gap at 40 u/MWh: C_minus_A -10.37
+gap at 50 u/MWh: C_minus_A -3.023
+gap at 60 u/MWh: C_minus_A 4.325
+gap at 70 u/MWh: C_minus_A 11.67
+gap at 80 u/MWh: C_minus_A 19.02
+gap at 100 u/MWh: C_minus_A 33.71
+gap at B 0.6: C_minus_A 2.043
+gap at B 0.88: C_minus_A 8.783
+gap at B 1.0: C_minus_A 11.67
+gap at B 1.23: C_minus_A 17.21
+gap at currency 0: C_minus_A -2.568
+gap at currency 0.04: C_minus_A 4.552
+gap at currency 0.08: C_minus_A 11.67
+gap at currency 0.128: C_minus_A 20.22
+currency U-A: foreign 812, allowance 64.96, p90 104.1, sim_p90 104.4
+currency U-B: foreign 202, allowance 16.16, p90 25.89, sim_p90 25.96
+currency U-C: foreign 990, allowance 79.2, p90 126.9, sim_p90 127.2
+currency allowance 8 % is enough: chance 0.7881, simulated 0.7869
+audit U-A: points 64, weight 17, score 3.765, below none
+audit U-B: points 46, weight 17, score 2.706, below process control
+audit U-C: points 55, weight 17, score 3.235, below none
+audit, all 5 but process control 0: score 4.118
+data U-A: share 0.9286, missing I13
+data U-B: share 0.5714, missing I09/I10/I11/I12/I13/I14
+data U-C: share 0.8571, missing I12/I14
+damages 1 weeks: k_u 5.8, cap False, loss 145.9, share 0.03976
+damages 4 weeks: k_u 23.2, cap False, loss 583.5, share 0.03976
+damages 8 weeks: k_u 46.4, cap False, loss 1,167, share 0.03976
+damages 20 weeks: k_u 116, cap True, loss 2,917, share 0.03976
+damages 30 weeks: k_u 116, cap True, loss 4,376, share 0.02651
+cap: k_u 116, weeks 20, equal_rate 0.1257
+owner's whole loss, 8 weeks: k_u 2,813, epc_covers 1.324, supplier_covers
+    0.0165
+chain of damages, 8 weeks: epc_pays 3,723, supplier_pays 46.4, share 0.01246
+exposure maker: peak 290, week 8, uncovered 174, uncovered_week 8
+finance cost maker: k_u 36.16
+exposure buyer: peak 116, week 0, uncovered 0, uncovered_week 0
+finance cost buyer: k_u 29.85
+securities, delay 0: performance 8, defects -4
+securities, delay 10: performance -2, defects -14
+securities, delay 20: performance -12, defects -24
+witness 1 of 10, 2 faulty: p 0.2
+witness 2 of 10, 2 faulty: p 0.3778
+witness 3 of 10, 2 faulty: p 0.5333
+witness 5 of 10, 2 faulty: p 0.7778
+witness 10 of 10, 2 faulty: p 1
+witness 3 step by step: p 0.5333
+claim: prolongation 57, hours 1,000, disruption 45, total 102
+warranty: yearly 6, UA 42.61, UB 56.11, UC 51.28, A_over_B 13.5, A_over_C
+    8.672
+warranty A over C by annuities: k_u 8.672
+no failure in ten units: three_years 0.7408, five_years 0.6065
+one early fault in ten units at 3 % each: p 0.2626
+block target: target 0.99, hours 87.6, equal_share 0.9975, equal_hours 21.98
+block no spare: total 100.8, availability 0.9885, product 0.9885, inverter 36,
+    transformer 50.4, 33 2.4, auxiliary 12
+  share no spare inverter: budget_h 31.29, share 0.3571
+  share no spare transformer: budget_h 43.8, share 0.5
+  share no spare 33 kV panel and cable: budget_h 2.086, share 0.02381
+  share no spare auxiliary supply: budget_h 10.43, share 0.119
+block spare on site: total 53.76, availability 0.9939, product 0.9939,
+    inverter 36, transformer 3.36, 33 2.4, auxiliary 12
+  share spare on site inverter: budget_h 58.66, share 0.6696
+  share spare on site transformer: budget_h 5.475, share 0.0625
+  share spare on site 33 kV panel and cable: budget_h 3.911, share 0.04464
+  share spare on site auxiliary supply: budget_h 19.55, share 0.2232
+inverter service parts by order: hours 360, energy_ku 31.17, availability
+    0.9959
+inverter service parts on site: hours 120, energy_ku 10.39, availability
+    0.9986
+service years order: mean 360.1, formula 360, p90 590.4, over 0.1032,
+    above_mean 0.4627
+service years site: mean 120.2, formula 120, p90 196.8, over 0, above_mean
+    0.4646
+service limit: hours 586.6
+transformer: failures_a_year 0.1, in_25_years 2.5, block_day 2.078
+one failure: no_spare 436.4, with_spare 29.09, waiting_60_days 124.7
+premium: a_year 40.52, present 451.7
+way nothing: present 486.5
+way insurance only: present 590.7
+way spare only: present 168.4
+way both: present 620.1
+spare saves: without_policy 454, policy_kept 106.6, rate_no_policy 0.002995,
+    rate_policy 0.01276
+nothing, spread: mean 487.3, sd 345.9, no_failure 0.08208, five_or_more 0.1088
+premium a fair insurer could ask with a spare: at_most 25.32
+one stop against the debt service: service 1.151e+04, cover 0.0379
+longest replacement for 99 %: hours 3,720, weeks 22.14
+chance of a second failure in 30 weeks: p 0.05606
+last-time buy: mean 24, boards 32, reached 0.9533, short_with_mean 0.446,
+    normal 32.06
+module stock: mean 0.1941, k0 0.8236, k1 0.9834, k2 0.9989, k3 0.9999, k4 1,
+    k5 1
+price of a missing module, k u a year: day 0.21, k0 14.88, k1 1.354, k2
+    0.08482, k3 0.004035, k4 0.0001546, k5 4.953e-06
+three guarantees: epc 0.9858, om 0.9752, ppa 0.9418
+fleet guarantee 98.5: mean 0.9809, median 0.9848, missed 0.5085, three_years
+    0.6409
+fleet guarantee 98.0: mean 0.9809, median 0.9848, missed 0.3557, three_years
+    0.3809
+fleet guarantee 97.0: mean 0.9809, median 0.9848, missed 0.1698, three_years
+    0.1038
+audits at 0.3: n 7, found 0.9176, one_less 0.8824, with_two 0.51
+audits at 0.2: n 11, found 0.9141, one_less 0.8926, with_two 0.36
+audits at 0.1: n 22, found 0.9015, one_less 0.8906, with_two 0.19
+audits at 0.05: n 45, found 0.9006, one_less 0.8953, with_two 0.0975
+timesheets: share 0.075, low 0.04415, high 0.1246
+footprint U-A: mass 17.5, materials 35.91, transport 1.995, total 42.99,
+    plus_minus 4.143, upper 47.14
+footprint U-B: mass 18.4, materials 37.86, transport 1.49, total 47.35,
+    plus_minus 9.684, upper 57.03
+footprint U-C: mass 17.3, materials 35.51, transport 2.595, total 46.91,
+    plus_minus 9.582, upper 56.49
+difference U-A U-B: t -4.355, combined 10.53
+difference U-A U-C: t -3.91, combined 10.44
+difference U-B U-C: t 0.4454, combined 13.62
+use phase U-A: kw 10.09, mwh 2,211, t_at_05 1,105, t_at_02 442.1, times 25.71,
+    times_02 10.28
+use phase U-B: kw 12.8, mwh 2,804, t_at_05 1,402, t_at_02 560.7, times 29.61,
+    times_02 11.84
+use phase U-C: kw 10.85, mwh 2,375, t_at_05 1,188, t_at_02 475.1, times 25.32,
+    times_02 10.13
+allocation of copper: content 3.4, credit 1.9, unit_content 9.18, unit_credit
+    5.13, difference 4.05
+modules: t 1.677, low 547.6
+sampling 198/4: pass_at_1 0.95, pass_at_4 0.0996
+source inspection: saved 96, cost 32.4, threshold 0.01687

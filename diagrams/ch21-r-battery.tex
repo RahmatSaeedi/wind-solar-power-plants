@@ -1,0 +1,16 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=58mm, xbar, bar width=6.5mm, xlabel={هزار واحد پول در سال (پول سال اول)}, xmin=0, xmax=1650,
+      ymin=0.4, ymax=4.6, y dir=reverse, ymajorgrids=false, xmajorgrids=true, ytick={1,2,3,4}, xtick={0,400,800,1200,1600},
+      yticklabel style={font=\small, text=cInk},
+      yticklabels={درآمد لازم, جابه‌جایی با تعرفه ساعتی, جابه‌جایی با قیمت‌های فصل ۲۰, خدمت ذخیره (بدون قرارداد)}]
+    \addplot[draw=none, fill=cInkB, bar shift=0pt] coordinates {(1397,1)};
+    \addplot[draw=none, fill=cBESS, bar shift=0pt] coordinates {(657,2)};
+    \addplot[draw=none, fill=cBESS!60, bar shift=0pt] coordinates {(469,3)};
+    \addplot[draw=none, fill=cMuted, bar shift=0pt] coordinates {(66,4)};
+    \foreach \v/\y in {1397/1,657/2,469/3,66/4} {\edef\tmp{\noexpand\node[anchor=west, text=cInk, font=\noexpand\footnotesize] at (axis cs:\v,\y) {$\v$};}\tmp}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

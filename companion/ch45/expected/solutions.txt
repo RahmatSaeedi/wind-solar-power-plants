@@ -1,10 +1,6 @@
-P01 N/P as designed and at the worst spot: 1.047, 0.986
-P02 facing area of one cell: 5.79 m2
 P03 system cells and MWh: 39,936, 40.13
 P04 rack BMS window: 1082-1498 V
 P05 interfaces cell to plant: 7
-P06 Cpk of coating lines A and B: 1.20, 0.36
-P07 dry-room water share of a hall: 1.9%
 P08 flags K / capacity / resistance: 5, 3, 4
 P09 module capacity gain by sorting: 2.87 Ah
 P10 cold welds and worst heat: 2, 1.50 W

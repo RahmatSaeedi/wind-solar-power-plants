@@ -1,0 +1,14 @@
+% Chapter 44 (rewrite 2026-12) - module lots and the machines that hold them
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \foreach \i in {1,...,10}{\node at (13.0-1.15*\i,0.55) {$\i$};}
+  \node[anchor=west] at (12.6,0.55) {دستگاه};
+  \foreach \r/\l/\list in {0/L2207/{1}, 1/L2208/{1,2,3}, 2/L2211/{3,4,5}, 3/L2212/{5,6,7}, 4/L2214/{7,8,9,10}, 5/L2215/{10}}{
+    \node[anchor=west] at (12.6,-0.6*\r) {\babelsublr{\l}};
+    \foreach \i in {1,...,10}{\draw[cRule] (13.0-1.15*\i-0.5,-0.6*\r-0.24) rectangle +(1.0,0.48);}
+    \foreach \i in \list {
+      \ifnum\r=3 \fill[cLoss!55] (13.0-1.15*\i-0.5,-0.6*\r-0.24) rectangle +(1.0,0.48);
+      \else \fill[cLoad!28] (13.0-1.15*\i-0.5,-0.6*\r-0.24) rectangle +(1.0,0.48);\fi}}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,72 @@
+11 design at underside 166.1 MN m
+12 beta 2.46 P 7.0e-03
+13 v80 56.6 q 1744; ratio to 41.1: 1.20
+14 lock-in 15.3 m/s, hours 482 = 5.5 %
+15 Sa 0.417 V 10.2 kN
+16 stress 265 + 11 = 276; el 915 cap 251 use 1.10
+17 range 55.2 N 4.26e+06 D 2.35
+18 N 3.31e+06 3.73e+07 D 0.30 + 0.54 = 0.84
+19 m 371 f_rot 1.31 f 0.2265; over 1P 18.2 under 3P 9.4
+20 A 380 U 5.6 M_R 349 ratio 1.84 e prod 2.66 of 2.75
+21 A' 242 q 175
+22 K 203 26 %
+23 F 910 preload left 939 at start 1104
+24 12.6 MPa 34 kN = 2.7 %
+25 side 18.1 up 19.8
+26 M 2.14 stress 112 y 14.5 limit 22
+27 zinc 20 yr wall 2.70 mm
+28 F 102 M 2244 leg 227 uplift 182
+29 weight span 107 vertical 1.18 kN zero at 19.4 m
+30 twist 2.03 mrad corner 4.6 mm
+31 268 + 108 + 834 = 1210 t; per year 7994; months 1.8
+32 top metre 23.8 m3 = 2.7 %
+34 G 31.7; half-space 60 MPa K 425
+35 fractile 14.3
+36 fractile 65.8
+39 sun 10 K 16 cm
+41 weight 48.9 to 40.6; U 15.5; e 3.81 of 3.00; ratio 1.33
+42 up 14.1 side 8.2; x2 28.1 16.5; L up 2.05; side at 2.4: 14.0 side at 2.5: 15.4 side at 2.6: 16.9
+43 throat 8.5 mm; bolts 1.25, with 1.25: 1.56
+44 grout 72 h; bund 1.5 m 5.5 kN m/m
+S1 30/688 t weight 0.6 %
+S2 beta 2.29
+S3 gust 20 m 44.4
+S4 chimney 8 m/s
+S5 6.1 kN
+S6 79 kN
+S7 762 MPa
+S8 D at 27: 0.55
+S9 f 0.2084
+S10 3P x0.9 0.2385
+S10b 120 m 23 cm
+S11 U 6.7 ratio 2.32
+S12 share 0.39
+S13 K 225 +40 %
+S14 G 36.7
+S15 930
+S16 As 2874 bars 3.6
+S17 11.5 mm
+S18 7.9
+S19 19.1
+S20 zinc 17 yr wall 2.36
+S21 69 yr
+S22 145 MPa 24.1 mm
+S23 design angle with 1.4: 23.1 deg
+S24 2.06 kJ/mm
+S25 limit 10.6 % week 11.2 %
+S26 825 kN; life 31 yr
+S28 19.3 kN
+S29 68 kN x1.9
+S30 98 m 1.1 kN
+S31 panel b/h 0.25
+X1 q 1104
+X1 base 22 m: M_d 152; e 4.01; A' 208 q 183; resist 376 ratio 2.47; e prod 2.11 of 2.75; K 254 f 0.2369
+X2 tilt 25: up 9.4 side 5.5; x2 18.7 11.0; L up 1.36; side at 1.6 5.9 1.7 6.9 2.1 11.4
+X2 tilt 15: up 10.1 side 3.4; x2 20.3 6.7; L up 1.47; side at 1.6 5.9 1.7 6.9 2.1 11.4
+T07 design soil: tan 0.477 phi 25.5 Nq 11.2 Ng 11.7 B' 8.7 q_d 734 kPa
+storm characteristic at the underside 140.8: e 2.92 4.31
+news G 32: K 227 41 %
+news G 27: K 191 19 %
+news line 140 kN
+X3 angle 43: 96 kN leg b 8 204 uplift 159
+X3 angle 86: 179 kN leg b 8 380 uplift 335

@@ -1,0 +1,15 @@
+% Chapter 39 (rewrite 2026-12) - what the contracts need and no contract promises
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\k/\t in {4/epc/ساخت \babelsublr{(EPC)}, 2.6/om/نگهداری \babelsublr{(O\&M)}, 1.2/oem/سازنده توربین, -0.2/gr/اتصال به شبکه, -1.6/le/وام‌دهندگان}
+    \node[blk, minimum width=36mm, minimum height=9mm] (\k) at (11,\y) {\t};
+  \foreach \y/\k/\t in {4.2/sp/یدک در روز تحویل, 2.95/ab/داده چون‌ساخت, 1.7/ro/راه دسترسی ساختگاه, 0.45/ps/تنظیم‌های حفاظت نیروگاه, -0.8/ie/دسترسی مهندس مستقل, -2.05/in/بیمه به نام وام‌دهنده}
+    \node[blkWarn, minimum width=48mm, minimum height=9mm] (\k) at (2.4,\y) {\t};
+  \draw[flowinfo] (epc.west) -- (sp.east); \draw[flowinfo] (om.west) -- (sp.east);
+  \draw[flowinfo] (om.west) -- (ab.east); \draw[flowinfo] (oem.west) -- (ro.east);
+  \draw[flowinfo] (gr.west) -- (ps.east); \draw[flowinfo] (le.west) -- (ie.east); \draw[flowinfo] (le.west) -- (in.east);
+  \node[font=\bfseries] at (11,5.1) {قراردادی که نیاز دارد};
+  \node[font=\bfseries] at (2.4,5.1) {کاری که هیچ قراردادی تعهد نکرده};
+\end{tikzpicture}}
+\end{document}

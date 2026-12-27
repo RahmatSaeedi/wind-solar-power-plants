@@ -1,0 +1,19 @@
+% Chapter 11 - first moments of three blades as vectors at 120 degrees; the gap of the triangle is the imbalance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cInkB] (0,0) circle (0.14);
+  \draw[->, cWind, line width=1.5pt] (0,0) -- (90:2.0) node[above, text=cInk] {$484.0$};
+  \draw[->, cPV, line width=1.5pt] (0,0) -- (210:2.0) node[below, text=cInk] {$486.2$};
+  \draw[->, cBESS, line width=1.5pt] (0,0) -- (330:2.0) node[below, text=cInk] {$482.9$};
+  \node[note, text=cInk] at (0,-2.1) {گشتاور جرمی سه پره، $\text{t\,m}$};
+  \begin{scope}[xshift=5.6cm, yshift=-1.1cm]
+    \draw[->, cWind, line width=1.5pt] (0,0) -- (0,2.75);
+    \draw[->, cPV, line width=1.5pt] (0,2.75) -- ++(210:3.15);
+    \draw[->, cBESS, line width=1.5pt] ($(0,2.75)+(210:3.15)$) -- ++(330:2.62) coordinate (e);
+    \draw[->, cLoss, line width=1.8pt] (0,0) -- (e);
+    \node[note, text=cInk, anchor=west] at (0.15,-0.2) {باقی‌مانده $2.9\ \text{t\,m}$، بزرگ‌نمایی‌شده};
+    \node[note, text=cInk] at (0.6,-1.0) {جمع برداری بسته نمی‌شود};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

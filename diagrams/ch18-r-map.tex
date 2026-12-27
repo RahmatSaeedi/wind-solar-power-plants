@@ -1,0 +1,26 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[width=128mm, height=100mm, axis equal image, xmin=3.1, xmax=9.0, ymin=1.2, ymax=6.0, axis lines=left,
+      axis line style={draw=cRule, -}, tick label style={font=\footnotesize, text=cMuted}, label style={font=\small, text=cInkB},
+      xlabel={شرق (km)}, ylabel={شمال (km)}, xtick={4,5,...,8}, ytick={2,3,4,5}, clip=true]
+    \fill[cPV!14] (axis cs:6.90,2.30) rectangle (axis cs:7.57,3.15); \fill[cPV!14] (axis cs:7.63,2.30) rectangle (axis cs:8.30,3.15);
+    \draw[cMuted, line width=2.4pt] (axis cs:7.60,1.2) -- (axis cs:7.60,6.0);
+    \node[note, anchor=south, rotate=90] at (axis cs:7.57,4.6) {راه روستا و خط $20\,\text{kV}$};
+    \draw[cWind, line width=1.8pt] (axis cs:6.5,3.5) -- (axis cs:4.8,2.7); \draw[cWind, line width=0.9pt] (axis cs:4.8,2.7) -- (axis cs:3.6,2.7) -- (axis cs:3.6,2.1) -- (axis cs:3.6,1.5);
+    \draw[cWind, line width=1.8pt] (axis cs:6.5,3.5) -- (axis cs:4.8,3.3); \draw[cWind, line width=0.9pt] (axis cs:4.8,3.3) -- (axis cs:4.8,3.9) -- (axis cs:3.6,3.9) -- (axis cs:3.6,3.3);
+    \draw[cWind, line width=1.8pt] (axis cs:6.5,3.5) -- (axis cs:4.8,4.5); \draw[cWind, line width=0.9pt] (axis cs:4.8,4.5) -- (axis cs:4.8,5.1) -- (axis cs:4.8,5.7) -- (axis cs:3.6,4.5);
+    \draw[cLoss, line width=0.9pt, dash pattern=on 3pt off 2pt] (axis cs:3.6,1.5) .. controls (axis cs:3.35,2.4) .. (axis cs:3.6,3.3); \draw[cLoss, line width=0.9pt, dash pattern=on 3pt off 2pt] (axis cs:3.6,3.3) .. controls (axis cs:3.35,3.9) .. (axis cs:3.6,4.5);
+    \addplot[only marks, mark=*, mark size=2pt, draw=cWind, fill=cWind] coordinates {(4.8,2.7) (3.6,2.7) (3.6,2.1) (3.6,1.5) (4.8,3.3) (4.8,3.9) (3.6,3.9) (3.6,3.3) (4.8,4.5) (4.8,5.1) (4.8,5.7) (3.6,4.5)};
+    \draw[cPV, line width=1.6pt] (axis cs:6.5,3.5) -- (axis cs:7.235,2.895); \draw[cPV, line width=0.9pt] (axis cs:7.235,2.895) -- (axis cs:7.235,2.385);
+    \draw[cPV, line width=0.9pt] (axis cs:6.5,3.5) -- (axis cs:7.235,3.065) -- (axis cs:7.965,3.065) -- (axis cs:7.965,2.895);
+    \draw[cPV, line width=0.9pt, densely dashed] (axis cs:6.5,3.5) -- (axis cs:8.12,3.25) -- (axis cs:7.965,2.725) -- (axis cs:7.965,2.385);
+    \addplot[only marks, mark=square*, mark size=1.7pt, draw=cPV, fill=cPV] coordinates {(7.235,3.065) (7.235,2.895) (7.235,2.725) (7.235,2.555) (7.235,2.385) (7.965,3.065) (7.965,2.895) (7.965,2.725) (7.965,2.555) (7.965,2.385)};
+    \addplot[only marks, mark=square*, mark size=3.2pt, draw=cInk, fill=white] coordinates {(6.5,3.5)};
+    \node[note, text=cInk, anchor=south] at (axis cs:6.5,3.6) {پست};
+    \node[note, text=cInk, anchor=north east] at (axis cs:7.52,2.25) {ده ایستگاه خورشیدی};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.62,1.35) {رشته ۱}; \node[note, text=cInk, anchor=north west] at (axis cs:3.62,3.3) {رشته ۲}; \node[note, text=cInk, anchor=south] at (axis cs:3.95,4.05) {رشته ۳};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

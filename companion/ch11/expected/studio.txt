@@ -1,0 +1,57 @@
+162 m, ratio 100.4: 1069 rpm, slow torque 4.77 MNm, generator 46.6 kNm, 4882 A
+162 m, ratio 108.4: 1154 rpm, slow torque 4.77 MNm, generator 43.1 kNm, 4522 A
+tip speed ratio at rated wind 10.03 m/s and full speed 9.00: Cp 0.4810 against 0.4847
+block with 21 boxes: 6.006 MWp, ratio 1.20, fault 5592 A, 240 mm2 holds 16.3 s
+block with 22 boxes: 6.292 MWp, ratio 1.26, fault 5872 A, 240 mm2 holds 14.8 s
+block with 25 boxes: 7.150 MWp, ratio 1.43, fault 6710 A, 240 mm2 holds 11.3 s
+wind 188.16 -> 209.34 GWh (11.3 %); solar 111.66 GWh
+base: 293.50 GWh at the POC, above the limit 322 MWh in 93 h
+  +1 box a block: gain 4.09 GWh, step 4.09, cut by inverters 1569 MWh in 567 h, by the limit 430 MWh in 119 h
+  +2 box a block: gain 7.61 GWh, step 3.52, cut by inverters 3188 MWh in 808 h, by the limit 536 MWh in 137 h
+  +3 box a block: gain 10.73 GWh, step 3.12, cut by inverters 5219 MWh in 979 h, by the limit 632 MWh in 154 h
+  +4 box a block: gain 13.57 GWh, step 2.83, cut by inverters 7560 MWh in 1140 h, by the limit 711 MWh in 160 h
+  +5 box a block: gain 16.07 GWh, step 2.51, cut by inverters 10253 MWh in 1337 h, by the limit 763 MWh in 167 h
+  today: cut by inverters 529 MWh in 294 h
+  6 rotors: gain 10.31 GWh, by the limit 393 MWh in 109 h
+  7 rotors: gain 12.02 GWh, by the limit 408 MWh in 112 h
+  8 rotors: gain 13.74 GWh, by the limit 424 MWh in 116 h
+  9 rotors: gain 15.45 GWh, by the limit 442 MWh in 120 h
+  10 rotors: gain 17.16 GWh, by the limit 461 MWh in 122 h
+  11 rotors: gain 18.87 GWh, by the limit 482 MWh in 127 h
+  12 rotors: gain 20.58 GWh, by the limit 503 MWh in 129 h
+nine rotors 15.45, four boxes 13.57, difference 1.89 GWh; per rotor 1.717
+turning price of a rotor package 633 k u; missing items up to 253
+value of the difference: 132 k u a year, 1538 k u today
+mix 1 box a block and 6 rotors: 4550 k u, gain 14.38 GWh, 1007 k u a year, 11733 k u today
+mix 1 box a block and 7 rotors: 5100 k u, gain 16.10 GWh, 1127 k u a year, 13130 k u today
+mix 2 box a block and 4 rotors: 4700 k u, gain 14.47 GWh, 1013 k u a year, 11805 k u today
+best inside the budget: 7 rotors and 9 boxes, 4975 k u, gain 15.69 GWh
+best inside the budget: 5 rotors and 18 boxes, 5000 k u, gain 15.48 GWh
+best inside the budget: 9 rotors and 0 boxes, 4950 k u, gain 15.45 GWh
+best inside the budget: 6 rotors and 13 boxes, 4925 k u, gain 15.44 GWh
+best inside the budget: 8 rotors and 4 boxes, 4900 k u, gain 15.37 GWh
+best inside the budget: 7 rotors and 8 boxes, 4850 k u, gain 15.29 GWh
+after the first box: seven rotors 12.01, three more boxes 9.47 GWh; equal energy for equal money at 679 k u a rotor
+one box and 6 rotors by shear, pack curve: 12.39, 12.89, 13.39, 13.89, 14.38, 14.88
+  blade model: 11.88, 12.37, 12.87, 13.36, 13.86, 14.35
+  equal to four boxes at shear 0.118 and 0.171
+one box and 7 rotors by shear, pack curve: 13.77, 14.35, 14.93, 15.52, 16.10, 16.67
+  blade model: 13.18, 13.75, 14.33, 14.90, 15.48, 16.06
+  equal to four boxes at shear 0.000 and 0.034
+seven rotors and nine boxes by shear, pack curve: 13.37, 13.95, 14.53, 15.11, 15.69, 16.27
+  blade model: 12.77, 13.35, 13.92, 14.50, 15.08, 15.65
+  equal to four boxes at shear 0.017 and 0.069
+mast means 6.27 (60 m), 6.48 (80 m), 7.07 m/s (100 m): shear 0.235 from 60/100, 0.115 from 60/80, 0.391 from 80/100
+  shear 0.00: rotors 12.46 (pack curve), 11.69 (blade model)
+  shear 0.05: rotors 13.21 (pack curve), 12.44 (blade model)
+  shear 0.10: rotors 13.96 (pack curve), 13.18 (blade model)
+  shear 0.15: rotors 14.71 (pack curve), 13.92 (blade model)
+  shear 0.20: rotors 15.45 (pack curve), 14.66 (blade model)
+  shear 0.25: rotors 16.19 (pack curve), 15.40 (blade model)
+blade model: rotors 14.66, modules 13.57, difference 1.09 GWh
+order turns at shear 0.074 (pack curve), 0.126 (blade model)
+300 random pairings of wind days and sun days: rotors 15.43 to 15.50, modules 13.44 to 13.64
+wind speed x 0.94: rotors 15.18, modules 13.66
+wind speed x 1.06: rotors 15.44, modules 13.45
+limit 80 MW: rotors 14.50, modules 12.17
+limit 1000 MW: rotors 15.57, modules 13.95

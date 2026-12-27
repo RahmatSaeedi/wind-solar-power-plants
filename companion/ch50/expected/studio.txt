@@ -1,0 +1,24 @@
+band: lo=5.4, hi=6.6, dev=-18.333, old_ohm=11.88, new_ohm=9.702
+source: bus=2.9768, cable_r=0.21977, cable_x=0.2184, phase_v=19053
+uk 4.9 units 11: grid=1477.1, feeder=1672.5, unit=1725, t=0.57276, need=2242.5, ratio=1.2753, margin=0.22276, ratio_ok=0, margin_ok=0, below_ok=1, top_ok=1
+uk 4.9 units 22: grid=1477.1, feeder=1941.2, unit=1993.7, t=0.50909, need=2591.8, ratio=1.1035, margin=0.15909, ratio_ok=0, margin_ok=0, below_ok=1, top_ok=1
+uk 5.4 units 11: grid=1371.8, feeder=1553.3, unit=1602.1, t=0.61058, need=2082.7, ratio=1.3732, margin=0.26058, ratio_ok=1, margin_ok=1, below_ok=1, top_ok=1
+uk 5.4 units 22: grid=1371.8, feeder=1802.8, unit=1851.6, t=0.53884, need=2407.1, ratio=1.1881, margin=0.18884, ratio_ok=0, margin_ok=0, below_ok=1, top_ok=1
+uk 6.0 units 11: grid=1263.7, feeder=1430.9, unit=1475.9, t=0.65878, need=1918.6, ratio=1.4907, margin=0.30878, ratio_ok=1, margin_ok=1, below_ok=1, top_ok=1
+uk 6.0 units 22: grid=1263.7, feeder=1660.8, unit=1705.7, t=0.57615, need=2217.5, ratio=1.2898, margin=0.22615, ratio_ok=0, margin_ok=0, below_ok=1, top_ok=1
+uk 6.1 units 11: grid=1247.3, feeder=1412.3, unit=1456.7, t=0.66714, need=1893.8, ratio=1.5102, margin=0.31714, ratio_ok=1, margin_ok=1, below_ok=1, top_ok=1
+uk 6.1 units 22: grid=1247.3, feeder=1639.3, unit=1683.6, t=0.58256, need=2188.7, ratio=1.3067, margin=0.23256, ratio_ok=1, margin_ok=0, below_ok=1, top_ok=1
+uk 6.6 units 11: grid=1171.4, feeder=1326.4, unit=1368.1, t=0.71053, need=1778.5, ratio=1.6081, margin=0.36053, ratio_ok=1, margin_ok=1, below_ok=1, top_ok=1
+uk 6.6 units 22: grid=1171.4, feeder=1539.5, unit=1581.2, t=0.61547, need=2055.5, ratio=1.3914, margin=0.26547, ratio_ok=1, margin_ok=1, below_ok=1, top_ok=1
+by hand: grid=1477.1, rest_feeder=195.42, rest_unit=52.562
+least impedance: uk=5.2628
+new settings: ratio=1.3623, margin=0.27276, ratio_ok=1, margin_ok=1, below_ok=1, top_ok=1
+new settings, coupler closed: ratio=1.1787, margin=0.20909, ratio_ok=0, margin_ok=0, below_ok=1, top_ok=1
+force: against_test=1.4498, against_edge=1.2145, current=20.408, tested=16.949
+mvar: gain=0.0605, of_short=0.58173
+spare: p=5.7692, ku=23.52, one=407.68
+way accept: ku=-9.28, week=89, float_weeks=14
+way new settings: ku=17.72, week=103, float_weeks=0
+way site spare: ku=45.52, week=93, float_weeks=10
+way send back: ku=221.84, week=117, float_weeks=-14
+new settings if the proof fails: late=58.24, more=103.76, equal_p=26.793

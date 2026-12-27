@@ -1,0 +1,24 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=126mm, height=66mm, ylabel={انرژی سال (GWh)}, xmin=0.4, xmax=7.6, ymin=284, ymax=298, x dir=reverse, axis y line*=right,
+      xtick={1,...,7}, ytick={284,288,292,296}, xticklabels={مدل ما, آسمان هم‌سانگرد, دمای سلول ساده, غبار بیشتر, دنباله کوتاه‌تر, توقف بیشتر, مدل بازبین},
+      xticklabel style={font=\scriptsize, text=cInk, text width=14mm, align=center}]
+    \draw[fill=cInkB!25, draw=cInkB] (axis cs:0.65,284) rectangle (axis cs:1.35,295.14);
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:1.65,292.98) rectangle (axis cs:2.35,295.14);
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:2.65,290.86) rectangle (axis cs:3.35,292.98);
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:3.65,290.28) rectangle (axis cs:4.35,290.86);
+    \draw[fill=cBESS!50, draw=cBESS] (axis cs:4.65,290.28) rectangle (axis cs:5.35,291.33);
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:5.65,289.23) rectangle (axis cs:6.35,291.33);
+    \draw[fill=cInkB!25, draw=cInkB] (axis cs:6.65,284) rectangle (axis cs:7.35,289.23);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:1,295.2) {$295.14$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:2,295.2) {$-2.16$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:3,293.1) {$-2.12$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:4,291.0) {$-0.58$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:5,291.4) {$+1.05$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:6,291.4) {$-2.11$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:7,289.3) {$289.23$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

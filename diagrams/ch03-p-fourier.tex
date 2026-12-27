@@ -9,13 +9,13 @@
       xmin=0, xmax=360, ymin=-1.4, ymax=1.4, xtick={0,60,...,360}, ytick={-1,-0.5,0,0.5,1},
       legend columns=2]
     \addplot[sInk, const plot] table[x=deg, y=block, col sep=comma] {data/ch03-p-fourier.csv};
-    \addlegendentry{جریانِ بلوکیِ ۱۲۰ درجه}
+    \addlegendentry{جریان بلوکی ۱۲۰ درجه}
     \addplot[sLimit] table[x=deg, y=h1, col sep=comma] {data/ch03-p-fourier.csv};
-    \addlegendentry{فقط هارمونیکِ اول}
+    \addlegendentry{فقط مؤلفه اصلی}
     \addplot[sPV] table[x=deg, y=h7, col sep=comma] {data/ch03-p-fourier.csv};
-    \addlegendentry{تا هارمونیکِ ۷}
+    \addlegendentry{تا هارمونیک ۷}
     \addplot[sWind] table[x=deg, y=h25, col sep=comma] {data/ch03-p-fourier.csv};
-    \addlegendentry{تا هارمونیکِ ۲۵}
+    \addlegendentry{تا هارمونیک ۲۵}
   \end{axis}
 \end{tikzpicture}}
 \end{document}

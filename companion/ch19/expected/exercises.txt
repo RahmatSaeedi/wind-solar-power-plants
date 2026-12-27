@@ -1,0 +1,47 @@
+9 cell 0.896 kWh; series 416; rack 372.7 kWh; racks for 30 MWh 80.5
+10 0.25 C; 3.2 h in the window
+11 at once 3.225 V; 60 s 3.212; long 3.210
+12 round trip 91.3 %; one way 95.5 %
+13 22.9 %
+14 1.9 % at 20 %; 0.37 % at 10 %
+15 4.47 %, 8.41 %; factor 1.88
+16 N(60 %) 7771; 0.94 %/yr
+17 0.350 mohm; 20 % above
+18 new 125 kA; cells x1.8 71 kA
+19 140 ohm, tau 4.2 s, 29.4 kJ, 14 kW; 5 tau 21 s, left 9.4 V
+20 30 mA
+21 half power 79.8 A, 12.7 kW against 51.9
+22 net 121 - 100 = 21 kW; end rise 13.7 K
+23 68.8 MWh
+24 new 44.5; health 0.786; 10.7 y
+25 199, 215, 269
+26 high 60: 5.1 u/MWh
+26 high 50: -4.9 u/MWh
+27 accept 0.448; one cell in the sample 1.6 %
+28 p 0.4 2.33; p 0.8 8.98 (long row 9)
+29 beta 0: one 0.50 %, pair 0.0033 %
+29 beta 0.05: one 0.50 %, pair 0.0283 %
+30 4.0 %-points
+31 sd 0.35; below 0.73
+37 3.060 V a cell: first guess 376; with the same racks 378 (1149 V with 377)
+    to 416 cells
+38 T <= 0.40 yr = 4.8 months
+39 45 kW a container, 360 kW
+41 s 1.5: 182 m2, s 3: 261 m2, s 6: 458 m2
+42 588 mA; 1.6 kWh a day a rack
+43 energy to end of life, depth 50 against 80 %: 1.15; same daily energy:
+    battery 1.6 times larger
+44 p = 0.50
+45 X 187.7 -> 228.8, Y 188.2 -> 228.0; equal at 13.2 u/MWh
+-- half-done example: 30 MWh system, 12 MW, need 18 MWh
+new 22.26; health 0.809; 9.6 y; oversize for year 15 34.7 MWh; DC 12.31 MW,
+    0.41 C
+-- self-tests
+LFP mass for 280 Ah: 1.65 kg
+628 A pulse at once: 3.093 V, heat 158 W
+three stages 95 x 97 x 97 x 99 %: 88.5 %
+offset 0.02 A, one week: 1.07 %
+calendar 4 y at 25 C, 50 %: 4.0 %
+PCS floor 1,000 V / 2.5 V: 400 cells
+dev 36.0 MWh of 40.13: 89.7 %
+accept 125/1 at 0.5 %: 0.870

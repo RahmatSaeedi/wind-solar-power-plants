@@ -1,0 +1,22 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\tr}[2]{\draw[cInk, line width=0.8pt] (#1,#2+0.18) circle (0.27); \draw[cInk, line width=0.8pt] (#1,#2-0.18) circle (0.27);}
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13);}
+
+  \newcommand{\hb}[7]{\begin{scope}[shift={(#1,0)}]
+    \tr{0}{1.55} \draw[line width=0.8pt] (0,1.1) -- (0,0.6); \draw[line width=0.8pt] (0,2.0) -- (0,2.4);
+    \draw[bus] (-1.35,0.6) -- (1.35,0.6);
+    \draw[cWind, line width=1.4pt] (-0.7,0.6) -- (-0.7,-0.3); \draw[cPV, line width=1.4pt] (0.7,0.6) -- (0.7,-0.3);
+    \node[note, text=cInk] at (-0.7,-0.6) {باد #2}; \node[note, text=cInk] at (0.7,-0.6) {خورشید #3};
+    \node[#5, minimum width=24mm, minimum height=7mm, font=\footnotesize] at (0,-1.35) {#4}; \end{scope}}
+  \node[note, text=cInk] at (9.0,3.0) {\textbf{جدا بر اساس نوع}};
+  \hb{7.4}{$60$}{$0$}{$65.5\,\text{MVA}$}{blkWarn}{}{}
+  \hb{10.6}{$0$}{$50$}{$54.6\,\text{MVA}$}{blk}{}{}
+  \node[note, text=cInk] at (1.6,3.0) {\textbf{آمیخته}};
+  \hb{0}{$40$}{$15$}{$60.1\,\text{MVA}$}{blk}{}{}
+  \hb{3.2}{$20$}{$35$}{$60.1\,\text{MVA}$}{blk}{}{}
+  \node[note] at (5.3,-2.2) {هر ترانسفورماتور $63\,\text{MVA}$ است. توان‌ها به $\text{MW}$ و ضریب توان روی شینه $0.916$};
+\end{tikzpicture}}
+\end{document}

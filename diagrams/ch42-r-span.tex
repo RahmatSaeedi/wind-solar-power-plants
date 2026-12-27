@@ -1,0 +1,13 @@
+% Chapter 42 (rewrite 2026-12) - mass per metre of the blade and of its caps
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=68mm, xmin=0, xmax=76, ymin=0, ymax=850,
+    xlabel={فاصله از محور روتور (\babelsublr{m})}, ylabel={جرم هر متر (\babelsublr{kg/m})}]
+  \addplot[sWind] table[col sep=comma, x=r, y=blade] {data/ch42-r-span.csv};
+  \addplot[sBESS] table[col sep=comma, x=r, y=cap] {data/ch42-r-span.csv};
+  \node[note, anchor=south west, text=cInk] at (axis cs:20,480) {همه پره};
+  \node[note, anchor=north, text=cInk] at (axis cs:16,120) {کلاهک‌ها};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

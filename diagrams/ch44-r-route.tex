@@ -1,0 +1,14 @@
+% Chapter 44 (rewrite 2026-12) - when each fault is made and when it can last be seen cheaply
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \foreach \i/\t in {0/قطعه,1/لحیم برد,2/پوشش برد,3/نصب ماژول,4/بستن شینه,5/تنظیم برنامه,6/آزمون پایانی,7/نیروگاه}{
+    \node[note, text=cInk, text width=15mm] at (11.4-1.62*\i,0.55) {\t};
+    \draw[cGridline] (11.4-1.62*\i,0.15) -- (11.4-1.62*\i,-4.0);}
+  \foreach \n/\a/\b/\t in {0/0/1/قطعه تقلبی, 1/1/1/اتصال باز لحیم, 2/2/3/نقطه بدون پوشش, 3/3/3/خمیر بد پخش‌شده, 4/4/4/فاصله شینه, 5/5/7/تنظیم اشتباه}{
+    \draw[cBESS, line width=3.2pt, line cap=round] (11.4-1.62*\a,-0.3-0.7*\n) -- (11.4-1.62*\b-0.06,-0.3-0.7*\n);
+    \ifnum\b<7 \draw[cLoss, line width=1pt, dashed] (11.4-1.62*\b-0.15,-0.3-0.7*\n) -- (0.06,-0.3-0.7*\n);\fi
+    \node[anchor=west, text=cInk] at (12.5,-0.3-0.7*\n) {\t};}
+  \draw[flow] (11.6,0.15) -- (-0.4,0.15);
+\end{tikzpicture}}
+\end{document}

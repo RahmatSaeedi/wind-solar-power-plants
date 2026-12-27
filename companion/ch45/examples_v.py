@@ -1,5 +1,4 @@
-"""Chapter 45, round v: the cell case's leak tightness over twenty years,
-grading near a bin edge with measurement uncertainty, an open sense wire
+"""Chapter 45, round v: grading near a bin edge with measurement uncertainty, an open sense wire
 found by plausibility, how much record a battery keeps, what a rest check
 at site can and cannot see, a waiting container drained by its own BMS,
 the weight a module puts on its handlers, and the energy counter behind a
@@ -20,29 +19,6 @@ from companion.ch45 import sources as src
 from companion.ch45.common import csv, emit
 
 C, B = src.CELL, src.BUILD
-
-
-# ------------------------------------------------ 1. leak tightness
-def hermetic(years: float = 20.0, allow_mg: float = 50.0) -> dict:
-    """Water entering a sealed cell through a leak, proportional to the
-    leak rate (teaching: 1e-6 mbar l/s of helium ~ 1 mg of water a year)."""
-    lines = [f"water entering one cell over {years:.0f} years by the leak rate "
-             "of its case",
-             "  (teaching scale: 1e-6 mbar l/s of helium ~ 1 mg of water a year;",
-             f"  budget {allow_mg:.0f} mg)",
-             "  helium leak rate mbar l/s   water in 20 years mg   verdict"]
-    out = {}
-    for rate in (1e-8, 1e-7, 1e-6, 1e-5):
-        w = rate / 1e-6 * years
-        out[rate] = w
-        lines.append(f"  {rate:24.0e}   {w:20.1f}   "
-                     f"{'within' if w <= allow_mg else 'over'}")
-    lines += ["  the case must hold water out for the cell's whole life: the",
-              "  leak test after sealing measures a rate, and the limit comes",
-              "  from a water budget like this one - the real budget and",
-              "  scale are the cell maker's"]
-    emit("v_hermetic", lines)
-    return out
 
 
 # ------------------------------------------------ 2. grading near a bin edge
@@ -201,7 +177,6 @@ def counter(err: float = 0.01, mwh_year: float = 9000.0, limit_mwh: float = 1800
 
 
 if __name__ == "__main__":
-    hermetic()
     bin_edge()
     sense_wire()
     records()

@@ -1,100 +1,101 @@
-"""Appendix X - answers of the Part VII diagnostic mastery test (chapters
-34-37): for each measurement, network, security and monitoring check, what
-it proves, the sourced numbers behind it, who owns it and the evidence
-that closes it - with the numbers computed from the chapters' companion
-code.
+"""Appendix X - numbers of the Part VII mastery test (chapters 34 to 37).
 
 Run from the project root:   python -m companion.appx.mastery_part7
-Writes companion/appx/expected/mastery_part7.txt.
-Data pack 1.1.0 (synthetic), S0 unless stated; decisions D-038 to D-041.
-Values marked (test) are used only here.
+Writes companion/appx/expected/mastery_part7.txt and the table of the figure.
+Invented plant "Gardaneh"; every input is a teaching value.
 """
 from __future__ import annotations
 
 import math
+import random
+from pathlib import Path
 
-from companion.appx.common import emit
-from plantp import instrumentation as ins
-from plantp import ot_security as ot
-from plantp import performance as pf
-from plantp import scada as sc
+from companion.appx.mastery import Sheet
 
-OUT: list[str] = []
+ROOT = Path(__file__).resolve().parents[2]
 
 
-def p(pid: str, text: str) -> None:
-    OUT.append(f"{pid}: {text}")
+def engineering(ma, low, high):
+    """Value of a 4 to 20 mA signal."""
+    return low + (ma - 4) / 16 * (high - low)
 
 
-def instrumentation() -> None:
-    mw = ins.ma_to_eng(13.6, 0.0, 120.0)
-    p("M93", f"13.6 mA on a 0-120 MW range: {mw:.1f} MW; a broken wire reads"
-             " 0 mA, below the live zero, and is flagged, not read as 0 MW")
-    length = ins.loop_max_length(24.0, 12.0, 250.0, 1.5)
-    p("M94", f"24 V loop, transmitter needs 12 V, 250 ohm receiver, 1.5 mm2:"
-             f" longest loop {length:,.0f} m one way; evidence: loop drawing")
-    u = ins.combine(0.2, 0.25, 0.1)
-    p("M95", f"chain of 0.2 %, 0.25 % and 0.1 % (test): {u:.2f} % by root sum"
-             " of squares - the largest part sets the result")
-    a = ins.parallel(ins.availability(50_000.0, 8.0))
-    p("M96", f"PPC with MTBF 50,000 h and MTTR 8 h (test): one unit"
-             f" {ins.availability(50_000.0, 8.0) * 100:.3f} %, a pair {a * 100:.6f} %"
-             " - before common causes, which a pair does not remove (ch 34)")
+def milliamp(value, low, high):
+    return 4 + 16 * (value - low) / (high - low)
 
 
-def networks() -> None:
-    cyc = sc.polling_cycle_s(20, 8, 45, 9600.0, 20.0)
-    p("M97", f"20 meters polled on one 9,600 bit/s line, 8 + 45 bytes, 20 ms"
-             f" turnaround (test): cycle {cyc:.2f} s - the reason for a"
-             " second line or report-by-exception")
-    loss = sc.fibre_budget_db(6.0, 6, 4)
-    p("M98", f"fibre 6 km, 6 splices, 4 connectors with 3 dB margin: {loss:.1f} dB"
-             " against the optics' budget; evidence: OTDR test at acceptance")
-    gb = sc.retention_gb(5_000, 60.0, 25.0)
-    p("M99", f"5,000 points every minute for 25 years (test): {gb:,.0f} GB"
-             " before compression; retention follows the data's use")
-    p("M100", "16-bit counters wrap in 41 days and float32 kWh counters lose"
-              " 7.8 % by year 25 (ch 35): counter types are a design decision")
+def ratios():
+    """Sixty days: (day, ratio by pyranometer, ratio by reference cell), %."""
+    rng = random.Random(7)
+    rows = []
+    for d in range(1, 61):
+        true = 100.0
+        if 10 <= d <= 14:
+            true -= 12.0                       # one of the eight blocks is out
+        if 36 <= d <= 54:
+            true -= 0.3 * (d - 35)             # dust, washed off by rain
+        noise = rng.gauss(0, 0.5)
+        low = 0.94 if d >= 24 else 1.0         # pyranometer reads 6 % low
+        rows.append((d, (true + noise) / low, true + noise + rng.gauss(0, 0.2)))
+    return rows
 
 
-def security() -> None:
-    s = ot.risk_score(4, 4)
-    p("M101", f"remote access left open, likelihood 4, consequence 4: score {s},"
-              f" '{ot.risk_band(s)}'; owner and date in the risk register")
-    bits = ot.entropy_bits(62, 16)
-    p("M102", f"16 random characters from 62: {bits:.0f} bits; a default"
-              " password has none, whatever its length")
-    mean, worst = ot.patch_exposure_days(14.0, 90.0)
-    p("M103", f"patch tested 14 days, installed in quarterly windows:"
-              f" mean {mean:.0f}, worst {worst:.0f} days exposed - compensating"
-              " controls cover the wait")
-    a, spof = ot.series_availability({"core switch": 0.9995, "firewall": 0.999,
-                                      "historian": 0.998})
-    p("M104", f"three parts in series (test): {a * 100:.2f} %; each of"
-              f" {len(spof)} is a single point of failure until doubled or accepted")
+def sheet() -> Sheet:
+    s = Sheet(7)
+    # 1 one signal, two ranges
+    true = engineering(17.6, -80, 80)
+    s.put(1, "true", true, ".0f", "MW")
+    s.put(1, "shown", engineering(17.6, 0, 80), ".0f", "MW")
+    ma = milliamp(60, 0, 80)
+    s.put(1, "signal at the shown cap", ma, ".0f", "mA")
+    end = engineering(ma, -80, 80)
+    s.put(1, "true at the shown cap", end, ".0f", "MW")
+    s.put(1, "lost", 3 * (true - end), ".0f", "MWh")
+    s.put(1, "money", 3 * (true - end) * 62, ",.0f", "u")
+    s.put(1, "shown at rest", engineering(12, 0, 80), ".0f", "MW")
+    # 2 which came first
+    s.put(2, "clock error", 5 * 86400 * 5e-6, ".1f", "s")
+    # 3 noise and bias
+    s.put(3, "noise of the year", 5 / math.sqrt(365), ".2f", "%")
+    s.put(3, "bias of the year", 0.02 * 64, ".1f", "GWh")
+    # 5 delays
+    base = 0.10 + 2 * 0.10 + 0.04 + 0.10
+    s.put(5, "today", base, ".2f", "s")
+    s.put(5, "inspection only", base + 0.05, ".2f", "s")
+    s.put(5, "filter only", base + 0.10, ".2f", "s")
+    s.put(5, "both", base + 0.15, ".2f", "s")
+    s.put(5, "both, short cycle", base + 0.15 - 0.10, ".2f", "s")
+    # 7 back after the cabinet
+    s.put(7, "one person", 1 + 3 + 2 + 1.5, ".1f", "h")
+    s.put(7, "two people", 1 + max(3, 2) + 1.5, ".1f", "h")
+    s.put(7, "bad copy", 1 + max(3 + 4, 2) + 1.5, ".1f", "h")
+    s.put(7, "mean", 5.5 + 0.15 * 4, ".1f", "h")
+    # 9 the balance of a year
+    gap = 206.0 - 198.4
+    # loss of the year, minus what the model had already set aside
+    stops, orders, dust = 9.4 - 0.3 - 7.5, 3.9 - 1.5, 1.9 - 0.8
+    known = stops + orders + dust + 1.2
+    s.put(9, "stops", stops, ".1f", "GWh")
+    s.put(9, "orders", orders, ".1f", "GWh")
+    s.put(9, "dust", dust, ".1f", "GWh")
+    s.put(9, "all lines, wrong", 9.4 + 3.9 + 1.9 + 1.2, ".1f", "GWh")
+    s.put(9, "gap", gap, ".1f", "GWh")
+    s.put(9, "known", known, ".1f", "GWh")
+    s.put(9, "rest", gap - known, ".1f", "GWh")
+    s.put(9, "uncertainty", 0.012 * 206, ".1f", "GWh")
+    s.put(9, "contractor", 1.9 - 0.3, ".1f", "GWh")
+    s.put(9, "money", (1.9 - 0.3) * 62, ".0f", "k u")
+    s.put(9, "money of the gap", gap * 62, ".0f", "k u")
+    return s
 
 
-def monitoring() -> None:
-    pr = pf.performance_ratio(10_039_000, 60_060, 206.2)
-    p("M105", f"April PR {pr:.3f}, at 25 C {pf.pr_temperature(pr, 41.4):.3f}, against"
-              " 0.887-0.901 in the healthy months: the daily slope (0.20 %/day)"
-              " and the cleaning step (5.3 %) name soiling")
-    m = pf.mtbf_censored([3_200, 7_900, 12_400, 15_100], [17_520] * 8)
-    p("M106", f"fans: censored MTBF {m:,.0f} h against 9,650 h from the"
-              " failed ones only - survivors are exposure")
-    sk = 1 - 14.41 / 24.75
-    p("M107", f"day-ahead skill on held-out data {sk:.2f}; the lower-RMSE"
-              " forecast cost more to sell with - skill is not money and"
-              " neither is a dispatch guarantee")
-    t90 = 1 + 3 * math.log(10)
-    p("M108", f"set-point step, delay 1 s, tau 3 s: t90 {t90:.1f} s by hand,"
-              " 8.5 s measured; the trace, the written specification and"
-              " the result are kept together as settlement evidence")
+def main() -> None:
+    sheet().emit()
+    text = "day,pyr,cell\n" + "".join(
+        f"{d},{a:.2f},{b:.2f}\n" for d, a, b in ratios())
+    (ROOT / "diagrams" / "data" / "appx-p7-ratio.csv").write_text(
+        text, encoding="ascii", newline="\n")
 
 
 if __name__ == "__main__":
-    instrumentation()
-    networks()
-    security()
-    monitoring()
-    emit("mastery_part7", OUT)
+    main()

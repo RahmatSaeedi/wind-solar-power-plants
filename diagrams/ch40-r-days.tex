@@ -1,0 +1,44 @@
+% Chapter 40 (rewrite 2026-12) - days 11 to 20: joints made, wrench checked, factory test
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=138mm, height=66mm, y dir=reverse, ymin=0.4, ymax=5.0, xmin=10.5, xmax=20.5,
+    xtick={11,...,20}, ytick={1,2,3,4}, yticklabels={وارسی آچار,S-05,S-06,S-07}, ymajorgrids=false, xmajorgrids=false,
+    xlabel={روز ساخت}]
+  \draw[cRule, line width=0.3pt] (axis cs:10.5,0.4) -- (axis cs:10.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:11.5,0.4) -- (axis cs:11.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:12.5,0.4) -- (axis cs:12.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:13.5,0.4) -- (axis cs:13.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:14.5,0.4) -- (axis cs:14.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:15.5,0.4) -- (axis cs:15.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:16.5,0.4) -- (axis cs:16.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:17.5,0.4) -- (axis cs:17.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:18.5,0.4) -- (axis cs:18.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:19.5,0.4) -- (axis cs:19.5,4.5);
+  \draw[cRule, line width=0.3pt] (axis cs:20.5,0.4) -- (axis cs:20.5,4.5);
+  \node[font=\small, text=cInk] at (axis cs:11,1) {درست};
+  \draw[cLoss, dashed, line width=0.7pt] (axis cs:11.6,0.68) rectangle (axis cs:12.4,1.32);
+  \draw[cLoss, dashed, line width=0.7pt] (axis cs:12.6,0.68) rectangle (axis cs:13.4,1.32);
+  \draw[cLoss, dashed, line width=0.7pt] (axis cs:13.6,0.68) rectangle (axis cs:14.4,1.32);
+  \draw[cLoss, dashed, line width=0.7pt] (axis cs:14.6,0.68) rectangle (axis cs:15.4,1.32);
+  \node[font=\small, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:13.5,1) {خانه خالی};
+  \node[font=\small\bfseries, text=cInk] at (axis cs:16,1) {$61.1$};
+  \fill[cLoss!40] (axis cs:11.55,1.68) rectangle (axis cs:13.45,2.32);
+  \fill[cLoss!40] (axis cs:13.05,2.68) rectangle (axis cs:14.45,3.32);
+  \fill[cLoss!40] (axis cs:14.55,3.68) rectangle (axis cs:16.45,4.32);
+  \fill[cWind!40] (axis cs:16.55,1.68) rectangle (axis cs:17.45,2.32);
+  \fill[cWind!40] (axis cs:17.55,2.68) rectangle (axis cs:18.45,3.32);
+  \fill[cWind!40] (axis cs:19.55,3.68) rectangle (axis cs:20.45,4.32);
+  \node[font=\small, text=cInk] at (axis cs:12.5,2) {بستن اتصال};
+  \node[font=\small, text=cInk] at (axis cs:13.75,3) {بستن};
+  \node[font=\small, text=cInk] at (axis cs:15.5,4) {بستن اتصال};
+  \node[font=\small, text=cInk] at (axis cs:17,2) {آزمون};
+  \node[font=\small, text=cInk] at (axis cs:18,3) {آزمون};
+  \node[font=\small, text=cInk] at (axis cs:20,4) {آزمون};
+  \draw[flowinfo] (axis cs:13.5,2) -- (axis cs:16.5,2);
+  \node[note, text=cInk, fill=white, inner sep=1pt] at (axis cs:15,2) {چهار روز};
+  \draw[cWind, line width=0.8pt, dashed] (axis cs:17,2.35) -- (axis cs:17,4.55);
+  \node[note, text=cInk] at (axis cs:17,4.75) {نخستین میانگین بالا دیده می‌شود};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

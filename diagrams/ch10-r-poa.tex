@@ -1,0 +1,27 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.6pt] (-3.2,0) -- (6.6,0);
+  \foreach \x in {-3.0,-2.4,...,6.3} \draw[cRule] (\x,0) -- (\x-0.22,-0.2);
+  \draw[cPV, line width=3pt] (0,0.7) -- (3.62,2.39);
+  \draw[cInkB, line width=0.8pt] (0.3,0) -- (0.3,0.8) (3.3,0) -- (3.3,2.2);
+  \draw[cInkB, densely dotted] (0,0.7) -- (1.7,0.7);
+  \draw[cInkB] (1.3,0.7) arc[start angle=0, end angle=25, radius=1.3];
+  \node[note, anchor=west] at (1.32,0.98) {$\beta$};
+  % sun beam
+  \draw[->, cPV, line width=1.2pt] (-1.7,5.4) -- (1.75,1.65);
+  \draw[cInkB, densely dashed] (1.81,1.545) -- (0.75,3.82);
+  \node[note, text=cInk, anchor=east] at (-0.55,4.0) {نور مستقیم};
+  \draw[cInkB] (1.0,2.42) arc[start angle=132.6, end angle=115, radius=1.2];
+  \node[note, anchor=south] at (1.0,2.5) {$\theta$};
+  % sky
+  \foreach \x/\y in {3.6/5.1,5.0/4.4,2.4/5.3} \draw[->, cWind, line width=0.8pt, densely dashed] (\x,\y) -- (2.5+0.1*\x,2.35+0.05*\x);
+  \node[note, text=cInk, anchor=west] at (4.6,5.0) {نور پخشیده آسمان};
+  % ground
+  \foreach \x in {-1.6,-0.9} \draw[->, cBESS, line width=0.8pt, dash pattern=on 5pt off 2pt on 1pt off 2pt] (\x,0.05) -- (0.55+0.2*\x,1.1+0.15*\x);
+  \node[note, text=cInk, anchor=north] at (-1.3,-0.25) {بازتاب زمین};
+  \node[note, text=cInk, anchor=west] at (4.3,0.35) {شمال};
+  \node[note, text=cInk, anchor=east] at (-2.4,0.35) {جنوب};
+\end{tikzpicture}}
+\end{document}

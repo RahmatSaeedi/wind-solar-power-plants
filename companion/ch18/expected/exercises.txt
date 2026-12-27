@@ -1,0 +1,38 @@
+int-1 ratings: bus=0.866667, half=0.953333, line=0.752299, first=0.874308, three=0.832274, two=0.703712, thin=1.05557, thin_nominal=0.998172, line_a=460.407
+int-2 water: clean=600, people=657, year=1257, dry=465.6, well=1457, brine=200
+int-3 spare: one=243.109, two=223.141, diff=-19.9671, value=-1.3977, saved=74.0674, net=32.6697, fee=72.6697, event=24310.9, event_value=1701.76
+ex11: run=133.333, margin=166.667, direct=16.6667, soft=11.5044
+ex12: ac=0.861456, dc=0.888167
+ex13: value=245, cost=211.621, net=33.379
+ex14: event=1335.92, year=267.184
+ex15: rate=0.04236, p=0.661111
+ex17: can=41.2432
+ex18: exact=87.5031, bound=124.539, ratio=0.702614, eq=2.38889
+ex19: r240=295.2, r630=475.2, i3=276.244, i4=368.326, i5=460.407, i6=552.488
+ex21: q132=14.4511, q66=3.61278
+ex22: mwh=45.7692, hours=36, with_tower=85.9127
+ex23: m=0.692308, s0=0.50042, s1=0.846864, s2=0.966788
+ex25: gb=6.912, tb=2.52288
+ex26: year=1384.2, dry=535.2
+ex27: today=686.606, p=0.36411, plain=0.277778
+ex29: old=0.107185, new=0.105811, restated=44.4231
+ex34: x=370, y=350, w=0.444444
+ex40: dc=145.55, single=32.6697, both=178.22
+self spares: m=0.384615, one=0.942525
+self island: dip=11.0194
+self reactive: can=45.8258
+self limit year10: p=0.471174
+self matrix: total=315, w=0.642857
+self availability: total=510.9, share=0.55125
+self collector price: net=-33.3992
+self two units: ratio=0.625
+self ring: radial=491.4
+self bus: mva=81.9
+self tank two: m3=652
+self clean: less=611.52
+self brine: m3=382.25
+self data: tb=62.38
+self staged: p=0.367928
+ex20: half=70.98, limit=57.6923
+ex34b: leila=395, compact=370
+project: fire=2800, line=144.2

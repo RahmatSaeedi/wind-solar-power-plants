@@ -1,0 +1,157 @@
+# register
+register: n=120, WIP=41, IFR=31, IFC=22, IFA=23, APP=3
+register findings: numbers=2, revisions=3, no_checker=1, no_owner=9, total=15, documents=14
+maturity ELE: WIP=21, IFR=17, IFA=8, APP=3, IFC=9, sum=58, ifc=15.5172
+maturity CIV: WIP=7, IFR=6, IFA=7, APP=0, IFC=4, sum=24, ifc=16.6667
+maturity CTL: WIP=8, IFR=3, IFA=4, APP=0, IFC=5, sum=20, ifc=25
+maturity MEC: WIP=3, IFR=0, IFA=2, APP=0, IFC=1, sum=6, ifc=16.6667
+maturity GEN: WIP=1, IFR=2, IFA=1, APP=0, IFC=2, sum=6, ifc=33.3333
+maturity PRJ: WIP=0, IFR=2, IFA=1, APP=0, IFC=1, sum=4, ifc=25
+maturity counted: total=118, lost=2
+late: n=50, of=72, pct=69.4444, before_approval=24, WIP=1, IFR=23, IFA=23, APP=3
+late ELE: n=27, WIP=1, IFR=15, IFA=8, APP=3, wip_not_due=20
+late CIV: n=10, WIP=0, IFR=3, IFA=7, APP=0, wip_not_due=7
+late CTL: n=6, WIP=0, IFR=2, IFA=4, APP=0, wip_not_due=8
+late MEC: n=2, WIP=0, IFR=0, IFA=2, APP=0, wip_not_due=3
+late GEN: n=2, WIP=0, IFR=1, IFA=1, APP=0, wip_not_due=1
+late PRJ: n=2, WIP=0, IFR=1, IFA=1, APP=0, wip_not_due=0
+histories: n=5, forbidden=2, which=PLP-ELE-CAL-0101/PLP-CTL-DWG-0104
+# cycles
+cycle ELE: p=0.25, rounds=1.33333, weeks=3, third=6.25
+cycle CIV: p=0.15, rounds=1.17647, weeks=2.52941, third=2.25
+cycle CTL: p=0.3, rounds=1.42857, weeks=3.28571, third=9
+cycle MEC: p=0.1, rounds=1.11111, weeks=2.33333, third=1
+cycle ELE drawings: n=34, third=2.125
+measured cycle: days=22.5155, second=0.555556, third=0.85
+# queue
+queue 25: peak=36.0613, week=46, last_waits=1.44245, first=38, gone=None, end=6.38755
+queue 30: peak=4.9021, week=43, last_waits=0.163403, first=41, gone=46, end=0
+arrivals: peak=32, above25=9
+# requirements
+rvtm split: rows=17, design=13, method=14, evidence=1, design_pct=76.4706, method_pct=82.3529, evidence_pct=5.88235
+rvtm whole: rows=12, design=10, method=12, evidence=1, design_pct=83.3333, method_pct=100
+split rows: double=004/006/007/009/011
+wording: n=5, flagged=3, which=a/b/d
+# interface
+inverter current: a50=4811.25, a55=5292.38, cables50=8, cables55=9, exact55=8.53609, load8=661.547, load9=588.042
+inverter heat: parts=7, total=84.3
+icd: items=12, agreed=7, open=5, which=3/4/5/7/12
+fans: hours=72, mean_mw=1.26712, mwh=91.2329, money=6.3863
+# revision
+revision diff: changes=5, noted=2, silent=3, which==WS1-W1:km/=PVF2-W3:km/=PVF2-W5:row
+string loss kW: rev1=127.569, rev2=86.3497, rev2_old_length=66.9242, w1_extra=19.4255, hidden_pct=22.4963
+titles: drawings=5, gaps=6, complete=1
+# numbers
+tower: shell1=341, with1=381.92, shell2=373, with2=417.76, effective=371.08
+section 1: first=122.2, thick=132.8, with_parts=148.736, short=15.936
+unit plate: at40_light=5.16737, at40_dark=4.87941, at45_light=5.41045, need=5.05981, margin_light=2.12577, short_dark=3.56535, margin_clause=8.69973, plate_needed=5.96048, plate_dark=6.31
+pair =PVF2-3-T1: now=5.5, other=5.6
+pair =T1-Q2: now=1600, other=1250
+pair station battery: now=300, other=250
+pair tower section 1: now=149, other=124
+pair =WS1-W1: now=630, other=240
+# stale
+stale: links=7, found=3, old=2, unknown=1
+# change
+C-017: list=16, opened=15, corrected=14, look_h=15, correct_h=100, hours=115, rework=10.925, units=60, total=70.925
+C-017 distance 0: documents=1, look=1, correct=4
+C-017 distance 1: documents=5, look=5, correct=22
+C-017 distance 2: documents=5, look=5, correct=50
+C-017 distance 3: documents=4, look=4, correct=24
+C-017 ceiling: documents=16, hours=127, saved=12
+C-017 three: hours=19, missed_docs=12, missed_h=96, missed_pct=83.4783
+C-018: documents=13, hours=70, rework=6.65, price=9, total=15.65
+C-018 distance 0: documents=1, hours=2
+C-018 distance 1: documents=2, hours=12
+C-018 distance 2: documents=6, hours=35
+C-018 distance 3: documents=4, hours=21
+C-018 battery: minutes=238, need=276.979, charger=77.7, old_need=248.524
+C-018 time: request=30, order=36, work=3, left=3
+stage concept: factor=1, money=1.0925
+stage basic design: factor=3, money=3.2775
+stage detailed design: factor=10, money=10.925
+stage construction: factor=30, money=32.775
+stage operation: factor=100, money=109.25
+grid change: documents=6
+# earned
+earned value: bac=7342, due=4451, pv=4005.9, ev=3012, ac=3553, spi=0.751891, spi_old=0.676702, cpi=0.847734, sv=-993.9, cv=-541, spent_pct=48.3928, earned_pct=41.0242
+credit WIP: n=41, hours=2559, share=0.1, earned=255.9
+credit IFR: n=31, hours=1893, share=0.3, earned=567.9
+credit IFA: n=23, hours=1332, share=0.6, earned=799.2
+credit APP: n=3, hours=132, share=0.8, earned=105.6
+credit IFC: n=22, hours=1426, share=0.9, earned=1283.4
+earned value due: ev=2641.3, not_due=370.7, spi=0.659352, documents=47
+to issue: goal=6607.8, rest=3595.8, same=7148.8, rate=7794.66, left=3789, index=0.94901
+eac: same=8660.73, over=7883, rushed=10346.2, tcpi=1.14278, goal=6607.8
+# queries
+queries: n=42, to14=24, b15_30=13, over30=5, late=18, late_pct=42.8571, mean=15.9048, oldest=47
+queries little: rate=15, target=30, extra=12, weeks_if_mean=2.8
+# checks
+check 10: chance=26.786, found=0.3, left=5.7, power=26.4908
+check 20: chance=47.3056, found=0.6, left=5.4, power=46.8559
+check 40: chance=74.2827, found=1.2, left=4.8, power=73.7856
+check 80: chance=95.5675, found=2.4, left=3.6, power=95.3344
+check need: sample95=78
+# path
+order sign C-017 and correct specification: weeks=1, earliest=40, latest=40, slack=0
+order offers of the makers: weeks=2, earliest=41, latest=41, slack=0
+order short-circuit check: weeks=1, earliest=41, latest=42, slack=1
+order interface document: weeks=1, earliest=41, latest=42, slack=1
+order evaluate and register order: weeks=1, earliest=43, latest=43, slack=0
+order end: rounds=1, week=44, slack=0
+order end two: rounds=2, week=46, slack=-2
+cpm load flow: weeks=3, start=10, latest=10, slack=0
+cpm short circuit: weeks=2, start=13, latest=13, slack=0
+cpm transformer spec: weeks=2, start=15, latest=15, slack=0
+cpm earthing study: weeks=4, start=15, latest=20, slack=5
+cpm RFQ issued: weeks=1, start=17, latest=17, slack=0
+cpm bids evaluated: weeks=6, start=18, latest=18, slack=0
+cpm order placed: weeks=2, start=24, latest=24, slack=0
+cpm end: week=26, earthing_plus6=27, second_round=30
+desk: first=block transformer specification/protection study/battery room layout/pump cable route, later=earthing drawing/panel labels
+# containment
+contain 30 %: made=40, found=20, passed=20
+contain 60 %: made=50, found=42, passed=28
+contain 90 %: made=30, found=34.8, passed=23.2
+contain IFC: made=0, found=11.6, passed=11.6
+contain base: site=11.6, share=9.66667, hours=1166.8
+contain +10 at 30 %: site=11.28, less=0.32, hours=1135.44, saved=31.36
+contain +10 at 60 %: site=10.2, less=1.4, hours=1064.6, saved=102.2
+contain +10 at 90 %: site=8.7, less=2.9, hours=998.6, saved=168.2
+contain +10 at IFC: site=9.28, less=2.32, hours=1050.8, saved=116
+contain equal 0.5: late90=11.6, ifc=11.6, hours90=1166.8, hours_ifc=1190
+contain equal 0.6: late90=6.96, ifc=6.96, hours90=911.6, hours_ifc=934.8
+volatility: first=4.07407, last=1.2963, after=9
+# loops
+dsm: loops=short circuit+transformer spec|cable sizing+protection, groups=4, marks=10
+# grid
+raci: rows=7, none=2, two=1, undecided=3
+line relay: real=400, seen=300, missing=100
+# information
+data quality: rows=400, tag_format=395, tag_unique=394, parent_exists=396, serial_present=388, unit_valid=394, clean=367, share=91.75, product=368.024, flagged=33, faults=33
+transmittals: sent=5, wrong=2, which=PLP-ELE-CAL-0104:IFA>IFR/PLP-CIV-DWG-0109:IFC>IFA
+handover: score=86.7333, short=3, this_without_tests=66.7333, zero_tests=80, after=92
+release: conditions=8, met=3
+# project
+project ev: ev=610, pv=720, spi=0.847222, cpi=0.897059, eac=1337.7
+project queries: open=30, rate=15, days=14
+project check: chance=58.533, left=2.25
+# exercises
+ex ev: ev=890, pv=1170, spi=0.760684, cpi=0.936842, eac=2134.83, over=2060, tcpi=1.05714
+ex cycles: p20=1.25, weeks=2.125, third=4, of60=2.4
+ex queue: backlog=0/4/14/20/18/8/0, drain=0.833333
+ex little: waiting=18, days=17.5
+ex check: c10=42.0266, c30=85.4386, c10of4=57.9734
+ex current: a=3012.26, n=5.57826
+ex current old: a=2510.22, n=5, each=602.452
+ex queue 28: backlog=0/0/6/8/2/0/0, capacity=16.6667, shorter=60
+ex cable loss kW: w=3.9375
+ex relay: gap=60
+ex plate: site=3.6, need=4.11111, given_4_2=3.78
+ex handover: score=0.911, zero=0.8
+ex data: clean=279.418, worst=279, best=288
+ex contain: left=14, better=8.4
+ex cpm: A=0/0/0, B=2/3/1, C=2/2/0, D=5/5/0, E=7/7/0, end=10
+ex mass: tank=19.98, rev=21.492
+ex graph: order=a/b/c/d/e
+ex extracts: reached=load list/cable schedule/starter setting/diesel calculation/tray drawing

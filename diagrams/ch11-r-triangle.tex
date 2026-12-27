@@ -1,0 +1,36 @@
+% Chapter 11 (from the approved pilot lesson) - speeds seen by one blade element. Angles enlarged: phi 21.8, theta 10, alpha 11.8 deg.
+% The nose of the section is the origin; the rotor plane is horizontal, the wind comes from above.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, scale=1.15]
+  \draw[cRule, densely dashed, line width=0.7pt] (-5.6,0) -- (4.6,0);
+  \node[note, anchor=south east] at (4.6,0.03) {صفحه روتور};
+  % speed triangle, its tip at the nose
+  \draw[->, cInk, line width=1.1pt] (-5,2) -- (-0.03,2) node[midway, above, text=cInk] {$\omega r\,(1+a')$};
+  \draw[->, cWind, line width=1.1pt] (0,2) -- (0,0.05) node[midway, right, text=cInk] {$v(1-a)$};
+  \draw[->, cLoad, line width=1.4pt] (-5,2) -- (-0.05,0.02);
+  \node[text=cInk, anchor=south west] at (-2.7,1.12) {$W$};
+  % section: chord 10 deg below the rotor plane, low-pressure side downwind
+  \begin{scope}[rotate=-10]
+    \draw[cInkB, line width=0.8pt, fill=cFill] (0,0) .. controls (0.05,0.22) and (0.9,0.20) .. (3.3,0)
+       .. controls (1.9,-0.42) and (0.25,-0.62) .. (0,0) -- cycle;
+    \draw[cInkB, densely dotted, line width=0.8pt] (-4.1,0) -- (3.3,0);
+  \end{scope}
+  \node[note, anchor=south] at (3.0,-1.25) {مقطع پره};
+  % angles, measured to the left of the nose
+  \draw[cInk, line width=0.8pt] (-3.6,0) arc[start angle=180, end angle=158.2, radius=3.6];
+  \node[text=cInk, anchor=east] at (-3.63,0.98) {$\phi$};
+  \draw[cInkB, line width=0.8pt] (-2.3,0) arc[start angle=180, end angle=170, radius=2.3];
+  \node[text=cInk, anchor=east] at (-2.33,0.19) {$\theta$};
+  \draw[cLoss, line width=0.9pt] (170:1.75) arc[start angle=170, end angle=158.2, radius=1.75];
+  \node[text=cLoss, anchor=east] at (-1.72,0.50) {$\alpha$};
+  % forces at a quarter of the chord
+  \coordinate (q) at (0.8,-0.2);
+  \draw[->, cBESS, line width=1.4pt] (q) -- ++({-2.1*sin(21.8)},{-2.1*cos(21.8)}) node[below, text=cInk] {بالابر};
+  \draw[->, cInkB, line width=1.1pt] (q) -- ++({1.0*cos(21.8)},{-1.0*sin(21.8)});
+  \node[note, text=cInk, anchor=north] at (1.75,-0.72) {پسار};
+  % directions
+  \draw[->, cInk, line width=0.9pt] (-2.4,-1.4) -- (-4.2,-1.4) node[midway, below, text=cInk] {حرکت پره};
+  \draw[->, cWind, line width=1.1pt] (3.4,2.1) -- (3.4,0.8) node[midway, right, text=cInk] {باد};
+\end{tikzpicture}}
+\end{document}

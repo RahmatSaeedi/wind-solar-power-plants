@@ -1,0 +1,15 @@
+% Chapter 57 (rewrite 2026-12) - our months against the high-water months
+% Numbers: companion/ch57/lessons.py (season)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[width=118mm, height=62mm, xmin=0.4, xmax=12.6, ymin=0, ymax=36, hide axis]
+    \fill[cWind!14] (axis cs:4.5,0) rectangle (axis cs:9.5,36);
+  \end{axis}
+  \begin{axis}[plantp, width=118mm, height=62mm, xmin=0.4, xmax=12.6, ymin=0, ymax=36, xtick={1,...,12},
+      xlabel={ماه میلادی}, ylabel={برق تحویلی، $\text{GWh}$}]
+    \addplot[ybar, bar width=5.2mm, draw=cBESS, fill=cBESS!45] table[x=month, y=net, col sep=comma] {data/ch57-r-season.csv};
+    \node[note, text=cWind] at (axis cs:7,33.8) {ماه‌های پرآب: $42$ درصد برق ما};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

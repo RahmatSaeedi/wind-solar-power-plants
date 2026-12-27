@@ -1,0 +1,13 @@
+% Chapter 46 (rewrite 2026-12) - contact resistance of 36 poles against limit and family
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=130mm, height=74mm, xmin=0.3, xmax=15.2, ymin=30, ymax=61, xtick={1,...,12},
+    xticklabels={WS1,WS2,PVF3,BESS-A,SST-A,ET-A,WS3,PVF1,PVF2,BESS-B,SST-B,ET-B}, xticklabel style={rotate=60, anchor=east, font=\scriptsize}, ylabel={مقاومت تماس (\babelsublr{$\mu\Omega$})}]
+  \draw[sLoss] (axis cs:0.4,45) -- (axis cs:12.6,45); \draw[sLimit] (axis cs:0.4,40.2) -- (axis cs:12.6,40.2);
+  \addplot[only marks, mark=*, mark size=1.6pt, cWind] table[x=k, y=r, col sep=comma] {data/ch46-r-contacts.csv};
+  \addplot[only marks, mark=o, mark size=4pt, line width=1pt, cLoss] coordinates {(3,58) (7,44)};
+  \node[note, text=cInk, anchor=west] at (axis cs:12.7,45) {حد: $45$}; \node[note, text=cInk, anchor=west] at (axis cs:12.7,40.2) {مرز همتایان: $40$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=130mm, xlabel={توان راکتیو (Mvar)، مثبت: تزریق}, ylabel={توان اکتیو (MW)},
+      xmin=-6.6, xmax=6.6, ymin=0, ymax=6.6, xtick={-6,-4,...,6}, ytick={0,1,...,6}, axis equal image]
+    \addplot[draw=none, fill=cPV!10, domain=0:180, samples=361] ({5.5*cos(x)},{min(5,5.5*sin(x))}) \closedcycle;
+    \addplot[sPV, solid, domain=0:180, samples=140] ({5.5*cos(x)},{5.5*sin(x)});
+    \addplot[sWind, domain=0:180, samples=140] ({4.95*cos(x)},{4.95*sin(x)});
+    \addplot[sInk, line width=1.1pt] coordinates {(-2.29,5) (2.29,5)};
+    \node[text=cInk, anchor=east, font=\footnotesize] at (axis cs:-2.5,5.25) {حد توان اکتیو: $5\,\text{MW}$};
+    \draw[cInk, line width=1.2pt, -{Stealth[length=2mm]}] (axis cs:0,0) -- (axis cs:2.29,5);
+    \draw[cMuted, densely dashed, line width=0.6pt] (axis cs:2.29,5) -- (axis cs:2.29,0);
+    \fill[cInk] (axis cs:2.29,5) circle (1.6pt);
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:2.45,5.45) {$2.29\,\text{Mvar}$ در $5\,\text{MW}$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:0,5.6) {جریان مجاز در ولتاژ نامی: $5.5\,\text{MVA}$};
+    \node[text=cInk, font=\footnotesize, align=center] at (axis cs:-2.3,2.4) {در ولتاژ $0.9\,\text{pu}$:\\ $4.95\,\text{MVA}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

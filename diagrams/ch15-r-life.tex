@@ -1,0 +1,14 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=58mm, xlabel={سال بهره‌برداری}, ylabel={انرژی سال (GWh)}, xmin=0, xmax=26, ymin=275, ymax=300,
+      xtick={1,5,10,15,20,25}, ytick={275,280,...,300}]
+    \addplot[sInk, mark=*, mark size=1.3pt] table[col sep=comma, x=y, y=net] {data/ch15r-life.csv};
+    \draw[sLimit] (axis cs:0,288.89) -- (axis cs:26,288.89);
+    \node[text=cInk, anchor=south west, font=\footnotesize] at (axis cs:1.2,295.2) {سال نخست $295.1$};
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:26,289.2) {میانگین ۲۵ سال $288.9$};
+    \node[text=cInk, anchor=north east, font=\footnotesize] at (axis cs:25.6,281.8) {سال آخر $282.6$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

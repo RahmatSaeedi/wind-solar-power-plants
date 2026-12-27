@@ -1,0 +1,25 @@
+% Chapter 4 (rewrite) - pressure under a round base, 24 m and 20 m, production
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.2cm, y=0.0075cm]
+  \draw[cInk, fill=cFill] (-12,0) rectangle (12,170);
+  \draw[cInk, fill=cFill] (-1.6,170) rectangle (1.6,300);
+  \draw[cLoad, ->, line width=1.6pt] (1.98,480) -- (1.98,310) node[pos=0, anchor=south, text=cInk] {$e=1.98\,\text{m}$};
+  \draw[cMuted, dashed] (0,300) -- (0,450);
+  \draw[cBESS, fill=cBESS!20, line width=1pt] (-12,0) -- (-12,-36) -- (12,-177) -- (12,0) -- cycle;
+  \node[text=cInk, anchor=north, font=\footnotesize] at (-10,-60) {$36\,\text{kPa}$};
+  \node[text=cInk, anchor=north, font=\footnotesize] at (10,-190) {$177\,\text{kPa}$};
+  \node[text=cInk, anchor=north] at (0,-290) {قطر $24\,\text{m}$: همه کف زیر فشار};
+  \begin{scope}[shift={(34,0)}]
+  \draw[cInk, fill=cFill] (-10,0) rectangle (10,170);
+  \draw[cInk, fill=cFill] (-1.6,170) rectangle (1.6,300);
+  \draw[cLoad, ->, line width=1.6pt] (2.71,480) -- (2.71,310) node[pos=0, anchor=south, text=cInk] {$e=2.71\,\text{m}$};
+  \draw[cMuted, dashed] (0,300) -- (0,450);
+  \draw[cLoss, fill=cLoss!16, line width=1pt] (-9.2,0) -- (10,-234) -- (10,0) -- cycle;
+  \node[text=cInk, anchor=north, font=\footnotesize] at (-7.5,-95) {لبه بلند می‌شود};
+  \node[text=cInk, anchor=north] at (0,-290) {قطر $20\,\text{m}$: لبه رها};
+  \end{scope}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

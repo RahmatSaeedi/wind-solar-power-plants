@@ -1,0 +1,12 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=66mm, xmode=log, ymode=log, xlabel={طول کابل (m)}, ylabel={جریان فیدر (A)}, xmin=10, xmax=600, ymin=4, ymax=250, xtick={10,30,100,300}, xticklabels={$10$,$30$,$100$,$300$}, ytick={5,10,30,100}, yticklabels={$5$,$10$,$30$,$100$}]
+    \draw[cInkB, line width=0.8pt] (axis cs:10,101.6) -- (axis cs:87.2,101.6); \addplot[draw=cInkB, line width=0.8pt, domain=87.2:600] {8860/x};
+    \node[note, anchor=south west] at (axis cs:11,104) {بالای این خط: گرما}; \node[note, anchor=south east] at (axis cs:590,128) {این سو: افت ولتاژ}; \node[note, anchor=west] at (axis cs:11,7) {زیر خط: جریان خطا اندازه را تعیین می‌کند ($25\,\text{mm}^2$)};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=cLoad] coordinates {(120,5) (200,14) (15,19) (150,23) (250,38) (20,48) (80,51) (350,68) (400,91)};
+    \node[note, text=cInk, anchor=east] at (axis cs:340,68) {آب}; \node[note, text=cInk, anchor=east] at (axis cs:385,95) {ربات‌ها}; \node[note, text=cInk, anchor=south] at (axis cs:80,54) {تهویه اتاق کنترل}; \node[note, text=cInk, anchor=west] at (axis cs:125,4.9) {موتور تپ}; \node[note, text=cInk, anchor=north east] at (axis cs:242,37) {ساختمان‌ها}; \node[note, text=cInk, anchor=south] at (axis cs:21,50) {\text{UPS}}; \node[note, text=cInk, anchor=west] at (axis cs:155,23) {روشنایی}; \node[note, text=cInk, anchor=north] at (axis cs:15.5,18) {شارژر باتری}; \node[note, text=cInk, anchor=west] at (axis cs:206,13.6) {پمپ زهکش};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

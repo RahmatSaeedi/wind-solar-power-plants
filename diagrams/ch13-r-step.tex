@@ -1,0 +1,15 @@
+% Chapter 13 (rewrite 2026-12) - own series and ratio to a neighbour.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=56mm, xmin=2003, xmax=2024.5, ymin=0.985, ymax=1.058, xtick={2004,2008,...,2020,2023},
+      ytick={1.00,1.02,1.04}, yticklabel style={/pgf/number format/.cd, fixed, precision=2, zerofill}, xticklabel style={/pgf/number format/1000 sep={}},
+      xlabel={سال}, ylabel={نسبت منبع به سری همسایه}]
+    \addplot[sWind, line width=0.7pt, mark=*, mark size=1.5pt] table[x=year, y=ratio, col sep=comma] {data/ch13r-step.csv};
+    \draw[cInk, line width=1pt] (axis cs:2004,1.006) -- (axis cs:2013,1.006) (axis cs:2014,1.036) -- (axis cs:2023,1.036);
+    \node[note, text=cInk, anchor=south] at (axis cs:2008.5,1.026) {میانگین $1.006$};
+    \node[note, text=cInk, anchor=north] at (axis cs:2018.5,1.016) {میانگین $1.036$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

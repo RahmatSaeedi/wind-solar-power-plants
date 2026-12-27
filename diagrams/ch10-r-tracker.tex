@@ -1,0 +1,13 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, xmin=4, xmax=20, ymin=0, ymax=1150, clip=true, xtick={6,9,12,15,18},
+      xlabel={ساعت (۲۳ ژوئن)}, ylabel={تابش روی صفحه ($\text{W/m}^2$)}]
+    \addplot[sPV, solid] table[x=h, y=track, col sep=comma] {data/ch10-r-tracker.csv};
+    \addplot[sInk, densely dashed] table[x=h, y=fixed, col sep=comma] {data/ch10-r-tracker.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:7.0,840) {ردیاب};
+    \node[note, text=cInk, anchor=west, text width=30mm] at (axis cs:10,430) {میز ثابت با شیب $25$ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

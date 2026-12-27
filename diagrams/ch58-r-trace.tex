@@ -1,0 +1,16 @@
+% Chapter 58 (rewrite 2026-12) - the trace of one requirement and the two places where it is open (T1, synthetic)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=33mm, minimum height=13mm, text width=31mm}]
+  \node[c, blkWind] (a) at (11.7,0) {\textbf{۱. متن}\\سند و ویرایش ۳};
+  \node[c, blkWind] (b) at (7.8,0) {\textbf{۲. تصمیم طراحی}\\حد $65$ کلوین};
+  \node[c, blkWarn] (d) at (3.9,0) {\textbf{۳. بند سفارش}\\حد و نام سند؛ بدون قاعده تصمیم};
+  \node[c, blk] (e) at (0,0) {\textbf{۴. نقشه و محاسبه}\\حساب گرمای سازنده};
+  \node[c, blkPV] (f) at (0,-2.4) {\textbf{۵. آزمون کارخانه}\\برگه با $62.0$};
+  \node[c, blkWarn] (g) at (3.9,-2.4) {\textbf{۶. ترخیص از کارخانه}\\امضا نشده};
+  \node[c, blkPV] (h) at (7.8,-2.4) {\textbf{۷. آزمون در محل}\\دما در بار، ماه نخست};
+  \node[c, blk] (i) at (11.7,-2.4) {\textbf{۸. سابقه}\\خوانش‌های خام};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+  \draw[flow] (f) -- (g); \draw[flow] (g) -- (h); \draw[flow] (h) -- (i);
+\end{tikzpicture}}
+\end{document}

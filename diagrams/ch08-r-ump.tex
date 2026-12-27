@@ -1,0 +1,21 @@
+% Chapter 8 (rewrite) - rotor off centre: the narrow side of the gap pulls harder
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\o in {0/0, 7.2/-0.22}{
+    \fill[cRule!70] (\x,0) circle (2.15); \fill[white] (\x,0) circle (1.62);
+    \draw[cInkB] (\x,0) circle (2.15); \draw[cInkB] (\x,0) circle (1.62);
+    \fill[cWind!18, draw=cWind] (\x,\o) circle (1.3);
+    \fill[cInk] (\x,0) circle (1.4pt);
+  }
+  \foreach \a in {0,90,180,270} \draw[->, thick, cBESS] (\a:0.75) -- (\a:1.25);
+  \fill[cLoss] (7.2,-0.22) circle (1.8pt);
+  \draw[->, thick, cBESS] (7.2,0.55) -- (7.2,0.85);
+  \draw[->, line width=1.6pt, cBESS] (7.2,-0.6) -- (7.2,-1.45);
+  \draw[->, thick, cBESS] (7.75,-0.22) -- (8.25,-0.22); \draw[->, thick, cBESS] (6.65,-0.22) -- (6.15,-0.22);
+  \node[note] at (0,2.5) {روتور در مرکز: نیروی خالص صفر};
+  \node[note] at (7.2,2.5) {روتور پایین‌تر: نیروی خالص رو به پایین};
+  \draw[cInkB, thin] (7.2,1.35) -- (9.7,1.35) node[note, anchor=west, text width=22mm] {شکاف پهن، کشش ضعیف};
+  \draw[cInkB, thin] (7.2,-1.57) -- (9.7,-1.57) node[note, anchor=west, text width=22mm] {شکاف باریک، کشش قوی};
+\end{tikzpicture}}
+\end{document}

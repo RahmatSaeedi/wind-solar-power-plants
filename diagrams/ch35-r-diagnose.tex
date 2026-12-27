@@ -1,0 +1,16 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ymode=log, name=a, width=68mm, height=56mm, xmin=0, xmax=600, ymin=0.5, ymax=6000, xlabel={زمان (s)}, ylabel={مگاوات روی صفحه}, xtick={0,300,600}, ytick={1,10,100,1000}, yticklabels={$1$,$10$,$100$,$1000$}, title={توربین یک}]
+    \addplot[color=cLoss, line width=1pt] table[x=s, y=mw, col sep=comma] {data/ch35-r-lab1.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:20,300) {هزار برابر\\در یک گام};
+  \end{axis}
+  \begin{axis}[plantp, at={(a.south east)}, xshift=19mm, width=68mm, height=56mm, xmin=0, xmax=600, ymin=0.8, ymax=3.6, xlabel={زمان (s)}, xtick={0,300,420,600}, ytick={1,2,3}, title={توربین هفت}]
+    \addplot[color=cWind, line width=0.7pt] table[x=s, y=mw, col sep=comma] {data/ch35-r-lab2.csv};
+    \addplot[sPV] table[x=s, y=mw, col sep=comma] {data/ch35-r-lab3.csv};
+    \addplot[sLoss] coordinates {(420,3.02) (600,3.02)}; \node[note, text=cInk, anchor=south] at (axis cs:480,3.12) {آخرین مقدار می‌ماند};
+    \node[note, text=cInk, anchor=north east] at (axis cs:500,2.1) {توان با\\باد همان لحظه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

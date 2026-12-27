@@ -1,0 +1,13 @@
+% Chapter 4 (rewrite) - limit 20 micro-ohm, measurement uncertainty 2
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.42cm]
+  \fill[cBESS!25] (0,0) rectangle (18,0.9); \fill[cPV!28] (18,0) rectangle (22,0.9); \fill[cLoss!22] (22,0) rectangle (28,0.9);
+  \draw[cInk, line width=1.4pt] (20,-0.15) -- (20,1.35) node[anchor=south, text=cInk] {حد $20\,\mu\Omega$};
+  \draw[dimline] (18,-0.35) -- node[below, text=cInk] {$\pm2$} (22,-0.35);
+  \node[text=cInk] at (9,0.45) {قبول}; \node[text=cInk] at (25,0.45) {رد}; \node[text=cInk, anchor=north] at (20,-1.0) {نمی‌توان گفت};
+  \foreach \x/\l in {0/0,10/10} \node[text=cInkB, font=\footnotesize, anchor=north] at (\x,-0.05) {$\l$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

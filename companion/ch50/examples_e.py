@@ -36,7 +36,7 @@ def autonomy() -> dict:
     batt_time = cm.autonomy_ok(b["measured_h"], b["required_h"])
     batt_v = b["end_v"] >= b["min_v"]
     lines = ["autonomy tests on the real load (results from the approved procedure)",
-             f"  UPS-1 at {u['load_kw']} kW: {u['measured_min']:.0f} min against "
+             f"  UPS-1 carried to {u['load_kw']:.0f} kW: {u['measured_min']:.0f} min against "
              f"{u['required_min']:.0f} required - {'pass' if ups_ok else 'FAIL'}",
              f"  110 V station battery at {b['load_a']:.0f} A: {b['measured_h']} h against "
              f"{b['required_h']} h required,",

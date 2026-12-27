@@ -1,0 +1,16 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/targets.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ybar, bar width=6mm, xmin=0.4, xmax=5.6, ymin=0, ymax=62, width=122mm, height=68mm, xtick={1,2,3,4,5},
+      xticklabels={{\NodeRTL حد $33\,\%$},{\NodeRTL حد $45\,\%$},{\NodeRTL حد $55\,\%$},{\NodeRTL دو بانک $5$},{\NodeRTL یک بانک $5$}},
+      ylabel={کمترین توان راکتیو ممکن، $\text{Mvar}$}, legend pos=north east]
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(1,21.4) (2,34.2) (3,42.2) (4,30.5) (5,25.9)};
+    \addlegendentry{هدف شینه $1.00$}
+    \addplot[draw=cBESS, fill=cBESS!35] coordinates {(1,22.7) (2,35.5) (3,45.7) (4,32.5) (5,27.6)};
+    \addlegendentry{هدف شینه $1.04$}
+    \draw[sLimit] (axis cs:0.4,32.9) -- (axis cs:5.6,32.9);
+    \node[note, anchor=south west] at (axis cs:0.42,33.2) {الزام};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

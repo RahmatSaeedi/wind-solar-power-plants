@@ -1,0 +1,17 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=68mm, xbar, bar width=5.4mm, xlabel={بازده سهام‌داران (درصد)}, xmin=6.6, xmax=14.4,
+      ymin=0.4, ymax=6.6, y dir=reverse, ymajorgrids=false, xmajorgrids=true, ytick={1,...,6}, xtick={7,8,...,14},
+      yticklabel style={font=\small, text=cInk}, xbar=0pt,
+      yticklabels={انرژی $\pm10\,\%$, تعرفه $\pm10\,\%$, هزینه ساخت $\pm10\,\%$, نرخ وام $\pm1$ واحد درصد, هزینه بهره‌برداری $\pm10\,\%$, هزینه تعویض‌ها $\pm50\,\%$}]
+    \foreach \y/\a/\b in {1/7.48/12.85,2/7.48/12.85,3/8.10/13.61,4/9.14/11.41,5/9.61/10.82,6/10.05/10.38} {
+      \edef\tmp{\noexpand\fill[cLoss!65] (axis cs:\a,\y-0.3) rectangle (axis cs:10.22,\y+0.3);
+        \noexpand\fill[cBESS!75] (axis cs:10.22,\y-0.3) rectangle (axis cs:\b,\y+0.3);
+        \noexpand\node[anchor=east, text=cInk, font=\noexpand\footnotesize] at (axis cs:\a,\y) {$\a$};
+        \noexpand\node[anchor=west, text=cInk, font=\noexpand\footnotesize] at (axis cs:\b,\y) {$\b$};}\tmp}
+    \draw[cInk, line width=0.9pt] (axis cs:10.22,0.4) -- (axis cs:10.22,6.6);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

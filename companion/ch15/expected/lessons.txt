@@ -1,0 +1,149 @@
+[chain]
+gross 218.79 + 129.15 = 347.94 GWh; net 295.14; missing 52.80 (15.2 %)
+two columns of percentages added and used once: wind 11.95, PV 17.16
+averaging over  1 h: cut at the limit 227 MWh, clipped 782 MWh
+averaging over  3 h: cut at the limit 86 MWh, clipped 41 MWh
+averaging over  6 h: cut at the limit 0 MWh, clipped 0 MWh
+averaging over 24 h: cut at the limit 0 MWh, clipped 0 MWh
+hours above 100 MW at the POC: 79; clipping hours 390
+[may_day]
+1 May at the POC: 66.9 79.2 92.8 102.3 105.2 104.6 104.9 104.6 97.9 87.6 77.4 62.1 (06-17 h)
+  cut 21.6 MWh in 5 h: 0.00 2.33 5.18 4.60 4.88 4.60 0.00; six-hour mean 91.8 MW
+[shifted_hour]
+labels right: PV 108.36 GWh, cut at the POC 227 MWh
+labels one hour late: PV 108.36 GWh, cut at the POC 229 MWh
+labels four hours late: PV 108.36 GWh, cut at the POC 228 MWh
+[dcac]
+DC/AC 1.0: PV at MV 90.96 GWh, clipped 0 MWh in 0 h
+DC/AC 1.1: PV at MV 100.01 GWh, clipped 26 MWh in 35 h, step 9.06
+DC/AC 1.2: PV at MV 108.36 GWh, clipped 782 MWh in 390 h, step 8.34
+DC/AC 1.3: PV at MV 114.97 GWh, clipped 3337 MWh in 823 h, step 6.61
+DC/AC 1.4: PV at MV 120.30 GWh, clipped 7200 MWh in 1110 h, step 5.34
+DC/AC 1.5: PV at MV 124.61 GWh, clipped 12131 MWh in 1437 h, step 4.30
+inverter coefficients 0.00275 0.00298 0.01154
+  DC input 0.0-0.1: 653 h, 1.51 GWh, loss 6.27 %
+  DC input 0.1-0.3: 776 h, 6.61 GWh, loss 2.11 %
+  DC input 0.3-0.8: 1489 h, 40.66 GWh, loss 1.45 %
+  DC input 0.8-1.2: 1429 h, 66.95 GWh, loss 1.64 %
+[pv_day]
+23 June: STC 482, inverter 406, clipped 5.7, MV 384 MWh
+[performance]
+PR month 1: H 118.9, E 6333 MWh, reference 7139 MWh, PR 0.887
+PR month 7: H 238.3, E 11549 MWh, reference 14314 MWh, PR 0.807
+[hybrid]
+months: wind 8.15..25.08, PV 5.24..11.55, sum 19.26..31.57 GWh; spread 29, 21, 17 %; r -0.43
+hours below a tenth of rating: wind 2900, PV 5105, both 1504; both above half 594
+  if independent: 1690 h quiet; both above half 738 h
+  hours wind above half 2871, PV above half 2251
+  capacity factor of the 100 MW connection: wind alone 22.0 %, PV alone 12.4 %, together 33.7 %
+[interaction]
+soiling before the inverter 111.66, after clipping 111.42 GWh; noon 23 June: 49.00 against 48.30 MW (inverter output with dirt 50.82)
+[electrical]
+electrical: 3293 MWh = no-load 876 + load 2417; 1.09 %; mean MV 34.42 MW, rms 42.89 MW; load loss from the mean output 1556 MWh
+  at 10 MW: loss 0.115 MW = 1.15 %
+  at 34.4 MW: loss 0.278 MW = 0.81 %
+  at 50 MW: loss 0.475 MW = 0.95 %
+  at 100 MW: loss 1.600 MW = 1.60 %
+  smallest share at 25.8 MW: 0.77 %
+reactive, pf 0.95, inverters 55 MVA, PV alone: 529 MWh; at 100 MW Q 32.9 Mvar, room 44.1 MW
+reactive, pf 0.95, inverters 55 MVA, shared by rating: 0 MWh; at 100 MW Q 14.9 Mvar, room 52.9 MW
+[outages]
+12 outage hours: drawn 491 MWh; mean year 407; share of years below the drawn one 84 %; 10-90 % 294-520
+wind availability 98.1 % is 166 h a turbine a year; all twelve at once cut more: see d_compare (227 against 313 MWh)
+  a 40 h repair costs 204 MWh in strong wind, 75 on average, 2.6 in calm
+[limit]
+limit 60 MW: cut 18050 MWh in 1033 h (6.10 %)
+limit 70 MW: cut 10126 MWh in 632 h (3.42 %)
+limit 80 MW: cut 4999 MWh in 404 h (1.69 %)
+limit 85 MW: cut 3176 MWh in 327 h (1.07 %)
+limit 90 MW: cut 1795 MWh in 226 h (0.61 %)
+limit 95 MW: cut 836 MWh in 157 h (0.28 %)
+limit 100 MW: cut 227 MWh in 79 h (0.08 %)
+limit 105 MW: cut 2 MWh in 11 h (0.00 %)
+PV 50 MW: delivered 295.63, cut 0.23 GWh, share 0.08 %, of the last 10 MW  % arrives
+PV 60 MW: delivered 315.63, cut 1.46 GWh, share 0.46 %, of the last 10 MW 92 % arrives
+PV 70 MW: delivered 334.74, cut 3.54 GWh, share 1.05 %, of the last 10 MW 88 % arrives
+PV 80 MW: delivered 352.81, cut 6.60 GWh, share 1.84 %, of the last 10 MW 83 % arrives
+PV 90 MW: delivered 369.92, cut 10.59 GWh, share 2.78 %, of the last 10 MW 79 % arrives
+PV 100 MW: delivered 385.61, cut 15.93 GWh, share 3.97 %, of the last 10 MW 72 % arrives
+PV 110 MW: delivered 398.65, cut 23.90 GWh, share 5.66 %, of the last 10 MW 60 % arrives
+[above_rating]
+wind above 58.86 MW in 899 h, highest 60.49 MW, 1153 MWh; with these hours held at rating: cut at the limit 171 MWh, net 294.07 GWh
+[sheet_variant]
+sheet, trigger 8 %: net 293.86 GWh, cut 185 MWh
+sheet, limit 95 MW: net 294.53 GWh, cut 836 MWh
+sheet, both: net 293.29 GWh, cut 754 MWh
+[sensitivity]
+tornado, wind long term: -5.58 +5.54 GWh
+tornado, PV long term: -2.05 +2.05 GWh
+tornado, cell temperature: -2.05 +2.05 GWh
+tornado, wind availability: -2.08 +1.70 GWh
+tornado, wake decay: -0.68 +1.04 GWh
+tornado, PV availability: -1.04 +0.52 GWh
+tornado, load losses: -0.76 +0.76 GWh
+tornado, soiling: -0.59 +0.45 GWh
+tornado, export limit: -0.61 +0.23 GWh
+[studio_question]
+studio, nine rotors: +15.65 GWh at the POC
+studio, four boxes a block: +12.73 GWh at the POC
+studio, seven rotors + nine boxes: +15.61 GWh at the POC
+[lifetime]
+life: year 1 295.14, year 25 282.57, mean 288.89; 25 x year 1 7379, sum 7222 GWh
+[many_years]
+20 years at MV: sd wind 8.71 GWh (4.5 %), PV 2.89 (2.7 %), hybrid 9.51 (3.2 %), r +0.12
+  formula 9.51; r=0 9.18 (3.0 %); r=1 11.61 (3.9 %); PV with 1.05 per % 2.8 %
+  a correlation of 20 pairs is uncertain by about 0.23
+[battery_shift]
+shifting: 35 u bought, needed selling price 40.7; one MWh bought at 35 and sold at 75 earns 29.5 u; S1 value +375 k u, energy -1646 MWh
+[ramp_edge]
+cloud edge 21.4 MW/min against 5 MW/min: battery 23.0 MW, 1.15 MWh, busy 6.0 min
+cloud edge 21.4 MW/min against 10 MW/min: battery 16.0 MW, 0.40 MWh, busy 3.0 min
+[cleaning]
+cleaning, none: loss 9.47 % (mean day 8.47), 0 washes, cost 0, net 0 k u, water 0 m3, lost 10710 MWh
+cleaning, trigger 2 %: loss 0.87 % (mean day 0.84), 28 washes, cost 459, net 222 k u, water 3058 m3, lost 981 MWh
+cleaning, trigger 3 %: loss 1.25 % (mean day 1.19), 18 washes, cost 295, net 356 k u, water 1966 m3, lost 1407 MWh
+cleaning, trigger 4 %: loss 1.52 % (mean day 1.43), 14 washes, cost 229, net 400 k u, water 1529 m3, lost 1718 MWh
+cleaning, trigger 5 %: loss 1.83 % (mean day 1.74), 11 washes, cost 180, net 424 k u, water 1201 m3, lost 2074 MWh
+cleaning, trigger 6 %: loss 2.12 % (mean day 1.98), 9 washes, cost 147, net 435 k u, water 983 m3, lost 2395 MWh
+cleaning, trigger 7 %: loss 2.46 % (mean day 2.25), 8 washes, cost 131, net 424 k u, water 874 m3, lost 2779 MWh
+cleaning, trigger 8 %: loss 2.75 % (mean day 2.53), 6 washes, cost 98, net 434 k u, water 655 m3, lost 3105 MWh
+cleaning, trigger 9 %: loss 2.98 % (mean day 2.71), 6 washes, cost 98, net 415 k u, water 655 m3, lost 3374 MWh
+cleaning, trigger 10 %: loss 3.48 % (mean day 3.18), 5 washes, cost 82, net 393 k u, water 546 m3, lost 3932 MWh
+cleaning, trigger 12 %: loss 3.79 % (mean day 3.39), 4 washes, cost 66, net 384 k u, water 437 m3, lost 4289 MWh
+  8 % instead of 4 %: 1349 MWh less at MV; 94 k u of energy
+  dust x0.5: cheapest trigger 4 % with 6 washes, 207 k u; trigger 4 % 207 k u with 6
+  dust x1.0: cheapest trigger 6 % with 9 washes, 315 k u; trigger 4 % 350 k u with 14
+  dust x1.5: cheapest trigger 8 % with 10 washes, 385 k u; trigger 4 % 465 k u with 20
+  dry season 180 days: 56 % of the energy; mean loss (4 %) dry 1.99, wet 0.88 %
+[horizon]
+forecast test hours 2928 (Sep-Dec)
+  lead  1: persistence 9.13, smart 7.70 (past days only 7.74), weather 7.79 MW; skill -0.01
+  lead  2: persistence 13.87, smart 10.59 (past days only 10.67), weather 7.79 MW; skill +0.26
+  lead  3: persistence 17.97, smart 13.40 (past days only 13.49), weather 8.25 MW; skill +0.38
+  lead  6: persistence 26.17, smart 20.25 (past days only 20.31), weather 8.61 MW; skill +0.57
+  lead 12: persistence 30.56, smart 26.15 (past days only 26.15), weather 9.08 MW; skill +0.65
+  lead 24: persistence 26.11, smart 26.10 (past days only 26.11), weather 10.72 MW; skill +0.59
+  lead 36: persistence 35.74, smart 31.74 (past days only 31.74), weather 13.33 MW; skill +0.58
+  lead 48: persistence 29.94, smart 29.91 (past days only 29.94), weather 14.76 MW; skill +0.51
+[same_hours]
+day-ahead, all hours, n 2928: RMSE wind 10.42 (17.4 %), PV 2.88 (5.8 %), hybrid 10.72 MW (9.7 %); MAE 6.70 1.40 7.27; bias +0.42 -0.19 +0.23; root sum 10.81
+  correlation of the two errors -0.03
+day-ahead, daylight hours, n 1319: RMSE wind 10.09 (16.8 %), PV 4.29 (8.6 %), hybrid 10.77 MW (9.8 %); MAE 6.50 3.10 7.76; bias +0.65 -0.42 +0.23; root sum 10.96
+  correlation of the two errors -0.04
+day-ahead, night, n 1609: RMSE wind 10.68 (17.8 %), PV 0.01 (0.0 %), hybrid 10.68 MW (9.7 %); MAE 6.87 0.00 6.87; bias +0.23 +0.00 +0.23; root sum 10.68
+  correlation of the two errors -0.01
+[intervals]
+offsets from the training months: P10 -12.20, P33 -2.35, P50 0.00, P90 11.43 MW
+  in the plotted four days 69 of 96 hours are inside the band
+[error_spells]
+P50 schedule: 383 shortfall spells, mean 3.5 h, longest 27 h; spells above 5 MWh 234: median 21 MWh; above 29.7 MWh (a full battery) 91; above 20 MW 59
+  these long spells hold 79 % of the missing energy (10872 MWh)
+  battery cuts the shortfall from 10872 to 7600 MWh, 30 %
+[offers]
+offer P33: sold 97293, short 8348, surplus 13882 MWh, revenue 4377 k u; delivered 102826 MWh, perfect 5141 k u; short in 32 % of the hours
+  prices 50/100/25: best level 0.333
+  prices 50/60/40: best level 0.500
+  prices 50/200/25: best level 0.143
+[ensemble]
+ensemble: factor 1.51; ends 16.4 10.1 -> 6.1 5.1 %
+  CRPS by hand, members 10 14 18, observed 20: 6.00 - 3.556/2 = 4.22

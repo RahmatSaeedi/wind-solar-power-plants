@@ -1,0 +1,21 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0.85, xmax=1.1, ymin=-0.22, ymax=0.23, width=112mm, height=64mm, restrict x to domain=0.85:1.1,
+      xtick={0.85,0.9,0.95,1,1.05,1.1}, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={حدس ولتاژ، $\text{pu}$}, ylabel={خطای توازن}]
+    \addplot[sWind] table[x=v, y=g, col sep=comma] {data/ch28-r-newton.csv};
+    \draw[cInkB] (axis cs:0.85,0) -- (axis cs:1.1,0);
+    \addplot[sLoss, domain=0.9:1.063] {-0.1711 + 1.0502*(x-0.9)};
+    \draw[cInkB, densely dashed] (axis cs:1.063,0) -- (axis cs:1.063,0.1179);
+    \fill[cInk] (axis cs:0.9,-0.1711) circle (1.6pt) (axis cs:1.063,0.1179) circle (1.6pt);
+    \node[note, anchor=west] at (axis cs:0.905,-0.18) {حدس نخست: $0.9$};
+    \node[note, anchor=south east] at (axis cs:1.06,0.115) {حدس دوم: $1.063$};
+    \node[note, anchor=south east, text=cLoss] at (axis cs:0.97,-0.085) {خط مماس};
+    \fill[cBESS] (axis cs:1.01217,0) circle (2pt);
+    \node[note, anchor=south east] at (axis cs:1.005,0.006) {ریشه: $1.0122$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

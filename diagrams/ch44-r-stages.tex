@@ -1,0 +1,13 @@
+% Chapter 44 (rewrite 2026-12) - staged release with its stop rule
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=31mm, minimum height=14mm, text width=29mm}]
+  \node[c, blk] (t) at (12.6,0) {میز آزمون\\همه آزمون‌های بازگشت};
+  \node[c, blkWind] (a) at (8.4,0) {\textbf{یک دستگاه}\\$14$ روز};
+  \node[c, blkWind] (b) at (4.2,0) {\textbf{سه دستگاه}\\$14$ روز};
+  \node[c, blkBESS] (d) at (0,0) {\textbf{شش دستگاه}};
+  \node[c, blkWarn, minimum width=72mm, text width=70mm, minimum height=10mm] (s) at (6.3,-2.2) {قطع بی‌توضیح: توقف، برگشت به نسخه پیشین، یافتن علت};
+  \draw[flow] (t) -- (a); \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow, draw=cLoss] (a.south) -- (a.south |- s.north); \draw[flow, draw=cLoss] (b.south) -- (b.south |- s.north);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Chapter 54 (rewrite 2026-12) - reactive power against active power
+% Numbers: companion/ch54/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0, xmax=112, ymin=0, ymax=54, width=122mm, height=80mm, xtick={0,20,...,100},
+      xlabel={توان اکتیو در نقطه اتصال، $\text{MW}$}, ylabel={توان راکتیو، $\text{Mvar}$}]
+    \addplot[sWind] table[x=p, y=banks, col sep=comma] {data/ch54-r-forms.csv};
+    \addplot[sBESS] table[x=p, y=none, col sep=comma] {data/ch54-r-forms.csv};
+    \draw[sInk] (axis cs:0,0) -- (axis cs:100,32.87);
+    \draw[sLoad] (axis cs:0,33) -- (axis cs:100,33);
+    \draw[sLoss] (axis cs:0,0) -- (axis cs:100,39.52);
+    \draw[dimline] (axis cs:20,6.57) -- (axis cs:20,33);
+    \node[note, anchor=west] at (axis cs:21,19) {پنج برابر};
+    \node[note, anchor=south west, text=cWind] at (axis cs:36,47.5) {توانایی راکتیو با دو بانک، روز داغ};
+    \node[note, anchor=south west, text=cBESS] at (axis cs:2,38) {بدون بانک، همان روز};
+    \node[note, anchor=north west, text=cLoad] at (axis cs:21,32.6) {سهم ثابت، $33\ \text{Mvar}$};
+    \node[note, anchor=north west] at (axis cs:60,18.5) {ضریب توان $0.95$};
+    \node[note, anchor=west, text=cLoss] at (axis cs:100.5,41) {$0.93$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

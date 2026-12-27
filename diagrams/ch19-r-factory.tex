@@ -1,0 +1,18 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{m/.style={minimum width=29mm, text width=27mm, minimum height=16mm}}
+  \node[blk, m] (a) at (10.5,0) {\textbf{ماده و الکترود}\\ضخامت، پاکی};
+  \node[blk, m] (b) at (7,0) {\textbf{مونتاژ سلول}\\ذره، هم‌ترازی};
+  \node[blk, m] (c) at (3.5,0) {\textbf{شکل‌دهی و پیرسازی}\\نشت، ظرفیت};
+  \node[blk, m] (d) at (0,0) {\textbf{درجه‌بندی}\\یکنواختی};
+  \node[blkBESS, m] (e) at (0,-2.5) {\textbf{ماژول}\\جوش، حس‌گر};
+  \node[blkBESS, m] (f) at (3.5,-2.5) {\textbf{رک}\\عایق، حفاظت};
+  \node[blkBESS, m] (g) at (7,-2.5) {\textbf{کانتینر}\\گرما، آشکارساز};
+  \node[blkLoad, m] (h) at (10.5,-2.5) {\textbf{آزمون پذیرش}\\ظرفیت، قطع};
+  \foreach \i/\j in {a/b,b/c,c/d,d/e,e/f,f/g,g/h} \draw[flow] (\i) -- (\j);
+  \node[note] at (3.5,-4.05) {شماره هر سلول، از مونتاژ سلول تا آخر، همراه آن می‌ماند};
+  \draw[dimline] (-1.4,-3.7) -- (8.4,-3.7);
+\end{tikzpicture}}
+\end{document}

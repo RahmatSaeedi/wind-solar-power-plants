@@ -1,0 +1,15 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/tables.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=66mm, xlabel={تأخیر (ماه)}, ylabel={میلیون واحد پول},
+      xmin=0, xmax=14, ymin=0, ymax=21, xtick={0,2,...,14}, ytick={0,5,...,20}]
+    \addplot[sLoss, domain=0:13] {1.5265*x};
+    \addplot[sWind, dash pattern=on 8pt off 2pt] coordinates {(0,0) (6.667,13.298) (13,13.298)};
+    \draw[cInkB, line width=0.6pt, dash pattern=on 2pt off 2pt] (axis cs:8.71,0) -- (axis cs:8.71,13.298);
+    \node[anchor=south east, text=cInk, font=\footnotesize] at (axis cs:11.2,17.4) {زیان مالک};
+    \node[anchor=north west, text=cInk, font=\footnotesize] at (axis cs:9.6,12.9) {خسارت دریافتی، سقف $13.3$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:8.8,2) {$8.7$ ماه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

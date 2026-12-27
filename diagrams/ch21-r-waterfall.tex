@@ -1,0 +1,16 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWind, text width=30mm] (r) at (13.2,0) {درآمد فروش};
+  \node[blk, text width=30mm] (o) at (9.2,0) {۱. هزینه بهره‌برداری، تعویض، مالیات};
+  \node[blkLoad, text width=30mm] (d) at (5.2,0) {۲. قسط وام ارشد};
+  \node[blk, text width=30mm] (s) at (1.2,0) {۳. پر کردن اندوخته‌ها};
+  \node[blkWarn, text width=30mm] (t) at (1.2,-2.6) {۴. آزمون نسبت پوشش};
+  \node[blkBESS, text width=30mm] (e) at (6.2,-2.6) {۵. سهام‌داران};
+  \node[blk, text width=30mm] (l) at (1.2,-5.0) {پول در حساب شرکت می‌ماند};
+  \draw[flow] (r) -- (o); \draw[flow] (o) -- (d); \draw[flow] (d) -- (s); \draw[flow] (s) -- (t);
+  \draw[flow] (t) -- node[above, note] {بیشتر از $1.10$} (e);
+  \draw[flow] (t) -- node[right, note] {کمتر از $1.10$} (l);
+\end{tikzpicture}}
+\end{document}

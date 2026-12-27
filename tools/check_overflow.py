@@ -63,6 +63,18 @@ def nearest_text(page, y: float) -> str:
     return best[:80]
 
 
+def below_page(page) -> list[tuple[float, str]]:
+    """Text lines printed past the bottom edge of the paper (invisible in print)."""
+    flags = pymupdf.TEXTFLAGS_DICT & ~pymupdf.TEXT_MEDIABOX_CLIP
+    found = []
+    for block in page.get_text("dict", flags=flags, clip=pymupdf.INFINITE_RECT())["blocks"]:
+        for line in block.get("lines", []):
+            text = "".join(s["text"] for s in line["spans"]).strip()
+            if text and line["bbox"][3] > page.rect.height + 1:
+                found.append((line["bbox"][3], text[:80]))
+    return found
+
+
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
@@ -83,6 +95,10 @@ def main() -> int:
             continue
         if not page.get_text().strip():                     # cover, blank page
             continue
+        for y, text in below_page(page):
+            print(f"page {number} (label {page.get_label() or number}), y={y:.0f}, "
+                  f"below the page bottom: {text}")
+            problems += 1
         pix = page.get_pixmap(dpi=DPI, colorspace=pymupdf.csGRAY)
         img = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width)
         ink = img < DARK

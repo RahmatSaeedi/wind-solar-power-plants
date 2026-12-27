@@ -1,0 +1,36 @@
+% Chapter 43 (rewrite 2026-12) - tap winding with nine leads and the reversing switch, lead 7 in two taps
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, fill=cPV!12] (0,0.4) rectangle (0+1.1,5.2);
+  \fill[cPV!60] (0,0.4) rectangle (0+1.1,4.6);
+  \foreach \i in {0,...,8}{
+    \draw[cInk, line width=0.7pt] (0+1.1,0.4+0.6*\i) -- (0+1.7,0.4+0.6*\i);
+    \fill[cInk] (0+1.7,0.4+0.6*\i) circle (1.3pt);
+    \node[note, text=cInk, anchor=west, font=\footnotesize] at (0+1.75,0.4+0.6*\i) {$\i$};}
+  \draw[cLoss, line width=1.1pt] (0+1.7,4.6) circle (1.5mm);
+  \draw[flow, draw=cLoss, line width=1.1pt] (0+3.3,4.6) -- (0+2.25,4.6);
+  \draw[cLoad, fill=cLoad!14] (0,-2.6) rectangle (0+1.1,-0.9);
+  \node[note, text=cInk, anchor=west] at (0+1.25,-1.75) {سیم‌پیچ اصلی\\$693$ دور};
+
+  \draw[cInkB, fill=cPV!12] (7.6,0.4) rectangle (7.6+1.1,5.2);
+  \fill[cPV!60] (7.6,4.6) rectangle (7.6+1.1,5.2);
+  \foreach \i in {0,...,8}{
+    \draw[cInk, line width=0.7pt] (7.6+1.1,0.4+0.6*\i) -- (7.6+1.7,0.4+0.6*\i);
+    \fill[cInk] (7.6+1.7,0.4+0.6*\i) circle (1.3pt);
+    \node[note, text=cInk, anchor=west, font=\footnotesize] at (7.6+1.75,0.4+0.6*\i) {$\i$};}
+  \draw[cLoss, line width=1.1pt] (7.6+1.7,4.6) circle (1.5mm);
+  \draw[flow, draw=cLoss, line width=1.1pt] (7.6+3.3,4.6) -- (7.6+2.25,4.6);
+  \draw[cLoad, fill=cLoad!14] (7.6,-2.6) rectangle (7.6+1.1,-0.9);
+  \node[note, text=cInk, anchor=west] at (7.6+1.25,-1.75) {سیم‌پیچ اصلی\\$693$ دور};
+
+  \draw[cInk, line width=1.1pt] (0.55,-0.9) -- (0.55,0.4);
+  \draw[cInk, line width=1.1pt] (8.15,-0.9) -- (8.15,-0.45) -- (7.1,-0.45) -- (7.1,5.5) -- (8.15,5.5) -- (8.15,5.2);
+  \node[note, text=cInk, anchor=south] at (3.4,4.75) {انتخاب‌گر};
+  \node[note, text=cInk, anchor=south] at (11.0,4.75) {انتخاب‌گر};
+  \node[font=\small\bfseries] at (1.6,6.2) {حالت جمع};
+  \node[font=\small\bfseries] at (9.2,6.2) {حالت معکوس};
+  \node[note, text=cInk] at (1.6,-3.2) {هفت پله \textbf{اضافه} می‌شود: تپ $+8.75\,\%$};
+  \node[note, text=cInk] at (9.4,-3.2) {یک پله \textbf{کم} می‌شود: تپ $-1.25\,\%$};
+\end{tikzpicture}}
+\end{document}

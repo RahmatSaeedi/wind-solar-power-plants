@@ -1,0 +1,39 @@
+% Chapter 44 (rewrite 2026-12) - one NPC leg, path of an outgoing current in the states P, O and N
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, wire/.style={draw=cInkB, line width=0.6pt},
+    cur/.style={draw=cLoss, line width=2pt, ->},
+    dev/.style={draw=cInkB, fill=white, minimum width=9mm, minimum height=6mm, inner sep=1pt, font=\footnotesize},
+    on/.style={dev, draw=cLoss, fill=cLoss!18, line width=1pt}]
+  \begin{scope}[shift={(9.2,0)}]
+    \draw[bus] (-1.7,5.0) -- (0.7,5.0); \draw[bus] (-1.7,-0.2) -- (0.7,-0.2);
+    \draw[wire] (0,5.0) -- (0,-0.2) (-1.6,2.4) -- (-1.6,3.6) -- (0,3.6) (-1.6,2.4) -- (-1.6,1.2) -- (0,1.2) (0,2.4) -- (0.95,2.4);
+    \draw[cur] (0,5.0) -- (0,2.4) -- (0.95,2.4);
+    \node[on] at (0,4.3) {$T_1$}; \node[on] at (0,3.0) {$T_2$}; \node[dev] at (0,1.8) {$T_3$}; \node[dev] at (0,0.5) {$T_4$};
+    \node[dev] at (-0.85,3.6) {$D_5$}; \node[dev] at (-0.85,1.2) {$D_6$};
+    \node[font=\footnotesize, anchor=south] at (-1.5,5.05) {$P$}; \node[font=\footnotesize, anchor=north] at (-1.5,-0.25) {$N$};
+    \fill (-1.6,2.4) circle (1.6pt); \node[font=\footnotesize, anchor=east] at (-1.68,2.4) {$O$};
+    \node[note, text=cInk, text width=40mm] at (-0.3,-1.2) {خروجی به قطب مثبت\\گرما در $T_1$ و $T_2$};
+  \end{scope}
+  \begin{scope}[shift={(4.6,0)}]
+    \draw[bus] (-1.7,5.0) -- (0.7,5.0); \draw[bus] (-1.7,-0.2) -- (0.7,-0.2);
+    \draw[wire] (0,5.0) -- (0,-0.2) (-1.6,2.4) -- (-1.6,3.6) -- (0,3.6) (-1.6,2.4) -- (-1.6,1.2) -- (0,1.2) (0,2.4) -- (0.95,2.4);
+    \draw[cur] (-1.6,2.4) -- (-1.6,3.6) -- (0,3.6) -- (0,2.4) -- (0.95,2.4);
+    \node[dev] at (0,4.3) {$T_1$}; \node[on] at (0,3.0) {$T_2$}; \node[dev] at (0,1.8) {$T_3$}; \node[dev] at (0,0.5) {$T_4$};
+    \node[on] at (-0.85,3.6) {$D_5$}; \node[dev] at (-0.85,1.2) {$D_6$};
+    \node[font=\footnotesize, anchor=south] at (-1.5,5.05) {$P$}; \node[font=\footnotesize, anchor=north] at (-1.5,-0.25) {$N$};
+    \fill (-1.6,2.4) circle (1.6pt); \node[font=\footnotesize, anchor=east] at (-1.68,2.4) {$O$};
+    \node[note, text=cInk, text width=40mm] at (-0.3,-1.2) {خروجی به نقطه میانی\\گرما در $D_5$ و $T_2$};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \draw[bus] (-1.7,5.0) -- (0.7,5.0); \draw[bus] (-1.7,-0.2) -- (0.7,-0.2);
+    \draw[wire] (0,5.0) -- (0,-0.2) (-1.6,2.4) -- (-1.6,3.6) -- (0,3.6) (-1.6,2.4) -- (-1.6,1.2) -- (0,1.2) (0,2.4) -- (0.95,2.4);
+    \draw[cur] (0,-0.2) -- (0,2.4) -- (0.95,2.4);
+    \node[dev] at (0,4.3) {$T_1$}; \node[dev] at (0,3.0) {$T_2$}; \node[on] at (0,1.8) {$D_3$}; \node[on] at (0,0.5) {$D_4$};
+    \node[dev] at (-0.85,3.6) {$D_5$}; \node[dev] at (-0.85,1.2) {$D_6$};
+    \node[font=\footnotesize, anchor=south] at (-1.5,5.05) {$P$}; \node[font=\footnotesize, anchor=north] at (-1.5,-0.25) {$N$};
+    \fill (-1.6,2.4) circle (1.6pt); \node[font=\footnotesize, anchor=east] at (-1.68,2.4) {$O$};
+    \node[note, text=cInk, text width=40mm] at (-0.3,-1.2) {خروجی به قطب منفی\\گرما در $D_3$ و $D_4$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

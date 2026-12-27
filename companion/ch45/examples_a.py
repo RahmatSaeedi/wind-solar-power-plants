@@ -1,5 +1,4 @@
-"""Chapter 45, lesson A: cell and pack architecture - electrode balance and
-what a local coating error does to it, energy and mass from cell to
+"""Chapter 45, lesson A: cell and pack architecture - energy and mass from cell to
 system, voltage windows of module, rack and container against the BMS
 limits and the PCS, and the interfaces from cell to plant.
 
@@ -13,37 +12,7 @@ from companion.ch45 import sources as src
 from companion.ch45.common import csv, emit
 from plantp import cellmfg as cf
 
-C, B, D = src.CELL, src.BUILD, src.DESIGN
-
-
-# ------------------------------------------------ electrode balance
-def balance() -> dict:
-    pos = cf.areal_capacity(D["pos_loading"], D["pos_active"], D["pos_spec"])
-    neg = cf.areal_capacity(D["neg_loading"], D["neg_active"], D["neg_spec"])
-    npr = cf.np_ratio(neg, pos)
-    area = C["q_ah"] * 1000 / (pos * D["first_eff"])
-    cases = {"as designed": (1.00, 1.00), "positive +3 %": (1.03, 1.00),
-             "negative -3 %": (1.00, 0.97), "both, at one spot": (1.03, 0.97)}
-    lines = ["electrode balance of the 314 Ah LFP cell (teaching design values)",
-             f"  positive {D['pos_loading']} mg/cm2 x {D['pos_active']} x "
-             f"{D['pos_spec']:.0f} mAh/g = {pos:.2f} mAh/cm2",
-             f"  negative {D['neg_loading']} mg/cm2 x {D['neg_active']} x "
-             f"{D['neg_spec']:.0f} mAh/g = {neg:.2f} mAh/cm2",
-             f"  facing area for {C['q_ah']:.0f} Ah after a first-cycle share of "
-             f"{D['first_eff']:.0%}: {area / 1e4:.2f} m2",
-             "  coating error              N/P     margin"]
-    out = {}
-    for name, (fp, fn) in cases.items():
-        r = cf.np_ratio(neg * fn, pos * fp)
-        out[name] = r
-        lines.append(f"  {name:26s} {r:5.3f}   {r - 1:+6.1%}")
-    lines += ["  the negative must hold more than the positive can give, or",
-              "  lithium plates on it while charging; a few per cent of",
-              "  coating weight at one spot uses up the margin - which is",
-              "  why the coating weight is a controlled characteristic",
-              "  (lesson B), not a nominal value"]
-    emit("a_balance", lines)
-    return dict(pos=pos, neg=neg, np=npr, area=area, worst=out["both, at one spot"])
+C, B = src.CELL, src.BUILD
 
 
 # ------------------------------------------------ energy and mass by level
@@ -124,7 +93,6 @@ def interfaces() -> int:
 
 
 if __name__ == "__main__":
-    balance()
     levels()
     windows()
     interfaces()

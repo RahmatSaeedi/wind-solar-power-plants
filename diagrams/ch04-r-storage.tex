@@ -1,0 +1,15 @@
+% Chapter 4 (rewrite) - mass that stores 40 MWh
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=46mm, xmode=log, xlabel={جرم لازم برای $40\,\text{MWh}$ (تن)},
+      xmin=100, xmax=1000000, ymin=0.4, ymax=3.6, ytick={1,2,3}, yticklabels={سلول باتری, آب در بلندی $100\,\text{m}$, پره‌های چرخان},
+      yticklabel style={text=cInk}, ymajorgrids=true, xtick={100,1000,10000,100000,1000000}, axis y line*=left]
+    \addplot[only marks, mark=*, mark size=3pt, color=cBESS] coordinates {(220,1)};
+    \addplot[only marks, mark=*, mark size=3pt, color=cWind] coordinates {(146800,2) (223600,3)};
+    \node[text=cInk, anchor=west, font=\footnotesize, xshift=2mm] at (axis cs:220,1) {حدود $220$};
+    \node[text=cInk, anchor=east, font=\footnotesize, xshift=-2mm] at (axis cs:146800,2) {حدود $147{,}000$};
+    \node[text=cInk, anchor=east, font=\footnotesize, xshift=-2mm] at (axis cs:223600,3) {حدود $224{,}000$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

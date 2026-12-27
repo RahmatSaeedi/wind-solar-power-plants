@@ -1,0 +1,14 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=64mm, xlabel={سطح پیشنهاد (\%)}, ylabel={درآمد چهار ماه (هزار واحد)}, xmin=5, xmax=92, ymin=3000, ymax=4600, restrict x to domain=0:91,
+      xtick={10,20,...,90}, ytick={3000,3400,3800,4200,4600}]
+    \addplot[sInk, mark=*, mark size=1.3pt] table[col sep=comma, x=tau, y=rev] {data/ch15r-offer.csv};
+    \draw[sLimit] (axis cs:33.3,3000) -- (axis cs:33.3,4450);
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:33.3,4455) {نظریه: یک‌سوم};
+    \node[text=cInk, anchor=south west, font=\footnotesize] at (axis cs:52,4350) {سطح ۵۰: $4342$};
+    \node[text=cInk, anchor=north east, font=\footnotesize] at (axis cs:89,3340) {سطح ۹۰: $3321$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

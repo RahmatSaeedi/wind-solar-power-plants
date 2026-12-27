@@ -1,0 +1,36 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{p/.style={blkPV, minimum width=27mm, minimum height=13mm, text width=25mm},
+           s/.style={blk, minimum width=27mm, minimum height=13mm, text width=25mm},
+           loss/.style={note, text=cLoss, font=\small}}
+  \node[p] (arr) at (0,0) {آرایه و جعبه‌های تجمیع};
+  \node[p] (dcin) at (3.5,0) {ورودی DC: کلید، فیوز، برقگیر};
+  \node[p] (link) at (7.0,0) {پیوند DC: خازن‌های فیلمی};
+  \node[p] (br) at (10.5,0) {چهار پشته NPC};
+  \node[p] (lcl) at (10.5,-2.7) {صافی LCL و میرایی};
+  \node[p] (ac) at (7.0,-2.7) {کلید AC، کنتاکتور};
+  \node[blkLoad, minimum width=27mm, minimum height=13mm, text width=25mm] (tr) at (3.5,-2.7) {ترانسفورماتور $0.6/33\ \text{kV}$};
+  \foreach \a/\b in {arr/dcin, dcin/link, link/br, br/lcl, lcl/ac, ac/tr} \draw[flow] (\a) -- (\b);
+  \node[note, anchor=south, font=\small] at (arr.north) {$933$ تا $1300\ \text{V}$};
+  \node[loss, anchor=south] at (link.north) {$0.2\ \text{kW}$};
+  \node[loss, anchor=south] at (br.north) {$49.6\ \text{kW}$};
+  \node[loss, anchor=south east, xshift=-1mm] at (lcl.north) {$22.9\ \text{kW}$};
+  \node[loss, anchor=south] at (ac.north) {$4.4\ \text{kW}$};
+  \node[note, anchor=south, font=\small] at (tr.north) {$600\ \text{V}$، $5.5\ \text{MVA}$};
+  \node[s] (imd) at (0,-2.7) {پایشگر عایق};
+  \node[s] (sen) at (3.5,-5.6) {حس‌گرهای جریان، ولتاژ، دما};
+  \node[s] (ctl) at (7.0,-5.6) {برد کنترل و میان‌افزار};
+  \node[s] (gd) at (10.5,-5.6) {درایورهای گیت};
+  \node[s] (com) at (7.0,-7.7) {ارتباط با کنترل‌گر نیروگاه};
+  \node[s] (cool) at (0,-5.6) {خنک‌کاری مایع، فن‌ها};
+  \draw[flowinfo] (imd.north) -- ++(0,0.65) -| (dcin.south);
+  \draw[flowinfo] (imd.south) -- ++(0,-0.7) -| (ctl.north);
+  \draw[flowinfo] (sen) -- (ctl); \draw[flowinfo] (ctl) -- (gd); \draw[flowinfo] (ctl) -- (com);
+  \draw[flowinfo] (gd.east) -- ++(0.45,0) |- (br.east);
+  \node[loss, anchor=north] at (cool.south) {$5.5\ \text{kW}$};
+  \node[loss, anchor=north east] at (ctl.south) {$1.2\ \text{kW}$};
+  \node[note, text=cInk, text width=45mm, font=\small] at (1.75,-7.7) {جمع تلفات در $5.5\ \text{MVA}$: حدود $84\ \text{kW}$};
+\end{tikzpicture}}
+\end{document}

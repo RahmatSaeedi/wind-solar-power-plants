@@ -1,0 +1,26 @@
+% Chapter 45 (rewrite 2026-12) - the hottest cell has no sensor; the margins add up (lessons.py, sensors)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=62mm, xmin=0, xmax=5, ymin=48, ymax=64, ytick={50,55,60}, xtick=\empty, ymajorgrids=false,
+      ylabel={دما، $^\circ\text{C}$}]
+    \fill[cBESS!45] (axis cs:0.7,48) rectangle (axis cs:1.5,50);
+    \fill[cPV!40] (axis cs:0.7,50) rectangle (axis cs:1.5,52);
+    \fill[cWind!35] (axis cs:0.7,52) rectangle (axis cs:1.5,53);
+    \fill[cLoad!35] (axis cs:0.7,53) rectangle (axis cs:1.5,54.6);
+    \fill[cBESS!45] (axis cs:3.0,48) rectangle (axis cs:3.8,58);
+    \fill[cPV!40] (axis cs:3.0,58) rectangle (axis cs:3.8,60);
+    \fill[cWind!35] (axis cs:3.0,60) rectangle (axis cs:3.8,61);
+    \fill[cLoad!35] (axis cs:3.0,61) rectangle (axis cs:3.8,62.6);
+    \draw[draw=cLoss, line width=1.1pt, dash pattern=on 3pt off 2pt] (axis cs:0,55) -- (axis cs:5,55);
+    \node[note, text=cInk, anchor=south east] at (axis cs:2.95,55.1) {حد سلول برای شارژ};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.55,49) {تنظیم \babelsublr{50}};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.85,53) {تنظیم \babelsublr{58}};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.85,59) {خطای حس‌گر};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.85,60.5) {گرم شدن در زمان واکنش};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.85,61.9) {سلول بدون حس‌گر};
+    \node[note, text=cInk, anchor=north] at (axis cs:1.1,47.9) {تنظیم پروژه};
+    \node[note, text=cInk, anchor=north] at (axis cs:3.4,47.9) {رک \babelsublr{C6-R11}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

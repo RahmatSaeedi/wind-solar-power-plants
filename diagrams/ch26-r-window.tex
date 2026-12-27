@@ -1,0 +1,13 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=126mm, height=52mm, xmode=log, xmin=250, xmax=9000, ymin=0, ymax=4, ytick={1,2,3}, yticklabels={{کلید $\text{T1-Q1}$، به معادل $33\,\text{kV}$},کلید ورودی,فیدر}, xlabel={جریان در $33\,\text{kV}$ (A)}, xtick={300,500,1000,2000,5000}, xticklabels={$300$,$500$,$1000$,$2000$,$5000$}, ymajorgrids=false]
+    \draw[line width=6pt, cWind!35] (axis cs:486,3) -- (axis cs:2730,3); \draw[line width=6pt, cWind!35] (axis cs:1392,2) -- (axis cs:1831,2); \draw[line width=6pt, cWind!35] (axis cs:1392,1) -- (axis cs:2114,1);
+    \addplot[only marks, mark=*, cInk, mark size=2.4pt] coordinates {(500,3) (1600,2) (1600,1)};
+    \addplot[only marks, mark=square*, cPV, mark size=2pt] coordinates {(405,3) (1160,2) (1160,1)};
+    \addplot[only marks, mark=triangle*, cLoss, mark size=3pt] coordinates {(4096,3) (2746,2) (3171,1)};
+    \node[note, text=cInk, anchor=south] at (axis cs:405,3.2) {بار}; \node[note, text=cInk, anchor=south] at (axis cs:560,3.2) {تنظیم}; \node[note, text=cInk, anchor=south] at (axis cs:4096,3.25) {کوچک‌ترین خطا}; \node[note, text=cInk, anchor=south] at (axis cs:1250,3.2) {پنجره};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=2.05cm, y=2.05cm, t/.style={circle, draw=cWind, fill=white, line width=0.9pt, inner sep=0pt, minimum size=6.6mm, font=\footnotesize}, p/.style={rectangle, draw=cPV, fill=white, minimum size=2.4mm, inner sep=0pt, line width=0.8pt}]
+  \coordinate (S) at (6.5,3.5);
+  \draw[sWind, line width=1.6pt] (S) -- (4.8,2.7) -- (3.6,2.7) -- (3.6,1.5);
+  \draw[sWind, line width=1.6pt] (3.6,3.3) -- (3.6,3.9) -- (4.8,3.9) -- (4.8,3.3) -- (S);
+  \draw[sWind, line width=1.6pt] (3.6,1.5) -- (3.28,1.62) -- (3.28,3.2) -- (3.6,3.3);
+  \draw[sLoss, line width=1.6pt] (S) -- (4.8,4.5) -- (4.8,5.7) -- (3.6,4.5);
+  \draw[sLoss, line width=1.6pt] (3.6,4.5) -- (3.6,3.98);
+  \draw[sLoss, line width=1.2pt] (3.6,3.98) -- (4.88,3.98) -- (4.88,3.37) -- (6.45,3.57);
+  \draw[sPV, line width=1.3pt] (S) -- (7.235,3.065) -- (7.235,2.385) -- (7.965,2.385) -- (7.965,3.065) -- (8.12,3.25) -- (S);
+  \foreach \n/\x/\y in {1/3.6/1.5, 2/3.6/2.1, 3/3.6/2.7, 4/3.6/3.3, 5/3.6/3.9, 6/3.6/4.5, 7/4.8/2.7, 8/4.8/3.3, 9/4.8/3.9, 10/4.8/4.5, 11/4.8/5.1, 12/4.8/5.7}
+    \node[t] at (\x,\y) {$\n$};
+  \foreach \k in {0,...,4} { \node[p] at (7.235,3.065-0.17*\k) {}; \node[p] at (7.965,3.065-0.17*\k) {}; }
+  \node[blk, minimum width=12mm, minimum height=8mm] at (6.5,3.5) {پست};
+  \node[note, text=cInk, anchor=east] at (3.2,2.4) {ترانشه تازه\\$1.8\,\text{km}$};
+  \node[note, text=cInk, anchor=east] at (3.38,4.2) {ترانشه تازه\\$0.6\,\text{km}$};
+  \node[note, text=cInk, anchor=west] at (4.9,2.45) {حلقه یک: $10.2\,\text{km}$};
+  \node[note, text=cInk, anchor=west] at (5.5,4.45) {حلقه دو: $9.0\,\text{km}$};
+  \node[note, text=cInk, anchor=north] at (7.6,1.98) {حلقه خورشیدی: $4.8\,\text{km}$};
+  \draw[cMuted, line width=2pt] (7.6,2.2) -- (7.6,3.75); \node[note, text=cInk, anchor=south] at (7.6,3.75) {راه روستا};
+  \node[note, text=cInk, anchor=north] at (7.6,2.25) {ترانشه تازه $0.73\,\text{km}$};
+  \draw[dimline] (6.6,1.55) -- (7.6,1.55); \node[note, anchor=north] at (7.1,1.5) {$1\,\text{km}$};
+\end{tikzpicture}}
+\end{document}

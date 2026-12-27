@@ -1,0 +1,14 @@
+% Chapter 44 (rewrite 2026-12) - how long the bench must run
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=118mm, height=66mm, xmin=0, xmax=60, ymin=0, ymax=8,
+    xlabel={دقیقه پس از بار کامل}, ylabel={فاصله از میانه همتایان (چند پراکندگی مقاوم)}]
+  \addplot[sInk] table[x=min, y=z, col sep=comma] {data/ch44-r-run.csv};
+  \draw[sLimit] (axis cs:0,4) -- (axis cs:60,4);
+  \node[note, anchor=north east] at (axis cs:60,4) {مرز هشدار: $4$};
+  \draw[sLoss] (axis cs:3.5,0) -- (axis cs:3.5,4);
+  \node[note, text=cInk, anchor=west] at (axis cs:4.2,1.2) {پس از $3.5$ دقیقه از مرز بیشتر می‌شود};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

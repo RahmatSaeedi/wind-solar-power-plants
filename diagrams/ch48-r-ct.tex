@@ -1,0 +1,18 @@
+% Chapter 48 (rewrite 2026-12) - power per phase seen by the meter with sound and reversed current transformer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1cm, y=0.045cm]
+  \foreach \o/\ttl/\sgn/\col/\sum in {6.6/{هر سه درست}/1/cWind/100,0/{فاز سوم وارونه}/-1/cLoss/{33.3}} {
+    \begin{scope}[shift={(\o,0)}]
+      \draw[cRule] (-0.2,0) -- (4.9,0);
+      \foreach \k in {0,1} {
+        \draw[draw=cWind, fill=cWind!25] (0.3+1.1*\k,0) rectangle ++(0.75,33.3);}
+      \draw[draw=\col, fill=\col!25] (2.5,0) rectangle ++(0.75,33.3*\sgn);
+      \draw[draw=cInk, fill=cFill] (3.8,0) rectangle ++(0.8,\sum);
+      \node[note, text=cInk] at (4.2,\sum+7) {$\sum$};
+      \node[note] at (0.67,41) {$a$}; \node[note] at (1.77,41) {$b$};
+      \node[note] at (2.87,33.3*\sgn+8*\sgn) {$c$};
+      \node[text=cInk] at (2.3,-60) {\ttl: \babelsublr{\sum\ MW}};
+    \end{scope}}
+\end{tikzpicture}}
+\end{document}

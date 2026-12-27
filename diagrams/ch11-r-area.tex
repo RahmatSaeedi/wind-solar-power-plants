@@ -1,0 +1,16 @@
+% Chapter 11 - share of the disc that well-shaped blades must cover, against tip-speed ratio
+% (Schmitz blades, C_L 0.88). Data: ch11-r-area.csv (companion/ch11/lessons.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=64mm, xmin=0, xmax=12, ymin=0, ymax=105,
+      xlabel={نسبت سرعت نوک $\lambda$}, ylabel={سطح لازم پره‌ها، درصد سطح جاروب},
+      xtick={0,2,...,12}, ytick={0,20,...,100}]
+    \addplot[sWind, line width=1.4pt] table[x=tsr, y=share, col sep=comma] {data/ch11-r-area.csv};
+    \fill[cInk] (axis cs:1,99.4) circle (2.2pt) (axis cs:4,20.5) circle (2.2pt) (axis cs:8,7.1) circle (2.2pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:1.3,96) {چرخ بادی کند، پر از پره};
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.1,22) {۲۱ درصد};
+    \node[note, text=cInk, anchor=south] at (axis cs:8.6,10) {توربین امروزی، ۷ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

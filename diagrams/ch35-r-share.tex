@@ -1,0 +1,16 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, b/.style={blk, minimum width=17mm, minimum height=10mm}, t/.style={circle, draw=cWind, fill=white, line width=0.9pt, minimum size=8mm}]
+  \foreach \o/\ttl in {0/دو ورودی جدا, -8/صد متر ترانشه مشترک} {
+    \node[b] (s\o) at (\o,0) {پست}; \node[t] (t\o) at (\o-5,0) {T1}; \node[note, text=cInk, font=\small\bfseries] at (\o-2.4,2.1) {\ttl}; }
+  \draw[sWind, line width=1.4pt] (s0.north) |- (-2.5,1.3) -| (t0.north);
+  \draw[sPV, line width=1.4pt] (s0.south) |- (-2.5,-1.3) -| (t0.south);
+  \draw[cLoss, line width=5pt, opacity=0.25] (s-8.west) -- (-10.2,0);
+  \draw[sWind, line width=1.4pt] ([yshift=0.8mm]s-8.west) -- (-10.2,0.08) |- (-11.4,1.3) -| (t-8.north);
+  \draw[sPV, line width=1.4pt] ([yshift=-0.8mm]s-8.west) -- (-10.2,-0.08) |- (-11.4,-1.3) -| (t-8.south);
+  \node[note, text=cInk] at (-9.6,0.65) {$100\,\text{m}$};
+  \node[note, text=cInk] at (-2.4,0) {سهم راه: $16\,\text{s}$ در سال};
+  \node[note, text=cInk] at (-11.6,-0.05) {سهم راه:\\$103\,\text{s}$ در سال};
+\end{tikzpicture}}
+\end{document}

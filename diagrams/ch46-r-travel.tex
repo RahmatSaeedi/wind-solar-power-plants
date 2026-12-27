@@ -1,0 +1,15 @@
+% Chapter 46 (rewrite 2026-12) - travel curves of a healthy and a slow breaker
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=70mm, xmin=0, xmax=68, ymin=0, ymax=27, xtick={0,10,...,60}, xlabel={زمان پس از فرمان (\babelsublr{ms})}, ylabel={جابه‌جایی تماس (\babelsublr{mm})}]
+  \draw[sLimit] (axis cs:0,10) -- (axis cs:57,10); \draw[sLimit] (axis cs:0,20) -- (axis cs:57,20);
+  \addplot[sWind] table[x=t, y=good, col sep=comma] {data/ch46-r-travel.csv};
+  \addplot[sPV] table[x=t, y=slow, col sep=comma] {data/ch46-r-travel.csv};
+  \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(30,10) (40,20) (33.3,10) (46.7,20)};
+  \node[note, text=cInk, anchor=south east] at (axis cs:42,23.5) {سالم}; \node[note, text=cInk, anchor=west] at (axis cs:50.5,22.4) {\babelsublr{WS2}، کند};
+  \node[note, anchor=west] at (axis cs:57.3,10) {جدا شدن}; \node[note, anchor=west] at (axis cs:57.3,20) {فاصله ایمن};
+  \node[note, anchor=south west] at (axis cs:1,0.4) {رها شدن مکانیزم};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

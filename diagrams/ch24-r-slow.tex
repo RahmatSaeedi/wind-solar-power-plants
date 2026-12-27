@@ -1,0 +1,14 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=60mm, xmode=log, xlabel={ساعت پس از زیاد شدن جریان}, ylabel={درصد گرم شدن نهایی}, xmin=0.1, xmax=10000, ymin=0, ymax=108,
+      xtick={0.1,1,10,100,1000,10000}, xticklabels={$0.1$,$1$,$10$,$100$,$1000$,$10000$}]
+    \addplot[sWind] table[x=h, y=cable, col sep=comma] {data/ch24-r-slow.csv};
+    \addplot[sPV] table[x=h, y=soil, col sep=comma] {data/ch24-r-slow.csv};
+    \node[note, text=cInk, anchor=south east] at (axis cs:1.6,68) {خود کابل}; \node[note, text=cInk, anchor=north west] at (axis cs:60,60) {خاک دور آن};
+    \draw[cRule] (axis cs:24,0) -- (axis cs:24,100); \node[note, anchor=south] at (axis cs:24,100) {یک روز};
+    \draw[cRule] (axis cs:720,0) -- (axis cs:720,100); \node[note, anchor=south] at (axis cs:720,100) {یک ماه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

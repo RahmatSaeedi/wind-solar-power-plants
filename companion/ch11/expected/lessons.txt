@@ -1,0 +1,318 @@
+A1 blade area / disc 4.99 %; P_wind(10) 9.33 MW, Betz 5.53 MW; thrust at a=1/3 829 kN
+A1 P_wind(5) 1.166 MW
+A1 P_wind(7.1) 3.339 MW
+A1 P_wind(8) 4.777 MW
+A1 P_wind(20) 74.644 MW
+A1 ring 45 m: W/v 4.89, squared 23.9, sigma 0.0424, C_L 0.884 -> C_T 0.888
+A1 blade passes every 1.96 s at 10.2 rpm; air moves 13.1 m
+A1 blades standing, C 1.3: C_T 0.065
+A1 needed blade area at tsr 1: 99.4 %
+A1 needed blade area at tsr 2: 50.6 %
+A1 needed blade area at tsr 4: 20.5 %
+A1 needed blade area at tsr 6: 11.2 %
+A1 needed blade area at tsr 8: 7.1 %
+A1 needed blade area at tsr 10: 4.9 %
+A2 alpha 0: CL 0.220 CD 0.0050 L/D 44
+A2 alpha 4: CL 0.660 CD 0.0063 L/D 105
+A2 alpha 6: CL 0.880 CD 0.0079 L/D 111
+A2 alpha 8: CL 1.096 CD 0.0104 L/D 106
+A2 alpha 10: CL 1.256 CD 0.0174 L/D 72
+A2 alpha 12: CL 0.973 CD 0.0615 L/D 16
+A2 alpha 14: CL 0.553 CD 0.1295 L/D 4
+A2 alpha 16: CL 0.537 CD 0.1712 L/D 3
+A2 ring: drive 0.1127 (lift 0.1206, drag 0.0079), axial 0.877, axial/drive 7.8
+A2 per metre at 10 m/s: W 48.9 m/s, axial 4.42 kN/m, driving 0.569 kN/m
+A4 F(45 m) 1.000, phi 7.85
+A4 F(60 m) 0.983, phi 5.92
+A4 F(65 m) 0.943, phi 5.47
+A4 F(70 m) 0.807, phi 5.09
+A4 F(72 m) 0.678, phi 4.95
+A4 F(73 m) 0.577, phi 4.88
+A4 F(74 m) 0.425, phi 4.81
+A6 tsr 8.0: Betz 0.5926 Glauert 0.5820 no drag no tip 0.5655 no tip 0.5200 no drag 0.5258 full 0.4819 CT 0.8159
+A6 tsr 8.5: Betz 0.5926 Glauert 0.5830 no drag no tip 0.5685 no tip 0.5202 no drag 0.5316 full 0.4847 CT 0.8523
+A4 outer tenth: torque share 13.5 %, without tip loss 18.7 %
+A5 r 10: phi1 43.15 phi 28.77 twist 22.77 chord 11.75
+A5 r 15: phi1 32.01 phi 21.34 twist 15.34 chord 9.79
+A5 r 20: phi1 25.11 phi 16.74 twist 10.74 chord 8.07
+A5 r 30: phi1 17.35 phi 11.57 twist 5.57 chord 5.80
+A5 r 45: phi1 11.77 phi 7.85 twist 1.85 chord 4.01
+A5 r 60: phi1 8.88 phi 5.92 twist -0.08 chord 3.05
+A5 r 70: phi1 7.63 phi 5.09 twist -0.91 chord 2.62
+A5 chord cap 4.8 m binds inside r 37.8 m
+A5 tsr 8.0: alpha > 12 deg inside r 15.2 m = 20 % R; torque share 0.9 %; area share 4.1 %; alpha at 5 m 21, 10 m 18
+A5 tsr 8.0: outer half torque share 77 %
+A5 tsr 8.5: alpha > 12 deg inside r 11.6 m = 15 % R; torque share 0.5 %; area share 2.4 %; alpha at 5 m 20, 10 m 16
+A5 tsr 8.5: outer half torque share 76 %
+A6 pitch 0: Cp max 0.485 at 8.50
+A6 pitch 2: Cp max 0.480 at 9.00
+A6 pitch 5: Cp max 0.383 at 8.00
+A6 pitch 10: Cp max 0.216 at 5.25
+A6 tsr 4.0: Cp 0.0098 CT 0.192 cut 98.0 % annuli a>0.4 1 of 40
+A6 tsr 6.0: Cp 0.3576 CT 0.577 cut 26.2 % annuli a>0.4 1 of 40
+A6 tsr 7.0: Cp 0.4544 CT 0.726 cut 6.3 % annuli a>0.4 2 of 40
+A6 tsr 8.0: Cp 0.4819 CT 0.816 cut 0.6 % annuli a>0.4 3 of 40
+A6 tsr 8.5: Cp 0.4847 CT 0.852 cut -0.0 % annuli a>0.4 4 of 40
+A6 tsr 10.0: Cp 0.4599 CT 0.937 cut 5.1 % annuli a>0.4 19 of 40
+A6 tsr 12.0: Cp 0.3970 CT 1.033 cut 18.1 % annuli a>0.4 22 of 40
+A7 Glauert 0.5: 0.2894
+A7 Glauert 1: 0.4155
+A7 Glauert 2: 0.5112
+A7 Glauert 4: 0.5615
+A7 Glauert 8: 0.5820
+A7 Glauert 8.5: 0.5830
+B1 site v 3: P 84 kW rpm 5.00 tsr 13.09 pitch 0.0 Cp 0.353 CT 1.083 thrust 91 kN torque 0.17 MNm
+B1 site v 4: P 261 kW rpm 5.00 tsr 9.82 pitch 0.0 Cp 0.465 CT 0.928 thrust 138 kN torque 0.53 MNm
+B1 site v 5: P 531 kW rpm 5.41 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 199 kN torque 1.00 MNm
+B1 site v 6: P 918 kW rpm 6.49 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 286 kN torque 1.44 MNm
+B1 site v 7: P 1458 kW rpm 7.58 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 390 kN torque 1.96 MNm
+B1 site v 8: P 2177 kW rpm 8.66 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 509 kN torque 2.55 MNm
+B1 site v 9: P 3099 kW rpm 9.74 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 644 kN torque 3.23 MNm
+B1 site v 10: P 4252 kW rpm 10.82 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 795 kN torque 3.99 MNm
+B1 site v 10.5: P 4922 kW rpm 11.36 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 877 kN torque 4.40 MNm
+B1 site v 11: P 5000 kW rpm 11.50 tsr 8.21 pitch 3.8 Cp 0.428 CT 0.591 thrust 667 kN torque 4.42 MNm
+B1 site v 12: P 5000 kW rpm 11.50 tsr 7.53 pitch 6.3 Cp 0.330 CT 0.415 thrust 557 kN torque 4.42 MNm
+B1 site v 15: P 5000 kW rpm 11.50 tsr 6.02 pitch 11.0 Cp 0.169 CT 0.199 thrust 417 kN torque 4.42 MNm
+B1 site v 20: P 5000 kW rpm 11.50 tsr 4.52 pitch 16.7 Cp 0.071 CT 0.086 thrust 320 kN torque 4.42 MNm
+B1 site v 25: P 5000 kW rpm 11.50 tsr 3.61 pitch 21.5 Cp 0.036 CT 0.047 thrust 274 kN torque 4.42 MNm
+B1 site peak thrust 886 kN at 10.56 m/s, pitch 0.0, 11.42 rpm
+B1 site rated wind (steady) 10.56 m/s; speed limit reached at 10.63 m/s, min speed below 4.62 m/s
+B1 ref v 3: P 97 kW rpm 5.00 tsr 13.09 pitch 0.0 Cp 0.353 CT 1.083 thrust 106 kN torque 0.20 MNm
+B1 ref v 4: P 302 kW rpm 5.00 tsr 9.82 pitch 0.0 Cp 0.465 CT 0.928 thrust 161 kN torque 0.61 MNm
+B1 ref v 5: P 617 kW rpm 5.41 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 231 kN torque 1.16 MNm
+B1 ref v 6: P 1065 kW rpm 6.49 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 332 kN torque 1.67 MNm
+B1 ref v 7: P 1692 kW rpm 7.58 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 452 kN torque 2.27 MNm
+B1 ref v 8: P 2525 kW rpm 8.66 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 590 kN torque 2.96 MNm
+B1 ref v 9: P 3595 kW rpm 9.74 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 747 kN torque 3.75 MNm
+B1 ref v 10: P 4932 kW rpm 10.82 tsr 8.50 pitch 0.0 Cp 0.485 CT 0.852 thrust 923 kN torque 4.63 MNm
+B1 ref v 10.5: P 5000 kW rpm 11.36 tsr 8.50 pitch 4.0 Cp 0.425 CT 0.585 thrust 698 kN torque 4.47 MNm
+B1 ref v 11: P 5000 kW rpm 11.50 tsr 8.21 pitch 5.3 Cp 0.369 CT 0.481 thrust 630 kN torque 4.42 MNm
+B1 ref v 12: P 5000 kW rpm 11.50 tsr 7.53 pitch 7.3 Cp 0.284 CT 0.350 thrust 546 kN torque 4.42 MNm
+B1 ref v 15: P 5000 kW rpm 11.50 tsr 6.02 pitch 11.6 Cp 0.146 CT 0.172 thrust 419 kN torque 4.42 MNm
+B1 ref v 20: P 5000 kW rpm 11.50 tsr 4.52 pitch 17.1 Cp 0.061 CT 0.075 thrust 326 kN torque 4.42 MNm
+B1 ref v 25: P 5000 kW rpm 11.50 tsr 3.61 pitch 21.8 Cp 0.031 CT 0.042 thrust 282 kN torque 4.42 MNm
+B1 ref peak thrust 931 kN at 10.05 m/s, pitch 0.0, 10.87 rpm
+B1 ref rated wind (steady) 10.05 m/s; speed limit reached at 10.63 m/s, min speed below 4.62 m/s
+B2 k site 3107 ref 3604 kN m s2
+B2 v 7: omega 0.793 rad/s 7.58 rpm torque 1.956
+B2 v 8: omega 0.907 rad/s 8.66 rpm torque 2.554
+B2 v 9: omega 1.020 rad/s 9.74 rpm torque 3.233
+B2 v 10: omega 1.133 rad/s 10.82 rpm torque 3.991
+B2 wind jumps 8 -> 10 at 8.66 rpm: aero 4.532 gen 2.554 MNm
+B2 k of 1.225 used at site: tsr 8.07, Cp 0.4826 (-0.45 %)
+B3 v 15 pitch 0: P 10.87 MW thrust 1233 kN alpha 60 m 9.0
+B3 v 15 pitch 5: P 10.22 MW thrust 939 kN alpha 60 m 5.1
+B3 v 15 pitch 8: P 8.05 MW thrust 690 kN alpha 60 m 2.7
+B3 v 15 pitch 10: P 6.07 MW thrust 508 kN alpha 60 m 1.1
+B3 v 15 pitch 12: P 3.83 MW thrust 323 kN alpha 60 m -0.5
+B3 wind power at 15 31.5, at 25 146 MW; 5 MW needs Cp 0.0365 at 25, 0.169 at 15
+B4 error 5: cos2 0.76 % cos3 1.14 %
+B4 error 8: cos2 1.94 % cos3 2.89 %
+B4 error 10: cos2 3.02 % cos3 4.49 %
+B4 error 20: cos2 11.70 % cos3 17.02 %
+B4 constant vane offset 5: energy -0.67 % = 112 MWh a turbine
+B4 constant vane offset 5, square of the cosine: 74 MWh a turbine
+B4 constant vane offset 8: energy -1.71 % = 286 MWh a turbine
+B4 constant vane offset 8, square of the cosine: 191 MWh a turbine
+B4 yaw state, 8 deg band: 1713 moves, 73 turns, net -1.7 turns, largest 2.1, untwists 0
+B5 J one blade 19.54e6, rotor 58.6e6, with generator 62.6e6; hub adds 0.10e6
+B5 radius of gyration 29.8 m; E rotor 42.5 MJ, with generator 45.4 MJ
+B5 loss of grid at rated: torque 4.42 MNm, dw/dt 0.0705 rad/s2, 10 % overspeed in 1.71 s
+B5 v 10.56 delay 0.3: peak 12.28 rpm (+6.8 %), below 20 % speed after 9.3 s, pitch then 72
+B5 v 10.56 delay 2.0: peak 13.27 rpm (+15.4 %), below 20 % speed after 11.0 s, pitch then 72
+B5 v 12.00 delay 0.3: peak 11.96 rpm (+4.0 %), below 20 % speed after 8.5 s, pitch then 72
+B5 v 12.00 delay 2.0: peak 12.96 rpm (+12.7 %), below 20 % speed after 10.3 s, pitch then 72
+B5 v 20.00 delay 0.3: peak 11.81 rpm (+2.7 %), below 20 % speed after 7.4 s, pitch then 73
+B5 v 20.00 delay 2.0: peak 12.57 rpm (+9.3 %), below 20 % speed after 9.1 s, pitch then 73
+B5 brake: steel disc 300 kg, 500 J/kgK: rise 303 K
+B6 J: 7.58 -> 9.74 rpm, 63 % after 7.4 s, tau 6.54 s, 3k omega: 6.59 s; stored 12.9 MJ; P after 0.5 s 1535, final 3099 kW
+B6 seven seconds after the step: speed 62 %, power 55 % of the way
+B6 rate of rise just after: 0.279 rpm/s
+B6 first draft J: 7.58 -> 9.74 rpm, 63 % after 4.2 s, tau 3.76 s, 3k omega: 3.79 s; stored 7.4 MJ; P after 0.5 s 1593, final 3099 kW
+B6 tracking mean 6.0 TI 0.1 J x 1.0: loss 0.97 %
+B6 tracking mean 6.0 TI 0.1 J x 0.25: loss 0.41 %
+B6 tracking mean 7.0 TI 0.1 J x 1.0: loss 0.90 %
+B6 tracking mean 7.0 TI 0.1 J x 0.25: loss 0.37 %
+B6 tracking mean 7.0 TI 0.16 J x 1.0: loss 2.14 %
+B6 tracking mean 7.0 TI 0.16 J x 0.25: loss 0.81 %
+B7 v 12: pitch 6.3 dT/dpitch -590 kNm/deg D 4.4 MNms Kp 1.43 s Ki 0.667
+B7 v 14: pitch 9.6 dT/dpitch -859 kNm/deg D 7.0 MNms Kp 0.93 s Ki 0.458
+B7 v 16: pitch 12.2 dT/dpitch -1135 kNm/deg D 10.4 MNms Kp 0.65 s Ki 0.347
+B7 v 18: pitch 14.6 dT/dpitch -1317 kNm/deg D 15.6 MNms Kp 0.49 s Ki 0.299
+B7 v 20: pitch 16.7 dT/dpitch -1511 kNm/deg D 20.2 MNms Kp 0.37 s Ki 0.260
+B7 v 22: pitch 18.7 dT/dpitch -1701 kNm/deg D 22.9 MNms Kp 0.30 s Ki 0.231
+B7 v 24: pitch 20.6 dT/dpitch -1896 kNm/deg D 29.9 MNms Kp 0.21 s Ki 0.207
+B7 fixed gains at 12: wn 0.60 rad/s zeta 0.70
+B7 fixed gains at 16: wn 0.83 rad/s zeta 0.99
+B7 fixed gains at 22: wn 1.02 rad/s zeta 1.27
+B7 tower 0.215 Hz = 1.35 rad/s; 0.186 Hz = 1.17 rad/s
+B7 gust 18-23 fixed: peak 11.76 rpm (+2.2 %), max rate 1.4 deg/s, pitch 14.6 -> 19.6
+B7 gust 18-23 scheduled: peak 12.17 rpm (+5.8 %), max rate 1.2 deg/s, pitch 14.6 -> 19.6
+B8 v 4: steady 302 turb 312 pack 248 | site turb 269 equiv 265 pack equiv 207
+B8 v 6: steady 1065 turb 1097 pack 1030 | site turb 946 equiv 951 pack equiv 882
+B8 v 8: steady 2525 turb 2599 pack 2522 | site turb 2242 equiv 2247 pack equiv 2175
+B8 v 9: steady 3595 turb 3619 pack 3537 | site turb 3171 equiv 3171 pack equiv 3085
+B8 v 10: steady 4932 turb 4451 pack 4442 | site turb 4100 equiv 4099 pack equiv 4049
+B8 v 10.5: steady 5000 turb 4698 pack 4711 | site turb 4446 equiv 4446 pack equiv 4436
+B8 v 11: steady 5000 turb 4846 pack 4860 | site turb 4685 equiv 4683 pack equiv 4694
+B8 v 12: steady 5000 turb 4965 pack 4969 | site turb 4915 equiv 4913 pack equiv 4922
+B8 v 13: steady 5000 turb 4993 pack 5000 | site turb 4981 equiv 4980 pack equiv 4981
+B8 factor (1.056/1.225)^(1/3) 0.9517
+B8 mean of steady at 9 and 11: 4298 against 4932
+B8 mean of steady at 10 and 12: 4966 against 5000
+B8 mean of steady at 6 and 8: 1795 against 1692
+C1 bin 0.5: 126 h 0 kW 0 MWh 0.0 %
+C1 bin 1.5: 366 h 0 kW 0 MWh 0.0 %
+C1 bin 2.5: 533 h 0 kW 0 MWh 0.0 %
+C1 bin 3.5: 776 h 141 kW 109 MWh 0.6 %
+C1 bin 4.5: 882 h 387 kW 341 MWh 1.9 %
+C1 bin 5.5: 929 h 775 kW 720 MWh 3.9 %
+C1 bin 6.5: 1028 h 1329 kW 1366 MWh 7.5 %
+C1 bin 7.5: 892 h 2073 kW 1849 MWh 10.1 %
+C1 bin 8.5: 739 h 3017 kW 2230 MWh 12.2 %
+C1 bin 9.5: 663 h 4035 kW 2675 MWh 14.7 %
+C1 bin 10.5: 551 h 4711 kW 2596 MWh 14.2 %
+C1 bin 11.5: 446 h 4934 kW 2201 MWh 12.1 %
+C1 bin 12.5: 314 h 4985 kW 1565 MWh 8.6 %
+C1 bin 13.5: 203 h 5000 kW 1015 MWh 5.6 %
+C1 bin 14.5: 111 h 5000 kW 555 MWh 3.0 %
+C1 bin 15.5: 86 h 5000 kW 430 MWh 2.4 %
+C1 bin 16.5: 69 h 5000 kW 345 MWh 1.9 %
+C1 bin 17.5: 18 h 5000 kW 90 MWh 0.5 %
+C1 bin 18.5: 13 h 5000 kW 65 MWh 0.4 %
+C1 bin 19.5: 7 h 5000 kW 35 MWh 0.2 %
+C1 bin 20.5: 3 h 5000 kW 15 MWh 0.1 %
+C1 bin 21.5: 1 h 5000 kW 5 MWh 0.0 %
+C1 bin 22.5: 1 h 5000 kW 5 MWh 0.0 %
+C1 bin 23.5: 2 h 5000 kW 10 MWh 0.1 %
+C1 bin 24.5: 1 h 5000 kW 5 MWh 0.0 %
+C1 bins 18227 series 18233 MWh; Weibull k 2.11 c 8.02; mean 7.10; P at mean wind 1758 kW x 8760 = 15397 MWh; mean power 2081 kW
+C1 energy from the fitted Weibull curve 18125 MWh
+C1 7-13 m/s: 72.0 % of energy in 41.2 % of hours; above 13: 14.1 % in 5.9 %; below 7: 13.9 % in 53.0 %
+C2 hourly density 16769 MWh (-8.03 %); mean rho 1.056 (-13.8 %); winter/summer rho 0.99..1.13; 12 turbines 218.79 -> 201.23 GWh; plain rho scaling 188.58
+C2 change below 11 m/s -11.9 %, above -0.8 %
+C3 3D CT 0.852: deficit 0.3641, 9 m/s -> 5.72, power ratio pack 0.251, wake dia 195 m
+C3 4D CT 0.852: deficit 0.3139, 9 m/s -> 6.17, power ratio pack 0.321, wake dia 210 m
+C3 5D CT 0.852: deficit 0.2735, 9 m/s -> 6.54, power ratio pack 0.383, wake dia 225 m
+C3 8D CT 0.852: deficit 0.1899, 9 m/s -> 7.29, power ratio pack 0.539, wake dia 270 m
+C3 10D CT 0.852: deficit 0.1538, 9 m/s -> 7.62, power ratio pack 0.615, wake dia 300 m
+C3 8D CT 0.35: 0.0598
+C3 prevailing 285 deg
+C3 A: 2 rows of 6, 4D x 8D: 201.23 -> 188.16 GWh loss 6.50 %
+C3 A sector 15: loss 8.5 % of 0.3 % energy
+C3 A sector 45: loss 5.6 % of 0.9 % energy
+C3 A sector 75: loss 6.4 % of 4.7 % energy
+C3 A sector 105: loss 6.3 % of 8.2 % energy
+C3 A sector 135: loss 4.6 % of 5.1 % energy
+C3 A sector 165: loss 9.2 % of 0.3 % energy
+C3 A sector 195: loss 23.6 % of 0.5 % energy
+C3 A sector 225: loss 4.2 % of 5.8 % energy
+C3 A sector 255: loss 6.1 % of 18.7 % energy
+C3 A sector 285: loss 7.4 % of 35.9 % energy
+C3 A sector 315: loss 6.2 % of 16.6 % energy
+C3 A sector 345: loss 5.3 % of 3.1 % energy
+C3 capacity factor 0.358, full-load hours 3136
+C3 B: 1 row of 12, 4D: 201.23 -> 200.89 GWh loss 0.17 %
+C3 C: 3 x 4 grid, 5D x 5D: 201.23 -> 179.98 GWh loss 10.56 %
+C4 D 136: area 14527 m2, 344 W/m2, rpm at 90.3 m/s 12.68, torque 4.01 MNm, sweep ratio 0.822, cube 0.745, 2.5 0.783
+C4 D 150: area 17671 m2, 283 W/m2, rpm at 90.3 m/s 11.50, torque 4.42 MNm, sweep ratio 1.000, cube 1.000, 2.5 1.000
+C4 D 162: area 20612 m2, 243 W/m2, rpm at 90.3 m/s 10.65, torque 4.77 MNm, sweep ratio 1.166, cube 1.260, 2.5 1.212
+C4 D 136: rated wind 10.69 m/s, peak thrust 874 kN (-6.1 %), CT 0.8592 Cp 0.4891; one blade shape for all -6.3 %
+C4 D 150: rated wind 10.05 m/s, peak thrust 931 kN (+0.0 %), CT 0.8523 Cp 0.4847; one blade shape for all +0.0 %
+C4 D 162: rated wind 9.56 m/s, peak thrust 973 kN (+4.6 %), CT 0.8444 Cp 0.4829; one blade shape for all +5.3 %
+C6 500 m: slant 510, Lp 42.8
+C6 600 m: slant 608, Lp 41.1
+C6 900 m: slant 906, Lp 37.1
+C6 1500 m: slant 1503, Lp 31.5
+C6 50 log(10.5/11.5) -1.98 dB; sum of 43.0 and 43.0 46.0; 46 and 40 46.97
+D6 shear 0.20 at 8 m/s: tip low 6.06 high 8.95 m/s
+D6 one blade torque 55..128 %, without tower 62..128 %; flap moment 77..112 %, without tower 80..112 %
+D6 rotor torque 94.9..98.2 %, without tower 97.1..97.7 %
+D6 tower deficit at r 3.4: x 6.5 m, 11.5 %
+D6 tower deficit at r 74.1: x 16.3 m, 1.8 %
+D6 REWS shear 0.1: 9.944 m/s, energy flux -1.7 %
+D6 REWS shear 0.17: 9.935 m/s, energy flux -1.9 %
+D6 REWS shear 0.2: 9.938 m/s, energy flux -1.9 %
+D6 REWS shear 0.3: 9.977 m/s, energy flux -0.7 %
+D6 REWS shear 0.4: 10.058 m/s, energy flux 1.8 %
+D5 gravity moment 4.75 MNm; centrifugal 702 kN = 3.3 x weight 216 kN
+D5 site: thrust 886 kN at 10.56; per blade 295; flap T/3 x 50 14.8; tower base 88.6 MNm
+D5 ref: thrust 931 kN at 10.05; per blade 310; flap T/3 x 50 15.5; tower base 93.1 MNm
+D5 turns a year 3.77e6, 20 years 75e6; run hours 7735, mean 8.13 rpm
+D7 rainflow 0,3,1,4,0: [(np.float64(2.0), 1.0), (np.float64(4.0), 0.5), (np.float64(4.0), 0.5)]
+D7 cycles 100x8, 1000x4, 10000x2, m 10: DEL(600) 6.69; shares 99.0, 1.0, 0.0 %
+D7 cycles 100x8, 1000x4, 10000x2, m 4: DEL(600) 6.09; shares 49.6, 31.0, 19.4 %
+D3 ratios 5.7143 5.2174 3.3667 total 100.37; mesh 18.98, 106.24, 577.1 Hz
+D2 ratio 1.0: 12 rpm, 4417 kNm
+D2 ratio 34.8: 400 rpm, 127 kNm
+D2 ratio 100.37: 1154 rpm, 44 kNm
+D4 radial 1089 kN, thrust max 885, mean P 2033, Peq 2128 kN; L10 at 11 MN 239 Mrev = 63 years; 9 MN 32; 10 % more load life x 0.728
+D8 EI rule check: strain 0.005, h at 30 m; stiffness factor 1.50
+D8 at the rated state: root 15.1 MNm; r 30.6 m operating 6.76, extreme 13.5 MNm, h 1.39 m, cap 48 mm; tip 9.0 m, extreme 18.1 m
+D10 W 0.732 m3, area 0.650 m2; 93.1 MNm -> 127 MPa; axial 9.2; weight 5.99 MN; extreme 264 MPa
+D10 bolt pull 672 kN, extreme 1393; opens at 1818 kN
+E4 residual 2910 kg m, force 4.22 kN; 100 kg at 22 m 3.19 kN; at 9.74 rpm 2.29 kN
+E4 0.5 deg at 9 m/s site: one-blade thrust 7.2 kN -> moment 362 kNm
+E8 BPFO 92.4 Hz; shaft 19.25; mesh 30 577.5
+E9 pitch system: 0.5/yr x 24 h = 12.0 h, 7.1 %
+E9 converter: 0.4/yr x 36 h = 14.4 h, 8.6 %
+E9 control and sensors: 0.8/yr x 12 h = 9.6 h, 5.7 %
+E9 yaw system: 0.2/yr x 24 h = 4.8 h, 2.9 %
+E9 hydraulics: 0.3/yr x 24 h = 7.2 h, 4.3 %
+E9 generator: 0.1/yr x 240 h = 24.0 h, 14.3 %
+E9 gearbox (major): 0.05/yr x 1440 h = 72.0 h, 42.9 %
+E9 blade repair: 0.05/yr x 480 h = 24.0 h, 14.3 %
+E9 total 168.0 h = 1.92 %; count 2.40/yr; MTBF 3650 h
+E9 gearbox stop halved: 132.0 h -> availability 98.49 %
+P area 20612, 243 W/m2; omega 1.1148 rad/s 10.65 rpm; torque 4.77 MNm; ratio to 1155 108.5
+P k 4568 kN m s2
+P rated wind with Cp 0.485: 10.03; speed limit at 10.62 m/s
+P thrust at 10 m/s CT 0.852: 927 kN; hub 106 m -> 98.3 MNm (150 m: 79.5)
+P 1P 0.177 3P 0.532 Hz
+P wake at 1200 m: 0.2031; 9 m/s -> 7.17
+P ice 1.5(D+H) 402 m; tip height 187 m; flashes 1.98/yr
+P lightning 150 m: 1.73/yr, twelve apart 20.8, layout A 15.3
+P 3P at 5 rpm 0.250 Hz; 150 m at 11.5 rpm 0.575 Hz; noise 700 m, hub 100 m 39.6 dB(A); 0.215 Hz needs more than 4.3 rpm
+P noise 700 m: 39.6 dB(A) slant 708
+P energy 3-7: 3615 h, 2537 -> 2959 MWh
+P energy 7-10: 2294 h, 6754 -> 7878 MWh
+P energy 10-13: 1311 h, 6362 -> 6555 MWh
+P energy 13-26: 515 h, 2575 -> 2575 MWh
+P energy total 18227 -> 19967 (9.5 %)
+P at rated: 1.0521 rad/s 10.05 rpm, torque 5.06 MNm; thrust 932 kN, moment 98.8 MNm
+P 150 m at rated: 11.42 rpm, torque 4.45; thrust 886 kN, moment 88.6
+A1 six blades, same chord: tsr 8 Cp 0.402 CT 1.131; best 0.443 at 6.50
+A1 six blades, half chord: tsr 8 Cp 0.501 CT 0.829; best 0.503 at 8.25
+X1 wind 7.59 MW; shaft 3.68; electric 3461 kW; 1.077 rad/s 10.28 rpm; torque 3.42 MNm; thrust 681 kN; base 68 MNm
+X2 factor 0.9352; deficit 0.190; wake 7.70 m/s; equivalent 7.20; pack 1833 kW; first row 3417 kW; row energy one hour 31.5 MWh
+X3 mean 1790 kW; one stop 2578 MWh; expected farm 1547 MWh/yr; halved saves 773 MWh = 38.7 k u
+EX11 3.20 MW, 1.55, 1.46
+EX12 0.907 rad/s 8.66 rpm tip 68 m/s
+EX13 Cp 0.5625 CT 0.75
+EX14 phi1 10.62 phi 7.08 twist 1.08 chord 3.63
+EX15 f 0.747 F 0.686
+EX16 k 1207 kNm s2; at 1.0 rad/s 1207 kNm, 1.21 MW; wind there 7.5 m/s
+EX17 rated wind rho 1.0: 10.75
+EX18 omega 1.0786 E 36.4 MJ -> 10.92 rpm (6.0 %)
+EX19 cos2 4.3 cos3 6.4
+EX20 rho 1.158 veq 7.85; summer 0.973 7.41
+EX21 energy 13900 MWh CF 0.317 FLH 2780
+EX22 deficit 0.153 wind 8.47
+EX23 42.8 38.3 sum 44.1
+EX24 ratio 5.79 sun 69.5 rpm mesh 18.2 Hz
+EX25 life 0.628 C 1.15
+EX26 m 10: DEL 7.81 share big 98.8 %
+EX26 m 4: DEL 6.18 share big 57.1 %
+EX27 pull 493 kN bolt 59; preload 0.8: opens 1455
+EX28 unbalance 3.61 t m, force 5.2 kN
+EX29 BPFO 114.8 order 5.74
+EX30 hours 82 availability 99.06
+EX41 B-A 12.7 GWh, C-A -8.2
+EX42 quiet 304 MWh 15.2 k u
+EX43 cap 57 mm; carbon same strain 19
+EX44 window 0.195 .. 0.207; min rpm for 0.215 4.78
+EX49 a 0.226 Cp 0.542 loss 8.6 thrust 21.3
+EX51 x 2221 m 14.8 D
+EX53 growth 47 k u/yr2 T 2.0 yr
+ST bpfo16 68; six D 0.240; 3 dB rpm 12.9 %; C+10 % life 1.37; h+10 % 1.21; 8 to 10 9.3; tower 8 m 7.6 %; tip187 14 %; gravity 3.53; ratio 115 torque 44.2 kNm; 1P 12.5 3.2 %
+ST winter 9 m/s 3289 summer 2901; quiet 900 m 35.1

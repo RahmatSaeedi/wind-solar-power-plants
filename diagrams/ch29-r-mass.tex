@@ -1,0 +1,15 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=56mm, xmin=0, xmax=3, ymin=-600, ymax=3000,
+      xlabel={فاصله از ورودی (km)}, ylabel={خاک انباشته $(\text{m}^3)$}]
+    \addplot[sWind] table[x=s, y=mass, col sep=comma] {data/ch29-r-road.csv};
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:3,0);
+    \node[note, text=cInk, anchor=south] at (axis cs:2.6,2650) {مازاد $2630\,\text{m}^3$};
+    \node[note, text=cInk, anchor=center, text width=24mm] at (axis cs:0.5,1500) {منحنی بالا می‌رود: خاک‌برداری};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.5,1150) {منحنی پایین می‌آید: خاکریز};
+    \draw[cInkB, line width=0.5pt] (axis cs:1.5,1150) -- (axis cs:1.22,1450);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

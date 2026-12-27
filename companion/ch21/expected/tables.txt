@@ -1,0 +1,150 @@
+-- loan sized on the case itself
+lenders' case, all four cuts true: loan 109,363, equity IRR 7.99, NPV -8,837, min DSCR 1.22, uses 168,888
+  same loan, price stays 70: loan 109,363, equity IRR 8.73, NPV -3,187, min DSCR 1.26, uses 168,864
+  same loan, sponsor's case: loan 109,363, equity IRR 9.75, NPV 5,061, min DSCR 1.31, uses 168,864
+tariff for 10 %, cost 0.90, energy 0.95/1.00/1.05: 67.6 64.0 60.8
+tariff for 10 %, cost 1.00, energy 0.95/1.00/1.05: 73.4 69.5 66.1
+tariff for 10 %, cost 1.10, energy 0.95/1.00/1.05: 79.2 75.0 71.3
+  the same for S0: 63.8
+PV 50 MW: extra 0, energy x 1.000, loan 121,025, equity IRR 10.22, NPV 5,159, min DSCR 1.20, uses 170,188
+PV 60 MW: extra 7,560, energy x 1.068, loan 130,388, equity IRR 11.07, NPV 10,376, min DSCR 1.20, uses 178,783, step 5,217
+PV 70 MW: extra 15,120, energy x 1.132, loan 136,398, equity IRR 11.61, NPV 14,987, min DSCR 1.23, uses 187,015, step 4,611
+PV 80 MW: extra 22,680, energy x 1.193, loan 142,408, equity IRR 12.02, NPV 18,922, min DSCR 1.24, uses 195,247, step 3,935
+PV 90 MW: extra 30,240, energy x 1.251, loan 148,419, equity IRR 12.32, NPV 22,233, min DSCR 1.26, uses 203,480, step 3,311
+S1 construction +10 %: loan 121,025, equity IRR 8.10, NPV -8,962, min DSCR 1.22, uses 185,833
+S0 construction +10 %: loan 123,067, equity IRR 10.53, NPV 6,801, min DSCR 1.20, uses 171,014
+cap: 0.75 x 1.06 x 156,450 = 124,378; S0 113,526; base 1.06 x 156,450 = 165,837
+  a loan at the cap against the base: +2.8 %
+-- energy 294.0 GWh and the washing cost
+S1 294.0: loan 120,404, equity IRR 10.09, NPV 4,411, min DSCR 1.20, uses 170,118
+S1 washing 234 (+94): loan 120,201, equity IRR 10.05, NPV 4,178, min DSCR 1.20, uses 170,097
+S1 both: loan 119,581, equity IRR 9.92, NPV 3,430, min DSCR 1.20, uses 170,028
+S0 294.0: loan 113,526, equity IRR 12.64, NPV 18,868, min DSCR 1.27, uses 155,644
+S0 washing 234 (+94): loan 113,526, equity IRR 12.61, NPV 18,636, min DSCR 1.27, uses 155,645
+S0 both: loan 113,526, equity IRR 12.49, NPV 17,894, min DSCR 1.26, uses 155,646
+development tree at 295.14: end value 8,159, start +167
+development tree at 294.0: end value 7,411, start -37
+wind and PV maintenance 2904 instead of 2,300: loan 115,733, equity IRR 9.16, NPV -1,144, min DSCR 1.21, uses 169,605
+wind and PV maintenance 3100 instead of 2,300: loan 114,016, equity IRR 8.84, NPV -3,190, min DSCR 1.21, uses 169,416
+-- tests of both plans, loan fixed at signature (min DSCR / lock-up years / equity IRR)
+  base                         S1 1.20 /  0 / 10.22   S0 1.27 /  0 / 12.76
+  P90 every year               S1 1.12 /  0 /  8.47   S0 1.20 /  0 / 10.80
+  P99 every year               S1 1.03 /  4 /  6.94   S0 1.11 /  0 /  9.14
+  tariff -10 %                 S1 1.06 /  3 /  7.48   S0 1.15 /  0 /  9.73
+  opex +10 %                   S1 1.18 /  0 /  9.61   S0 1.25 /  0 / 12.11
+  capex +10 %                  S1 1.22 /  0 /  8.10   S0 1.29 /  0 / 10.11
+  loan rate +2 points          S1 1.01 /  1 /  8.14   S0 1.09 /  1 / 10.32
+  availability -2 points       S1 1.18 /  0 /  9.67   S0 1.25 /  0 / 12.14
+  curtailment +4 %             S1 1.15 /  0 /  9.14   S0 1.23 /  0 / 11.55
+  buyer 6 months late          S1 0.47 /  1 / 10.09   S0 0.50 /  1 / 12.56
+  currency -10 % before close  S1 1.22 /  0 /  8.51   S0 1.29 /  0 / 10.61
+  all, no delay                S1 1.01 /  6 /  5.62   S0 1.10 /  2 /  7.60
+S1 break-even energy 86.1 %, price 60.2, lock-up 92.5 %, default 89.3 %, capex where owners earn 6 %: +25 %
+S1 one year late: owners pay 9,396, equity IRR 8.19 %
+  S1 construction x 0.8: equity IRR 20.9
+  S1 construction x 0.9: equity IRR 13.6
+  S1 construction x 1.1: equity IRR 8.1
+  S1 construction x 1.2: equity IRR 6.6
+S0 break-even energy 81.2 %, price 56.9, lock-up 87.2 %, default 84.2 %, capex where owners earn 6 %: +38 %
+S0 one year late: owners pay 8,867, equity IRR 10.12 %
+  S0 construction x 0.8: equity IRR 28.8
+  S0 construction x 0.9: equity IRR 17.3
+  S0 construction x 1.1: equity IRR 10.1
+  S0 construction x 1.2: equity IRR 8.3
+chance that year 1 is below 92.5 % of P50, sigma 5.1 %: 7.1 %; below 86.1 %: 0.32 %
+  P95 first year: DSCR 1.09
+-- price levels
+inflation 6 %: nominal 10.22 -> 9.25, real 7.5 -> 3.1, min DSCR 1.10
+LCOE S1, year-1 money: construction 62,580 and 93,870 -> 165,252; 56.5 = 40.8 + 14.9 + 0.8; cost not moved 54.3
+LCOE S0, year-1 money: construction 57,120 and 85,680 -> 150,834; 52.2 = 37.3 + 14.3 + 0.6; cost not moved 50.2
+  by hand with 294.0 GWh, S0, moved cost: (142,800 x 1.055 x 0.0710 + 4,110) / 284.9; factor 1.0563
+  no dates at all: (156,450 + 25 x 4,270 + 7,000) / (25 x 286.0) = 37.8
+market 50 in constant money for 25 years, sized at 80 %: loan 59,152, equity IRR 5.08
+life 10 yr: yearly saving that pays back 1,000: quick 142.4, model 150.2, ratio 0.948
+life 15 yr: yearly saving that pays back 1,000: quick 109.8, model 113.4, ratio 0.968
+life 20 yr: yearly saving that pays back 1,000: quick 94.4, model 94.7, ratio 0.997
+life 25 yr: yearly saving that pays back 1,000: quick 85.8, model 83.6, ratio 1.027
+battery, 15-year cost of ch 19 in year-1 money: 1,495; share 25 to 30 %
+battery revenue for the same NPV 1,397 (by hand 14,451 / (0.75 x 13.92) = 1,384); for the owners' 12.76 %: 1,630
+-- value
+S1: NPV 5,159 (model 5,159); depreciating construction only 4,142, IRR 7.78; at the end of year -1 4,799; owners' cash at 10 % 1,264
+  payback year 11, discounted 23; NPV at 6 % 30,645, 7 % 13,087, 8 % -2,265, 8.5 % -9,223
+S0: NPV 19,610 (model 19,610); depreciating construction only 18,656, IRR 8.83; at the end of year -1 18,242; owners' cash at 10 % 14,063
+  payback year 10, discounted 18; NPV at 6 % 45,150, 7 % 27,552, 8 % 12,176, 8.5 % 5,211
+  bridge 25 x 16.2                                       404.6
+  bridge with growth of prices and costs                 451.0
+  bridge present value of it                             199.7
+  bridge tax without a loan                              -28.4
+  bridge replacements, dismantling, working capital       -5.0
+  bridge construction moved to year 0                   -161.1
+  bridge NPV                                               5.2
+  S0 bridge: 408.6, 456.4, 201.9, -30.9, -4.3, -147.1, 19.6
+fund 5 deposits at 3 %: 852
+fund 8 deposits at 3 %: 509
+fund 10 deposits at 3 %: 394
+maintenance reserve 1,500 x 1.025^11 = 1,968 over years 9 to 12: 492 a year; cash of year 12 15,711 -> 17,187
+refinancing inside the old cap: 11,057 released
+-- yearly table S1, k u of each year: year, energy sold GWh, price, revenue, running cost, replacement+dismantling, tax, wc, cash, instalment, owners
+ 1  292.2   70.0  20,453  4,270      0    175  2,171  13,837  11,514   2,323
+ 2  291.7   71.4  20,825  4,377      0    305     37  16,106  11,701   4,405
+ 3  291.2   72.8  21,204  4,486      0    443     38  16,237  11,891   4,347
+ 4  290.6   74.3  21,590  4,598      0    589     38  16,364  12,083   4,281
+ 5  290.1   75.8  21,982  4,713      0    743     39  16,487  12,278   4,208
+ 6  289.6   77.3  22,382  4,831      0    907     40  16,604  12,477   4,128
+ 7  289.1   78.8  22,788  4,952      0  1,080     40  16,716  12,678   4,039
+ 8  288.6   80.4  23,202  5,076    713  1,085     41  16,288  12,329   3,959
+ 9  288.0   82.0  23,624  5,203      0  1,449     42  16,931  13,089   3,842
+10  287.5   83.7  24,053  5,333      0  1,654     42  17,024  13,299   3,725
+11  287.0   85.3  24,490  5,466      0  1,871     43  17,110  13,513   3,597
+12  286.5   87.0  24,934  5,603  1,968  1,609     44  15,711  12,204   3,508
+13  286.0   88.8  25,387  5,743    807  2,120     44  16,673  13,323   3,350
+14  285.4   90.6  25,848  5,886      0  2,569     45  17,348  14,171   3,177
+15  284.9   92.4  26,317  6,033  2,543  2,204     46  15,491  12,426   8,822
+16  284.4   94.2  26,794  6,184      0  3,097     46  17,467       0  17,467
+17  283.9   96.1  27,281  6,339      0  3,180     47  17,714       0  17,714
+18  283.4   98.0  27,775  6,497      0  3,264     48  17,966       0  17,966
+19  282.9  100.0  28,279  6,660      0  3,349     49  18,221       0  18,221
+20  282.3  102.0  28,792  6,826      0  3,436     50  18,480       0  18,480
+21  281.8   73.7  20,781  6,997      0  3,446 -1,002  11,339       0  11,339
+22  281.3   75.6  21,261  7,172      0  3,522     45  10,522       0  10,522
+23  280.8   77.5  21,752  7,351      0  3,600     46  10,755       0  10,755
+24  280.3   79.4  22,255  7,535      0  3,680     47  10,993       0  10,993
+25  279.7   81.4  22,769  7,723  4,522  3,761 -2,124   8,887       0   8,887
+owners pay 19,665 and 29,498; receive in all 204,054; IRR 10.22 %
+cash before tax, years 1-15, P50: 16,183; 16,448; 16,718; 16,991; 17,269; 17,550; 17,836; 17,414; 18,421; 18,720; 19,024; 17,364; 18,838; 19,962; 17,740 -> PV 170,537, x .93 / 1.30 = 121,999
+cash before tax, years 1-15, P90: 14,857; 15,098; 15,343; 15,591; 15,843; 16,099; 16,359; 15,909; 16,889; 17,161; 17,436; 15,747; 17,191; 18,285; 16,034 -> PV 156,161, x .93 / 1.20 = 121,025
+-- yearly table S0, k u of each year: year, energy sold GWh, price, revenue, running cost, replacement+dismantling, tax, wc, cash, instalment, owners
+ 1  292.2   70.0  20,453  4,110      0    504  2,184  13,655  10,714   2,941
+ 2  291.7   71.4  20,825  4,213      0    630     37  15,945  10,891   5,054
+ 3  291.2   72.8  21,204  4,318      0    763     38  16,085  11,070   5,015
+ 4  290.6   74.3  21,590  4,426      0    904     39  16,221  11,252   4,969
+ 5  290.1   75.8  21,982  4,537      0  1,053     39  16,353  11,437   4,917
+ 6  289.6   77.3  22,382  4,650      0  1,210     40  16,482  11,624   4,857
+ 7  289.1   78.8  22,788  4,766      0  1,376     41  16,605  11,815   4,790
+ 8  288.6   80.4  23,202  4,885      0  1,552     41  16,723  12,008   4,715
+ 9  288.0   82.0  23,624  5,008      0  1,738     42  16,836  12,204   4,632
+10  287.5   83.7  24,053  5,133      0  1,935     43  16,943  12,404   4,539
+11  287.0   85.3  24,490  5,261      0  2,143     43  17,042  12,606   4,436
+12  286.5   87.0  24,934  5,393  1,968  1,871     44  15,658  11,521   4,137
+13  286.0   88.8  25,387  5,527      0  2,577     45  17,238  13,019   4,218
+14  285.4   90.6  25,848  5,666      0  2,823     45  17,314  13,231   4,083
+15  284.9   92.4  26,317  5,807  2,543  2,446     46  15,474  11,778   9,053
+16  284.4   94.2  26,794  5,953      0  3,332     47  17,463       0  17,463
+17  283.9   96.1  27,281  6,101      0  3,416     48  17,715       0  17,715
+18  283.4   98.0  27,775  6,254      0  3,502     48  17,971       0  17,971
+19  282.9  100.0  28,279  6,410      0  3,589     49  18,231       0  18,231
+20  282.3  102.0  28,792  6,570      0  3,677     50  18,494       0  18,494
+21  281.8   73.7  20,781  6,735      0  3,511 -1,001  11,536       0  11,536
+22  281.3   75.6  21,261  6,903      0  3,589     45  10,723       0  10,723
+23  280.8   77.5  21,752  7,076      0  3,669     46  10,961       0  10,961
+24  280.3   79.4  22,255  7,253      0  3,751     47  11,204       0  11,204
+25  279.7   81.4  22,769  7,434  4,522  3,834 -2,148   9,127       0   9,127
+owners pay 16,847 and 25,270; receive in all 215,784; IRR 12.76 %
+cash before tax, years 1-15, P50: 16,343; 16,612; 16,886; 17,164; 17,445; 17,732; 18,022; 18,317; 18,616; 18,920; 19,229; 17,574; 19,860; 20,182; 17,966 -> PV 173,171, x .93 / 1.30 = 123,884
+cash before tax, years 1-15, P90: 15,017; 15,262; 15,511; 15,763; 16,020; 16,280; 16,544; 16,812; 17,084; 17,360; 17,640; 15,957; 18,213; 18,506; 16,260 -> PV 158,796, x .93 / 1.20 = 123,067
+balance sheets, years 1-3: 164,137 116,772 47,365; 155,952 112,078 43,875; 147,769 106,912 40,857; largest gap in 25 years 0.000000
+-- 4,000 draws
+S1 energy only              P10 8.95, P50 10.21, P90 11.47; below 10 %: 42 %; below 6 %: 0.0 %
+S1 with delay and overrun   P10 7.67, P50 9.52, P90 11.08; below 10 %: 64 %; below 6 %: 0.5 %
+S0 energy only              P10 11.33, P50 12.75, P90 14.15; below 10 %: 1 %; below 6 %: 0.0 %
+S0 with delay and overrun   P10 9.62, P50 11.91, P90 13.69; below 10 %: 14 %; below 6 %: 0.0 %

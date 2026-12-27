@@ -1,0 +1,16 @@
+% Chapter 5 (rewrite) - place weights of a signed 8-bit number
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \i/\b/\w in {0/1/{-128},1/0/{64},2/0/{32},3/1/{16},4/1/{8},5/1/{4},6/0/{2},7/0/{1}} {
+    \pgfmathsetmacro{\x}{1.25*\i}
+    \ifnum\b=1 \def\col{cWind!18}\else\def\col{white}\fi
+    \draw[cInkB, fill=\col] (\x,0) rectangle ++(1.25,0.8);
+    \node[text=cInk] at (\x+0.625,0.4) {$\b$};
+    \node[text=cInk, font=\footnotesize] at (\x+0.625,1.12) {$\w$};
+  }
+  \node[note, anchor=west] at (10.2,1.12) {ارزش جایگاه};
+  \node[note, anchor=west] at (10.2,0.4) {بیت‌ها};
+  \node[text=cInk] at (5,-0.65) {$-128+16+8+4=-100$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=64mm, xmin=-150, xmax=2500, ymin=250, ymax=720, xlabel={آب خام سالانه $(\text{m}^3)$}, ylabel={هزینه سالانه $(1000\,\text{u})$}, clip=true]
+    \addplot[only marks, mark=*, mark size=3pt, color=cWind] coordinates {(2184,342)(936,298)};
+    \addplot[only marks, mark=square*, mark size=2.8pt, color=cBESS] coordinates {(0,309)};
+    \addplot[only marks, mark=triangle*, mark size=3.4pt, color=cPV] coordinates {(0,557)};
+    \addplot[only marks, mark=diamond*, mark size=3.6pt, color=cLoss] coordinates {(0,670)};
+    \node[note, text=cInk, anchor=south] at (axis cs:2100,352) {کامیون، آستانه $4\,\%$};
+    \node[note, text=cInk, anchor=south] at (axis cs:980,308) {کامیون، آستانه $8\,\%$};
+    \node[note, text=cInk, anchor=west] at (axis cs:55,331) {ربات};
+    \node[note, text=cInk, anchor=west] at (axis cs:55,557) {برس دستی};
+    \node[note, text=cInk, anchor=west] at (axis cs:55,670) {بدون شست‌وشو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

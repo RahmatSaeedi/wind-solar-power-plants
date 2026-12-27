@@ -1,0 +1,19 @@
+% Chapter 11 - raw and envelope spectra of a synthetic gearbox accelerometer with an outer-race defect.
+% Data: ch11-spectrum.csv (companion/ch11/lab_d.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=s1, width=114mm, height=44mm, xmin=0, xmax=600, ymin=0, ymax=180,
+      ylabel={طیف خام}, xtick={0,100,...,600}, xticklabels={}, ytick={0,50,100,150}]
+    \addplot[color=cInk, line width=0.6pt] table[x=f, y=raw, col sep=comma] {data/ch11-spectrum.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:30,95) {محور};
+    \node[note, text=cInk, anchor=south east] at (axis cs:510,130) {درگیری دنده‌ها};
+  \end{axis}
+  \begin{axis}[plantp, at={(s1.south)}, anchor=north, yshift=-5mm, width=114mm, height=44mm,
+      xmin=0, xmax=600, ymin=0, ymax=15, xlabel={بسامد، $\text{Hz}$}, ylabel={طیف پوش},
+      xtick={0,100,...,600}, ytick={0,5,10,15}]
+    \addplot[color=cLoss, line width=0.6pt] table[x=f, y=env, col sep=comma] {data/ch11-spectrum.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:105,10.6) {ضربه یاتاقان $92.4\ \text{Hz}$ و مضرب‌هایش};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

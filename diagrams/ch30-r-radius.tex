@@ -1,0 +1,17 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=5, xmax=12.6, ymin=6, ymax=30, xlabel={حاشیه خواسته‌شده از $1\mathrm{P}$، درصد}, ylabel={شعاع لازم، $\text{m}$},
+     xtick={6,8,10,12}, ytick={10,15,20,25,30}, restrict y to domain=0:30]
+    \addplot[sInk, line width=1.6pt] table[col sep=comma, x=p, y=r] {data/ch30-r-radius.csv};
+    \draw[cLoss, line width=1.2pt, dashed] (axis cs:12.17,6) -- (axis cs:12.17,30);
+    \addplot[only marks, mark=*, mark size=2.8pt, cWind] coordinates {(8,9.27)(10,11.63)(11,14.34)(12,27.2)};
+    \node[note, text=cInk, anchor=north west] at (axis cs:8.05,9.1) {$9.3\ \text{m}$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:10.05,11.4) {$11.6\ \text{m}$};
+    \node[note, text=cInk, anchor=east] at (axis cs:10.85,14.9) {$14.3\ \text{m}$};
+    \node[note, text=cInk, anchor=east] at (axis cs:11.85,25.6) {$27.2\ \text{m}$};
+    \node[note, text=cInk, anchor=east] at (axis cs:12.05,28.9) {بسامد پای بی‌حرکت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

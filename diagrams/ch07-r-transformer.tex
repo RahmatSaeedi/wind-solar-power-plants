@@ -1,0 +1,18 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=0.9pt] (0,1.5) -- (3.0,1.5) (0,-1.5) -- (3.0,-1.5);
+  \draw[line width=0.9pt] (3.0,1.5) to[L] (3.0,-1.5);
+  \draw[line width=2pt, cInkB] (3.55,-1.35) -- (3.55,1.35) (3.75,-1.35) -- (3.75,1.35);
+  \draw[line width=0.9pt] (4.3,-1.5) to[L] (4.3,1.5);
+  \draw[line width=0.9pt] (4.3,1.5) -- (7.4,1.5) (4.3,-1.5) -- (7.4,-1.5);
+  \draw (7.4,1.5) to[generic, l={$\mathbf Z_2$}] (7.4,-1.5);
+  \draw[flow] (0.7,1.8) -- (1.8,1.8); \node[note,text=cInk,anchor=south] at (1.25,1.85) {$\mathbf I_1$};
+  \draw[flow] (5.2,1.8) -- (6.3,1.8); \node[note,text=cInk,anchor=south] at (5.75,1.85) {$\mathbf I_2=n\mathbf I_1$};
+  \node[note,text=cInk] at (0.4,0) {$\mathbf V_1$}; \node[note,text=cInk] at (5.9,0) {$\mathbf V_2=\mathbf V_1/n$};
+  \node[note,text=cInk,anchor=south] at (3.65,1.65) {$N_1:N_2$};
+  \draw[cLoad, line width=0.8pt, densely dashed] (-0.25,1.5) .. controls (-0.75,0.6) and (-0.75,-0.6) .. (-0.25,-1.5);
+  \node[note,text=cInk,anchor=east] at (-0.75,0) {از این سو\\ $n^2\mathbf Z_2$\\دیده می‌شود};
+\end{tikzpicture}}
+\end{document}

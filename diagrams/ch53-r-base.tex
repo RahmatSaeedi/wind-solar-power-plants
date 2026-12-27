@@ -1,0 +1,11 @@
+% Chapter 53 (rewrite 2026-12) - what leaves with the top metre and what stays
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[fill=cPV!10, draw=none] (0,-3.3) rectangle (13,0); \draw[cInkB, line width=0.9pt] (0,0) -- (13,0);
+  \draw[draw=cInkB, fill=cInkB!28, line width=0.7pt] (2.5,-2.9) -- (10.5,-2.9) -- (10.5,-2.1) -- (7.7,-1.0) -- (7.7,0.12) -- (5.3,0.12) -- (5.3,-1.0) -- (2.5,-2.1) -- cycle;
+  \draw[draw=cLoss, fill=cLoss!30, line width=0.8pt] (5.3,-0.83) rectangle (7.7,0.12); \draw[sLimit] (0.3,-0.83) -- (12.7,-0.83); 
+  \draw[dimline] (12.2,0) -- (12.2,-0.83); \node[note, text=cInk, anchor=west] at (12.3,-0.42) {یک متر}; \node[note, text=cInk] at (6.5,-0.36) {$24\ \mathrm{m^3}$}; \node[text=cInk] at (6.5,-2.2) {می‌ماند: $869\ \mathrm{m^3}$};
+  \node[note, text=cInk] at (2.4,-0.42) {خاک کشت}; \draw[dimline] (2.5,-3.15) -- (10.5,-3.15); \node[note, text=cInk] at (6.5,-3.6) {قطر $24$ متر};
+\end{tikzpicture}}
+\end{document}

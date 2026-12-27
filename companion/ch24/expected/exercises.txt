@@ -1,0 +1,57 @@
+ex11: r=0.095044
+ex12: t=0.75527
+ex13: ground=0.88641, f=0.64314, a=334.43
+ex14: v=157.37, pct=0.47687, kw=62.004
+ex15: mwh=112.49
+ex16: mm2=35.382
+ex17: s=3.2573
+ex18: bend=1.3691, near=11.141, far=13.024
+ex19: ecc=9.4118, cpk=1.3889, low=1.9444
+ex20: m=792
+ex21: short=6, long=2, saved=0.2
+ex22: kappa=1.8635, kap=42.166
+ex23: kn=1.6
+ex24: ka2=1470, pct=7.84
+ex25: n=6
+ex26: z=0.33715, a=682.19
+ex27: dv=13.2, v=83
+ex28: m=7.04
+ex29: v=14.791
+ex30: a=620.68
+ex31: thin=49.94, thick=48.604
+ex32: need=552.49, share=63.531, mw=19.059
+ex bar: w=148.05, half=74.023
+ex room: m3h=2268.7, m3h5=4537.3
+ex earth bar: s1=174.83, s3=302.81
+ex neutral: ratio=1.3416
+ex spring: first=540, second=960
+st a1: r=0.099747
+st a2: ts=19.814, i=0.70711
+st a3: f=0.84515, alone=412.8
+st a7: cu=7.0781
+st a8: a400=398.73
+st a9: w=38.15
+ex40: v=55.996, cut=0.87108
+st b2: sigma=0.15
+st b3: e90=1.3691
+st b4: n=7.25
+st b5: m=1097.2
+st c2: ip=51.195
+st c5: heat=0.35355
+st c6: n=900
+st c7: bar=1.3044
+st c8: k=31.25
+st e1: mm2=9.3457, water50=2.0449
+st e3: torque=0.7225
+st e4: v=85.64
+st f1: need=552.49, three=261.9, four=265.8
+st f3: h=1.3536, a=143.63
+st f4: v=8.505
+st f5: m=5.625
+st f6: a=414.37
+st f7: r=6.6667, wind=1.7778
+int1: i=276.24, need=292.16, full=95.165, kv=108.71, pct=0.32941, mm2=132.98, bend=1.59, cut=1.6901
+int2 25: r=0.86986, pct=3.3503, z=0.40674, a=565.48
+int2 35: r=0.62697, pct=2.4653, z=0.29987, a=767.01
+int2 50: r=0.46305, pct=1.868, z=0.22774, a=1009.9
+int3: f0=8.3658, l0=340.55, extra=0.38823, f1=10.931, height=19.931

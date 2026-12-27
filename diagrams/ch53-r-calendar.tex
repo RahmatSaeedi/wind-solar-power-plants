@@ -1,0 +1,10 @@
+% Chapter 53 (rewrite 2026-12) - from the last kilowatt-hour to the day of the field
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[flow, line width=1pt] (13.4,0) -- (-0.4,0);
+  \foreach \m/\d/\t in {13/{سال ۱۸}/{سه نامه}, 10.6/{سال ۲۱}/{دو اینورتر نو}, 8.2/{ماه ۴۸}/{اعلام رسمی}, 5.8/{ماه ۸۴}/{آخرین کیلووات‌ساعت}, 3.4/{ماه ۹۶}/{زمین آماده}, 1.0/{ماه ۱۱۱}/{تحویل زمین}} {\fill[cInk] (\m,0) circle (2pt); \node[note, text=cInk] at (\m,0.45) {\d}; \node[note, text=cInk, text width=22mm] at (\m,-0.65) {\t};}
+  \draw[draw=cWind, fill=cWind!25] (5.8,1.05) rectangle (13,1.45); \node[note, text=cInk] at (9.4,1.25) {درآمد}; \draw[draw=cLoss, fill=cLoss!25] (1.0,1.05) rectangle (5.8,1.45); \node[note, text=cInk] at (3.4,1.25) {۲۷ ماه خرج بدون درآمد};
+  \draw[draw=cBESS, fill=cBESS!20] (1.0,1.65) rectangle (13,2.05); \node[note, text=cInk] at (7,1.85) {اجاره، سازوکار شکایت، مسئول نام‌دار};
+\end{tikzpicture}}
+\end{document}

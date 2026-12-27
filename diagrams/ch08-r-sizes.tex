@@ -1,0 +1,19 @@
+% Chapter 8 (rewrite) - rotors of three generators for the same turbine, side view to one scale (1 cm = 1 m)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=0.6pt] (-0.6,0) -- (13.2,0);
+  \draw[draw=cWind, fill=cWind!18, line width=0.8pt] (0,0) rectangle (1.09,0.79);
+  \draw[draw=cWind, fill=cWind!18, line width=0.8pt] (3.7,0) rectangle (4.94,1.24);
+  \draw[draw=cWind, fill=cWind!18, line width=0.8pt] (8.0,0) rectangle (9.41,7.06);
+  \draw[dimline] (9.75,0) -- (9.75,7.06) node[midway, right, text=cInk] {$7.1\,\text{m}$};
+  \draw[dimline] (1.35,0) -- (1.35,0.79) node[midway, right, text=cInk] {$0.8\,\text{m}$};
+  \draw[dimline] (5.2,0) -- (5.2,1.24) node[midway, right, text=cInk] {$1.2\,\text{m}$};
+  \fill[cInkB] (11.9,1.62) circle (0.13); \draw[cInkB, line width=2.2pt, line cap=round] (11.9,1.42) -- (11.9,0.75);
+  \draw[cInkB, line width=1.6pt, line cap=round] (11.9,0.75) -- (11.72,0.03) (11.9,0.75) -- (12.08,0.03) (11.6,0.95) -- (11.9,1.32) -- (12.2,0.95);
+  \node[note, text=cInk, anchor=north, text width=30mm] at (0.55,-0.15) {جعبه‌دنده $1:100.4$\\ $1155\,\text{rpm}$};
+  \node[note, text=cInk, anchor=north, text width=30mm] at (4.3,-0.15) {جعبه‌دنده $1:36.5$\\ $420\,\text{rpm}$};
+  \node[note, text=cInk, anchor=north, text width=30mm] at (8.7,-0.15) {بدون جعبه‌دنده\\ $11.5\,\text{rpm}$};
+  \node[note, anchor=north] at (11.9,-0.15) {انسان $1.75\,\text{m}$};
+\end{tikzpicture}}
+\end{document}

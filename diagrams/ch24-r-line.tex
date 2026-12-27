@@ -1,0 +1,12 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=64mm, xlabel={تندی باد عمود بر سیم (m/s)}, ylabel={جریان مجاز (A)}, xmin=0, xmax=3, ymin=0, ymax=1100]
+    \addplot[sBESS] table[x=v, y=t25, col sep=comma] {data/ch24-r-line.csv}; \addplot[sWind] table[x=v, y=t35, col sep=comma] {data/ch24-r-line.csv}; \addplot[sPV] table[x=v, y=t45, col sep=comma] {data/ch24-r-line.csv};
+    \draw[sLimit] (axis cs:0,460) -- (axis cs:3,460); \node[note, text=cInk, anchor=north east] at (axis cs:3,455) {نیاز نیروگاه در $100\,\text{MW}$: $460\,\text{A}$};
+    \draw[sLoad] (axis cs:0,230) -- (axis cs:3,230); \node[note, text=cInk, anchor=north east] at (axis cs:3,225) {نیاز بخش خورشیدی تنها: $230\,\text{A}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:3,1040) {$25\,^\circ\text{C}$}; \node[note, text=cInk, anchor=west] at (axis cs:3,955) {$35\,^\circ\text{C}$}; \node[note, text=cInk, anchor=west] at (axis cs:3,830) {$45\,^\circ\text{C}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

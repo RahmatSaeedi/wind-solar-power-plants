@@ -244,6 +244,15 @@ def enforce_bidi_attributes(text: str) -> tuple[str, int]:
         body = attrs.rstrip()[:-1].rstrip() if closing == "/>" else attrs.rstrip()
         return f"<{tag}{body} dir=\"ltr\"{closing}"
 
+    def fix_refs(m: re.Match) -> str:
+        nonlocal count
+        if "dir=" in m.group(0):
+            return m.group(0)
+        count += 1
+        return m.group(0)[:-1] + ' dir="ltr">'
+
+    # The reference list is English: the full stop belongs on the right.
+    text = re.sub(r'<div\b[^>]*\bcsl-bib-body\b[^>]*>', fix_refs, text)
     text = HTML_TAG_RE.sub(fix_html, text, count=1)
     text = LTR_ISLAND_RE.sub(fix_island, text)
     return text, count

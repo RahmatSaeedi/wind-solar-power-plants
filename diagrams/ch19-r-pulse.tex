@@ -1,0 +1,18 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=60mm, xmin=-20, xmax=220, ymin=3.17, ymax=3.262, xtick={0,30,60,120,180}, ytick={3.18,3.20,3.22,3.24,3.26},
+      y tick label style={/pgf/number format/.cd, fixed, fixed zerofill, precision=2},
+      xlabel={زمان پس از وصل جریان، $\text{s}$}, ylabel={ولتاژ دو سر سلول، $\text{V}$}, clip=false]
+    \addplot[sBESS] table[x=t, y=v, col sep=comma] {data/ch19-r-pulse.csv};
+    \draw[dimline] (axis cs:-7,3.2107) -- node[left, note, text=cInk] {$R_0 i$} (axis cs:-7,3.25);
+    \draw[dimline] (axis cs:114,3.1876) -- (axis cs:114,3.2107);
+    \node[note, text=cInk, anchor=east] at (axis cs:111,3.201) {$R_1 i$};
+    \draw[cRule, densely dotted] (axis cs:0,3.2107) -- (axis cs:120,3.2107);
+    \node[note, text=cInk] at (axis cs:60,3.256) {جریان وصل است: $157\ \text{A}$};
+    \node[note, text=cInk] at (axis cs:175,3.256) {جریان قطع است};
+    \draw[cRule, densely dotted] (axis cs:120,3.17) -- (axis cs:120,3.262);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

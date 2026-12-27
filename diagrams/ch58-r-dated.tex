@@ -1,0 +1,22 @@
+% Chapter 58 (rewrite 2026-12) - dated and undated reference in one contract, and the undated reference inside a dated document (synthetic years)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[flow] (0,0) -- (12.8,0);
+  \foreach \x/\t in {1/0, 3/1, 5/2, 7/3, 9/4, 11/5} {\draw[cInk] (\x,-0.1) -- (\x,0.1); \node[note, anchor=north] at (\x,-0.12) {$\t$};}
+  \node[note, anchor=north] at (6,-0.65) {سال پس از امضای قرارداد};
+  \draw[cLoss, line width=1pt, dashed] (1,0) -- (1,5.9); \node[note, anchor=south] at (1,5.9) {امضا};
+  \draw[cLoss, line width=1pt, dashed] (10,0) -- (10,5.9); \node[note, anchor=south] at (10,5.9) {آزمون};
+  \node[anchor=east, note, text width=27mm] at (-0.2,5.2) {ارجاع تاریخ‌دار};
+  \node[anchor=east, note, text width=27mm] at (-0.2,4.0) {سند روش، بی‌تاریخ درون همان سند};
+  \node[anchor=east, note, text width=27mm] at (-0.2,1.4) {ارجاع بی‌تاریخ};
+  \draw[cWind, fill=cWind!15] (0,4.8) rectangle (12.4,5.6); \node at (6,5.2) {ویرایش ۳};
+  \draw[cInkB, fill=cInkB!8] (0,3.6) rectangle (6.4,4.4); \node at (3.7,4.0) {سند روش، ویرایش ۱};
+  \draw[cPV, fill=cPV!18] (6.4,3.6) rectangle (12.4,4.4); \node at (8.2,4.0) {سند روش، ویرایش ۲};
+  \draw[flow] (3.7,4.8) -- (3.7,4.42); \draw[flow] (8.2,4.8) -- (8.2,4.42);
+  \draw[cInkB, line width=0.4pt] (-3,2.6) -- (12.6,2.6);
+  \draw[cWind, fill=cWind!15] (0,1.0) rectangle (4,1.8); \node at (2.4,1.4) {ویرایش ۳};
+  \draw[cPV, fill=cPV!18] (4,1.0) rectangle (8,1.8); \node at (6,1.4) {ویرایش ۳ و اصلاحیه};
+  \draw[cBESS, fill=cBESS!18] (8,1.0) rectangle (12.4,1.8); \node at (9,1.4) {ویرایش ۴};
+\end{tikzpicture}}
+\end{document}

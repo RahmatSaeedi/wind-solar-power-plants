@@ -124,3 +124,21 @@ def load_change_notice(release: str = DATA_RELEASE) -> list[dict]:
     with open(release_dir(release) / "assets" / "change_notice.csv", encoding="utf-8",
               newline="") as fh:
         return list(csv.DictReader(fh))
+
+
+# ---- release 1.2.0 additions (registers of the finished book) ---------------------------
+def _load_ids(name: str, release: str) -> pd.DataFrame:
+    path = release_dir(release) / name
+    if not path.exists():
+        raise FileNotFoundError(f"{name} is not part of release {release} (added in 1.2.0)")
+    return pd.read_csv(path, keep_default_na=False).set_index("id")
+
+
+def load_unknowns(release: str = "1.2.0") -> pd.DataFrame:
+    """Data the project does not have yet, U-001 on, with who or what closes each."""
+    return _load_ids("unknowns.csv", release)
+
+
+def load_decisions(release: str = "1.2.0") -> pd.DataFrame:
+    """Decisions of the project, D-001 on, with what changed them later."""
+    return _load_ids("decisions.csv", release)

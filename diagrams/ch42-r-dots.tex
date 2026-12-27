@@ -1,0 +1,16 @@
+% Chapter 42 (rewrite 2026-12) - twelve pull tests and what the design may use
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=124mm, height=50mm, xmin=395, xmax=482, ymin=0, ymax=3, ytick=\empty, clip=false, clip marker paths=true,
+    xlabel={نیروی شکست بوش (\babelsublr{kN})}]
+  \addplot[only marks, mark=*, mark size=2.4pt, color=cWind] coordinates {(413,1) (458,1) (466,1) (435,1) (447,1) (471,1) (426,1) (450,1) (422,1) (475,1) (433,1) (432,1.35)};
+  \addplot[sInk] coordinates {(444,0) (444,1.9)};
+  \addplot[sBESS] coordinates {(402,0) (402,1.9)};
+  \addplot[sLoss] coordinates {(404,0) (404,2.55)};
+  \node[note, anchor=south, text=cInk] at (axis cs:444,1.95) {میانگین $444$};
+  \node[note, anchor=west, text=cInk] at (axis cs:405,2.5) {بار طراحی $404$};
+  \node[note, anchor=west, text=cInk] at (axis cs:405.5,0.4) {مقدار مشخصه $402$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

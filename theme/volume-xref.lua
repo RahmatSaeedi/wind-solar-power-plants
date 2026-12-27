@@ -7,9 +7,9 @@
 -- own cross-referencing (at: pre-quarto), replaces such a reference with plain
 -- Persian text naming the chapter and the volume:
 --
---   @sec-ch04-a-betz   ->  فصلِ ۴، جلدِ ۱
---   @fig-ch10-poa      ->  شکلی در فصلِ ۱۰، جلدِ ۲
---   @exr-appx-3        ->  تمرینی در پیوستِ X، جلدِ ۹
+--   @sec-ch04-a-betz   ->  فصل ۴، جلد ۱
+--   @fig-ch10-poa      ->  شکلی در فصل ۱۰، جلد ۲
+--   @exr-appx-3        ->  تمرینی در پیوست X، جلد ۹
 --
 -- It does nothing unless the document metadata has a `bookvolume` map, which
 -- only the volume profile written by tools/build_volume.py sets:
@@ -54,15 +54,15 @@ local function locate(id)
   local kind, ch = id:match("^(%a+)%-ch(%d%d)")
   if kind and KIND[kind] then
     local n = tonumber(ch)
-    return kind, "فصلِ " .. fa(n), volume_of[n]
+    return kind, "فصل " .. fa(n), volume_of[n]
   end
   local k3 = id:match("^(%a+)%-appx%-")          -- exr-appx-N: appendix X
   if k3 and KIND[k3] then
-    return k3, "پیوستِ X", appendix_volume
+    return k3, "پیوست X", appendix_volume
   end
   local k2, letter = id:match("^(%a+)%-app%-(%a)")
   if k2 and KIND[k2] then
-    return k2, "پیوستِ " .. letter:upper(), appendix_volume
+    return k2, "پیوست " .. letter:upper(), appendix_volume
   end
   return nil
 end
@@ -73,7 +73,7 @@ local function replace(cite)
   for i, c in ipairs(cite.citations) do
     local kind, place, vol = locate(c.id)
     if kind and vol and vol ~= this_volume then
-      parts[#parts + 1] = KIND[kind] .. place .. "، جلدِ " .. fa(vol)
+      parts[#parts + 1] = KIND[kind] .. place .. "، جلد " .. fa(vol)
       changed = true
     else
       parts[#parts + 1] = false
@@ -94,7 +94,7 @@ local function replace(cite)
 end
 
 -- Several references to sections of one chapter in another volume read
--- "فصلِ ۴، جلدِ ۱، فصلِ ۴، جلدِ ۱": keep the first of a run of equal texts
+-- "فصل ۴، جلد ۱، فصل ۴، جلد ۱": keep the first of a run of equal texts
 -- joined only by commas, "و", spaces or line breaks.
 local function is_sep(el)
   if el.t == "Space" or el.t == "SoftBreak" then return true end

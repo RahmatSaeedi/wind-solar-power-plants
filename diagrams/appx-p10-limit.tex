@@ -1,0 +1,13 @@
+% Appendix X, Part X test - five measured losses with their uncertainty and one limit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[plantp, clip=true, width=12.5cm, height=6.4cm, xmin=0.4, xmax=5.6, ymin=110, ymax=130,
+    xtick={1,2,3,4,5}, xlabel={شماره ترانسفورماتور}, ylabel={تلفات بار (kW)}]
+    \addplot[cInkB, dashed, line width=1.1pt] coordinates {(0,120) (6,120)};
+    \addplot[only marks, mark=*, mark size=2.6pt, cPV, error bars/.cd, y dir=both, y fixed=3, error bar style={line width=1.1pt}]
+      coordinates {(1,115.0) (2,118.2) (3,119.4) (4,121.8) (5,124.6)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.5,120.2) {حد قرارداد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 44 (rewrite 2026-12) - loss of every device of one phase leg
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, ybar, width=122mm, height=66mm, ymin=0, ymax=1150, xmin=0.4, xmax=6.6, bar width=17pt,
+    ylabel={گرما (\babelsublr{W})}, xtick={1,...,6}, xticklabels={$T_1$,$T_2$,$T_3$,$T_4$,$D_5$,$D_6$},
+    xticklabel style={text=cInk}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}]
+  \addplot[fill=cPV!35, draw=cPV, bar shift=0pt] coordinates {(1,988) (2,772) (3,772) (4,988) (5,318) (6,318)};
+  \draw[sLimit] (axis cs:0.4,696) -- (axis cs:6.6,696);
+  \node[note, anchor=south, text=cInk] at (axis cs:5.5,707) {میانگین: $696$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

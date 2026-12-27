@@ -1,0 +1,18 @@
+% Chapter 57 (rewrite 2026-12) - roles in the text and who holds them today
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\normalsize,
+    n/.style={minimum width=39mm, minimum height=16mm, text width=37mm, align=center},
+    t/.style={font=\small, text=cInkB}]
+  \node[blkBESS, minimum width=24mm, minimum height=16mm, text width=22mm, align=center] (p) at (8.6,0) {\textbf{نیروگاه ما}};
+  \node[n, blk] (s) at (4.0,0) {\textbf{شرکت انتقال}\\موافقت‌نامه اتصال};
+  \node[n, blk] (b) at (-0.8,0) {\textbf{برق تاجیک}\\خریدار در سغد};
+  \node[n, blk] (v) at (-5.4,0) {\textbf{شرکت توزیع}\\مشترکان};
+  \node[n, blkWarn] (o) at (4.0,2.9) {\textbf{بهره‌بردار شبکه}\\امروز کدام شرکت؟};
+  \node[n, blkWarn] (u) at (-0.8,2.9) {\textbf{خریدار واحد}\\امروز کدام شرکت؟};
+  \draw[flow] (p) -- node[t, above] {برق} (s);
+  \draw[flow] (s) -- (b); \draw[flow] (b) -- (v);
+  \draw[flowinfo] (o.east) -| node[t, pos=0.25, above] {فرمان کاهش} (p.north);
+  \draw[flow, draw=cBESS] (b.south) -- ++(0,-0.7) -| node[t, pos=0.25, below] {پول، به سامانی} (p.south);
+\end{tikzpicture}}
+\end{document}

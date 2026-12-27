@@ -1,0 +1,33 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % left: side view
+  \draw[cInkB, line width=0.6pt] (-3.2,0) -- (3.2,0);
+  \draw[cWind, line width=1.1pt] (155:2.7) arc[start angle=155, end angle=0, radius=2.7];
+  \draw[cLoss, line width=1.1pt, densely dashed] (180:2.7) arc[start angle=180, end angle=155, radius=2.7];
+  \draw[cPV, line width=2.4pt] (155:0.95) -- (-25:0.95);
+  \draw[cInkB, densely dotted] (0,0) -- (155:2.7);
+  \draw[->, cInk, line width=0.8pt] (0,0) -- (65:1.7) node[note, anchor=east, xshift=-1mm, yshift=1mm] {عمود صفحه};
+  \draw[cInkB] (180:1.6) arc[start angle=180, end angle=155, radius=1.6];
+  \node[note] at (167:1.85) {$\beta$};
+  \node[note, text=cInk, anchor=south] at (100:2.75) {آسمانی که صفحه می‌بیند};
+  \node[note, text=cInk, anchor=east] at (-2.75,0.65) {پنهان};
+  \node[note, text=cInk] at (0,-1.0) {نگاه از پهلو};
+  % right: projection on the plane
+  \begin{scope}[shift={(7.6,0.9)}]
+    \fill[cWind!16] (0:1.7) arc[start angle=0, end angle=180, radius=1.7] -- cycle;
+    \fill[cWind!30] (1.7,0) arc[start angle=0, end angle=-180, x radius=1.7, y radius=1.1] -- cycle;
+    \draw[cInk, line width=0.8pt] (0,0) circle[radius=1.7];
+    \draw[cInkB, densely dashed] (-1.7,0) -- (1.7,0);
+    \draw[cWind, line width=0.9pt] (1.7,0) arc[start angle=0, end angle=-180, x radius=1.7, y radius=1.1];
+    \draw[dimline] (0,0) -- (0,-1.1);
+    \node[note, anchor=west] at (0.02,-0.55) {$\cos\beta$};
+    \draw[dimline] (0,0) -- (0,1.7);
+    \node[note, anchor=west] at (0.02,0.9) {$1$};
+    \node[note, text=cInk, anchor=west] at (1.8,0.9) {نیم‌دایره};
+    \node[note, text=cInk, anchor=west] at (1.75,-0.75) {نیم‌بیضی};
+    \node[note, text=cInk] at (0,-2.15) {تصویر آسمان روی خود صفحه};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

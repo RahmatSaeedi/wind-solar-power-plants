@@ -1,0 +1,15 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.14,#2-0.14) rectangle (#1+0.14,#2+0.14);}
+  \draw[line width=1pt] (0,0) -- (14.6,0); \foreach \x in {0.9,4.0,5.4,8.2,10.0} {\cb{\x}{0}}
+  \draw[bus] (4.7,-0.8) -- (4.7,0.8); \draw[bus] (9.1,-0.8) -- (9.1,0.8);
+  \draw[fill=white, line width=0.8pt] (6.6,0) circle (0.28) (7.0,0) circle (0.28); \draw[fill=white, line width=0.8pt] (13.2,0) circle (0.24) (13.5,0) circle (0.24); \cb{12.4}{0}
+  \begin{scope}[rounded corners=4pt, line width=0.9pt, fill opacity=0.10]
+    \draw[cLoad, fill=cLoad] (0.55,-0.6) rectangle (4.3,0.6); \draw[cInkB, fill=cInkB] (3.7,-1.05) rectangle (5.7,1.05); \draw[cPV, fill=cPV] (5.1,-0.6) rectangle (8.5,0.6);
+    \draw[cInkB, fill=cInkB] (7.9,-1.05) rectangle (10.3,1.05); \draw[cWind, fill=cWind] (9.7,-0.6) rectangle (12.75,0.6); \draw[cBESS, fill=cBESS] (12.1,-1.05) rectangle (14.2,1.05);
+  \end{scope}
+  \node[note, text=cInk] at (2.4,-0.95) {خط\\دیفرانسیل دو سر}; \node[note, text=cInk] at (4.7,1.45) {شینه $132\,\text{kV}$}; \node[note, text=cInk] at (6.8,-0.95) {ترانسفورماتور\\دیفرانسیل}; \node[note, text=cInk] at (9.1,1.45) {شینه $33\,\text{kV}$}; \node[note, text=cInk] at (11.2,-0.95) {فیدر\\اضافه‌جریان}; \node[note, text=cInk] at (13.2,1.45) {واحد};
+\end{tikzpicture}}
+\end{document}

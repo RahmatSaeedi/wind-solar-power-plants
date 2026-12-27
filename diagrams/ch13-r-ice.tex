@@ -1,0 +1,17 @@
+% Chapter 13 (rewrite 2026-12) - an icing event seen in three signals.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=58mm, xmin=-3, xmax=11, ymin=-4, ymax=13, xtick={0,2,...,10}, ytick={0,4,8,12},
+      xlabel={ساعت پس از آغاز یخ‌زدگی}, ylabel={تندی ($\text{m/s}$)، دما (درجه)}]
+    \fill[cLoad!8] (axis cs:0,-4) rectangle (axis cs:8,13);
+    \addplot[sWind] table[x=h, y=v100, col sep=comma] {data/ch13r-ice.csv};
+    \addplot[sInk, dash pattern=on 6pt off 2.5pt, line width=0.8pt] table[x=h, y=v60, col sep=comma] {data/ch13r-ice.csv};
+    \addplot[sLoss, line width=0.8pt] table[x=h, y=t, col sep=comma] {data/ch13r-ice.csv};
+    \legend{باد $100$ متر, باد $60$ متر, دما}
+    \draw[cInkB, line width=0.5pt, dash pattern=on 2pt off 2pt] (axis cs:-3,1) -- (axis cs:11,1);
+    \node[note, text=cInk, anchor=south east] at (axis cs:11,1) {حد قاعده: $1$ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

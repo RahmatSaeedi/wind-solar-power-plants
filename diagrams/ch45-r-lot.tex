@@ -1,0 +1,16 @@
+% Chapter 45 (rewrite 2026-12) - lot L4507, three days (synthetic; lessons.py, lot)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=58mm, xmin=0, xmax=2000, ymin=-0.1, ymax=1.7, xtick={0,500,1000,1500,2000}, ytick={0,0.5,1,1.5},
+      xlabel={شماره سلول در محموله \babelsublr{L4507}}, ylabel={افت در سه روز، $\text{mV}$}]
+    \addplot[only marks, mark=*, mark size=0.7pt, color=cBESS] table[x=n, y=mv, col sep=comma] {data/ch45-r-lot.csv};
+    \addplot[only marks, mark=square*, mark size=2.2pt, color=cLoss] coordinates {(412,0.91)};
+    \draw[sLimit] (axis cs:0,1.5) -- (axis cs:2000,1.5);
+    \draw[draw=cLoss, line width=0.9pt, dash pattern=on 3pt off 2pt] (axis cs:0,0.688) -- (axis cs:2000,0.688);
+    \node[note, anchor=south east] at (axis cs:2000,1.5) {حد قدیمی، برای هفت روز};
+    \node[note, anchor=south east] at (axis cs:2000,0.69) {حد از روی خود محموله};
+    \node[note, text=cInk, anchor=west] at (axis cs:450,0.97) {سلول \babelsublr{0412}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

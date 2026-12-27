@@ -1,0 +1,11 @@
+% Chapter 53 (rewrite 2026-12) - yearly surplus of the old and the new wind farm
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=70mm, ybar stacked, bar width=13mm, ymin=0, ymax=9700, xmin=0.3, xmax=2.7, xtick={1,2}, xticklabel style={text=cInk, font=\small}, xticklabels={مزرعه موجود, ۹ توربین نو}, ylabel={هزار u در سال}, legend columns=3, after end axis/.code={\node[text=cInk] at (axis cs:1,1535) {$3070$}; \node[text=cInk] at (axis cs:1,5770) {$5396$}; \node[text=cInk] at (axis cs:2,837) {$1674$}; \node[text=cInk] at (axis cs:2,4780) {$6225$}; \node[note, text=cInk] at (axis cs:2,8800) {$382$};}]
+    \addplot[draw=cInkB, fill=cInkB!18] coordinates {(1,3070) (2,1674)}; \addlegendentry{کار و تعمیر}
+    \addplot[draw=cInkB, fill=cPV!40] coordinates {(1,0) (2,6225)}; \addlegendentry{هزینه سالانه خرید}
+    \addplot[draw=cInkB, fill=cWind!50] coordinates {(1,5396) (2,382)}; \addlegendentry{درآمد خالص سالانه}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

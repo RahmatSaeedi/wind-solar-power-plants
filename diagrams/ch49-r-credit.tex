@@ -1,0 +1,13 @@
+% Chapter 49 (rewrite 2026-12) - earned credit of the modules of block 3 (progress)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1.25mm, y=12mm]
+  \foreach \a/\w/\d/\t in {0/5/100/دریافت, 5/55/100/نصب, 60/15/90/بستن گیره, 75/5/84/شماره, 80/20/40/بازرسی} {
+    \draw[draw=cInkB, fill=white, line width=0.7pt] (\a,0) rectangle (\a+\w,1.4);
+    \fill[cPV!55] (\a,0) rectangle (\a+\w,{1.4*\d/100}); \draw[draw=cInkB, line width=0.7pt] (\a,0) rectangle (\a+\w,1.4);}
+  \node[note, text=cInk] at (2.5,-0.3) {دریافت}; \node[note, text=cInk] at (32.5,-0.3) {نصب}; \node[note, text=cInk] at (67.5,-0.3) {گیره}; \node[note, text=cInk] at (77.5,-0.65) {شماره}; \node[note, text=cInk] at (90,-0.3) {بازرسی};
+  \draw[cInkB, line width=0.4pt] (77.5,-0.05) -- (77.5,-0.45);
+  \node[text=cInk] at (32.5,0.7) {وزن $0.55$}; \node[text=cInk] at (67.5,0.6) {$0.15$}; \node[text=cInk] at (90,0.28) {$0.20$};
+  \node[note, text=cInk] at (50,1.75) {پهنا: وزن گام؛ ارتفاع رنگ: سهم انجام‌شده؛ سطح رنگی: ۸۶ درصد};
+\end{tikzpicture}}
+\end{document}

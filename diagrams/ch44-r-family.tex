@@ -1,0 +1,15 @@
+% Chapter 44 (rewrite 2026-12) - hottest-row modules of INV-06 against limit and sisters
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=126mm, height=72mm, xmin=0, xmax=49, ymin=68, ymax=92, xtick={1,10,20,30,40,48},
+    xlabel={شماره ماژول}, ylabel={دمای پیوند (\babelsublr{°C})}]
+  \addplot[only marks, mark=*, mark size=1.5pt, cPV] table[x=pos, y=t, col sep=comma] {data/ch44-r-family.csv};
+  \draw[sLoss] (axis cs:0,88.5) -- (axis cs:49,88.5); \draw[sLimit] (axis cs:0,80) -- (axis cs:49,80);
+  \draw[cInkB, line width=0.6pt] (axis cs:0,74.7) -- (axis cs:49,74.7);
+  \node[note, text=cInk, anchor=south west] at (axis cs:0.5,88.5) {حد پذیرش: $88.5$};
+  \node[note, text=cInk, anchor=south west] at (axis cs:0.5,80) {مرز همتایان: $80.0$};
+  \node[note, text=cInk, anchor=west] at (axis cs:39,84.5) {ماژول $38$: $84.3$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

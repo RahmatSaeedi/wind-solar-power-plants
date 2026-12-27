@@ -1,0 +1,11 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=62mm, ybar, bar width=2.1mm, xmin=0, xmax=20, ymin=0, ymax=17, xlabel={انرژی از دست رفته در یک سال (GWh)}, ylabel={سهم سال‌ها (\%)}]
+    \addplot[draw=cWind, fill=cWind!40] table[col sep=comma, x=e, y=p] {data/ch52-r-years.csv};
+    \draw[cInk, line width=0.8pt] (axis cs:3.99,0) -- (axis cs:3.99,15.4); \draw[cInk, line width=0.8pt, densely dashed] (axis cs:4.91,0) -- (axis cs:4.91,13.4); \draw[cLoss, line width=0.9pt, densely dashed] (axis cs:8.85,0) -- (axis cs:8.85,8);
+    \node[note, text=cInk, anchor=west] at (axis cs:4.05,15.6) {میانه $4.0$}; \node[note, text=cInk, anchor=west] at (axis cs:5.0,13.2) {میانگین $4.9$}; \node[note, text=cInk, anchor=west] at (axis cs:8.95,7.8) {از هر ده سال یکی بدتر از $8.8$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

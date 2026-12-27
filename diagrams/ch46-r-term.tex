@@ -1,0 +1,27 @@
+% Chapter 46 (rewrite 2026-12) - one core of a termination before and after the outer tube
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \foreach \y/\k in {4.6/0,0/1} { \begin{scope}[yshift=\y cm]
+    \draw[draw=cInkB, fill=cInkB!45] (0,-0.75) rectangle (3.0,0.75);
+    \draw[draw=cInkB, fill=cPV!45] (3.0,-0.62) rectangle (4.6,0.62);
+    \draw[draw=cInkB, fill=cInk] (4.6,-0.52) rectangle (6.2,0.52);
+    \draw[draw=cInkB, fill=cFill] (6.2,-0.46) rectangle (10.4,0.46);
+    \draw[draw=cInkB, fill=cInkB!60] (10.4,-0.2) rectangle (11.0,0.2);
+    \draw[draw=cInkB, fill=cInkB!25] (11.0,-0.27) rectangle (12.6,0.27); \draw[draw=cInkB, fill=cInkB!25] (12.6,-0.27) rectangle (13.8,0.27); \draw[draw=cInkB, fill=white] (13.2,0) circle (0.14);
+    \ifnum\k=1
+      \draw[draw=cPV, line width=0.9pt, fill=cPV!25] (5.5,0.52) -- (6.2,0.52) -- (6.2,0.46) -- (8.4,0.46) .. controls (7.8,0.9) .. (7.2,1.0) .. controls (6.4,0.95) .. (5.5,0.52);
+      \draw[draw=cPV, line width=0.9pt, fill=cPV!25] (5.5,-0.52) -- (6.2,-0.52) -- (6.2,-0.46) -- (8.4,-0.46) .. controls (7.8,-0.9) .. (7.2,-1.0) .. controls (6.4,-0.95) .. (5.5,-0.52);
+      \draw[draw=cWind, line width=1.3pt, densely dashed] (2.3,0.9) -- (5.3,0.72) .. controls (6.3,1.1) .. (7.2,1.18) .. controls (8.0,1.05) .. (8.7,0.62) -- (11.4,0.45);
+      \draw[draw=cWind, line width=1.3pt, densely dashed] (2.3,-0.9) -- (5.3,-0.72) .. controls (6.3,-1.1) .. (7.2,-1.18) .. controls (8.0,-1.05) .. (8.7,-0.62) -- (11.4,-0.45);
+      \node[note, text=cInk] (m) at (8.9,1.65) {مخروط تنش}; \draw[flowinfo] (m) -- (7.6,0.75);
+      \node[note, text=cInk] (r) at (4.0,1.65) {روکش}; \draw[flowinfo] (r) -- (4.6,0.8);
+    \else
+      \node[note, text=cInk] at (1.5,1.15) {غلاف}; \node[note, text=cInk] at (3.8,1.15) {پرده فلزی}; \node[note, text=cInk] at (5.4,1.15) {پرده عایق};
+      \node[note, text=cInk] at (8.6,1.15) {عایق}; \node[note, text=cInk] at (10.7,1.15) {هادی}; \node[note, text=cInk] at (12.6,1.15) {کابل‌شو};
+      \node[note, text=cInk] (l) at (6.2,-1.45) {لبه پرده عایق}; \draw[flowinfo] (l) -- (6.2,-0.6);
+      \node[note, text=cInk] (p) at (11.8,-1.45) {کد فک}; \draw[flowinfo] (p) -- (11.8,-0.32);
+    \fi
+  \end{scope} }
+\end{tikzpicture}}
+\end{document}

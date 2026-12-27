@@ -1,0 +1,12 @@
+% Chapter 33 (rewrite 2026-12): chance to see a 30 percent fall. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=66mm, xmin=0, xmax=125, ymin=0, ymax=100, xtick={0,20,...,120}, ytick={0,20,...,100}, xlabel={روز پیمایش پیش از ساخت، و همان تعداد پس از آن}, ylabel={احتمال دیدن کاهش، درصد}]
+    \draw[sLimit] (axis cs:0,80) -- (axis cs:125,80);
+    \addplot[sWind, line width=1.6pt] table[x=d, y=p1, col sep=comma] {data/ch33r-power.csv}; \addplot[sPV, line width=1.6pt] table[x=d, y=p3, col sep=comma] {data/ch33r-power.csv};
+    \fill[cInk] (axis cs:44,80) circle[radius=2.6pt]; \node[note, text=cInk, anchor=north west] at (axis cs:45,79) {$44$ روز};
+    \node[note, text=cInk, anchor=south] at (axis cs:30,86) {شمارش پواسون}; \node[note, text=cInk, anchor=north west] at (axis cs:78,57) {پراکندگی سه برابر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

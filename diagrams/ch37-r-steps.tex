@@ -1,0 +1,25 @@
+% Chapter 37 (rewrite 2026-12). The eight steps of closing a year's balance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=34mm, text width=31mm, minimum height=20mm, align=center}}
+  \node[blk, st] (s1) at (12.9,0.0) {گام ۱\\[2pt]\footnotesize نسخه مدل، محل کنتور و بازه را بنویس};
+  \node[blk, st] (s2) at (8.6,0.0) {گام ۲\\[2pt]\footnotesize ساعت‌های بی‌داده را از دو سو کنار بگذار};
+  \node[blkPV, st] (s3) at (4.3,0.0) {گام ۳\\[2pt]\footnotesize حس‌گر تابش و باد را بیازمای};
+  \node[blkWarn, st] (s4) at (0.0,0.0) {گام ۴\\[2pt]\footnotesize ماه و شاخه را جدا کن};
+  \node[blkWarn, st] (s5) at (12.9,-3.3) {گام ۵\\[2pt]\footnotesize محل کمبود را با باقی‌مانده و همتایان پیدا کن};
+  \node[blkWind, st] (s6) at (8.6,-3.3) {گام ۶\\[2pt]\footnotesize انرژی هر سطر را از داده حساب کن};
+  \node[blkWind, st] (s7) at (4.3,-3.3) {گام ۷\\[2pt]\footnotesize سهمی را که مدل از پیش کم کرده، کم کن};
+  \node[blk, st] (s8) at (0.0,-3.3) {گام ۸\\[2pt]\footnotesize بقیه را با نویز سال بسنج};
+  \draw[flow] (s1) -- (s2);
+  \draw[flow] (s2) -- (s3);
+  \draw[flow] (s3) -- (s4);
+  \draw[flow] (s5) -- (s6);
+  \draw[flow] (s6) -- (s7);
+  \draw[flow] (s7) -- (s8);
+  \draw[flow] (s4.south) -- ++(0,-0.62) -| (s5.north);
+  \node[blk, minimum width=34mm, text width=31mm, align=center] (g) at (0,-6.0) {\footnotesize کوچک: گزارش بنویس};
+  \draw[flow] (s8) -- (g);
+  \draw[flowinfo] (s8.west) -- ++(-0.7,0) |- node[pos=0.25, left, font=\footnotesize, align=center] {بزرگ} (s4.west);
+\end{tikzpicture}}
+\end{document}

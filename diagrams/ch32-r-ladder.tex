@@ -1,0 +1,11 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ld/.style={minimum width=25mm, text width=23mm, minimum height=12mm}}
+  \foreach \i/\t in {0/{آزمون نمونه\\(سازنده)},1/{پذیرش در کارخانه},2/{نصب، مطابق نقشه},3/{کار هر دستگاه در ساختگاه},4/{علت و معلول، از سر تا سر},5/{آزمون دوره‌ای و مانور}}
+    {\node[blkBESS, ld] (n\i) at (13.5-2.7*\i,1.15*\i) {\t};}
+  \foreach \i/\j in {0/1,1/2,2/3,3/4,4/5} \draw[flow] (n\i.north) |- (n\j.east);
+  \node[note, text=cInk, text width=46mm] at (2.5,1.0) {هر پله یک پرسش تازه را پاسخ می‌دهد؛ هیچ پله‌ای جای دیگری را نمی‌گیرد};
+\end{tikzpicture}}
+\end{document}

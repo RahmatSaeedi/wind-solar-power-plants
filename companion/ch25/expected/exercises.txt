@@ -1,0 +1,43 @@
+int-1 size: q=11.8326, s_poc=37.8947, q_tx=3.59003, s_bus=39.3388,
+  k40=0.98347, k50=0.786776
+int-1 heat 40: hs=116.143, rate=8.13362
+int-1 heat 50: hs=95.6152, rate=0.759188
+int-1 fault 50: z=0.1625, mva=307.692, ka=5.38322
+int-1 loss: mwh=481.8, money=33.726
+int-2: a=7.14598, b=1.0719, x=1503.7, y=1478.76, save=153.3, price=83.9633
+int-3: pk=292.091, pen=12.1003, p0pct=3.57143, share=0.515021, total=122.325,
+  rise=60.4571, gas=0.166122
+news: half_mva=415.842, half_ka=7.27534, closed_ka=12.0461, with_conv=14.7261,
+  no_battery=14.3747, force=0.627389, late=4103, money=287.21
+ex wrong clock: du=2, i=8.33333
+ex turns: vt=42.624, hv=774.212, lv=8.12712, b=1.62542, hv8=762.102
+ex over: ratio=1.10204, b=1.87347
+ex pv circuit: r=0.00818182, x=0.0594395, best=0.316228, eta=99.4305,
+  reg=3.45192
+ex lv fault: grid=0.0159884, z=0.0759884, ka=69.6472
+ex q: s=5.335, p=4.31818, q=68.9254
+ex parallel: total=102.5, other=52.5
+ex circulate: pct=15.625, amp=172.219, kw=14.1602
+ex hot: hs=107.073, rate=2.85252
+ex day: days=0.546875
+ex oil time: h=5.83773
+ex bids: ann=9.81815, a=4.30035, b=0.86007, A=2255.32, B=2130.03
+ex gap: ux=11.22, gap=139.394
+ex core: t=4.34783
+ex force: pu=5.46448, ratio=0.429992
+ex refloss: right=289.511, wrong=311.197
+ex heat: final=56.6275
+ex gas: p=0.145866
+ex phase: pct=0.7494
+ex penalty: k=24.044, p0=5, pk=3.7931, tot=3.94578
+ex furan: d0=545.126, d1=459.117, slope=21.5021, years=9.72541
+ex bushing: months=5.29605, event=689.366, gain=8.27239, cost=2.645
+ex sound: lw=88.7918, at250=32.333
+ex bund: v=37.8, ls=33.3333
+ex tube: span=10.3993
+ex altitude: d=0.80183, kv=935.361
+ex critique: wrong=779.64, right=218.956
+ex pool: low=10.06, high=41.68, share=0.314358, event=503
+ex battery half: mw=73, limit=57.7, z=0.183
+ex design two40: q=25.7044, s=65.2742, half=32.6371, k=0.815927, one=36.768
+ex design two50: q=24.5077, s=64.8123, half=32.4061, k=0.648123, one=46.2875

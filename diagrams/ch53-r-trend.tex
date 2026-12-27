@@ -1,0 +1,14 @@
+% Chapter 53 (rewrite 2026-12) - ratio in 18 years, one line against two
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=70mm, xmin=0.3, xmax=18.8, ymin=93.5, ymax=101, xtick={1,5,9,13,18}, xlabel={سال بهره‌برداری}, ylabel={نسبت عملکرد (\% سال ۱)}]
+    \addplot[only marks, mark=*, mark size=1.7pt, color=cInk] table[x=year, y=ratio, col sep=comma] {data/ch53-r-trend.csv};
+    \addplot[sLoss] table[x=year, y=one, col sep=comma] {data/ch53-r-trend.csv};
+    \addplot[sWind, restrict x to domain=1:9] table[x=year, y=two, col sep=comma] {data/ch53-r-trend2.csv};
+    \addplot[sWind, restrict x to domain=10:18] table[x=year, y=two, col sep=comma] {data/ch53-r-trend2.csv};
+    \draw[sLimit] (axis cs:9.5,93.5) -- (axis cs:9.5,100.2); \node[note, text=cInk] at (axis cs:9.5,100.6) {حس‌گر نو};
+    \node[note, text=cInk, anchor=west] at (axis cs:12.6,98.3) {دو پاره‌خط: $0.40$}; \node[note, text=cInk, anchor=east] at (axis cs:6.4,96.6) {یک خط: $0.29$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

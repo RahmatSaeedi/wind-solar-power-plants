@@ -1,0 +1,133 @@
+{
+  "name": "Plant P Reference Data Pack",
+  "release": "1.2.0",
+  "created": "2026-12-24",
+  "status": "synthetic teaching data; no real site, grid or product",
+  "generator": "companion/plantp_data/generate_release.py",
+  "seed": 20260101,
+  "site": {
+    "latitude_deg_n": 34.0,
+    "elevation_m": 1200.0,
+    "longitude": null,
+    "utc_offset": "+04:00",
+    "calendar_year_label": 2023,
+    "timestamp_convention": "start of hour, local standard time, no daylight saving"
+  },
+  "scenarios": [
+    "S0",
+    "S1"
+  ],
+  "supersedes": "1.1.0",
+  "compatibility": "minor release: additions and corrected ledger rows; all 1.1.0 time series, subsets, equipment files, scenarios, raw and asset files byte-identical",
+  "subsets": {
+    "timeseries/subset_day_summer.csv": {
+      "description": "clearest day of June",
+      "first": "2023-06-23T00:00:00+04:00",
+      "last": "2023-06-23T23:00:00+04:00"
+    },
+    "timeseries/subset_day_winter.csv": {
+      "description": "median-irradiance day of December",
+      "first": "2023-12-02T00:00:00+04:00",
+      "last": "2023-12-02T23:00:00+04:00"
+    },
+    "timeseries/subset_week_spring.csv": {
+      "description": "week of 3-9 April",
+      "first": "2023-04-03T00:00:00+04:00",
+      "last": "2023-04-09T23:00:00+04:00"
+    }
+  },
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "a6ee3ae3545055e1150f72c9856f9372d47a119f2cd05ed76c93a60073c9eeb6",
+      "bytes": 2132
+    },
+    "README.md": {
+      "sha256": "8fe58b593f6727d92c7f9a8634abc87a38536eb06dc18a595ed5d7b918cd0e47",
+      "bytes": 2476
+    },
+    "assets/asset_register_rev_A.csv": {
+      "sha256": "92b62b4f99a7e1ee01bb94890e00c1fdee3239719f9056290a1af9f0175e2224",
+      "bytes": 11191
+    },
+    "assets/asset_register_rev_B.csv": {
+      "sha256": "fa81125b062f988357fc699b55b711cebb07721fdeba3a0c038f9169da06b23b",
+      "bytes": 11646
+    },
+    "assets/change_notice.csv": {
+      "sha256": "7a3a6358933fc697c9359fdca4951fc0f3c3a52e2d8c0eda2582343ff23d4fb1",
+      "bytes": 784
+    },
+    "assumptions.csv": {
+      "sha256": "36596e34d101887e97c5da50eb3a2324b9d7058514329c1d89532d64b83cef6d",
+      "bytes": 100398
+    },
+    "data_dictionary.csv": {
+      "sha256": "792e69275f6b513076a628a107f3d91bbf5cf686b453d023805992db4f422ff6",
+      "bytes": 3670
+    },
+    "decisions.csv": {
+      "sha256": "b917324db33f2c090e80f954363bd72ee7e3c9d08112695020fe6f5981f69285",
+      "bytes": 8668
+    },
+    "equipment/pv_module_PVM-550.yml": {
+      "sha256": "f2406e7d1fa8105ac161aa79adcf1060454641e545cc2ef39f182a164f820957",
+      "bytes": 717
+    },
+    "equipment/wind_turbine_WT-5.0-150.yml": {
+      "sha256": "5b3a3a3dca063dea04932b655f6f77fdd328046b01dd3bd4f08f275c7c4cc82b",
+      "bytes": 430
+    },
+    "equipment/wind_turbine_WT-5.0-150_power_curve.csv": {
+      "sha256": "672c82e3bfaee9a11cee89cc26c63673098b956f919ca59b0f1dbf0f8cb045ab",
+      "bytes": 558
+    },
+    "expected_results.json": {
+      "sha256": "8ada746fa5f5e53a3c8a6593e41bc0081d4d95bd4c973b3961a805f691706c6f",
+      "bytes": 580
+    },
+    "raw/met_mast_10min_raw.csv": {
+      "sha256": "124901d16cc4ae682f201ad33606325791ef723d9a3bda0333803c24e5dfca91",
+      "bytes": 24843
+    },
+    "raw/met_mast_defects_key.csv": {
+      "sha256": "3ecf5127904b6393f1335c30f5e7624e475fb19b3d57128fde70c5c3b15a4eee",
+      "bytes": 674
+    },
+    "raw/pv_scada_export.csv": {
+      "sha256": "cb264bf7543c23a98836a355a9a9533ac067399b4babd9217701baccaaa947a2",
+      "bytes": 2380
+    },
+    "scenarios/S0-no-bess.yml": {
+      "sha256": "1bbe995db7e158fa1fbc5439dab6d010e1e2c04980914cc8435bfb3d7c10e9ef",
+      "bytes": 223
+    },
+    "scenarios/S1-bess.yml": {
+      "sha256": "876cf7179ee86d134a70d066095b6e49b7aecdac827ec76847b5009f6410ff73",
+      "bytes": 728
+    },
+    "seed_ratings.csv": {
+      "sha256": "a01926ec5a766423c868862104c01d6c7727f1143c032aa6394bbb464f5ea8f6",
+      "bytes": 691
+    },
+    "timeseries/plantp_hourly_8760.csv": {
+      "sha256": "0b179863ba8707a5aa76ecc9e2f4d7792313781a01f12f9fa4a9ec1366287de2",
+      "bytes": 637995
+    },
+    "timeseries/subset_day_summer.csv": {
+      "sha256": "423f5f9bb8bf21fe3a358008c23617ba41021afe4dddf3508b20acca114b6bee",
+      "bytes": 1857
+    },
+    "timeseries/subset_day_winter.csv": {
+      "sha256": "f1f8e28f47f9019d45a123324125d1a28919d8639ba1ad072f8ea600b82bcdb8",
+      "bytes": 1817
+    },
+    "timeseries/subset_week_spring.csv": {
+      "sha256": "4be27a853e06222859f37e6769bf518be59ebcc6c6ef2fd41d5e9bc391c7b6c8",
+      "bytes": 12395
+    },
+    "unknowns.csv": {
+      "sha256": "1bd8c5811ad87f2da9a65f6f9c783cbc76c6b4283199c04f064e3c379df9d95d",
+      "bytes": 14069
+    }
+  }
+}

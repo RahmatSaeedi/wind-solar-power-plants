@@ -1,0 +1,25 @@
+% Chapter 33 (rewrite 2026-12): every named neighbour of the site. Coordinates: chapter 14 (companion/ch14/sources.py), chapter 29 (W-1)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=140mm, height=100mm, xmin=1.2, xmax=10.6, ymin=0.2, ymax=6.9, axis equal image, xlabel={شرق، $\text{km}$}, ylabel={شمال، $\text{km}$},
+      xtick={2,...,10}, ytick={1,...,6}, ymajorgrids=false, clip=true]
+    \fill[cBESS!10] (axis cs:2.4,3.8) rectangle (axis cs:5.0,6.65);
+    \draw[draw=cPV, fill=cPV!14] (axis cs:6.9,2.3) rectangle (axis cs:7.56,3.15); \draw[draw=cPV, fill=cPV!14] (axis cs:7.64,2.3) rectangle (axis cs:8.3,3.15);
+    \addplot[cInkB, line width=0.9pt, unbounded coords=jump] table[x=x, y=y, col sep=comma] {data/ch14r-roads.csv};
+    \draw[cInk, line width=1.5pt] (axis cs:1.2,0.6) -- (axis cs:10.6,0.6);
+    \draw[cInk, line width=0.8pt, dashed] (axis cs:7.6,0.6) -- (axis cs:8.7,1.6) -- (axis cs:8.7,4.6) -- (axis cs:7.6,6.0);
+    \pgfplotsinvokeforeach{0,...,5}{\fill[cWind] (axis cs:3.6,{1.5+0.6*#1}) circle[radius=2pt]; \fill[cWind] (axis cs:4.8,{2.7+0.6*#1}) circle[radius=2pt];}
+    \fill[cInk] (axis cs:3.2,5.2) circle[radius=2.8pt] (axis cs:5.6,2.2) circle[radius=2.8pt] (axis cs:6.8,1.5) circle[radius=2.8pt] (axis cs:2.6,0.75) circle[radius=2.8pt] (axis cs:7.6,6.25) circle[radius=4.6pt];
+    \draw[cWind, line width=1.2pt, fill=white] (axis cs:5.6,5.4) circle[radius=2.8pt] (axis cs:7.25,3.0) circle[radius=2.8pt] (axis cs:7.25,3.3) circle[radius=2.8pt];
+    \draw[cLoss, line width=1.2pt, fill=white] (axis cs:1.85,5.2) circle[radius=2.8pt];
+    \draw[cInkB, line width=1pt, fill=cRule] (axis cs:5.95,4.75) rectangle (axis cs:6.05,4.85); \draw[cInkB, line width=1pt, fill=cRule] (axis cs:9.75,3.45) rectangle (axis cs:9.85,3.55);
+    \fill[cInkB] (axis cs:6.42,3.42) rectangle (axis cs:6.58,3.58);
+    \node[note, text=cInk, anchor=south] at (axis cs:3.0,5.28) {اردوگاه}; \node[note, text=cInk, anchor=west] at (axis cs:5.68,2.2) {خانه الف}; \node[note, text=cInk, anchor=west] at (axis cs:6.88,1.5) {خانه ج};
+    \node[note, text=cInk, anchor=south] at (axis cs:2.6,0.82) {خانه د}; \node[note, text=cInk, anchor=west] at (axis cs:7.75,6.25) {روستا}; \node[note, text=cInk, anchor=south] at (axis cs:5.6,5.48) {چشمه};
+    \node[note, text=cInk, anchor=south] at (axis cs:7.6,3.36) {چاه چوپان}; \node[note, text=cInk, anchor=north] at (axis cs:7.27,2.92) {$\text{W-1}$}; \node[note, text=cInk, anchor=south] at (axis cs:1.85,5.28) {آشیانه};
+    \node[note, text=cInk, anchor=west] at (axis cs:6.08,4.8) {گورستان}; \node[note, text=cInk, anchor=south] at (axis cs:9.8,3.58) {ویرانه}; \node[note, text=cInk, anchor=east] at (axis cs:6.4,3.5) {پست};
+    \node[note, text=cInk] at (axis cs:3.6,6.35) {چرای عرفی}; \node[note, text=cInk, anchor=north] at (axis cs:7.6,2.28) {بلوک خورشیدی}; \node[note, text=cInk, anchor=south] at (axis cs:9.7,0.64) {راه اصلی}; \node[note, text=cInk, anchor=west] at (axis cs:8.72,2.2) {راه روستا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

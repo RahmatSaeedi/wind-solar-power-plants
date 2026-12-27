@@ -1,0 +1,16 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=top, width=118mm, height=44mm, xmin=0, xmax=100, ymin=-1.2, ymax=2.2, ylabel={جریان}, xticklabels={}, ytick={-1,0,1,2}]
+    \addplot[sWind] table[x=ms, y=total, col sep=comma] {data/ch26-r-offset.csv};
+    \addplot[sLoss] table[x=ms, y=dc, col sep=comma] {data/ch26-r-offset.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:36,1.85) {خط‌چین: مؤلفه مستقیم}; \node[note, text=cInk, anchor=west] at (axis cs:15,1.95) {جریان کل};
+  \end{axis}
+  \begin{axis}[plantp, at={(top.south west)}, yshift=-46mm, width=118mm, height=44mm, xmin=0, xmax=100, ymin=0, ymax=16, xlabel={زمان از آغاز خطا (ms)}, ylabel={شار لازم}, ytick={0,2,5,10,15}]
+    \addplot[sWind] table[x=ms, y=flux, col sep=comma] {data/ch26-r-offset.csv};
+    \draw[sLimit] (axis cs:0,2) -- (axis cs:100,2); \node[note, text=cInk, anchor=south east] at (axis cs:99,2.1) {هسته با ضریب دو};
+    \draw[sLoss] (axis cs:8.5,0) -- (axis cs:8.5,14.6); \node[note, text=cInk, anchor=west] at (axis cs:9.4,14.4) {آغاز اشباع: $8.5\,\text{ms}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

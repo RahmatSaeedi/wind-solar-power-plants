@@ -1,0 +1,25 @@
+% Chapter 3 (rewrite) - two turbines in map axes and in wind axes
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.0045cm, y=0.0045cm]
+  \coordinate (A) at (0,0); \coordinate (B) at (600,1100);
+  \coordinate (F) at (328,-76);
+  \draw[cMuted, -{Stealth[length=1.8mm]}] (0,0) -- (1000,0) node[anchor=west, text=cInkB] {شرق};
+  \draw[cMuted, -{Stealth[length=1.8mm]}] (0,0) -- (0,1300) node[anchor=south, text=cInkB] {شمال};
+  \draw[cMuted, dashed] (600,0) -- (B) -- (0,1100);
+  \node[text=cInkB, font=\footnotesize, anchor=south west] at (605,8) {$600\,\text{m}$};
+  \node[text=cInkB, font=\footnotesize, anchor=east] at (-15,1100) {$1100\,\text{m}$};
+  \draw[cWind, line width=1.2pt, -{Stealth[length=2.2mm]}] (A) -- (900,-208) node[anchor=north, text=cInk] {جهت حرکت باد};
+  \draw[cPV, line width=1.6pt] (A) -- (F);
+  \draw[cPV, line width=1.2pt, dash pattern=on 5pt off 2pt] (F) -- (B);
+  \node[text=cInk, font=\footnotesize, anchor=north] at (190,-90) {$337\,\text{m}$};
+  \node[text=cInk, font=\footnotesize, fill=white, inner sep=1.2pt] at (478,560) {$1207\,\text{m}$};
+  \fill[cInk] (A) circle[radius=2.6pt] (B) circle[radius=2.6pt];
+  \node[text=cInk, anchor=north east] at (A) {توربین ۱}; \node[text=cInk, anchor=south west] at (B) {توربین ۲};
+  \draw[cWind, line width=0.8pt, -{Stealth[length=2mm]}] (-520,540) -- (-180,462);
+  \draw[cWind, line width=0.8pt, -{Stealth[length=2mm]}] (-520,430) -- (-180,352);
+  \node[text=cInk, font=\footnotesize, anchor=south] at (-350,540) {باد از $283^\circ$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

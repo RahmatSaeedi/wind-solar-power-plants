@@ -1,0 +1,16 @@
+% Chapter 3 (rewrite) - hourly current and hourly loss of the summer day
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=l, width=74mm, height=56mm, title={ب) توان تلف‌شده}, xlabel={ساعت روز}, ylabel={توان (kW)},
+      xmin=0, xmax=24, ymin=0, ymax=300, xtick={0,6,...,24}, ytick={0,100,200,300}]
+    \addplot[ybar interval, draw=cLoss!60, fill=cLoss!28] table[col sep=comma, x=h, y=loss] {data/ch03-r-day.csv};
+  \end{axis}
+  \begin{axis}[plantp, at={($(l.south west)+(-88mm,0)$)}, width=74mm, height=56mm, title={الف) جریان}, xlabel={ساعت روز}, ylabel={جریان (A)},
+      xmin=0, xmax=24, ymin=0, ymax=420, xtick={0,6,...,24}, ytick={0,100,...,400}]
+    \addplot[ybar interval, draw=cLoad!60, fill=cLoad!25] table[col sep=comma, x=h, y=i] {data/ch03-r-day.csv};
+    \addplot[sLimit, domain=0:24, samples=2] {219.2};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:20.6,223) {میانگین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=68mm, xlabel={ساعت روز}, ylabel={بار (MW)},
+      xmin=0, xmax=28.5, ymin=0, ymax=60, xtick={0,4,...,20,23}, ytick={0,10,...,50}]
+    \addplot[sInk, line width=1.4pt] table[x=h, y=total, col sep=comma] {data/ch17-r-parts.csv};
+    \addplot[sLoad] table[x=h, y=town, col sep=comma] {data/ch17-r-parts.csv};
+    \addplot[sWind, dash pattern=on 8pt off 2pt] table[x=h, y=pump, col sep=comma] {data/ch17-r-parts.csv};
+    \addplot[sPV] table[x=h, y=industry, col sep=comma] {data/ch17-r-parts.csv};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:23.2,28) {همه};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:23.2,21.8) {شهر};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:12.5,13.4) {صنعت};
+    \node[anchor=north, text=cInk, font=\footnotesize] at (axis cs:12.5,7.2) {پمپ آبیاری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

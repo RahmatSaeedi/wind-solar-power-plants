@@ -1,0 +1,17 @@
+% Chapter 13 (rewrite 2026-12) - one ten-minute record with mean and three-second gust.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=58mm, xmin=0, xmax=600, ymin=5, ymax=15, xtick={0,120,...,600},
+      xlabel={زمان (ثانیه)}, ylabel={تندی باد ($\text{m/s}$)}]
+    \addplot[sWind, line width=0.6pt] table[x=s, y=v, col sep=comma] {data/ch13r-gust.csv};
+    \draw[cInk, line width=1pt] (axis cs:0,10) -- (axis cs:600,10);
+    \draw[sLimit] (axis cs:0,11.3) -- (axis cs:600,11.3) (axis cs:0,8.7) -- (axis cs:600,8.7);
+    \node[note, text=cInk, anchor=south west] at (axis cs:215,13.6) {تندباد سه‌ثانیه‌ای $13.8$};
+    \node[note, text=cInk, anchor=west] at (axis cs:604,10) {میانگین};
+    \node[note, text=cInk, anchor=west] at (axis cs:604,11.5) {$+\sigma$};
+    \node[note, text=cInk, anchor=west] at (axis cs:604,8.6) {$-\sigma$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

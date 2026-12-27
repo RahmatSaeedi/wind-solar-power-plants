@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from collections import Counter
 
-from companion.ch38 import sources as src
+from companion.ch38 import sources_first as src
 from companion.ch38.common import csv, emit
 from plantp import docctl as dc
 

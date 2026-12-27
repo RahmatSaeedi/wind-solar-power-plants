@@ -1,0 +1,14 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=128mm, height=66mm, ybar, bar width=5.5mm, xlabel={ماه سال}, ylabel={سوگیری (MW)}, xmin=0.4, xmax=12.6, xtick={1,...,12}, ymin=-4, ymax=7, legend columns=2, legend style={at={(0.5,-0.24)}, anchor=north}]
+    \addplot[bar shift=0pt, draw=cWind, fill=cWind!40] coordinates {(1,2.08) (2,-0.74) (3,-0.28) (4,0.55) (5,-1.43) (6,1.49) (7,0.16) (8,-0.21) (9,0.27)}; \addlegendentry{دوازده توربین}
+    \addplot[bar shift=0pt, draw=cLoss, fill=cLoss!55] coordinates {(10,2.30) (11,3.78) (12,6.11)}; \addlegendentry{ده توربین، بدون خبر به فروشنده}
+    \draw[sLimit] (axis cs:0.4,3) -- (axis cs:12.6,3);
+    \draw[sLimit] (axis cs:0.4,-3) -- (axis cs:12.6,-3);
+    \node[font=\footnotesize, text=cInkB, anchor=south] at (axis cs:3.2,3) {سه انحراف معیار};
+    \draw[cInkB, line width=0.6pt] (axis cs:0.4,0) -- (axis cs:12.6,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

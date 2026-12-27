@@ -1,0 +1,19 @@
+% Chapter 45 (rewrite 2026-12) - right on average, wrong at a point; no numbers of a real electrode (lessons.py, meeting)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=54mm, xmin=0, xmax=1, ymin=-1.1, ymax=2.6, xtick=\empty, ytick=\empty, ymajorgrids=false,
+      xlabel={جای نقطه در طول نوار الکترود}, ylabel={ظرفیت، بدون مقیاس}]
+    \addplot[sLoad] table[x=x, y=neg, col sep=comma] {data/ch45-r-margin.csv};
+    \addlegendentry{ظرفیت الکترود منفی}
+    \addplot[sPV] table[x=x, y=pos, col sep=comma] {data/ch45-r-margin.csv};
+    \addlegendentry{لیتیمی که از روبه‌رو می‌رسد}
+    \draw[sLimit] (axis cs:0,1.35) -- (axis cs:1,1.35);
+    \draw[sLimit] (axis cs:0,0) -- (axis cs:1,0);
+    \draw[dimline] (axis cs:0.04,0) -- (axis cs:0.04,1.35);
+    \node[note, anchor=west, fill=white, inner sep=1pt] at (axis cs:0.055,0.62) {فاصله میانگین‌ها};
+    \draw[draw=cLoss, line width=0.9pt] (axis cs:0.92,0.62) ellipse [x radius=6mm, y radius=7mm];
+    \node[note, text=cInk, anchor=south] at (axis cs:0.86,1.75) {تنگ‌ترین جا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

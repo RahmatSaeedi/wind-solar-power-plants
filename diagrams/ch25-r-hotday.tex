@@ -1,0 +1,14 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=68mm, xlabel={ساعت روز}, ylabel={دما (درجه سلسیوس)}, xmin=0, xmax=24, ymin=20, ymax=122, xtick={0,6,12,18,24}, ytick={25,45,60,80,98,113}]
+    \addplot[sLoss] table[x=h, y=hs, col sep=comma] {data/ch25-r-hotday.csv};
+    \addplot[sPV] table[x=h, y=oil, col sep=comma] {data/ch25-r-hotday.csv};
+    \addplot[sWind] table[x=h, y=air, col sep=comma] {data/ch25-r-hotday.csv};
+    \draw[sLimit] (axis cs:0,98) -- (axis cs:24,98); \node[note, text=cInk, anchor=south west] at (axis cs:0.2,98) {مرجع عمر، $98$};
+    \node[note, text=cInk, anchor=west] at (axis cs:17.2,97) {}; \node[note, text=cInk, anchor=south] at (axis cs:13.4,113) {$113$ در ساعت $13.4$};
+    \legend{نقطه داغ, روغن بالایی, هوا}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 2 (rewrite): unit factors; equal units cancel.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\large]
+  \def\fr#1#2#3{\node (n#1) at (#1,0.42) {#2}; \node (d#1) at (#1,-0.42) {#3};
+     \draw[cInk, line width=0.7pt] (#1-0.95,0) -- (#1+0.95,0);}
+  \fr{0}{$7.10\ \text{m}$}{$\text{s}$}
+  \node at (1.6,0) {$\times$};
+  \fr{3.2}{$1\ \text{km}$}{$1000\ \text{m}$}
+  \node at (4.8,0) {$\times$};
+  \fr{6.4}{$3600\ \text{s}$}{$1\ \text{h}$}
+  \node at (8.0,0) {$=$};
+  \node[anchor=west] at (8.4,0) {$25.6\ \text{km/h}$};
+  \draw[cWind, line width=1.1pt] (0.32,0.22) -- (0.78,0.66);
+  \draw[cWind, line width=1.1pt] (3.52,-0.64) -- (3.98,-0.20);
+  \draw[cPV, line width=1.1pt] (-0.2,-0.64) -- (0.2,-0.22);
+  \draw[cPV, line width=1.1pt] (6.75,0.22) -- (7.1,0.62);
+  \node[note, text=cInk, anchor=north] at (3.2,-0.95) {برابر یک};
+  \node[note, text=cInk, anchor=north] at (6.4,-0.95) {برابر یک};
+  \node[note, text=cWind, anchor=south] at (1.6,0.95) {متر حذف می‌شود};
+  \node[note, text=cPV, anchor=south] at (6.4,0.95) {ثانیه حذف می‌شود};
+\end{tikzpicture}}
+\end{document}

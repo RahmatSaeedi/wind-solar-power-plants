@@ -1,0 +1,20 @@
+% Chapter 39 (rewrite 2026-12) - footprint of one transformer: as sent, and on one boundary (lessons.py, footprint)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=64mm, xmin=0.4, xmax=3.6, ymin=0, ymax=64,
+      xtick={1,2,3}, xticklabels={$\text{U-A}$,$\text{U-B}$,$\text{U-C}$}, xticklabel style={text=cInk},
+      ylabel={تن دی‌اکسیدکربن معادل}, legend style={at={(0.5,1.04)}, anchor=south}, legend cell align=right]
+    \addplot[only marks, mark=o, mark size=3pt, cLoss, line width=0.9pt] coordinates {(0.88,41) (1.88,8) (2.88,36)};
+    \addplot[only marks, mark=*, mark size=2.6pt, cWind, line width=0.9pt, error bars/.cd, y dir=both, y explicit]
+      coordinates {(1.12,43) +- (0,4.1) (2.12,47.4) +- (0,9.7) (3.12,46.9) +- (0,9.6)};
+    \legend{عددی که فرستادند, با یک مرز}
+    \node[note, text=cInk, anchor=east] at (axis cs:0.80,41) {$41$};
+    \node[note, text=cInk, anchor=east] at (axis cs:1.80,8) {$8$};
+    \node[note, text=cInk, anchor=east] at (axis cs:2.80,36) {$36$};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.18,43) {$43$};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.18,47.4) {$47$};
+    \node[note, text=cInk, anchor=west] at (axis cs:3.18,46.9) {$47$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

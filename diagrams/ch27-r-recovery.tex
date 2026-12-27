@@ -1,0 +1,15 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=-0.2, xmax=1.6, ymin=0, ymax=90, width=112mm, height=60mm,
+      xlabel={زمان از آغاز خطا، $\text{s}$}, ylabel={توان اکتیو، $\text{MW}$}, restrict x to domain=-0.3:1.6]
+    \fill[cLoss!10] (axis cs:0,0) rectangle (axis cs:0.15,90);
+    \addplot[sWind] table[x=t, y=p, col sep=comma] {data/ch27-r-recovery.csv};
+    \draw[cInkB, densely dashed] (axis cs:-0.2,72) -- (axis cs:0.71,72) -- (axis cs:0.71,0);
+    \node[note, anchor=south west] at (axis cs:0.18,2) {قطع خطا};
+    \draw[dimline] (axis cs:0.15,17) -- (axis cs:0.71,17) node[note, midway, above] {$0.56\ \text{s}$};
+    \node[note, anchor=west] at (axis cs:0.75,64) {۹۰ درصد توان پیش از خطا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

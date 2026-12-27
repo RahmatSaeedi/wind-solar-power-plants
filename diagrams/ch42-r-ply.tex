@@ -1,0 +1,18 @@
+% Chapter 42 (rewrite 2026-12) - same dry glass, more resin
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, fill=cPV!12] (7,0) rectangle (11,1.6);
+  \foreach \y in {0.2,0.6,1.0,1.4} \foreach \x in {0,...,19}
+     \fill[cWind] (7.1+0.2*\x,\y) circle (0.085);
+  \draw[cInkB, fill=cPV!12] (0,0) rectangle (4,1.90);
+  \foreach \y in {0.24,0.71,1.19,1.66} \foreach \x in {0,...,19}
+     \fill[cWind] (0.1+0.2*\x,\y) circle (0.085);
+  \draw[dimline] (11.3,0) -- (11.3,1.6); \node[anchor=west] at (11.45,0.8) {$t$};
+  \draw[dimline] (4.3,0) -- (4.3,1.90); \node[anchor=west] at (4.45,0.95) {$1.19\,t$};
+  \node[note] at (9,2.4) {$E=45\ \text{GPa}$};
+  \node[note] at (2,2.4) {$E=38.5\ \text{GPa}$};
+  \node[note] at (9,-0.5) {رزین به اندازه};
+  \node[note] at (2,-0.5) {همان الیاف، رزین بیشتر};
+\end{tikzpicture}}
+\end{document}

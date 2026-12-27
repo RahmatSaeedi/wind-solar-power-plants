@@ -7,7 +7,7 @@
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=125mm, height=68mm,
       ybar, bar width=6.5pt,
-      xlabel={ماهِ سال (شمارهٔ ماهِ میلادی)}, ylabel={انرژی (GWh)},
+      xlabel={ماه سال (شماره ماه میلادی)}, ylabel={انرژی (GWh)},
       xmin=0.3, xmax=12.7, ymin=0, ymax=26,
       xtick={1,...,12}, ytick={0,5,...,25},
       legend image code/.code={\draw[#1, draw=none] (0cm,-0.1cm) rectangle (0.32cm,0.14cm);}]
@@ -19,7 +19,8 @@
         table[x=month, y=wind_gwh, col sep=comma] {data/ch01-monthly.csv};
     \addlegendentry{بادی}
     \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:12.25,23.6) {بادی};
-    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:6.75,12.7) {خورشیدی};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:6.6,18) {خورشیدی};
+  \draw[cInkB] (axis cs:6.3,18.1) -- (axis cs:5.9,12.8);
   \end{axis}
 \end{tikzpicture}}
 \end{document}

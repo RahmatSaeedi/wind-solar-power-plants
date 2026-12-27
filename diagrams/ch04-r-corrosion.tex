@@ -1,0 +1,15 @@
+% Chapter 4 (rewrite) - zinc protects bare steel at a scratch
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, fill=cInkB!30] (0,0) rectangle (9,1.2);
+  \draw[cInk, fill=cWind!25] (0,1.2) rectangle (3.4,1.6); \draw[cInk, fill=cWind!25] (5.6,1.2) rectangle (9,1.6);
+  \draw[cWind, fill=cWind!10] (1.6,1.6) .. controls (2.4,2.7) and (6.6,2.7) .. (7.4,1.6) -- (5.6,1.6) -- (5.6,1.2) -- (3.4,1.2) -- (3.4,1.6) -- cycle;
+  \node[text=cInk] at (4.5,2.05) {آب نمک‌دار};
+  \node[text=cInk] at (4.5,0.3) {فولاد};
+  \node[text=cInk, font=\footnotesize] at (0.8,1.4) {روی}; \node[text=cInk, font=\footnotesize] at (8.2,1.4) {روی};
+  \draw[cLoss, ->, line width=1.2pt] (2.6,1.4) .. controls (2.7,0.6) .. (4.1,1.1);
+  \draw[cLoss, ->, line width=1.2pt] (6.4,1.4) .. controls (6.3,0.6) .. (4.9,1.1);
+  \node[text=cInk, anchor=north] at (4.5,-0.15) {الکترون از فلز روی به فولاد می‌رود؛ فلز روی خورده می‌شود و فولاد می‌ماند};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,110 @@
+-- season
+year: net=295.16, summer=0.42255, winter=0.49465, gwh_summer=124.72, gwh_winter=146
+water kept: per_100mwh=2.0387e+05, per_mwh=2038.7, at100m=4.0775e+05
+-- curtail
+base: debt=1.1353e+05, irr=0.12756, dscr=1.2745, revenue1=20453
+cut 0%: year=0, gwh=0, money=0, a_dscr=1.2745, a_irr=0.12756, b_dscr=1.2745, b_irr=0.12756, half_dscr=1.2745, half_irr=0.12756, half_lost=0
+cut 10%: year=0.042255, gwh=12.472, money=873.04, a_dscr=1.2239, a_irr=0.11486, b_dscr=1.2506, b_irr=0.12157, half_dscr=1.2253, half_irr=0.11521, half_lost=0.041128
+cut 20%: year=0.08451, gwh=24.944, money=1746.1, a_dscr=1.1726, a_irr=0.10202, b_dscr=1.2506, b_irr=0.12157, half_dscr=1.2, half_irr=0.1088, half_lost=0.062255
+cut 30%: year=0.12677, gwh=37.416, money=2619.1, a_dscr=1.102, a_irr=0.088943, b_dscr=1.2506, b_irr=0.12157, half_dscr=1.1744, half_irr=0.10236, half_lost=0.083383
+cut 40%: year=0.16902, gwh=49.888, money=3492.2, a_dscr=1.0314, a_irr=0.07543, b_dscr=1.2506, b_irr=0.12157, half_dscr=1.1391, half_irr=0.095875, half_lost=0.10451
+summer cut for 1.1: cut=0.30277, year=0.12794
+summer cut for 1.05: cut=0.37359, year=0.15786
+permitted hours: at2=5.9032, hours=59.032
+permitted 0: year=0.08451, lost=0, dscr=1.2745, irr=0.12756
+permitted 0.02: year=0.08451, lost=0.02, dscr=1.2506, irr=0.12157
+permitted 0.05: year=0.08451, lost=0.05, dscr=1.2147, irr=0.11252
+-- buyer
+our share of the country: energy=0.012298, spread=0.0030196, one_unit=295.16
+today: cost=0.36811, share=0.88979, industry=0.38891, left=0.045592
+weaker 0.03: cross=3.9503, y5=0.42674, y10=0.49471, y15=0.5735, y25=0.77074, industry=31.95
+weaker 0.06: cross=2.0039, y5=0.49261, y10=0.65923, y15=0.88219, y25=1.5799, industry=16.208
+tariff growth needed: y15=0.06, gap10=0.24553
+-- approvals
+network: total=16, crit=S1>S6>S8>S9, S1=0, S2=1, S3=7, S4=1.5, S5=1.5, S6=0, S7=1, S8=0, S9=0, S10=5, S11=1
+change {'S1': 3}: total=19, crit=S1>S6>S8>S9
+change {'S6': 4}: total=20, crit=S1>S6>S8>S9
+change {'S8': 3}: total=19, crit=S1>S6>S8>S9
+change {'S7': 3}: total=18, crit=S1>S2>S7>S11
+change {'S3': 3}: total=16, crit=S1>S6>S8>S9
+change {'S6': -2}: total=15, crit=S1>S2>S7>S11
+change {'S6': -3}: total=15, crit=S1>S2>S7>S11
+runs: p10=18.009, p50=20.565, p80=22.568, p90=23.614, mean=20.716, within=0.0031, mean_factor=1.2667
+mean durations: total=20.267
+critical: S1=1, S2=0.2778, S3=0, S4=0.08475, S5=0.08475, S6=0.63745, S7=0.2778, S8=0.7222, S9=0.7222, S10=0, S11=0.2778
+branches: expertise=0.7222, ecology=0.63745, grid=0.08475, land=0.2778, contract=0, permit=0
+land after the conclusion: total=18, crit=S1>S6>S7>S11, S1=0, S2=3, S3=9, S4=3.5, S5=3.5, S6=0, S7=0, S8=2, S9=2, S10=7, S11=0
+runs, land after: p50=22.685, p90=26.146
+calendar parallel: start=21, cod=39, left=3, median=1.5891, negative=0.0823
+calendar after: start=23, cod=41, left=1, median=-0.51196, negative=0.6672
+report early: total=15, crit=S1>S2>S7>S11
+-- land
+lease 20: cod=39, run=17.833, missing=7.1667, after_loan=2.8333
+lease 50: cod=39, run=47.833, missing=-22.833, after_loan=32.833
+lease 20, land after: cod=41, run=17.917, missing=7.0833, after_loan=2.9167
+owner: full=0.13215, short=0.10459, years=17, n=27, lost=1.2564e+05
+contract 15: irr=0.1182, dscr=1.2745
+contract 20: irr=0.12756, dscr=1.2745
+contract 25: irr=0.13215, dscr=1.2745
+paid after 45: irr=0.12756, dscr=1.2745
+paid after 90: irr=0.12214, dscr=1.0391
+paid after 180: irr=0.11244, dscr=0.56842
+ten per cent on the purchase: irr=0.10108, dscr=1.2885, equity=14291
+-- bid
+capex: total=1.428e+05
+price with 3 km: extra=-1827, price=63.192, more=-0.64242
+price with 7.06 km: extra=0, price=63.834, more=0
+price with 20.6 km: extra=6093, price=65.977, more=2.1425
+reading full: lost=0, price=63.834, more=0, loan70=1.1353e+05, irr70=0.12756, dscr70=1.2745
+reading with pay: lost=0.02, price=65.207, more=1.3723, loan70=1.1353e+05, irr70=0.12153, dscr70=1.2498
+reading no pay: lost=0.08451, price=70.041, more=6.2071, loan70=1.0949e+05, irr70=0.09981, dscr70=1.2044
+-- route
+fields: keys=amps/loading/loss_mw/drop/year
+line 110 3: amps=552.49, loading=0.90276, drop=0.62342, year=461.37
+line 110 7.06: amps=552.49, loading=0.90276, drop=1.4671, year=1085.8
+line 110 18: amps=552.49, loading=0.90276, drop=3.7405, year=2768.2
+line 110 20.6: amps=552.49, loading=0.90276, drop=4.2808, year=3168.1
+line 132 3: amps=460.41, loading=0.7523, drop=0.43293, year=320.4
+line 132 7.06: amps=460.41, loading=0.7523, drop=1.0188, year=754
+line 132 18: amps=460.41, loading=0.7523, drop=2.5976, year=1922.4
+line 132 20.6: amps=460.41, loading=0.7523, drop=2.9728, year=2200.1
+line 220 3: amps=276.24, loading=0.45138, drop=0.15585, year=115.34
+line 220 7.06: amps=276.24, loading=0.45138, drop=0.36678, year=271.44
+line 220 18: amps=276.24, loading=0.45138, drop=0.93513, year=692.06
+line 220 20.6: amps=276.24, loading=0.45138, drop=1.0702, year=792.02
+detour 3: km=18.974, more=0.97367
+detour 5: km=20.591, more=2.5913
+detour 8: km=24.083, more=6.0832
+detour 5 at 220: mwh=99.628, money=6.9739, build=1166.1
+-- quake
+weight: kn=931.95, friction=279.58, resist=2096.9, tips=1.125, slides=0.3
+zone 7: sa=0.25, shear=232.99, moment=465.98, slides=0, tips=0, to_ch30=0.4, anchor=29.123
+zone 8: sa=0.5, shear=465.98, moment=931.95, slides=1, tips=0, to_ch30=0.8, anchor=58.247
+zone 9: sa=1, shear=931.95, moment=1863.9, slides=1, tips=0, to_ch30=1.6, anchor=116.49
+zone over 9: sa=1.5, shear=1397.9, moment=2795.9, slides=1, tips=1, to_ch30=2.4, anchor=174.74
+smallest A that tips: a=0.45
+code zone 7: accel=0.4375, force=407.73
+code zone 8: accel=0.875, force=815.46
+code zone 9: accel=1.75, force=1630.9
+code zone over 9: accel=2.625, force=2446.4
+project 40 t: 7=98.1, 8=196.2, 9=392.4, over 9=588.6, tips=0.73333
+-- quality
+week: outside=28, inside=0.97222, max=7.1982, hours=4.6667, allowed95=50
+hourly means: outside=4, max=6.6567
+-- rest
+meter class: gwh05=1.4758, money05=103.31, gwh10=2.9516, money10=206.61
+chain 0.5S: percent=0.57446, money=118.69
+chain 1.0: percent=1.2247, money=253.05
+register: rows=92, n0=64, n1=1, n2=26, n3=1
+asks: q0=7, q1=5, q2=5, q3=2, q4=2, q5=1, q6=1, q7=1, q8=1, q9=1, q10=1
+iran: rows=68, share=0.57353, n0=39, n1=2, n2=24, n3=3
+afghanistan: rows=64, share=0.20312, n0=13, n1=0, n2=50, n3=1
+tajikistan: rows=92, share=0.69565, n0=64, n1=1, n2=26, n3=1
+-- project
+cut: year=0.066, gwh=5.412, money=324.72, paid=226.32, unpaid=98.4
+cover: full=1.2968, rules=1.192, contract=1.265
+line 110: amps=221, loading=0.3611, drop=0.99747, year=1845.5
+line 220: amps=110.5, loading=0.18055, drop=0.24937, year=461.37
+net: total=13, crit=S1>S6>S8>S9, S1=0, S6=0, S5=1, S8=0, S9=0, S7=2
+trafo 40 t zone 8: v=196.2, friction=117.72
+trafo 40 t zone 9: v=392.4, friction=117.72

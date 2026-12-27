@@ -2,7 +2,7 @@
 kept together or mixed in assembly, the weld meter's gauge study, how far
 a hot cell can be from a temperature sensor, an audit of the cell maker
 built from this chapter's findings, the energy of the first full charge
-at site, how matching wears off with age, and the energy of formation.
+at site, and how matching wears off with age.
 
 Run from the project root:   python -m companion.ch45.examples_t
 Writes companion/ch45/expected/t_*.txt.
@@ -201,28 +201,6 @@ def matching_decay(sd0: float = 1.3, growth: float = 0.6, years=(0, 5, 10, 20),
     return out
 
 
-# ------------------------------------------------ 8. formation energy
-def formation_energy(rate_day: float = 12000.0, cycles: float = 1.5,
-                     recover: float = 0.80, price: float = 70.0) -> dict:
-    e_cell = C["q_ah"] * C["v_nom"] / 1000                  # kWh
-    day = rate_day * e_cell * cycles / 1000                  # MWh charged a day
-    year = day * 365
-    lines = [f"formation of {rate_day:,.0f} cells a day, about {cycles} cycles "
-             "of charge each (teaching)",
-             f"  energy charged into the cells: {day:.1f} MWh a day, "
-             f"{year / 1000:.1f} GWh a year",
-             f"  discharged into resistors: all of it lost; into a",
-             f"  regenerative cycler that returns {recover:.0%}: "
-             f"{year * recover / 1000:.1f} GWh a year back",
-             f"  value at {price:.0f} u/MWh: {year * recover * price / 1e6:.2f} "
-             "M u a year",
-             "  a cell factory consumes energy on the scale of a small",
-             "  plant; how it forms its cells shows in its footprint data",
-             "  (ch 33, ch 39) - a buyer can ask"]
-    emit("t_formation", lines)
-    return dict(day=day, year=year)
-
-
 if __name__ == "__main__":
     lot_file()
     lot_spread()
@@ -231,4 +209,3 @@ if __name__ == "__main__":
     audit()
     first_charge()
     matching_decay()
-    formation_energy()

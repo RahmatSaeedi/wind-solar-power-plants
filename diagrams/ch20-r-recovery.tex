@@ -1,0 +1,18 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/planner.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=58mm, xmin=18, xmax=22.4, ymin=0, ymax=13, xtick={18,19,...,22}, ytick={0,4,8,12},
+      xlabel={ساعت}, ylabel={موجودی، $\text{MWh}$}]
+    \addplot[sBESS, solid] table[x=h, y=wind, col sep=comma] {data/ch20-r-recovery.csv}; \addlegendentry{با شارژ $5\,\text{MW}$ از باد}
+    \addplot[sLoss] table[x=h, y=none, col sep=comma] {data/ch20-r-recovery.csv}; \addlegendentry{غروب بی‌باد}
+    \draw[sLimit] (axis cs:18,9.394) -- (axis cs:22,9.394);
+    \draw[sLimit] (axis cs:22,0) -- (axis cs:22,13);
+    \node[note, anchor=south east] at (axis cs:21.95,9.6) {کف تعهد $9.4$};
+    \node[note, anchor=east] at (axis cs:21.95,1.6) {پایان پنجره};
+    \node[note, anchor=south west] at (axis cs:18.05,9.6) {فراخوانی ساعت ۱۹};
+    \draw[dimline] (axis cs:20,2.9) -- (axis cs:21.165,2.9);
+    \node[note, anchor=north] at (axis cs:20.58,2.7) {$70$ دقیقه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

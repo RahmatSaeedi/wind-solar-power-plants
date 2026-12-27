@@ -5,7 +5,6 @@ fictional integrator. Illustrative values, not a maker's data, not a
 recipe (A-474 to A-481).
 
 CELL        the cell of ch 19 with its data-sheet limits (A-474)
-DESIGN      electrode design concept: loading, active share, N/P (A-474)
 lot()       formation and grading data of one lot with planted faults (A-475)
 WELDS       busbar weld resistances of one module (A-476)
 BMS         settings of the BMS configuration as delivered (A-477)
@@ -25,11 +24,6 @@ CELL = dict(chem="LFP", q_ah=314.0, v_nom=3.2, v_min=2.5, v_max=3.65,
 BUILD = dict(s_module=52, m_rack=8, r_container=12, containers=8,
              pcs=4, pcs_mw=5.0)                                  # ch 19
 # [end: cell]
-
-DESIGN = dict(pos_loading=40.0, pos_active=0.95, pos_spec=155.0,
-              neg_loading=19.0, neg_active=0.955, neg_spec=340.0,
-              first_eff=0.92)                                    # teaching
-
 
 def lot(n: int = 2000, seed: int = 4501) -> dict:
     """Formation and grading of lot L4506 (14-day rest): capacity (Ah), pulse

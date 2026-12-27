@@ -1,0 +1,14 @@
+% Chapter 8 (rewrite) - voltage dip at the start of the 30 kW motor on two sources
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, ybar, bar width=9mm, width=125mm, height=66mm, ymin=0, ymax=22, enlarge x limits=0.25,
+  xtick={1,2,3}, xticklabels={مستقیم, {راه‌انداز نرم، چهار برابر}, {ستاره–مثلث}}, x tick label style={text=cInk, font=\small},
+  ylabel={افت ولتاژ، درصد}, nodes near coords, nodes near coords style={text=cInk, font=\footnotesize},
+  legend image code/.code={\draw[#1] (0,-1mm) rectangle (4mm,1.5mm);}]
+  \addplot[draw=cLoad, fill=cLoad!30] coordinates {(1,5.8) (2,3.8) (3,2.0)};
+  \addplot[draw=cLoss, fill=cLoss!30, postaction={pattern=north east lines, pattern color=cLoss!70}] coordinates {(1,18.7) (2,12.9) (3,7.1)};
+  \legend{ترانسفورماتور کمکی, ژنراتور پشتیبان}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

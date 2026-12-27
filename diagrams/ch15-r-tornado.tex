@@ -1,0 +1,21 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=80mm, xlabel={تغییر انرژی سال (GWh)}, xbar, bar width=4mm, xmin=-6.8, xmax=6.8, ymin=-0.6, ymax=8.6,
+      y dir=reverse, xtick={-6,-4,...,6}, ytick={0,...,8}, ymajorgrids=false, xmajorgrids=true, axis y line=none, bar shift=0pt]
+    \addplot[draw=cLoss, fill=cLoss!50] table[col sep=comma, y=rank, x=lo] {data/ch15r-tornado.csv};
+    \addplot[draw=cBESS, fill=cBESS!50] table[col sep=comma, y=rank, x=hi] {data/ch15r-tornado.csv};
+    \draw[cInk, line width=0.7pt] (axis cs:0,-0.6) -- (axis cs:0,8.6);
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,0) {ضریب بلندمدت باد};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,1) {ضریب بلندمدت تابش};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,2) {مدل دمای سلول};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,3) {دسترس‌پذیری باد};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,4) {ضریب بازشدن دنباله};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,5) {دسترس‌پذیری خورشید};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,6) {تلفات بار برق};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,7) {غبار};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:7.0,8) {سقف شبکه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 11 - thrust coefficient from momentum theory and from Buhl's fit of measurements.
+% Data: ch11-ctbuhl.csv (companion/ch11/examples_e.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=64mm, xmin=0, xmax=1, ymin=0, ymax=2.05,
+      xlabel={ضریب القای محوری $a$}, ylabel={ضریب رانش}, xtick={0,0.2,0.4,...,1}, ytick={0,0.5,1,1.5,2}]
+    \fill[cLoss!8] (axis cs:0.4,0) rectangle (axis cs:1,2.05);
+    \addplot[sLimit, line width=1pt] table[x=a, y=momentum, col sep=comma] {data/ch11-ctbuhl.csv};
+    \addplot[sWind, line width=1.5pt] table[x=a, y=buhl, col sep=comma] {data/ch11-ctbuhl.csv};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.80,1.52) {رابطه بوهل، برازش اندازه‌گیری};
+    \node[note, text=cInk, anchor=north] at (axis cs:0.62,0.55) {نظریه تکانه، نادرست};
+    \node[note, text=cInk, anchor=north] at (axis cs:0.21,1.25) {هر دو یکی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

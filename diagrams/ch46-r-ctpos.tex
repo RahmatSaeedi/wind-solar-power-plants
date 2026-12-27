@@ -1,0 +1,23 @@
+% Chapter 46 (rewrite 2026-12) - position of the current transformer and the zone that sees the fault
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \foreach \s/\k in {8.6/0,0/1} { \begin{scope}[xshift=\s cm]
+    \draw[bus] (0.4,4.4) -- (4.6,4.4); \node[note] at (0.9,4.75) {شینه}; \draw[sInk] (2.5,4.4) -- (2.5,-0.6);
+    \ifnum\k=0
+      \node[font=\small\bfseries, text=cInk] at (2.5,5.5) {ترانسفورماتور در سوی کابل};
+      \draw[draw=cWind, line width=1.1pt, densely dashed] (0.2,1.0) rectangle (4.9,5.05); \node[note, text=cInk, anchor=west] at (5.0,4.0) {ناحیه\\شینه};
+      \draw[draw=cInk, fill=white, line width=0.8pt] (2.2,3.0) rectangle (2.8,3.6); \draw[draw=cPV, fill=white, line width=1.1pt] (2.5,1.0) circle (0.3);
+      \draw[draw=cLoss, line width=1.4pt] (2.25,1.85) -- (2.75,2.35) (2.25,2.35) -- (2.75,1.85);
+      \node[note, text=cInk, anchor=east] at (2.05,2.1) {خطا}; \node[note, text=cInk, anchor=west] at (2.95,3.3) {کلید}; \node[note, text=cInk, anchor=west] at (2.9,0.7) {ترانسفورماتور جریان};
+    \else
+      \node[font=\small\bfseries, text=cInk] at (2.5,5.5) {ترانسفورماتور در سوی شینه};
+      \draw[draw=cPV, line width=1.1pt, densely dashed] (0.2,-0.45) rectangle (4.9,3.6); \node[note, text=cInk, anchor=west] at (5.0,1.0) {ناحیه\\فیدر};
+      \draw[draw=cInk, fill=white, line width=0.8pt] (2.2,1.0) rectangle (2.8,1.6); \draw[draw=cPV, fill=white, line width=1.1pt] (2.5,3.6) circle (0.3);
+      \draw[draw=cLoss, line width=1.4pt] (2.25,2.25) -- (2.75,2.75) (2.25,2.75) -- (2.75,2.25);
+      \node[note, text=cInk, anchor=east] at (2.05,2.5) {خطا}; \node[note, text=cInk, anchor=west] at (2.95,1.3) {کلید}; \node[note, text=cInk, anchor=west] at (2.9,3.95) {ترانسفورماتور جریان};
+    \fi
+    \node[note] at (2.5,-0.9) {کابل فیدر};
+  \end{scope} }
+\end{tikzpicture}}
+\end{document}

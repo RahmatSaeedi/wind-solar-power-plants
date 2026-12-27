@@ -1,0 +1,16 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \k in {1,...,8} {\node[note, text=cInk] at (1.55*\k-0.77,2.75) {شب \k}; \draw[cGridline] (1.55*\k,-0.1)--(1.55*\k,2.5);} \draw[cGridline] (0,-0.1)--(0,2.5);
+  \tikzset{nb/.style={draw, minimum height=8mm, inner sep=1pt, font=\footnotesize, text=cInk, align=center, anchor=west}}
+  \foreach \s in {0,4} {
+    \node[nb, draw=cWind, fill=cWind!18, minimum width=30mm] at (1.55*\s+0.05,1.85) {پر: بندر تا ساختگاه};
+    \node[nb, draw=cInkB, fill=cFill, minimum width=30mm] at (1.55*\s+3.15,1.85) {خالی، بارگیری};}
+  \node[nb, draw=cInkB, fill=cFill, minimum width=30mm] at (0.05,0.6) {خالی، بارگیری};
+  \node[nb, draw=cPV, fill=cPV!18, minimum width=30mm] at (3.15,0.6) {پر: بندر تا ساختگاه};
+  \node[nb, draw=cInkB, fill=cFill, minimum width=30mm] at (6.25,0.6) {خالی، بارگیری};
+  \node[nb, draw=cPV, fill=cPV!18, minimum width=30mm] at (9.35,0.6) {پر: بندر تا ساختگاه};
+  \node[note, text=cInk, anchor=west] at (12.6,1.85) {مجموعه ۱}; \node[note, text=cInk, anchor=west] at (12.6,0.6) {مجموعه ۲};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 40 (rewrite 2026-12) - where the work may not go on
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={blk, minimum width=17mm, minimum height=10mm, text width=16mm, font=\footnotesize},
+    h/.style={regular polygon, regular polygon sides=8, draw=cLoss, fill=cLoss!15, line width=0.8pt, inner sep=0.5pt, minimum size=8mm, font=\footnotesize\bfseries, text=cInk},
+    w/.style={circle, draw=cWind, fill=cWind!12, line width=0.8pt, minimum size=7.5mm, inner sep=0pt, font=\footnotesize\bfseries, text=cInk},
+    r/.style={rectangle, draw=cInkB, fill=white, line width=0.6pt, minimum size=6.5mm, inner sep=0pt, font=\footnotesize, text=cInk}]
+  \foreach \x/\n/\t in {12.6/s1/{قطعه رسیده}, 10.1/s2/{قاب و تجهیز}, 7.6/s3/{اتصال شینه}, 5.1/s4/{سرکابل و سیم}, 2.6/s5/{آزمون کارخانه}, 0.1/s6/{بسته‌بندی}}
+    \node[s] (\n) at (\x,0) {\t};
+  \draw[flow] (s1) -- (s2); \draw[flow] (s2) -- (s3); \draw[flow] (s3) -- (s4); \draw[flow] (s4) -- (s5); \draw[flow] (s5) -- (s6);
+  \node[r] at (12.6,1.25) {R}; \node[r] at (10.1,1.25) {R};
+  \node[w] at (7.6,1.25) {W}; \node[h] at (5.1,1.25) {H};
+  \node[w] at (3.05,1.25) {W}; \node[h] at (2.1,1.25) {H}; \node[r] at (0.1,1.25) {R};
+  \node[h] at (11.9,-1.6) {H}; \node[note, anchor=east, text=cInk] at (11.4,-1.6) {نقطه توقف};
+  \node[w] at (7.6,-1.6) {W}; \node[note, anchor=east, text=cInk] at (7.1,-1.6) {نقطه شاهد};
+  \node[r] at (3.3,-1.6) {R}; \node[note, anchor=east, text=cInk] at (2.9,-1.6) {بازبینی سابقه};
+\end{tikzpicture}}
+\end{document}

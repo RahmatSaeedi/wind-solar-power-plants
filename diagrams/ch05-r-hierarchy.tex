@@ -1,0 +1,13 @@
+% Chapter 5 (rewrite) - functional locations of the plant, one branch opened
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{n/.style={blk, minimum width=27mm, minimum height=11mm, font=\footnotesize}}
+  \node[n, draw=cLoad, fill=cLoad!8] (p) at (6,2.2) {نیروگاه\\ $\texttt{PLP-PLT-01}$};
+  \node[n] (s) at (12,0.4) {پست\\ $\texttt{PLP-SUB-01}$}; \node[n, draw=cPV, fill=cPV!9] (v) at (8.6,0.4) {بلوک خورشیدی $3$\\ $\texttt{PLP-PVB-03}$};
+  \node[n, draw=cWind, fill=cWind!9] (w) at (4.2,0.4) {توربین $7$\\ $\texttt{PLP-WTG-07}$}; \node[n] (m) at (0,0.4) {دکل اندازه‌گیری\\ $\texttt{PLP-MET-01}$};
+  \node[n] (g) at (6.1,-1.5) {ژنراتور\\ $\texttt{PLP-WTG-07-GEN}$}; \node[n] (b) at (2.3,-1.5) {جعبه‌دنده\\ $\texttt{PLP-WTG-07-GBX}$};
+  \foreach \x in {s,v,w,m} {\draw[cInkB] (p.south) -- (6,1.35) -| (\x.north);}
+  \foreach \x in {g,b} {\draw[cInkB] (w.south) -- (4.2,-0.55) -| (\x.north);}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Chapter 44 (rewrite 2026-12) - the simulated start sequence, release 1.1
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, c/.style={minimum width=25mm, minimum height=10mm, text width=23mm, font=\footnotesize}]
+  \node[c, blk] (o) at (12.8,0) {خاموش};
+  \node[c, blkPV] (p) at (9.6,0) {پیش‌شارژ};
+  \node[c, blkPV] (r) at (6.4,0) {آماده};
+  \node[c, blkLoad] (y) at (3.2,0) {همگام شدن};
+  \node[c, blkBESS] (n) at (0,0) {کار};
+  \node[c, blkWarn, minimum width=70mm] (f) at (4.8,-2.6) {خطا};
+  \draw[flow] (o) -- (p); \draw[flow] (p) -- (r); \draw[flow] (r) -- (y); \draw[flow] (y) -- (n);
+  \node[note] at (8.0,0.95) {ولتاژ پیوند \babelsublr{DC}\\بالای $933$ ولت}; \node[note] at (4.8,0.95) {شبکه سالم،\\زیر $1300$ ولت};
+  \node[note] at (11.2,0.95) {فرمان};
+  \draw[flow, draw=cLoss] (p.south) |- (f.east);
+  \draw[flow, draw=cLoss] (r.south) -- (r.south |- f.north); \draw[flow, draw=cLoss] (y.south) -- (y.south |- f.north);
+  \draw[flow, draw=cLoss] (n.south) |- (f.west);
+  \draw[flowinfo] (f.south) -- ++(0,-0.45) -| (o.south);
+  \node[note, anchor=north] at (8.6,-3.65) {بازنشانی: علت رفع شده و ولتاژ تازه اندازه‌گیری شده};
+  \node[note, anchor=west] at (9.7,-1.5) {بیش از ده ثانیه};
+  \draw[flowinfo] (n.north) -- ++(0,0.95) -| (o.north); \node[note, anchor=south] at (6.4,1.45) {توقف از هر حالت، یا ولتاژ زیر $933$ ولت پس از آماده شدن};
+\end{tikzpicture}}
+\end{document}

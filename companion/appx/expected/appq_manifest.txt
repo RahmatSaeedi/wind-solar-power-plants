@@ -3,8 +3,9 @@ manifest of release 1.1.0 (2026-11-15)
   generator: companion/plantp_data/generate_release.py, seed 20260101
   site: 34.0 N, 1200 m, UTC+04:00; year label 2023
   time stamps: start of hour, local standard time, no daylight saving
-  supersedes 1.0.0: minor release: additions only; all 1.0.0 time series,
-    subsets, equipment files and scenarios byte-identical
+  release before this one: 1.0.0
+  change: minor release: additions only; all 1.0.0 time series, subsets,
+    equipment files and scenarios byte-identical
   files: 21 (first 10 hex digits of the SHA-256, bytes)
     CHANGELOG.md                                       b6f1e5eb17     1,106
     README.md                                          f886a1c1c8     2,094

@@ -1,0 +1,22 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{p/.style={minimum width=20mm, minimum height=7mm}}
+  \node[blkLoad, minimum height=12mm, text width=20mm] (s) at (12,0) {مسئول شیفت};
+  \node[blkWarn, minimum height=12mm, text width=20mm] (m) at (7.6,1.0) {یک دکل\\$5\,\%$ خراب};
+  \node[blkBESS, minimum height=12mm, text width=24mm] (x) at (7.6,-1.9) {راه دوم، ماهواره\\$2\,\%$ خراب};
+  \node[blk, p] (a) at (2.6,2.2) {نفر $1$};
+  \node[blk, p] (b) at (2.6,1.0) {نفر $2$};
+  \node[blk, p] (c) at (2.6,-0.2) {نفر $3$};
+  \node[blk, p] (d) at (2.6,-1.9) {مرکز نجات};
+  \draw[flow] (s.west) -- ++(-0.7,0) |- (m.east);
+  \draw[flow] (s.west) -- ++(-0.7,0) |- (x.east);
+  \draw[flow] (m.west) -- ++(-0.9,0) |- (a.east);
+  \draw[flow] (m) -- (b);
+  \draw[flow] (m.west) -- ++(-0.9,0) |- (c.east);
+  \draw[flow] (x) -- (d);
+  \node[note, text=cLoss] at (7.6,2.15) {فقط این راه: $7.6\,\%$ بی‌پاسخ};
+  \node[note, text=cBESS] at (7.6,-3.0) {با هر دو راه: $0.15\,\%$};
+\end{tikzpicture}}
+\end{document}

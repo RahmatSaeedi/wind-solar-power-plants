@@ -1,0 +1,15 @@
+% Chapter 58 (rewrite 2026-12) - the facts on a publisher's catalogue page (IEC store, publication 599, seen 2026-12-24)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, fill=white, line width=0.7pt] (0,-0.8) rectangle (7.4,5.9);
+  \fill[cPV!14] (0.05,0.2) rectangle (7.35,1.8);
+  \foreach \y/\a/\b in {5.4/Reference/IEC 60076-2:2011, 4.6/Edition/3.0, 3.8/Publication date/2011-02-23,
+      3.0/Committee/TC 14, 2.2/Stability date/2028, 1.4/Under development/Preparation of RVC, 0.6/Forecast publication/2027-11-12, -0.2/Withdrawal date/(none)}
+    {\node[anchor=west, text=cInkB] at (0.2,\y) {\babelsublr{\a}}; \node[anchor=west] at (3.8,\y) {\babelsublr{\b}};
+     \draw[flow, <-] (7.5,\y) -- (8.1,\y);}
+  \foreach \y/\t in {5.4/شماره کامل سند، با سال, 4.6/شماره ویرایش, 3.8/این ویرایش از چه روزی هست, 3.0/کمیته نویسنده,
+      2.2/برنامه کمیته، نه تضمین, 1.4/ویرایش بعد در کدام مرحله است, 0.6/پیش‌بینی انتشار ویرایش بعد, -0.2/اگر تاریخ داشته باشد، سند کنار گذاشته شده است}
+    \node[anchor=east, text width=54mm, align=right] at (13.9,\y) {\t};
+\end{tikzpicture}}
+\end{document}

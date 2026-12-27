@@ -1,0 +1,23 @@
+% Chapter 37 (rewrite 2026-12). Numbers: companion/ch37/expected/lessons.txt (balance by hand)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=156mm, height=72mm, ybar stacked, bar width=9mm, ylabel={انرژی سال (GWh)}, xmin=0.3, xmax=10.7, xtick={1,...,10}, xticklabels={{انتظار مدل},{تلفات},{مصرف داخلی},{غبار آوریل},{بلوک چهار},{توربین هفت},{سقف‌ها},{توقف‌ها},{بقیه، بی‌توضیح},{کنتور}}, xticklabel style={font=\footnotesize, text width=13.5mm, align=center}, ymin=290, ymax=296, ytick={290,291,...,296}]
+    \addplot[draw=none, fill=none] coordinates {(1,290.000) (2,292.833) (3,291.696) (4,291.274) (5,290.917) (6,290.687) (7,290.585) (8,290.585) (9,290.586) (10,290.000)};
+    \addplot[draw=cInkB, fill=cFill] coordinates {(1,5.141) (2,0.000) (3,0.000) (4,0.000) (5,0.000) (6,0.000) (7,0.000) (8,0.000) (9,0.000) (10,0.587)};
+    \addplot[draw=cLoad, fill=cLoad!35] coordinates {(1,0.000) (2,2.308) (3,1.137) (4,0.000) (5,0.000) (6,0.000) (7,0.000) (8,0.000) (9,0.000) (10,0.000)};
+    \addplot[draw=cLoss, fill=cLoss!50] coordinates {(1,0.000) (2,0.000) (3,0.000) (4,0.422) (5,0.357) (6,0.230) (7,0.102) (8,0.000) (9,0.059) (10,0.000)};
+    \addplot[draw=cBESS, fill=cBESS!50] coordinates {(1,0.000) (2,0.000) (3,0.000) (4,0.000) (5,0.000) (6,0.000) (7,0.000) (8,0.060) (9,0.000) (10,0.000)};
+    \node[font=\footnotesize] at (axis cs:1,295.41) {$295.14$};
+    \node[font=\footnotesize] at (axis cs:2,295.41) {$-2.31$};
+    \node[font=\footnotesize] at (axis cs:3,293.10) {$-1.14$};
+    \node[font=\footnotesize] at (axis cs:4,291.97) {$-0.42$};
+    \node[font=\footnotesize] at (axis cs:5,291.54) {$-0.36$};
+    \node[font=\footnotesize] at (axis cs:6,291.19) {$-0.23$};
+    \node[font=\footnotesize] at (axis cs:7,290.96) {$-0.10$};
+    \node[font=\footnotesize] at (axis cs:8,290.91) {$+0.06$};
+    \node[font=\footnotesize] at (axis cs:9,290.91) {$-0.06$};
+    \node[font=\footnotesize] at (axis cs:10,290.86) {$290.59$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

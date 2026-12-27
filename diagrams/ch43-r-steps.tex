@@ -1,0 +1,22 @@
+% Chapter 43 (rewrite 2026-12) - a round limb from flat sheets: one, two and nine steps
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \def\R{1.75}
+  \begin{scope}
+    \fill[cInk!18] (-0.707*\R,-0.707*\R) rectangle (0.707*\R,0.707*\R);
+    \draw[cInkB] (0,0) circle (\R); \node at (0,-2.35) {یک پله: $0.64$};
+  \end{scope}
+  \begin{scope}[xshift=46mm]
+    \fill[cInk!18] (-0.851*\R,-0.526*\R) rectangle (0.851*\R,0.526*\R);
+    \fill[cInk!30] (-0.526*\R,-0.851*\R) rectangle (0.526*\R,0.851*\R);
+    \draw[cInkB] (0,0) circle (\R); \node at (0,-2.35) {دو پله: $0.79$};
+  \end{scope}
+  \begin{scope}[xshift=92mm]
+    \foreach \y/\x in {0.216/0.976,0.372/0.928,0.500/0.866,0.610/0.792,0.707/0.707,0.792/0.610,0.866/0.500,0.928/0.372,0.976/0.216}{
+      \fill[cInk!18] (-\x*\R,-\y*\R) rectangle (\x*\R,\y*\R);
+      \draw[cInkB, line width=0.25pt] (-\x*\R,\y*\R) -- (\x*\R,\y*\R) (-\x*\R,-\y*\R) -- (\x*\R,-\y*\R);}
+    \draw[cInkB] (0,0) circle (\R); \node at (0,-2.35) {۹ پله: $0.95$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

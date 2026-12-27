@@ -88,7 +88,7 @@ EPUB (the later steps then have nothing to do, so pass `--no-kindle --no-verify`
 | Git | 2.52 | version control | `winget install Git.Git` |
 | Quarto | 1.11.9 (bundles Pandoc 3.10); 1.4 is the minimum | renders HTML, PDF, EPUB | `winget install Posit.Quarto` |
 | TinyTeX | TeX Live 2026, LuaHBTeX 1.24.0 | PDF, figures, cover, Kindle equations | `quarto install tinytex --update-path` |
-| TeX packages | 39 listed in [`tools/tex-packages.txt`](../tools/tex-packages.txt) | see the comments in that file | `tlmgr install …` |
+| TeX packages | 43 listed in [`tools/tex-packages.txt`](../tools/tex-packages.txt) | see the comments in that file | `tlmgr install …` |
 | Python | 3.14.1 (3.10+ works) | all build tools | `winget install Python.Python.3.14` |
 | Python packages | PyMuPDF 2.1, pypdfium2 5.15, Pillow 13, numpy 2.5, PyYAML 6.0 ([`requirements.txt`](../requirements.txt)) | figures, cover, Kindle edition, checks | `pip install -r requirements.txt` |
 | Java | 25 LTS (Temurin JRE, portable in `.tools/`) | runs epubcheck | `python tools/verify_epub.py --install-tools` |
@@ -469,3 +469,12 @@ whole `epub:` format block from the template's `_quarto.yml`. Your figures
 need no change. If your chapters wrap math in `[$…$]{.ltr}`, run
 `python tools/source-fixes/unwrap_math_ltr.py` (§4.3), and turn file links
 between chapters into `@sec-…` references.
+
+## Two books on one website
+
+`_book/` holds this edition after `build_all.py`. `python tools/build_site.py` joins it with the finished first
+edition (`../First_Edition_Release_2026-11-19/_book`) into `_site/`: the landing page from `landing/`, `learn/`,
+`reference/`, and small pages that carry old addresses to `reference/`. It reports dead links, the size (limit 1 GB)
+and files over 100 MB. `_site/` is the folder to commit; the workflows publish only that. The three formats may also be
+rendered at the same time in three separate copies of the project (one `quarto render --to <format>` in each); never
+two renders in one folder.

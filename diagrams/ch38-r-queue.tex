@@ -1,0 +1,18 @@
+% Chapter 38 (rewrite 2026-12) - documents sent for review each week and the backlog (lessons.py, queue)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xmin=30, xmax=53.5, ymin=0, ymax=40,
+      xlabel={هفته طراحی}, ylabel={سند},
+      legend style={at={(0.5,1.04)}, anchor=south}, legend columns=3, legend cell align=right]
+    \addplot[sWind] table[x=week, y=arrivals, col sep=comma] {data/ch38-r-queue.csv};
+    \addplot[sLoss] table[x=week, y=cap25, col sep=comma] {data/ch38-r-queue.csv};
+    \addplot[sBESS] table[x=week, y=cap30, col sep=comma] {data/ch38-r-queue.csv};
+    \legend{رسیده در هفته, صف با ظرفیت ۲۵, صف با ظرفیت ۳۰}
+    \draw[sLimit] (axis cs:30,25) -- (axis cs:53.5,25);
+    \node[note, anchor=south west] at (axis cs:30.2,25) {ظرفیت ۲۵};
+    \fill[cLoss] (axis cs:46,36.06) circle (1.6pt);
+    \node[note, text=cInk, anchor=south west] at (axis cs:46.2,35.2) {۳۶ سند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

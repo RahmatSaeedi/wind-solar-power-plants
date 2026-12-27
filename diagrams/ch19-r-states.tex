@@ -1,0 +1,20 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{m/.style={minimum width=27mm, text width=25mm, minimum height=12mm}}
+  \node[blk, m] (s) at (0,0) {آماده‌به‌کار};
+  \node[blkBESS, m] (p) at (4.6,0) {پیش‌شارژ};
+  \node[blkBESS, m] (r) at (9.2,0) {در کار};
+  \node[blkLoad, m] (l) at (9.2,-3) {کار محدود};
+  \node[blkWarn, m] (f) at (2.3,-3) {رک جدا};
+  \draw[flow] (s) -- node[above, note] {فرمان} (p);
+  \draw[flow] (p) -- node[above, note] {ولتاژها برابر شد} (r);
+  \draw[flow] ([xshift=3mm]r.south) -- node[right, note, text width=20mm] {گرم، سرد یا نزدیک حد} ([xshift=3mm]l.north);
+  \draw[flow] ([xshift=-3mm]l.north) -- node[left, note] {حد برطرف شد} ([xshift=-3mm]r.south);
+  \draw[flow] (l) -- node[above, note, pos=0.45] {به حد دوم رسید} (f);
+  \draw[flow] (r.east) -- ++(1.0,0) |- node[below, note, pos=0.75] {خطای شدید: حد دوم، خطای عایق یا هشدار حریق} ([yshift=-14mm]f.south) -- (f.south);
+  \draw[flow] (p) -- node[right, note, text width=26mm, pos=0.55] {در زمان مجاز پر نشد} (f);
+  \draw[flowinfo] (f) -- node[left, note, text width=22mm] {بررسی و فرمان دستی} (s);
+\end{tikzpicture}}
+\end{document}

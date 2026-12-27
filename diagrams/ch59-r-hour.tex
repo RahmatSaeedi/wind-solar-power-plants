@@ -1,0 +1,18 @@
+% Chapter 59 (rewrite 2026-12). Numbers: companion/ch59/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=150mm, height=74mm, ybar stacked, bar width=9.5mm, xmin=0.4, xmax=9.6, ymin=0, ymax=118, x dir=reverse,
+      axis y line=right, xtick={1,...,9}, xticklabel style={align=center, text=cInk, font=\footnotesize, text width=15mm},
+      xticklabels={{توان نامی\\$60+50$},{باد و آفتاب آزاد},{هوای رقیق، گرما},{دنباله،\\بلندی},{اینورتر،\\غبار},{سال بلندمدت},{دسترس\\پذیری},{کابل، مصرف\\داخلی},{فروش}}, ylabel={توان (MW)}, ylabel style={rotate=180}]
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(1,60) (2,54.53) (3,48.42) (4,43.34) (5,43.34) (6,44.54) (7,43.69) (8,0) (9,0)};
+    \addplot[draw=cPV, fill=cPV!35] coordinates {(1,50) (2,50.87) (3,45.74) (4,45.74) (5,44.33) (6,43.58) (7,43.14) (8,0) (9,0)};
+    \addplot[draw=cBESS, fill=cBESS!35] coordinates {(1,0) (2,0) (3,0) (4,0) (5,0) (6,0) (7,0) (8,85.25) (9,83)};
+    \addplot[draw=cLoss, fill=cLoss!45] coordinates {(1,0) (2,0) (3,0) (4,0) (5,0) (6,0) (7,0) (8,0) (9,2.25)};
+    \coordinate (qa) at (axis cs:1,30); \coordinate (qb) at (axis cs:1,85);
+    \foreach \x/\y/\t in {1/110/110, 2/105.4/105.4, 3/94.2/94.2, 4/89.1/89.1, 5/87.7/87.7, 6/88.1/88.1, 7/86.8/86.8, 8/85.2/85.2} {\edef\q{\noexpand\node[anchor=south, font=\noexpand\footnotesize, text=cInk] at (axis cs:\x,\y) {$\t$};}\q}
+    \node[anchor=south, font=\footnotesize, text=cInk, align=center] at (axis cs:9,85.3) {$83$ یا $85.2$؟};
+  \end{axis}
+  \node[font=\footnotesize, text=cInk] at (qa) {باد}; \node[font=\footnotesize, text=cInk] at (qb) {خورشید};
+\end{tikzpicture}}
+\end{document}

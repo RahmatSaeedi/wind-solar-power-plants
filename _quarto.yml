@@ -33,8 +33,8 @@ profile:
   default: full
 
 book:
-  title: "نیروگاه‌های هیبریدیِ بادی–خورشیدی"
-  subtitle: "از مبانی تا طراحی، ساخت، راه‌اندازی و بهره‌برداری"
+  title: "نیروگاه‌های هیبریدی بادی–خورشیدی"
+  subtitle: "از نخستین پرسش تا رأی نهایی، همراه یک پروژه کامل"
   author: "رحمت سعیدی"
   cover-image: cover/cover.png      # HTML/EPUB cover (the PDF cover is cover/cover.pdf, see theme/preamble.tex)
   search: true
@@ -64,7 +64,7 @@ language:
   crossref-ch-prefix: "فصل"
   crossref-apx-prefix: "پیوست"
   crossref-sec-prefix: "بخش"
-  crossref-eq-prefix: "معادلهٔ"
+  crossref-eq-prefix: "معادله"
   environment-proof-title: "اثبات"
   environment-remark-title: "تذکر"
   environment-solution-title: "حل"
@@ -80,9 +80,11 @@ language:
   search-label: "جست‌وجو"
   search-text-placeholder: "جست‌وجو"
   search-no-results-text: "نتیجه‌ای یافت نشد"
-  search-matching-documents-text: "سندِ منطبق"
-  toggle-sidebar: "نمایش/پنهان‌کردنِ نوارِ کناری"
-  toggle-navigation: "نمایش/پنهان‌کردنِ ناوبری"
+  search-matching-documents-text: "سند منطبق"
+  toggle-sidebar: "نمایش/پنهان‌کردن نوار کناری"
+  toggle-navigation: "نمایش/پنهان‌کردن ناوبری"
+  title-block-author-single: "نویسنده"
+  title-block-author-plural: "نویسندگان"
 
 # Code highlighting for a language Pandoc does not know: add a KDE syntax
 # definition under theme/syntax/ and list it here, then use its name as the
@@ -94,7 +96,11 @@ filters:
   # Per-volume editions only: turns references into other volumes into plain
   # "chapter N, volume M" text before Quarto resolves cross-references. A no-op
   # unless the profile written by tools/build_volume.py sets `bookvolume:`.
+  - path: theme/sec-alias.lua   # generated: labels of merged lessons
+    at: pre-quarto
   - path: theme/volume-xref.lua
+    at: pre-quarto
+  - path: theme/table-space.lua   # PDF only: a short table stays on one page
     at: pre-quarto
   - theme/include-code.lua   # FIRST: fills ```{.python include="companion/..."} blocks from the tested files
   - theme/ltr.lua

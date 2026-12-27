@@ -1,0 +1,18 @@
+% Chapter 8 (rewrite) - EMF of the magnet generator against speed and the converter limit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, xmin=0, xmax=1500, ymin=0, ymax=800, xlabel={سرعت ژنراتور، $\text{rpm}$}, ylabel={قله ولتاژ فاز، $\text{V}$}]
+  \fill[cWind!10] (axis cs:502,0) rectangle (axis cs:1155,800);
+  \addplot[sWind, domain=0:1450] {563.4*x/1155};
+  \addplot[sLoss, domain=0:1500] {630.8};
+  \addplot[sPV, domain=0:1450] {606.2*x/1155};
+  \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(1155,563.4) (1293,630.8) (1202,630.8)};
+  \node[note, text=cInk, anchor=south west] at (axis cs:20,635) {بیشترین ولتاژ مبدل $631$};
+  \node[note, text=cInk, anchor=north west] at (axis cs:1165,560) {بی‌بار $563$};
+  \node[note, text=cInk, anchor=west] at (axis cs:1300,612) {$1293$};
+  \node[note, text=cInk, anchor=south east] at (axis cs:1215,690) {$1202$، گشتاور نامی};
+  \node[note, text=cInk] at (axis cs:828,90) {محدوده کار};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,35 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=142mm, height=78mm, ylabel={انرژی سال (GWh)}, xmin=0.3, xmax=11.7, ymin=270, ymax=356,
+      xtick={1,...,11}, ytick={280,300,320,340}, x dir=reverse, axis y line*=right, ytick align=outside,
+      xticklabels={دو حساب ساده, چگالی و زمین, سال میانگین, {گرما، زاویه، نور کم}, دنباله, توقف, سیم‌کشی DC, اینورتر و برش, {غبار، سایه، پیری}, {برق، مصرف، سقف، قطع}, نقطه اتصال},
+      xticklabel style={font=\scriptsize, text=cInk, text width=11.5mm, align=center}]
+    \draw[fill=cInkB!25, draw=cInkB] (axis cs:0.65,270.00) rectangle (axis cs:1.35,347.94);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:1,348.24) {$347.9$};
+    \draw[fill=cBESS!50, draw=cBESS] (axis cs:1.65,328.71) rectangle (axis cs:2.35,347.94);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:2,348.24) {$-19.2$};
+    \draw[fill=cBESS!50, draw=cBESS] (axis cs:2.65,328.71) rectangle (axis cs:3.35,332.69);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:3,332.99) {$+4.0$};
+    \draw[fill=cBESS!50, draw=cBESS] (axis cs:3.65,322.86) rectangle (axis cs:4.35,332.69);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:4,332.99) {$-9.8$};
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:4.65,314.86) rectangle (axis cs:5.35,322.86);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:5,323.16) {$-8.0$};
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:5.65,310.03) rectangle (axis cs:6.35,314.86);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:6,315.16) {$-4.8$};
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:6.65,306.45) rectangle (axis cs:7.35,310.03);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:7,310.33) {$-3.6$};
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:7.65,303.74) rectangle (axis cs:8.35,306.45);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:8,306.75) {$-2.7$};
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:8.65,301.50) rectangle (axis cs:9.35,303.74);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:9,304.04) {$-2.2$};
+    \draw[fill=cLoss!45, draw=cLoss] (axis cs:9.65,295.14) rectangle (axis cs:10.35,301.50);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:10,301.80) {$-6.4$};
+    \draw[fill=cInkB!25, draw=cInkB] (axis cs:10.65,270.00) rectangle (axis cs:11.35,295.14);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:11,295.44) {$295.1$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:3.9,341) {تصحیح شرایط: $-25.1$};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:7.5,326.5) {زیان‌ها: $-27.7$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

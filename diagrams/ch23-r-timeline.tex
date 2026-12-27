@@ -1,0 +1,28 @@
+% Chapter 23 (rewrite 2026-12). Numbers: companion/ch23/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, ln/.style={draw=cInk, line width=0.8pt}, inkn/.style={note, text=cInk}]
+  \newcommand{\tr}[2]{\draw[ln, fill=white] (#1,#2+0.18) circle (0.27); \draw[ln] (#1,#2-0.18) circle (0.27);}
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13);}
+  \newcommand{\cbo}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.13,#2-0.13) rectangle (#1+0.13,#2+0.13); \draw[cInk, line width=1.1pt] (#1-0.19,#2-0.19) -- (#1+0.19,#2+0.19);}
+  \newcommand{\ds}[2]{\draw[ln] (#1-0.14,#2+0.2) -- (#1+0.14,#2+0.2); \fill[cInk] (#1,#2-0.2) circle (0.055); \draw[ln] (#1,#2-0.2) -- (#1,#2+0.2);}
+  \newcommand{\dso}[2]{\fill[white] (#1-0.08,#2-0.18) rectangle (#1+0.08,#2+0.18); \draw[ln] (#1-0.14,#2+0.2) -- (#1+0.14,#2+0.2); \fill[cInk] (#1,#2-0.2) circle (0.055); \draw[ln] (#1,#2-0.2) -- (#1-0.27,#2+0.14);}
+  \newcommand{\es}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1+0.25,#2); \fill[cInk] (#1+0.25,#2) circle (0.045); \draw[ln] (#1+0.25,#2) -- (#1+0.62,#2+0.24); \draw[ln] (#1+0.66,#2+0.12) -- (#1+0.66,#2-0.12); \draw[ln] (#1+0.66,#2) -- (#1+0.9,#2); \draw[ln] (#1+0.9,#2+0.2) -- (#1+0.9,#2-0.2) (#1+0.98,#2+0.13) -- (#1+0.98,#2-0.13) (#1+1.06,#2+0.06) -- (#1+1.06,#2-0.06);}
+  \newcommand{\gnd}[2]{\draw[ln] (#1-0.22,#2) -- (#1+0.22,#2) (#1-0.14,#2-0.08) -- (#1+0.14,#2-0.08) (#1-0.06,#2-0.16) -- (#1+0.06,#2-0.16);}
+  \newcommand{\etr}[2]{\draw[ln, fill=white] (#1,#2) circle (0.25); \draw[ln] (#1-0.1,#2+0.1) -- (#1+0.1,#2+0.1) -- (#1-0.1,#2-0.1) -- (#1+0.1,#2-0.1); \draw[ln] (#1,#2-0.25) -- (#1,#2-0.42); \draw[ln, fill=white] (#1-0.09,#2-0.42) rectangle (#1+0.09,#2-0.9); \draw[ln] (#1,#2-0.9) -- (#1,#2-1.05); \gnd{#1}{#2-1.05}}
+  \newcommand{\ct}[2]{\draw[ln] (#1,#2) circle (0.17); \draw[ln] (#1+0.17,#2) -- (#1+0.62,#2); \draw[ln] (#1+0.3,#2-0.1) -- (#1+0.38,#2+0.1) (#1+0.42,#2-0.1) -- (#1+0.5,#2+0.1);}
+  \newcommand{\vt}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1+0.25,#2); \draw[ln] (#1+0.4,#2) circle (0.15) (#1+0.6,#2) circle (0.15);}
+  \newcommand{\sa}[2]{\fill[cInk] (#1,#2) circle (0.05); \draw[ln] (#1,#2) -- (#1-0.45,#2) -- (#1-0.45,#2-0.12); \draw[ln, fill=white] (#1-0.57,#2-0.12) rectangle (#1-0.33,#2-0.6); \draw[cInk, line width=0.6pt, -{Stealth[length=1.3mm]}] (#1-0.45,#2-0.12) -- (#1-0.45,#2-0.47); \draw[ln] (#1-0.45,#2-0.6) -- (#1-0.45,#2-0.72); \gnd{#1-0.45}{#2-0.72}}
+  \newcommand{\mt}[3]{\node[draw=cInk, circle, fill=white, inner sep=0.6pt, font=\tiny] at (#1,#2) {$\text{#3}$};}
+  \fill[cFill] (0,0) rectangle (13,3.6);
+  \foreach \y/\t in {3.0/{باتری پست},2.1/{منبع بی‌وقفه},1.2/{دیزل‌ژنراتور},0.35/{بارهای عادی}} \node[inkn, anchor=west] at (13.15,\y) {\t};
+  \fill[cBESS!55] (10.4,2.75) rectangle (11.6,3.25); \fill[cBESS!18] (0,2.75) rectangle (10.4,3.25); \fill[cBESS!18] (11.6,2.75) rectangle (13,3.25);
+  \fill[cBESS!55] (10.4,1.85) rectangle (11.6,2.35); \fill[cBESS!18] (0,1.85) rectangle (10.4,2.35); \fill[cBESS!18] (11.6,1.85) rectangle (13,2.35);
+  \fill[cPV!55] (2.6,0.95) rectangle (10.4,1.45);
+  \fill[cLoad!45] (11.6,0.1) rectangle (13,0.6); \fill[cLoad!45] (0,0.1) rectangle (2.2,0.6);
+  \foreach \x/\t in {11.6/{قطع شبکه},10.4/{دیزل بار\\ می‌گیرد},2.4/{برگشت شبکه\\ با اجازه}} { \draw[cLoss, line width=0.8pt, dash pattern=on 4pt off 2pt] (\x,-0.1) -- (\x,3.8); \node[inkn, anchor=north] at (\x,-0.15) {\t}; }
+  \node[note] at (11.0,4.15) {یک دقیقه}; \draw[dimline] (10.4,3.9) -- (11.6,3.9); \node[note] at (6.4,4.15) {تا ۲۴ ساعت}; \draw[dimline] (2.4,3.9) -- (10.4,3.9);
+  \node[inkn] at (6.4,1.2) {تا $80\,\text{kW}$، حدود $520$ لیتر گازوئیل};
+  \draw[flow] (8.3,-0.75) -- (5.0,-0.75); \node[inkn] at (6.65,-0.45) {زمان};
+\end{tikzpicture}}
+\end{document}

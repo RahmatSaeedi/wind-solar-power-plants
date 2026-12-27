@@ -1,0 +1,14 @@
+% Chapter 33 (rewrite 2026-12): drawdown 3 km away over the construction months. Numbers: companion/ch33/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=66mm, xmin=100, xmax=620, ymin=0, ymax=1.3, y dir=reverse, axis x line*=bottom, xtick={120,240,360,480}, ytick={0,0.25,0.5,0.75,1,1.25}, xlabel={روز از آغاز برداشت}, ylabel={افت سطح آب، $\text{m}$}]
+    \addplot[sWind, line width=1.5pt] table[x=d, y=oper, col sep=comma] {data/ch33r-drawdown.csv}; \addplot[sLoss, line width=1.6pt] table[x=d, y=cons, col sep=comma] {data/ch33r-drawdown.csv};
+    \draw[sLimit, line width=1.2pt] (axis cs:100,1) -- (axis cs:560,1); \draw[sLimit] (axis cs:100,0.5) -- (axis cs:560,0.5);
+    \fill[cInk] (axis cs:405,1) circle[radius=2.6pt] (axis cs:135,0.5) circle[radius=2.6pt];
+    \node[note, text=cInk, anchor=south] at (axis cs:405,0.96) {روز $405$}; \node[note, text=cInk, anchor=south] at (axis cs:160,0.47) {روز $135$};
+    \node[note, text=cInk, anchor=west] at (axis cs:542,1.13) {ساخت}; \node[note, text=cInk, anchor=west] at (axis cs:542,0.14) {بهره‌برداری};
+    \node[note, text=cInk, anchor=north west] at (axis cs:105,1.01) {آستانه، $1.0$}; \node[note, text=cInk, anchor=north west] at (axis cs:300,0.51) {آستانه، $0.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

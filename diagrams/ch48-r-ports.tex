@@ -1,0 +1,17 @@
+% Chapter 48 (rewrite 2026-12) - planned and actual far ends of five ports
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1cm, y=0.95cm,
+    q/.style={blk, minimum width=17mm, minimum height=7mm}, f/.style={blk, minimum width=26mm, minimum height=7mm}]
+  \foreach \o/\ttl in {8.2/نقشه,0/واقعیت} {
+    \node[text=cInk] at (\o+2.7,1) {\textbf{\ttl}};}
+  \foreach \k/\n in {0/P2,1/P3,2/P7,3/P8,4/P9} {
+    \node[q] (a\k) at (8.2,-\k) {\babelsublr{\n}}; \node[q] (b\k) at (0,-\k) {\babelsublr{\n}};}
+  \foreach \k/\n in {0/SW-W7,1/SW-W8,2/CLK-1} {
+    \node[f] (fa\k) at (13.4,-\k) {\babelsublr{\n}}; \node[f] (fb\k) at (5.2,-\k) {\babelsublr{\n}};}
+  \node[f, draw=cLoss, fill=cLoss!7] (lap) at (5.2,-3) {لپ‌تاپ};
+  \foreach \k in {0,1,2} \draw[sInk] (a\k) -- (fa\k);
+  \draw[sLoss] (b0.east) -- (fb1.west); \draw[sLoss] (b1.east) -- (fb0.west);
+  \draw[sLoss] (b4.east) -- (fb2.west); \draw[sLoss] (b3) -- (lap);
+\end{tikzpicture}}
+\end{document}

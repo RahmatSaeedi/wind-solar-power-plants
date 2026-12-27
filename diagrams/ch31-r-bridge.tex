@@ -1,0 +1,21 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[yshift=20mm]
+    \draw[cInk, line width=1.6pt] (0,0)--(5.4,0); \draw[cInk, fill=cFill] (0,0)--(-0.25,-0.45)--(0.25,-0.45)--cycle (5.4,0)--(5.15,-0.45)--(5.65,-0.45)--cycle;
+    \foreach \x in {1.3,1.7,...,4.1} \draw[-{Stealth[length=1.8mm]}, cLoss, line width=0.8pt] (\x,0.75)--(\x,0.06);
+    \draw[cLoss, line width=0.8pt] (1.3,0.75)--(4.1,0.75); \draw[dimline] (1.3,1.05)--(4.1,1.05) node[midway, above, note, text=cInk] {گروه محورها $a$};
+    \draw[dimline] (0,-0.8)--(5.4,-0.8) node[midway, below, note, text=cInk] {دهانه $L$};
+    \node[note, text=cInk, anchor=south] at (0.45,0.95) {وزن کل $P$};
+  \end{scope}
+  \begin{axis}[plantp, xshift=72mm, width=82mm, height=66mm, xmin=10, xmax=33, ymin=0.6, ymax=1.7, xlabel={طول گروه محورها، $\text{m}$}, ylabel={لنگر به لنگر مجاز}, ytick={0.8,1,1.2,1.4,1.6}]
+    \addplot[sLoss] table[col sep=comma, x=a, y=river] {data/ch31-r-bridge.csv};
+    \addplot[sWind] table[col sep=comma, x=a, y=over, restrict x to domain=10:24] {data/ch31-r-bridge.csv};
+    \addplot[sLimit, domain=10:33, samples=2] {1};
+    \node[note, text=cInk, anchor=south west] at (axis cs:20,1.38) {رودخانه، $32\,\text{m}$};
+    \node[note, text=cInk, anchor=north east] at (axis cs:17.2,1.2) {روگذر، $24\,\text{m}$}; \node[note, text=cInk, anchor=north east] at (axis cs:33,0.99) {لنگر مجاز};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(24,1.264)(24,1.05)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

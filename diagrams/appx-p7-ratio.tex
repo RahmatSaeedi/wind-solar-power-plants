@@ -1,0 +1,13 @@
+% Appendix X, Part VII test - daily ratio of the solar half by two sensors
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+  \begin{axis}[plantp, clip=true, width=13.5cm, height=6.6cm, xmin=0, xmax=61, ymin=84, ymax=110,
+    xlabel={روز}, ylabel={تولید نسبت به انتظار ($\%$)}]
+    \addplot[cPV, line width=1.3pt] table[x=day,y=pyr,col sep=comma] {data/appx-p7-ratio.csv};
+    \addplot[cInk, line width=1.3pt, dashed] table[x=day,y=cell,col sep=comma] {data/appx-p7-ratio.csv};
+    \node[note, text=cPV] at (axis cs:31,108.4) {با تابش‌سنج};
+    \node[note, text=cInk] at (axis cs:28,97.2) {با سلول مرجع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

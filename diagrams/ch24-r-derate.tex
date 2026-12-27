@@ -1,0 +1,21 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=64mm, ybar, bar width=11mm, ymin=0, ymax=740, symbolic x coords={a,b,c,d,e}, xtick=data,
+      xticklabels={شرایط کاتالوگ, عمق, خاک, دمای زمین, کابل همسایه}, ylabel={جریان مجاز (A)}, enlarge x limits=0.13]
+    \addplot[draw=white, fill=cInkB!45] coordinates {(a,660) (b,640) (c,563) (d,524) (e,445)};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:a,660) {$660$};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:b,640) {$640$};
+    \node[anchor=north, text=cInk, font=\footnotesize] at (axis cs:b,150) {$\times0.97$};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:c,563) {$563$};
+    \node[anchor=north, text=cInk, font=\footnotesize] at (axis cs:c,150) {$\times0.88$};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:d,524) {$524$};
+    \node[anchor=north, text=cInk, font=\footnotesize] at (axis cs:d,150) {$\times0.93$};
+    \node[anchor=south, text=cInk, font=\footnotesize] at (axis cs:e,445) {$445$};
+    \node[anchor=north, text=cInk, font=\footnotesize] at (axis cs:e,150) {$\times0.85$};
+    \draw[sWind] ({rel axis cs:0,0}|-{axis cs:a,368}) -- ({rel axis cs:1,0}|-{axis cs:a,368});
+    \node[anchor=west, text=cInk, font=\footnotesize] at ({rel axis cs:1.01,0}|-{axis cs:a,368}) {چهار توربین: $368\,\text{A}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

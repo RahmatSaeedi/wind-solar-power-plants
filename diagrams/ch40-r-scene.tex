@@ -1,0 +1,30 @@
+% Chapter 40 (rewrite 2026-12) - a complete dossier and a hot joint
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % paper
+  \draw[draw=cInkB, line width=0.7pt, fill=cFill] (7.2,0) rectangle (13.2,5.2);
+  \node[font=\small\bfseries, text=cInk] at (10.2,4.75) {پرونده اسکید \babelsublr{S-06}};
+  \node[text=cInk, anchor=east] at (12.9,3.9) {گشتاور ۲۴ اتصال شینه};
+  \node[text=cInk, anchor=west] at (7.4,3.9) {$70\ \text{N}\,\text{m}$};
+  \node[text=cInk, anchor=east] at (12.9,3.1) {مقاومت ۵ اتصال};
+  \node[text=cInk, anchor=west] at (7.4,3.1) {$<20\ \mu\Omega$};
+  \node[text=cInk, anchor=east] at (12.9,2.3) {آزمون کارخانه};
+  \node[text=cInk, anchor=west] at (7.4,2.3) {قبول};
+  \draw[cRule] (7.4,3.5) -- (13,3.5) (7.4,2.7) -- (13,2.7) (7.4,1.9) -- (13,1.9);
+  \node[text=cInkB, anchor=east] at (12.9,1.2) {امضا: بازرس کارخانه};
+  % joint
+  \draw[draw=cInkB, line width=0.7pt, fill=cFill] (0,1.6) rectangle (3.7,2.4);
+  \draw[draw=cInkB, line width=0.7pt, fill=cFill] (2.0,2.4) rectangle (5.7,3.2);
+  \fill[cLoss!55] (2.0,2.25) rectangle (3.7,2.55);
+  \draw[draw=cInk, line width=0.7pt, fill=white] (2.65,1.25) rectangle (3.05,3.55);
+  \draw[draw=cInk, line width=0.7pt, fill=white] (2.4,3.3) rectangle (3.3,3.65);
+  \draw[draw=cInk, line width=0.7pt, fill=white] (2.4,1.15) rectangle (3.3,1.5);
+  \draw[flow] (0.3,2.0) -- (1.5,2.0);
+  \draw[flow] (4.2,2.8) -- (5.4,2.8);
+  \node[note] at (0.9,1.3) {$1323\ \text{A}$};
+  \node[font=\small\bfseries, text=cInk] at (2.85,4.75) {همان اسکید، تیر سال نخست};
+  \node[text=cInk, align=center] (h) at (4.9,0.9) {$72\ \text{K}$ گرم‌تر\\از شینه کنارش};
+  \draw[flowinfo] (h) -- (3.75,2.3);
+\end{tikzpicture}}
+\end{document}

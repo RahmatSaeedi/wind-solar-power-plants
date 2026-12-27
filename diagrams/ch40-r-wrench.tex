@@ -1,0 +1,30 @@
+% Chapter 40 (rewrite 2026-12) - daily checks of the wrench and the skids built with it
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=125mm, height=72mm, ymin=52, ymax=80, ytick={60,65,70,75,80}, xmin=6.4, xmax=17.6,
+    xtick={7,...,17}, ylabel={خوانش دستگاه وارسی، $\text{N}\,\text{m}$}, xlabel={روز ساخت}]
+  \fill[cBESS!12] (axis cs:6.5,63) rectangle (axis cs:17.4,77);
+  \draw[sLimit] (axis cs:6.5,63) -- (axis cs:17.4,63); \draw[sLimit] (axis cs:6.5,77) -- (axis cs:17.4,77);
+  \node[note, anchor=south west, text=cInk] at (axis cs:6.5,77.1) {مجاز: $70\pm7$};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=cWind] coordinates {(8,70.4) (9,69.8) (10,70.6) (11,70.1)};
+  \addplot[only marks, mark=x, mark size=4pt, line width=1.4pt, color=cLoss] coordinates {(16,61.1)};
+  \node[note, anchor=west, text=cInk] at (axis cs:16.2,61.1) {$61.1$};
+  \node[note, text=cInk] at (axis cs:10.4,73.4) {آخرین وارسی درست: روز ۱۱};
+  \node[note, text=cInk] at (axis cs:13.5,70) {وارسی ثبت نشده};
+  \draw[dimline] (axis cs:11.5,67.5) -- (axis cs:15.5,67.5);
+  \draw[cInkB, line width=0.5pt] (axis cs:6.5,56.6) -- (axis cs:17.4,56.6);
+  \node[note, anchor=west, text=cInk] at (axis cs:6.5,55.5) {روز بستن اتصال‌ها:};
+  \fill[cBESS!30] (axis cs:7,52.3) rectangle (axis cs:8.3,54.4);
+  \node[note, text=cInk] at (axis cs:7.65,53.35) {S-03};
+  \fill[cBESS!30] (axis cs:9,52.3) rectangle (axis cs:10.3,54.4);
+  \node[note, text=cInk] at (axis cs:9.65,53.35) {S-04};
+  \fill[cLoss!30] (axis cs:11.9,52.3) rectangle (axis cs:13,54.4);
+  \node[note, text=cInk] at (axis cs:12.45,53.35) {S-05};
+  \fill[cLoss!30] (axis cs:13.2,52.3) rectangle (axis cs:14.3,54.4);
+  \node[note, text=cInk] at (axis cs:13.75,53.35) {S-06};
+  \fill[cLoss!30] (axis cs:14.95,52.3) rectangle (axis cs:16.05,54.4);
+  \node[note, text=cInk] at (axis cs:15.5,53.35) {S-07};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

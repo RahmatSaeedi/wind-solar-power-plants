@@ -1,0 +1,11 @@
+% Chapter 46 (rewrite 2026-12) - ordered and built line-up, half A and half B
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\scriptsize]
+  \foreach \k/\t/\c in {0/{ورودی\\T1}/blk,1/{\babelsublr{{}=WS1}}/blkWind,2/{\babelsublr{{}=WS2}}/blkWind,3/{\babelsublr{{}=PVF3}}/blkPV,4/{باتری\\بدون کابل}/blkBESS,5/{تغذیه\\داخلی}/blkLoad,6/{ترانس\\زمین}/blk,7/{میان‌بخش}/blk,8/{ترانس\\ولتاژ}/blk}
+    \node[\c, minimum width=14mm, minimum height=15mm, text width=12.5mm, font=\scriptsize, inner sep=0.5pt] at (1.55*\k,2.2) {\t};
+  \foreach \k/\t/\c in {0/{ورودی\\T2}/blk,1/{\babelsublr{{}=WS3}}/blkWind,2/{\babelsublr{{}=PVF1}}/blkPV,3/{\babelsublr{{}=PVF2}}/blkPV,4/{باتری\\بدون کابل}/blkBESS,5/{تغذیه\\داخلی}/blkLoad,6/{ترانس\\زمین}/blk,7/{رابط\\شینه}/blk,8/{ترانس\\ولتاژ}/blk}
+    \node[\c, minimum width=14mm, minimum height=15mm, text width=12.5mm, font=\scriptsize, inner sep=0.5pt] at (1.55*\k,0) {\t};
+  \node[font=\small\bfseries, text=cInk, anchor=west] at (13.4,2.2) {نیمه \babelsublr{A}}; \node[font=\small\bfseries, text=cInk, anchor=west] at (13.4,0) {نیمه \babelsublr{B}};
+\end{tikzpicture}}
+\end{document}

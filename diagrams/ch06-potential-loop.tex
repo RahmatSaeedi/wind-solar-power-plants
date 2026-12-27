@@ -1,0 +1,21 @@
+% Chapter 6 (rewrite 2026-12). Numbers: companion/ch06/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw (0,3.6) to[battery1, l={$12\,\text{V}$}, invert, *-*] (2.4,3.6) -- (3.2,3.6)
+        to[R, l={$4\,\Omega$}, *-*] (5.6,3.6) -- (6.4,3.6) to[R, l={$8\,\Omega$}, *-*] (8.8,3.6) -- (9.6,3.6);
+  \draw (9.6,3.6) -- (9.6,2.9) -- (-0.4,2.9) -- (-0.4,3.6) -- (0,3.6);
+  \draw[flow] (5.4,2.9) -- (4.2,2.9) node[midway, above, note, text=cInk] {$I=1\,\text{A}$};
+  \draw[cRule, line width=0.6pt, ->] (-0.4,-1.1) -- (-0.4,1.9);
+  \draw[cRule, line width=0.6pt] (-0.4,-0.8) -- (9.8,-0.8);
+  \draw[sPV, solid, line width=1.4pt] (-0.4,-0.8) -- (0.9,-0.8) -- (1.5,1.4) -- (3.6,1.4) -- (5.2,0.67) -- (6.8,0.67) -- (8.4,-0.8) -- (9.6,-0.8);
+  \draw[cRule, densely dashed] (-0.4,1.4) -- (1.5,1.4);
+  \draw[cRule, densely dashed] (-0.4,0.67) -- (5.2,0.67);
+  \node[note, anchor=east, text=cInk] at (-0.5,1.4) {$12\,\text{V}$};
+  \node[note, anchor=east, text=cInk] at (-0.5,0.67) {$8\,\text{V}$};
+  \node[note, anchor=east, text=cInk] at (-0.5,-0.8) {$0\,\text{V}$};
+  \node[note, text=cInk] at (1.5,1.75) {باتری: پتانسیل بالا می‌رود};
+  \node[note, text=cInk] at (5.9,1.35) {مقاومت‌ها: پتانسیل پایین می‌آید};
+  \node[note, text=cInk, anchor=north] at (4.6,-0.95) {نقطه‌های مدار، به ترتیب عبور جریان};
+\end{tikzpicture}}
+\end{document}

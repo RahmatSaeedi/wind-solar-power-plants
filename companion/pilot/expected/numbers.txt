@@ -1,0 +1,32 @@
+aluminium 240: R 0.04741 ohm, drop 14.92 V, loss 4694 W, 1.37 %
+aluminium 300: R 0.03793 ohm, drop 11.93 V, loss 3755 W, 1.09 %
+aluminium 400: R 0.02845 ohm, drop 8.95 V, loss 2816 W, 0.82 %
+aluminium: smallest area for 1 %: 328.2 mm2
+copper 185: R 0.03742 ohm, drop 11.77 V, loss 3704 W, 1.08 %
+copper 240: R 0.02884 ohm, drop 9.07 V, loss 2855 W, 0.83 %
+copper: smallest area for 1 %: 199.6 mm2
+half current, 240: 1173 W
+task 140 m: 255.3 mm2; 300 gives 0.85 %
+ring {'r': 45.0, 'c': 4.0, 'twist': 1.8}: solidity 0.04244
+  round 1: phi 11.77 alpha 9.97 cl 1.317 a 0.2474 ap 0.0145
+  round 2: phi 8.79 alpha 6.99 cl 0.988 a 0.3076 ap 0.0107
+  round 3: phi 8.12 alpha 6.32 cl 0.915 a 0.3251 ap 0.0099
+  round 4: phi 7.93 alpha 6.13 cl 0.894 a 0.3307 ap 0.0097
+  round 5: phi 7.86 alpha 6.06 cl 0.887 a 0.3325 ap 0.0096
+  round 6: phi 7.84 alpha 6.04 cl 0.885 a 0.3331 ap 0.0096
+  round 7: phi 7.84 alpha 6.04 cl 0.884 a 0.3333 ap 0.0096
+task {'r': 60.0, 'c': 3.0, 'twist': 0.0}: solidity 0.02387
+  round 1: phi 8.88 alpha 8.88 cl 1.197 a 0.2285 ap 0.0073
+  round 2: phi 6.82 alpha 6.82 cl 0.971 a 0.2895 ap 0.0059
+  round 3: phi 6.30 alpha 6.30 cl 0.913 a 0.3103 ap 0.0055
+  round 4: phi 6.12 alpha 6.12 cl 0.893 a 0.3182 ap 0.0054
+  round 5: phi 6.05 alpha 6.05 cl 0.885 a 0.3212 ap 0.0053
+  round 6: phi 6.02 alpha 6.02 cl 0.882 a 0.3224 ap 0.0053
+  round 7: phi 6.01 alpha 6.01 cl 0.881 a 0.3229 ap 0.0053
+tsr 6.4: a 0.2666, alpha 8.88 deg
+tsr 8.0: a 0.3334, alpha 6.03 deg
+tsr 9.5: a 0.3975, alpha 4.19 deg
+rotor tsr 6.4 stall on: cp 0.4109
+rotor tsr 6.4 stall off: cp 0.4772
+rotor tsr 8.0 stall on: cp 0.4819
+rotor tsr 8.0 stall off: cp 0.4953

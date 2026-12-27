@@ -1,0 +1,20 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cPV!12] (0,0) rectangle (13,3.2);
+  \fill[cWind!30] (0,3.0) rectangle (13,3.2);
+  \draw[cInk, line width=0.8pt] (0,0) rectangle (13,3.2);
+  \node[note, text=cInk, anchor=south west] at (0,3.25) {پیوند، زیر سطح جلو};
+  \node[note, text=cInk, anchor=north west] at (0,-0.05) {سطح پشت};
+  \draw[dimline] (-0.4,0) -- node[left, text=cInk] {$160\ \mu\mathrm{m}$} (-0.4,3.2);
+  \foreach \x/\h/\t/\l in {2.2/1.04/$1\ \mu\mathrm{s}$/$52\ \mu\mathrm{m}$, 6.5/3.0/$10\ \mu\mathrm{s}$/$164\ \mu\mathrm{m}$, 10.8/3.0/$100\ \mu\mathrm{s}$/$520\ \mu\mathrm{m}$}{
+    \fill[cInk] (\x,0.0) circle (2.2pt);
+    \draw[flow, draw=cLoad] (\x,0.05) -- (\x,\h);
+    \node[text=cInk, anchor=west, fill=cPV!12, inner sep=1.5pt] at (\x+0.2,0.75) {\babelsublr{\t}};
+    \node[text=cInk, anchor=west, fill=cPV!12, inner sep=1.5pt] at (\x+0.2,0.25) {\babelsublr{\l}};}
+  \draw[flow, draw=cLoad, densely dashed] (10.8,3.0) -- (12.0,1.9) -- (12.4,2.9);
+  \node[note, text=cLoss, font=\small] at (2.2,1.35) {$\times$};
+  \node[note, text=cInk, anchor=west] at (2.4,1.45) {بازترکیب شد};
+\end{tikzpicture}}
+\end{document}

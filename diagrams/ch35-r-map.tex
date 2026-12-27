@@ -1,0 +1,13 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, b/.style={blk, minimum width=33mm, minimum height=15mm}]
+  \node[b, draw=cWind, fill=cWind!9] (a) at (0,0) {الف. شبکه\\راه، بار، ساعت};
+  \node[b, draw=cPV, fill=cPV!9] (d) at (-4.2,0) {ب. داده\\مقدار، زمان، نام};
+  \node[b, draw=cLoad, fill=cLoad!8] (c) at (-8.4,0) {پ. اتاق کنترل\\هشدار، گزارش، قطعی};
+  \node[b] (l) at (-8.4,-2.6) {ت. آزمایشگاه\\یافتن عدد خراب};
+  \node[b, draw=cLoss, fill=cLoss!7] (e) at (-4.2,-2.6) {ث. مرز\\سامانه حریق};
+  \node[b, draw=cBESS, fill=cBESS!10] (f) at (0,-2.6) {ج. مرز\\نگهداری و دارایی};
+  \draw[flow] (a) -- (d); \draw[flow] (d) -- (c); \draw[flow] (c) -- (l); \draw[flow] (l) -- (e); \draw[flow] (e) -- (f);
+\end{tikzpicture}}
+\end{document}

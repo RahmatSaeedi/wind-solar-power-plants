@@ -1,0 +1,35 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % half-cell module, left
+  \begin{scope}
+    \foreach \c in {0,...,5}{\foreach \r in {0,...,11}{
+      \draw[cInkB, line width=0.3pt, fill=cPV!30] (\c*0.62,\r*0.27) rectangle ++(0.56,0.23);
+      \draw[cInkB, line width=0.3pt, fill=cPV!30] (\c*0.62,3.6+\r*0.27) rectangle ++(0.56,0.23);}}
+    \foreach \c in {0,...,5}{\fill[cInkB, fill opacity=0.75] (\c*0.62,0) rectangle ++(0.56,0.23);}
+    \draw[cInk, line width=1pt] (-0.1,-0.1) rectangle (3.76,6.9);
+    \draw[cLoss, line width=1pt, densely dashed] (-0.1,3.4) -- (3.76,3.4);
+    \foreach \s in {0,1,2}{\draw[cLoad, line width=1.2pt, rounded corners=2pt] (\s*1.24-0.03,-0.03) rectangle ++(1.24,3.27);
+                           \draw[cLoad, line width=1.2pt, rounded corners=2pt] (\s*1.24-0.03,3.56) rectangle ++(1.24,3.27);}
+    \node[note, text=cInk, anchor=south] at (1.83,7.0) {ماژول نیم‌سلولی};
+    \node[note, text=cInk, anchor=west] at (3.95,5.2) {نیمه بالا:\\جریان کامل};
+    \node[note, text=cInk, anchor=west] at (3.95,1.7) {نیمه پایین:\\نصف جریان};
+    \node[text=cInk, anchor=north] at (1.83,-0.75) {$413\ \mathrm{W}$};
+  \end{scope}
+  % full-cell module, right
+  \begin{scope}[xshift=8.4cm]
+    \foreach \c in {0,...,5}{\foreach \r in {0,...,11}{
+      \draw[cInkB, line width=0.3pt, fill=cPV!30] (\c*0.62,\r*0.57) rectangle ++(0.56,0.52);}}
+    \foreach \c in {0,...,5}{\fill[cInkB, fill opacity=0.75] (\c*0.62,0) rectangle ++(0.56,0.52);}
+    \draw[cInk, line width=1pt] (-0.1,-0.1) rectangle (3.76,6.9);
+    \foreach \s in {0,1,2}{\draw[cLoad, line width=1.2pt, rounded corners=2pt] (\s*1.24-0.03,-0.03) rectangle ++(1.24,6.86);}
+    \node[note, text=cInk, anchor=south] at (1.83,7.0) {ماژول سلول کامل};
+    \node[note, text=cInk, anchor=west] at (3.95,3.4) {هر سه زیررشته:\\نصف جریان};
+    \node[text=cInk, anchor=north] at (1.83,-0.75) {$275\ \mathrm{W}$};
+  \end{scope}
+  \node[note, text=cInk] at (7.3,-0.35) {ردیف پایین در سایه};
+  \draw[flowinfo] (6.0,-0.3) -- (3.85,0.1);
+  \draw[flowinfo] (8.0,-0.05) -- (8.25,0.2);
+\end{tikzpicture}}
+\end{document}

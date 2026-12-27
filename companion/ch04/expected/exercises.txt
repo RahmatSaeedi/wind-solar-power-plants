@@ -1,0 +1,59 @@
+tip 10 rpm: 78.54
+water kWh: 0.2725
+rho, w/m2 at 8: 1.107, 283.5
+disc 0.2 0.4: 0.512, 0.576
+shear to 150: 7.61, 7.454
+thrust 13 m/s, CT .45, MN m: 0.7096, 70.96
+inertia, MJ, kWh: 3.24e+07, 34.82, 9.672
+largest moment pressed 24 m: 144.6
+gearbox +1 point MW: 5.373, 5.319
+air frame q 40 m/s: 844.8
+chip: 81
+Cu 80x10 at 1842 A room 40: 91.99
+inverter 3 MW kW, m3/s: 45.7, 2.887
+bar after 15 min of 57 to 77.5: 65.87
+fault 400 mm2 31.5 kA: 197.4
+smallest mm2: 338
+camera eps .6, 60 C, room 25: 48.41
+steel 10 m 60 K mm, MPa: 7.2, 151.2
+soil 1 m rho 2: 37.36
+132 kV field in, out: 6.444, 2.929
+force 40 kA .5 m: 640
+volt per turn, turns: 3.33, 120.1
+skin 400 Hz: 3.299
+photon 1000 nm eV: 1.24
+AM 45, DNI: 1.414, 861.7
+mast I, k, m, f: 0.000462, 3.638e+04, 2417, 1.26
+isolation 50 Hz: 0.3333
+sound 105 at 2 km, 12 at 1 km: 30.98, 47.79
+capacity 2 e, 100 g: 536
+2 m at 200 MPa mm: 1.905
+von Mises: 346.4
+M12 K .12 .18 kN: 48.61, 32.41
+life at 40, 80: 1.118e+07, 1.398e+06
+range cut to half damage: 0.2288
+crack 40, 150 MPa mm: 18.04
+buckling 1.5 m kN: 42.37
+80 kJ/mol x2 near 105: 10.3
+corrosion .01, Zn 115 um at 2, 4: 1.16, 57.5, 28.75
+fibre 72/3 60 %: 44.4, 7.059
+shaft limits: 600.1, 600.1
+Cpk 1 shift kN: 8.5
+TUR .05: 6.25
+a90 1.0 .3: 1.933
+(32,1) 1, 5 %: 0.9593, 0.52
+CE Cr Mo: 0.5217
+rms W: 1625, 3250
+pod 2 mm: 0.6724
+tip 75 / 82.5, x^7: 0.5132
+ex 1 GWh: 52.79
+ex 2 Cu 80x10: k, rise, T: 14.51, 17.54, 73.24
+ex 2 Al 100x10: k, rise, T: 15.57, 19, 74.7
+ex 2 Cu 60x5: k, rise, T: 53.56, 77.35, 133.1
+ex 3 years, +10 %, thicker: 18.35, 13.79, 1.132
+sheet rise K, limit uohm, rise of 16 uohm at 460 and 1102: 17.95, 18.53, 2.257, 12.95
+sheet preload x4, kN: 155.6, 93.33
+sheet bolt gains MPa, kN at most: 80.85, 6.816
+sheet mass Al, Cu: 2.7, 7.168
+ex joint 30 at 1.5 / 20 at 1.5 / 30 at 2.5, K: 16.96, 11.31, 10.18
+self: 30,0 at 5 %: 0.2146

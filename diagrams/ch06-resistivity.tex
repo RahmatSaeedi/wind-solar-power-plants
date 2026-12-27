@@ -5,10 +5,10 @@
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=120mm, height=78mm,
       xbar, bar width=7pt, ymajorgrids=false, xmajorgrids=true,
-      xlabel={$\log_{10}\rho$ ($\rho$ برحسبِ $\Omega\cdot\text{m}$)},
+      xlabel={$\log_{10}\rho$ ($\rho$ برحسب $\Omega\cdot\text{m}$)},
       xmin=-9, xmax=17.5, ymin=-0.7, ymax=10.7,
       ytick={0,...,10},
-      yticklabels={نقره, مس, آلومینیوم, آهن, فولادِ زنگ‌نزن, نیکروم, آبِ دریا, سیلیسیمِ خالص, شیشه, PVC, XLPE},
+      yticklabels={نقره, مس, آلومینیوم, آهن, فولاد زنگ‌نزن, نیکروم, آب دریا, سیلیسیم خالص, شیشه, PVC, XLPE},
       yticklabel style={font=\footnotesize, text=cInk},
       xtick={-8,-4,0,4,8,12,16}]
     \addplot[fill=cWind, draw=none] table[x=log10_rho, y=index, col sep=comma] {data/ch06-resistivity.csv};

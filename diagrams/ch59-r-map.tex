@@ -1,0 +1,17 @@
+% Chapter 59 (rewrite 2026-12). Numbers: companion/ch59/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{c/.style={minimum width=43mm, minimum height=14mm, text width=41mm}}
+  \node[c, blkWind] (a) at (14.4,0) {\textbf{الف. یک نیروگاه}\\پرونده، یک ساعت، یک عدد};
+  \node[c, blkLoad] (b) at (9.6,0) {\textbf{ب. اتصال برگه‌ها}\\رابط، کوچک‌ترین حد};
+  \node[c, blkPV] (p) at (4.8,0) {\textbf{پ. تقویم}\\شناوری، پیمایش پرنده};
+  \node[c, blkWarn] (t) at (0,0) {\textbf{ت. دفاع و تغییر}\\پنج بخش، پروانه آب};
+  \node[c, blk] (s) at (14.4,-2.6) {\textbf{ث. سابقه و پیش‌بینی}\\باور تازه، هزینه انحراف};
+  \node[c, blkBESS] (j) at (9.6,-2.6) {\textbf{ج. پول}\\تصحیح‌ها، دو خبر بد};
+  \node[c, blkPV] (ch) at (4.8,-2.6) {\textbf{چ. زمین و کشور}\\قول‌ها، سه لایه};
+  \node[c, blkLoad] (h) at (0,-2.6) {\textbf{ح. سابقه و رأی}\\بله، اگر؛ در دو گام};
+  \foreach \x/\y in {a/b,b/p,p/t,s/j,j/ch,ch/h} \draw[flow] (\x) -- (\y);
+  \draw[flow] (t.south) -- ++(0,-0.55) -| (s.north);
+\end{tikzpicture}}
+\end{document}

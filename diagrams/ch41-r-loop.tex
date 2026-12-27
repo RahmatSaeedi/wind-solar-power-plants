@@ -1,0 +1,17 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \k/\t/\v in {0/برگشت از لبه دیگر میز/{$A_\mathrm{loop}=67.8\ \mathrm{m}^2$، $2712\ \mathrm{V}$}, 1/برگشت کنار کابل رفت/{$A_\mathrm{loop}=0.175\ \mathrm{m}^2$، $7\ \mathrm{V}$}}{
+    \begin{scope}[yshift=-\k*3.6cm]
+      \foreach \x in {0,...,12}{\draw[cInkB, fill=cPV!18] (\x*0.8,0) rectangle ++(0.72,2.0);}
+      \node[note, text=cInk, anchor=west] at (10.9,1.0) {\t};
+      \node[text=cInk, anchor=west] at (10.9,0.4) {\v};
+    \end{scope}}
+  \fill[cLoss, fill opacity=0.25] (0,0.7) rectangle (10.32,2.0);
+  \draw[cWind, line width=1.4pt] (0,0.7) -- (10.32,0.7);
+  \draw[cLoss, line width=1.4pt, densely dashed] (10.32,0.7) -- (10.32,2.0) -- (0,2.0);
+  \draw[cWind, line width=1.4pt] (0,-2.6) -- (10.32,-2.6);
+  \draw[cLoss, line width=1.4pt, densely dashed] (10.32,-2.6) -- (10.32,-2.72) -- (0,-2.72);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 14 - steps of the siting work, right to left, with the way back when evidence arrives.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{stp/.style={draw=cInkB, line width=0.8pt, fill=white, rounded corners=2pt, minimum height=13mm, text width=25mm, align=center, text=cInk}}
+  \node[stp] (a) at (12.4,0) {لایه‌ها و\\حریم‌ها};
+  \node[stp] (b) at (8.9,0) {چند آرایش};
+  \node[stp] (c) at (5.4,0) {انرژی، صدا،\\سایه، جاده};
+  \node[stp] (d) at (1.9,0) {مانع قطعی؟\\سپس امتیاز};
+  \node[stp, fill=cWind!10] (e) at (1.9,-2.7) {آرایش اولیه و\\دفتر قیدها};
+  \node[stp, fill=cRule!35, text width=52mm] (f) at (8.0,-2.7) {پیمایش پرنده، دکل، خاک،\\گفت‌وگو با مردم، پاسخ شبکه};
+  \draw[->, cInk, line width=1.1pt] (a) -- (b); \draw[->, cInk, line width=1.1pt] (b) -- (c);
+  \draw[->, cInk, line width=1.1pt] (c) -- (d); \draw[->, cInk, line width=1.1pt] (d) -- (e);
+  \draw[->, cInk, line width=1.1pt] (e) -- (f);
+  \draw[->, cLoss, line width=1.2pt, densely dashed] (f.north -| b) -- (b.south);
+  \draw[->, cLoss, line width=1.2pt, densely dashed] (f.east) -| (a.south);
+  \node[note, text=cInk, anchor=east] at (8.75,-1.35) {مدرک تازه};
+\end{tikzpicture}}
+\end{document}

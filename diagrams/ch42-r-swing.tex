@@ -1,0 +1,17 @@
+% Chapter 42 (rewrite 2026-12) - the shape in which the blade vibrates
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1.4pt] (0,-0.8) -- (0,0.8);
+  \draw[cInkB] (0,0) -- (11.4,0);
+  \draw[cWind, line width=1.2pt] plot[domain=0:11.4, samples=60] (\x,{2.1*(\x/11.4)^2.3});
+  \draw[cWind, line width=1.2pt, dash pattern=on 4pt off 2pt] plot[domain=0:11.4, samples=60] (\x,{-2.1*(\x/11.4)^2.3});
+  \fill[cLoss] (0.75,0) circle (0.13);
+  \fill[cLoss] (10.64,1.79) circle (0.13);
+  \draw[flow, draw=cLoss] (10.64,1.55) -- (10.64,-1.7);
+  \draw[flow, draw=cLoss] (10.64,-1.55) -- (10.64,1.6);
+  \node[anchor=south] at (1.5,0.75) {$60\ \text{kg}$ کنار ریشه};
+  \node[anchor=east] at (10.3,2.1) {$60\ \text{kg}$ در $70\ \text{m}$};
+  \draw[cInkB, line width=0.4pt] (0.8,0.18) -- (1.1,0.72);
+\end{tikzpicture}}
+\end{document}

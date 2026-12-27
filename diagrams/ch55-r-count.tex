@@ -1,0 +1,20 @@
+% Chapter 55 (rewrite 2026-12) - one plant, three ways of counting, two limits
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=0.034cm, y=1cm]
+  \fill[cBESS!10] (0,-0.3) rectangle (100,3.6);
+  \fill[cPV!10] (100,-0.3) rectangle (300,3.6);
+  \fill[cLoss!10] (300,-0.3) rectangle (345,3.6);
+  \draw[flow] (0,-0.3) -- (355,-0.3) node[note, anchor=west] {$\text{MW}$};
+  \foreach \v in {0,50,100,200,300} \draw (\v,-0.3) -- (\v,-0.42) node[note, anchor=north] {$\v$};
+  \draw[sLimit] (100,-0.3) -- (100,3.6); \draw[sLoss] (300,-0.3) -- (300,3.6);
+  \fill[cWind!70] (0,2.7) rectangle (60,3.1); \fill[cPV!70] (60,2.7) rectangle (110,3.1);
+  \node[anchor=west] at (114,2.9) {یک نیروگاه، ظرفیت نصب‌شده: $110$};
+  \fill[cLoad!60] (0,1.7) rectangle (100,2.1);
+  \node[anchor=west] at (114,1.9) {یک نیروگاه، حد صادرات: $100$};
+  \fill[cWind!70] (0,0.85) rectangle (60,1.2); \fill[cPV!70] (0,0.4) rectangle (50,0.75);
+  \node[anchor=west] at (114,0.8) {دو نیروگاه: $60$ و $50$};
+  \node[note, anchor=south, text width=34mm] at (100,3.65) {رده استقرار\\و نرخ ویژه};
+  \node[note, anchor=south, text width=34mm] at (300,3.65) {ارزیابی\\محیط زیستی};
+\end{tikzpicture}}
+\end{document}

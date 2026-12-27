@@ -1,0 +1,14 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=124mm, height=64mm, xmin=-0.6, xmax=7.6, ymin=-7, ymax=1, xtick={0,...,7}, x dir=reverse,
+      xticklabels={فایل خام,پرش‌ها,گیرکرده,ساعت,حد خورشید,شکاف کوتاه,شکاف بلند,غبار گنبد},
+    xticklabel style={align=center, text width=12.5mm}, x tick label style={font=\footnotesize, text=cInkB},
+      axis y line*=right, ybar, bar width=7.5mm, ylabel={خطای جمع سال (درصد)}, ylabel near ticks]
+    \addplot[draw=cPV, fill=cPV!45, nodes near coords, every node near coord/.append style={anchor=north, font=\footnotesize, text=cInk, /pgf/number format/.cd, fixed, fixed zerofill, precision=1}]
+      table[x=k, y=err, col sep=comma] {data/ch12r-cleanyear.csv};
+    \draw[cInkB, line width=0.6pt] (axis cs:-0.6,0) -- (axis cs:7.6,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

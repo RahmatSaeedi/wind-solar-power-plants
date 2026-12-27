@@ -1,0 +1,21 @@
+% Chapter 45 (rewrite 2026-12) - the row of 52 cells with 8 and with 4 temperature sensors (lessons.py, SENSOR_AT)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \k in {1,...,52} {
+    \draw[draw=cInkB, line width=0.35pt, fill=white] (\k*0.28,0) rectangle ++(0.28,0.75);
+    \draw[draw=cInkB, line width=0.35pt, fill=white] (\k*0.28,-2.3) rectangle ++(0.28,0.75);}
+  \foreach \k in {3,9,16,24,31,37,44,50} \fill[cWind] (\k*0.28,0) rectangle ++(0.28,0.75);
+  \foreach \k in {6,20,33,46} \fill[cWind] (\k*0.28,-2.3) rectangle ++(0.28,0.75);
+  \fill[cLoss!75] (20*0.28,0) rectangle ++(0.28,0.75);
+  \fill[cLoss!75] (13*0.28,-2.3) rectangle ++(0.28,0.75);
+  \draw[dimline] (16*0.28+0.14,-0.22) -- (20*0.28+0.14,-0.22);
+  \node[note, text=cInk, anchor=north] at (18*0.28+0.14,-0.28) {۴ سلول};
+  \draw[dimline] (6*0.28+0.14,-2.52) -- (13*0.28+0.14,-2.52);
+  \node[note, text=cInk, anchor=north] at (9.5*0.28+0.14,-2.58) {۷ سلول};
+  \node[note, text=cInk, anchor=south east] at (14.84,0.8) {هشت حس‌گر};
+  \node[note, text=cInk, anchor=south east] at (14.84,-1.5) {چهار حس‌گر};
+  \fill[cWind] (12.9,-3.0) rectangle ++(0.28,0.3); \node[note, text=cInk, anchor=east] at (12.8,-2.85) {سلول با حس‌گر};
+  \fill[cLoss!75] (9.4,-3.0) rectangle ++(0.28,0.3); \node[note, text=cInk, anchor=east] at (9.3,-2.85) {دورترین سلول};
+\end{tikzpicture}}
+\end{document}

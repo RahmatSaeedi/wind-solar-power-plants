@@ -1,0 +1,12 @@
+% Chapter 49 (rewrite 2026-12) - open sheets of the first four blocks and three straight lines (burn-down)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=112mm, height=66mm, xmin=34.5, xmax=58, ymin=0, ymax=440, xtick={35,40,45,50,55}, xlabel={پایان هفته ساخت}, ylabel={برگه تکمیل‌نشده}]
+  \addplot[sInk, mark=*, mark size=2pt] table[x=w, y=left, col sep=comma] {data/ch49-r-burn.csv};
+  \addplot[sWind] coordinates {(40,221) (43.81,0)}; \addplot[sPV] coordinates {(40,221) (45.85,0)}; \addplot[sLoss] coordinates {(40,221) (54.73,0)};
+  \node[note, text=cInk, anchor=west] at (axis cs:37.7,300) {شمارش هر هفته};
+  \node[note, text=cInk, anchor=east] at (axis cs:42.4,60) {هفته اول}; \node[note, text=cInk, anchor=west] at (axis cs:44.0,85) {میانگین}; \node[note, text=cInk, anchor=west] at (axis cs:49.5,95) {هفته آخر};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

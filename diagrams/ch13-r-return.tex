@@ -1,0 +1,22 @@
+% Chapter 13 (rewrite 2026-12) - wind against return period from 20 years, two methods with 90 % bands.
+% Numbers: companion/ch13/expected/lessons_more.txt
+\input{_preamble}
+\usepgfplotslibrary{fillbetween}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmode=log, log basis x=10, width=114mm, height=62mm, xmin=1.8, xmax=112, ymin=25, ymax=39, xtick={2,5,10,20,50,100}, xticklabels={$2$,$5$,$10$,$20$,$50$,$100$},
+      ytick={26,28,...,38}, xlabel={دوره بازگشت (سال)}, ylabel={باد ده‌دقیقه‌ای ($\text{m/s}$)}, legend pos=north west]
+    \addplot[draw=none, forget plot, name path=glo] table[x=T, y=glo, col sep=comma] {data/ch13r-return.csv};
+    \addplot[draw=none, forget plot, name path=ghi] table[x=T, y=ghi, col sep=comma] {data/ch13r-return.csv};
+    \addplot[cInkB!18, forget plot] fill between[of=glo and ghi];
+    \addplot[draw=none, forget plot, name path=plo] table[x=T, y=plo, col sep=comma] {data/ch13r-return.csv};
+    \addplot[draw=none, forget plot, name path=phi] table[x=T, y=phi, col sep=comma] {data/ch13r-return.csv};
+    \addplot[cWind!30, forget plot] fill between[of=plo and phi];
+    \addplot[sInk, dash pattern=on 6pt off 2.5pt, mark=square*, mark size=1.4pt, mark options={solid}] table[x=T, y=gum, col sep=comma] {data/ch13r-return.csv};
+    \addplot[sWind, mark=*, mark size=1.5pt] table[x=T, y=pot, col sep=comma] {data/ch13r-return.csv};
+    \legend{بیشینه‌های سالانه, همه طوفان‌های بالای آستانه}
+    \draw[cInkB, line width=0.5pt, dash pattern=on 2pt off 2pt] (axis cs:20,25) -- (axis cs:20,35.2);
+    \node[note, text=cInk, anchor=south west] at (axis cs:20.5,25.1) {طول داده: $20$ سال};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -5,6 +5,10 @@ uncertainty (intermediate), and the campaign acceptance report (integrated).
 Run from the project root:   python -m companion.ch13.integrated
 Writes companion/ch13/expected/i_*.txt.
 Synthetic data A-250 .. A-256; D-015, D-017.
+
+First draft, kept as it was.  The uncertainty in long_term() (4.1 %, 3.5 % a
+year) is replaced by lessons.budget(): farm sensitivity 1.82, 2.6 % a year,
+long-term P90 180.6 GWh.  The energy, farm_long_term(), is still in use.
 """
 from __future__ import annotations
 

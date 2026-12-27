@@ -164,6 +164,7 @@ def main() -> int:
             sys.exit("build_all: _book/ is in use by another program, so Quarto could not "
                      "replace it. Close Explorer windows, terminals that are cd'ed into "
                      "_book/ and PDF/EPUB viewers showing a file from it, then retry.")
+        subprocess.run([sys.executable, "tools/gen_sec_alias.py"], cwd=ROOT, check=True)
         run(["quarto", "render"], env)
         for pattern in ("index.html", "*.pdf", "*.epub"):
             if not glob.glob(os.path.join(BOOK, pattern)):

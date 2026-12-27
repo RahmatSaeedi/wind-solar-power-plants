@@ -1,0 +1,16 @@
+% Chapter 42 (rewrite 2026-12) - two gearboxes back to back
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, m/.style={minimum width=25mm, minimum height=13mm}]
+  \node[m, blkLoad] (m) at (0,0) {ماشین برقی ۱};
+  \node[m, blkBESS] (a) at (4.0,0) {جعبه‌دنده نخست};
+  \node[m, blkBESS] (b) at (8.0,0) {جعبه‌دنده دوم};
+  \node[m, blkLoad] (g) at (12.0,0) {ماشین برقی ۲};
+  \draw[line width=2.4pt, cInk] (m) -- (a) -- (b) -- (g);
+  \node[note] at (6.0,0.95) {محور کند};
+  \draw[flow] (g.south) -- ++(0,-1.0) -| (m.south);
+  \node[note, fill=white] at (6.0,-1.65) {توان برق برمی‌گردد};
+  \draw[flow] (-2.6,-1.65) -- (0,-1.65);
+  \node[note, anchor=south] at (-1.6,-1.6) {فقط تلفات};
+\end{tikzpicture}}
+\end{document}

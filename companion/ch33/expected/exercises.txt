@@ -1,0 +1,54 @@
+S1 trucks 116: 6.2 dB; limit 3 dB: 34.8 trucks; 34 trucks 2.95; 58 each side 4.2; days x3.4
+S2 s = 0.472, chance 0.132, estimate 68
+S2 interval 36 to 119
+S3 base 11.57; modules 350 10.68; + battery 11.39; base + battery 12.29
+P noise quiet T05 T06 T10 T11: camp 40.0, house A 40.0, house C 31.7, house D 36.6, village 28.4
+P noise T06 off, quiet T05 T10 T11: camp 37.6, house A 39.9, house C 31.6, house D 36.6, village 28.3
+P noise T06 off, quiet T05 T07 T08 T10 T11: camp 37.5, house A 38.8, house C 30.8, house D 36.5, village 28.0
+P noise T06 T07 off, quiet T05 T10 T11: camp 37.5, house A 37.3, house C 30.2, house D 36.4, village 28.0
+P noise T06 T07 off, quiet T05 T08 T10 T11: camp 37.4, house A 36.7, house C 29.8, house D 36.3, village 27.9
+P noise all quiet: camp 39.4, house A 38.1, house C 29.9, house D 34.7, village 27.2
+P noise T07 off, quiet T05 T06 T08 T10 T11: camp 39.9, house A 36.8, house C 29.9, house D 36.4, village 28.1
+P wells at 540 d: W-1 0.473, W-2 0.671, both 1.144 m
+P volumes full: W-1 18,662, W-2 11,664, both 30,326 m3
+P wells x1, x0: 0.47 m, 18,662 m3, bring 68,795; tankers of 20 m3 a day 6.4
+P wells x0.8, x0: 0.38 m, 14,930 m3, bring 72,527; tankers of 20 m3 a day 6.7
+P wells x0.5, x0.5: 0.57 m, 15,163 m3, bring 72,294; tankers of 20 m3 a day 6.7
+P wells x0, x1: 0.67 m, 11,664 m3, bring 75,793; tankers of 20 m3 a day 7.0
+P wells x0.43, x0.43: 0.49 m, 13,040 m3, bring 74,417; tankers of 20 m3 a day 6.9
+X13 r 1005: 36.0; with 30: 36.9
+X14 2500 m: 4.0 deg
+X15 N 1133, C 1.81; a .97: 2.72
+X16 none at 1.8: 17 %; at least one 83 %
+X17 bats: 2,252/750 = 3.00 MWh/h; 500 h 1,501 MWh, 105 k u
+X18 loss 6.1 k u; family 1.21
+X19 clinic 28, 93 %; medic 23.5, 78 %
+X20 80 trucks 5.0 dB
+X21 supplier 0.78
+X22 44-38: 42.7
+X23 40 d: threshold 25.5, spread 14.3, power 77 %
+X24 s 0.719, p 0.345, C 8.7; interval 2.4 to 22.5
+X25 recharge 1 %: 142 %; 5 %: 28 %; before the plant 1 %: 129 %
+X26 cj 0.2 L/s 1500 m 2 y: arg 47.3, 0.41 m; u 0.0119
+X27 salinity 4 %: 8.2 y; 1700: 4.1
+X28 reuse 8 x .7 x 365 = 2,044
+X29 spill 5000/30 = 167 m3, 283 t
+X30 30 y: 85,319 t / 8,667 = 9.8; without extra 9.6
+X31 modules .15: 7,308 t = 9.8 %
+X32 .4: 118,056 t; 8.5 months
+X33 content 50 %: cut-off 1450, end of life 770, 50:50 1110
+X34 months: 6 - 11 = -5
+X50 T 25, I 1: 0.980; 1 - I/2T 0.980; T/I 25.000
+X50 T 25, I 14: 0.766; 1 - I/2T 0.720; T/I 1.786
+X50 T 25, I 200: 0.125; 1 - I/2T -3.000; T/I 0.125
+X51 days 30 %: 43.4; 15 %: 178; 50 %: 15; 30 %, scatter 3: 130
+X52 W-1 alone 0.4 L/s: 0.473 m; for 0.5 m: 0.42 L/s, 19,716 m3
+X53 falling grid: mean factor .35, 2.53 Mt; year by year 2.53
+X54 battery 0.65, sd at 30 % 0.19; plan sd 1.56; if independent 2.21
+T livelihood 30 d 3.0; T clinic 40 % outsiders 25.6 = 85 %
+T road 50 trucks 3.8; heritage 30 km 30 %; T noise 43-40 40.0
+T survey 40 d: 120, threshold 25; persist 25, 7 0.87
+T dry year 95 %; salinity 5 y 1681; salt 281 m3 2.3 t
+T soil factor 2: 92; spill 500 L 28 t; pond 112, tanker 281 u/m3
+T 30 y 9.6; tower spread 10,011; battery -30 % 0.45
+T avoided .4 118,056; modules 300: 65,942; end of life 70 %: 1110

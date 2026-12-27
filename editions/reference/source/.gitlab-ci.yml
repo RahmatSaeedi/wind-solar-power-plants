@@ -1,0 +1,34 @@
+stages:
+  - verify
+  - deploy
+
+verify_book:
+  stage: verify
+  image: alpine:latest
+  script:
+    - |
+      set -euo pipefail
+      test -f _book/index.html || { echo "ERROR: _book/index.html missing; build locally and commit _book/"; exit 1; }
+      echo "Site files: $(find _book -type f | wc -l), size: $(du -sh _book | cut -f1)"
+      ls -la _book/*.pdf _book/*.epub 2>/dev/null || true
+      rm -rf public && mkdir -p public
+      cp -r _book/* public/
+  artifacts:
+    paths:
+      - public
+    expire_in: 1 day
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+pages:
+  stage: deploy
+  image: alpine:latest
+  dependencies:
+    - verify_book
+  script:
+    - echo "Deploying public/ to GitLab Pages"
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

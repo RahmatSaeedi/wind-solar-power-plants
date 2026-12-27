@@ -1,0 +1,15 @@
+% Chapter 13 (rewrite 2026-12) - farm energy from chapter 11 to this chapter.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWind, minimum width=25mm] (a) at (10.8,0) {فصل ۱۱\\$188.2$};
+  \node[blk, minimum width=25mm] (b) at (7.2,0) {چگالی توپی\\$187.1$};
+  \node[blk, minimum width=25mm] (c) at (3.6,0) {سری دکل\\$186.7$};
+  \node[blkBESS, minimum width=25mm] (d) at (0,0) {سال میانگین\\$191.9$};
+  \draw[flow] (a) -- node[note, above, text=cInk] {$-0.55\ \%$} (b);
+  \draw[flow] (b) -- node[note, above, text=cInk] {$-0.24\ \%$} (c);
+  \draw[flow] (c) -- node[note, above, text=cInk] {$+2.8\ \%$} (d);
+  \node[note] at (7.2,-1.1) {انرژی مزرعه بر حسب $\text{GWh}$؛ سه عدد نخست برای سال ۲۰۲۳};
+\end{tikzpicture}}
+\end{document}

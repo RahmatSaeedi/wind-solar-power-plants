@@ -1,0 +1,17 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, b/.style={blk, minimum width=30mm, minimum height=10mm}]
+  \node[b] (g) at (0,0) {شبکه کمکی $400\,\text{V}$};
+  \node[b] (dc) at (-4.4,1.7) {باتری پست $110\,\text{V}$}; \node[b] (up) at (-4.4,-1.7) {منبع بی‌وقفه};
+  \node[blkLoad, minimum width=36mm, minimum height=10mm] (r) at (-9.4,2.9) {رله، بوبین قطع};
+  \node[blkLoad, minimum width=36mm, minimum height=10mm] (p) at (-9.4,0) {منبع $24\,\text{V}$: کنترل‌گر،\\کارت‌ها، حلقه‌ها};
+  \node[blkLoad, minimum width=36mm, minimum height=10mm] (h) at (-9.4,-2.4) {نمایش، سرور، مخابرات};
+  \node[b, draw=cLoss, fill=cLoss!7] (f) at (0,-3.9) {باتری تابلوی حریق}; \node[blkLoad, minimum width=36mm, minimum height=10mm] (fp) at (-9.4,-3.9) {تابلوی حریق};
+  \draw[flow] (g.west) -- ++(-0.5,0) |- (dc.east); \draw[flow] (g.west) -- ++(-0.5,0) |- (up.east);
+  \draw[flow] (dc.west) -- ++(-0.45,0) |- (r.east); \draw[flow] (dc.west) -- ++(-0.45,0) |- ([yshift=1.5mm]p.east);
+  \draw[flowinfo] (up.west) -- ++(-0.75,0) |- ([yshift=-1.5mm]p.east); \draw[flow] (up.west) -- ++(-0.45,0) |- (h.east);
+  \draw[flow, draw=cLoss] (f) -- (fp);
+  \node[note, text=cInk] at (-4.4,2.55) {هدف: چهار ساعت}; \node[note, text=cInk] at (-4.4,-2.55) {هدف: یک ساعت};
+\end{tikzpicture}}
+\end{document}

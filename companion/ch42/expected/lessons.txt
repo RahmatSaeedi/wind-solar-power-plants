@@ -1,0 +1,210 @@
+fibre need: vf=0.607558, wf=0.774412
+fibre 0.65: vf=0.455793, e=34.5585, thick_same_glass=1.33297, ei_same_glass=1.02368, ei_same_thickness=0.767967, mass_same_glass=1.1914
+fibre 0.70: vf=0.512739, e=38.4764, thick_same_glass=1.18493, ei_same_glass=1.01315, ei_same_thickness=0.855032, mass_same_glass=1.1063
+fibre 0.75: vf=0.575, e=42.76, thick_same_glass=1.05662, ei_same_glass=1.00403, ei_same_thickness=0.950222, mass_same_glass=1.03255
+fibre exercise: vf=0.55, e=41.04, wf=0.730469
+voids: free=1.86783, rho12=1.80433, v12=3.4, if_wf_068=1.6772
+hybrid cap: total=7.9, as_glass=11.7969, glass_only_blade=25.9
+infusion 0.5: minutes=13.0208
+infusion 1.0: minutes=52.0833
+infusion 2.0: minutes=208.333
+infusion 4.0: minutes=833.333
+infusion reach: m=1.51789, k_less_30=1.26996
+cure: s9=0.890476, tg_s9=73.5, limit=0.95, residual_at_limit=21
+exotherm: rise=126
+offaxis 2: e=44.0214, kept=98.9691
+offaxis 5: e=41.7781, kept=93.9256
+offaxis 8: e=38.2288, kept=85.9459
+offaxis 10: e=35.5103, kept=79.8343
+offaxis 15: e=28.7679, kept=64.6761
+offaxis 45: e=11.823, kept=26.5805
+offaxis 90: e=12.75, kept=28.6646
+wrinkle 0.01: kept=94.3396
+wrinkle 0.03: kept=84.7458
+wrinkle 0.05: kept=76.9231
+wrinkle 0.1: kept=62.5
+pod 10: one=6.17403, two=11.9669
+pod 20: one=50, two=75
+pod 30: one=81.6215, two=96.6223
+pod 36: one=90.4256, two=99.0833
+pod 40: one=93.826, two=99.6188
+pod 60: one=99.2684, two=99.9946
+pod a90: mm=35.603
+scan: points_million=37.75, maps_gb=0.302, waves_gb=19.328
+bond line 4: width=150, need=100, gap_limit=6
+bond line 6: width=100, need=100, gap_limit=6
+bond line 9: width=66.6667, need=100, gap_limit=6
+repair 50: l20=1, l12=0.6
+blade ref: f=0.981069, df=0, mass=21.9998, dmass=0, moment=484.008, dmoment=0, tip=0
+blade resin: f=0.976197, df=-0.496626, mass=22.2198, dmass=1, moment=488.848, dmoment=4.84008, tip=0
+blade plies: f=0.969679, df=-1.16105, mass=21.6253, dmass=-1.70217, moment=471.505, dmoment=-12.5035, tip=5.53347
+blade B-27: f=0.953597, df=-2.8003, mass=22.0598, dmass=0.27273, moment=488.208, dmoment=4.2, tip=0
+blade B-20: f=0.953259, df=-2.83475, mass=21.9998, dmass=0, moment=484.008, dmoment=0, tip=7.11446
+stiffness from f: k=-5.58914, tip=5.92001
+angle for 0.875: deg=7.5
+modal mass: t=1.02653
+caps mass: t=7.9
+caps share: most=64.7665, at=60.25, glass_most=96.7398
+outer third: mass=5.84397, moment=15.1012
+balance weight: kg=54.2857, df=-2.54053
+mass at root: df=-0.00338421
+clearance design: tip=12.1, left=5.2, pct=30.0578
+clearance tested blade: tip=12.7, left=4.6, pct=26.5896
+clearance B-20: tip=13.6035, left=3.69646, pct=21.3668
+deflection limit: m=12.11, stiffer=4.87201
+budget cap stiffness 3 % low: m=0.392784
+budget prebend 0.15 m short: m=0.15
+budget blade 0.15 deg: m=0.19635
+budget tower top 0.10 deg: m=0.1309
+clearance characteristic: tip=9.4046, pct=45.6381
+budget sum: worst=0.870033, rss=0.482148
+fatigue 2e+06: factor=1.43682, days_09=25.7202
+fatigue 5e+06: factor=1.31102, days_09=64.3004
+fatigue 1.15: equivalent=8.09112e+06, share=10.7882
+fatigue reference 75: lives=0.107882
+fatigue reference 5: lives=1.61822
+fatigue reference 2: lives=4.04556
+fatigue reference 1: lives=8.09112
+fatigue load error: life=-18.2927
+weights: centre=22.0157, sd=0.0313969, low=21.9215, high=22.1099, outside=0
+sets: as_built1=5.7, as_built2=4.8775, sorted1=1.34536, sorted2=3.65923, best=5.0046, force_worst=8.26662, force_sorted=5.30693
+two cradles: mass=22, centre=22.0091
+sets two-step: excess=0.0/3.5/3.8, check=3.65923
+coating B-131: mean=567.234, low=514.22
+coating B-132: mean=556.828, low=489.968
+coating B-133: mean=535.772, low=365
+receptor R4: mohm=420, kv=42
+saddles A: worst=27.1739
+saddles B: worst=8.33333
+saddles two: worst=57.5758
+saddles six: worst=0.595238
+insert tests: mean=444, sd=20.2933, low=413, k12=2.04759, k5=2.46338, char=402.448, char5=394.01
+root 96: operating=202.04, characteristic=299.229, design=404.08, with_edge_axial=416.098, preload_min=343.468, target=401.717, bond_margin=0.995961, bolt_operating=350.306, spacing_mm=104.72
+root 128: operating=151.53, characteristic=224.422, design=303.06, with_edge_axial=312.073, preload_min=257.601, target=301.288, bond_margin=1.32795, bolt_operating=342.729, spacing_mm=78.5398
+root 320: opens=376.471, low_tension=273.6, opens_low=321.882, low_torque=228, opens_torque=268.235
+weak inserts: share=2.45829, of288=7.07987, char_margin=1.34495
+insert circle: worst=2.79, limit=1.5, spacing=104.72
+pass 1: low=80, mean=90
+pass 2: low=98.1008, mean=98.9079
+pass 3: low=99.8302, mean=99.8807
+pass one by hand: left=90
+tightening: per_turbine=1398, plant=16776, missed=8.388
+flange sample: p=61.6932
+settling: kb=1873.2, kc=11506.8, per_mm=1610.95
+settling bare: mm=0.012, lost=19.3314, pct=1.20821, left=1580.67, opens=1837.99, opens_low=1651.94, margin=1.20141
+settling painted: mm=0.072, lost=115.989, pct=7.24928, left=1484.01, opens=1725.59, opens_low=1539.55, margin=1.11967
+solid flange: minutes=300
+solid body: minutes=108
+solid web: minutes=27
+solid feeder: minutes=432
+solid exercise: plate=48, cube_modulus_mm=50
+plate modulus 200: m=0.1
+shaft crack: ac=40.6008, k3=16.3097
+crack growth: dk=4.34924, first=5.67662e-07, years=0.0:3.0/0.5:4.4/1.0:7.2/1.5:13.7/2.0:35.5, life=2.0524
+shrink: dt=46.2963, only_fit=27.7778
+hub cost: cast12=100.2, fab12=54.2, even=35
+surface: polished=262, machined=210, skin=131
+contact nominal: b=1.05222, p=1512.56, depth=0.827044, need=2.06761
+contact edge: b=1.19971, p=1724.59, depth=0.942975, need=2.35744
+contact margin: mm=0.02
+sharing 5: force=1339.39, factor=1.01991, life=93.64
+sharing 10: force=1339.39, factor=1.03982, life=87.7959
+sharing 20: force=1339.39, factor=1.07964, life=77.4592
+sharing 40: force=1339.39, factor=1.15928, life=61.1004
+sharing four: factor=1.11946
+back to back: supply=210.672, one=106.4, at97=314.412
+loss measured: direct=22.3471, direct_pct=21.0822, read=1.413, supply_error=13.0766, each=6.53828, pct=6.16819
+three gearboxes: a=102, b=109, c=114
+three gearboxes error: independent=11.3246, common=6.53828
+alignment: front=-0.372, back=-0.516
+balance: e=20.6695, u=82677.9
+bench: shaft=19.25, mesh=577.5
+unit G01: rms=0.744073, x1=0.198477, x2=0.101423, mesh=1.00616, side=0.00128547, depth=0.00255521, pairs=0
+unit G02: rms=0.745091, x1=0.200644, x2=0.101931, mesh=1.00727, side=0.00136462, depth=0.00270953, pairs=0
+unit G03: rms=0.746885, x1=0.200165, x2=0.100108, mesh=1.00991, side=0.00138514, depth=0.0027431, pairs=0
+unit G04: rms=0.774434, x1=0.202058, x2=0.101995, mesh=1.00259, side=0.220717, depth=0.440293, pairs=1
+unit G05: rms=0.707788, x1=0.200003, x2=0.102537, mesh=0.951997, side=0.00205694, depth=0.00432132, pairs=0
+unit G06: rms=0.745443, x1=0.200737, x2=0.102846, mesh=1.00796, side=0.00259668, depth=0.00515233, pairs=0
+unit G07: rms=1.46659, x1=1.81027, x2=0.0984217, mesh=0.98489, side=0.00162274, depth=0.00329528, pairs=0
+unit G08: rms=0.736073, x1=0.196045, x2=0.0997328, mesh=0.994902, side=0.00110113, depth=0.00221354, pairs=0
+unit G09: rms=1.17444, x1=0.201036, x2=1.2965, mesh=0.995899, side=0.00160242, depth=0.00321804, pairs=0
+unit G10: rms=0.735978, x1=0.200593, x2=0.100894, mesh=0.993872, side=0.000629832, depth=0.00126743, pairs=0
+unit T-9: rms=0.717996, x1=0.199468, x2=0.102116, mesh=0.954868, side=0.0403567, depth=0.0845283, pairs=10
+turn G01: low=0.99, high=1.02682
+turn G04: low=0.559259, high=1.44682
+turn T-9: low=0.235601, high=1.06234
+turned coupling: shaft=0.217173, shaft_deg=52.8991, coupling=1.59904, coupling_deg=38.2626
+settle: minutes=136.048, tau=40
+iron: good_rise=0.614014, bad_rise=6.61401, good12=11.7802, bad12=29.7802
+filter: beta10=0.9, level200=0.904523
+baseline: units=7, mean=0.99601, sd=0.0204485, alert=1.05736, sd_low=0.0131769, sd_high=0.0450289
+air gap: mean=4.00125, ex=0.203995, ey=0.288921, e=0.35368, pct=8.83924, toward=234.776, rest=0.00982864
+air gap turned: ex=0.193995, ey=0.268315, e=0.331099, toward=234.133, seat=0.342384, runout=0.0114524, seat_pct=8.55693
+heat run: hot=71.9046, rise=43.9046, site=83.9046
+coolant 40: rise=45.9117, mean=85.9117, hot_spot=95.9117
+coolant 50: rise=47.5842, mean=97.5842, hot_spot=107.584
+coolant 55: rise=48.4205, mean=103.421, hot_spot=113.421
+heat run 70 %: rise=22.05
+site: hot=40.7, cold=-8.6, above35=198, above40=4
+cooler 1.0: hours=12, mwh=28.2329, most_at_peak=84.1244
+cooler 0.85: hours=48, mwh=236.27, most_at_peak=72.1643
+cooler 0.7: hours=288, mwh=1432.16, most_at_peak=57.7794
+oil flow: kg_s=5.57895, air_kg_s=7.03151
+insulation clean: hottest=100.801, above94=32, equivalent_h=695.235, life_factor=12.6001
+insulation dusty: hottest=110.801, above94=286, equivalent_h=1390.47, life_factor=6.30003
+insulation rule: at104=0.5, at114=0.25, one_day=96
+centre of gravity: total=160, x=0.285, y=0.043125, off=95.314
+cog error: x_mm=5, y_mm=3.75
+cog swap: y=-0.043125
+shocks: over=N-05/N-11
+leak: raw=25, gas=27.193, left=-2.19295
+yaw: one=0.48, need=19
+pitch: kw=62.8319, kj=706.858
+tower cable: a690=4470.83, a33k=93.481
+cover white: kelvin=1.1194
+cover grey: kelvin=2.68657
+gear grade: db=2.92256
+frame weld 71: knee=52.3132, life=5.83819e+07, damage=1.71286
+frame weld 90: knee=66.3126, life=1.91073e+08, damage=0.52336
+frame weld 112: knee=82.5223, life=5.70265e+08, damage=0.175357
+repair windows: best=396, worst=104
+scarf: mass20=39.9
+cap thickness 10: nominal=65, sd=0.899218, cpk=1.40864
+cap thickness 30: nominal=47, sd=0.635053, cpk=1.36474
+cap thickness 50: nominal=25, sd=0.611861, cpk=0.756581
+run-in value: expected=404, cost=120, even=11.8812
+gearbox stops: per_year=0.6, chance=45.1188, life20=12
+crane: per_year=270, pv=2860.38
+moulds: week=9.52, weeks38=3.9916
+local: blades=857.143, share=4.2
+quality cost: total=2380, fail=15.4615
+serial: p1=0.558076, p3=9.27753, p10=71.2137
+cpk bound: n5=0.593797, n10=0.893106, n30=1.16089
+sheet set as sent: u=4.45421, force=6.45987, weights=57/69/0
+sheet set with B-34: u=1.3, force=1.88537, weights=10/21/0
+sheet B-33: df=-0.509684, dmass=0.24, dmoment=4.9, resin_moment=5.28, tip_kg_would_be=70, tip_f=-3.24461
+sheet root: kept=352.45, need=343.468, if_tool_reading=317.205
+sheet B-33 chart: sigmas=7.14402, limit=22.1099
+sheet heat run: rise=22, at_full=44.898
+sheet nacelle: total=160, x=0.25, y=0.009375, off=50.8713
+ex worked: op=153.846, ext=307.692, opens=284.091, need=316.689, k8=2.18829, char=339.176, ratio=1.10232, n=90.7177
+ex worked 92: ext=267.559, ratio=1.26767, need=275.382
+ex step: kg=44.2857, df=-2.08974, seen=-2.14067
+ex 6: v=0.536965, e=40.1432, thick=1.13154
+ex 8: minutes=78.125
+ex 9: cure=0.921429
+ex 10: v70=1.75789, v71=2.63393
+ex 11: u=1.99249, force=2.88967
+ex 12: kg=31.4286, df=-1.49658
+ex 13: pct=32.948
+ex 14: factor=1.37973, days=38.5802
+ex 15: ext=346.35, ratio=1.16197, target=344.325
+ex 17: kn=64.438, pct=4.02738
+ex 18: minutes=168.75
+ex 19: b=1.15265, depth=0.905981, need=2.26495
+ex 20: factor=1.11946, life=68.6501
+ex two makers: difference=5, error=9.24896
+ex 21: kw=262.675, one=133
+ex 24: hot=81.9507, site=93.9507
+ex 29: p=33.9183
+self answers: e15=96.4286, sag125=28.3237, n12=18.5752, opens360=400, k5=394.062, t28=65.81, wall80=48, one36=30.3587, gap30=48.3285, half=1.15928

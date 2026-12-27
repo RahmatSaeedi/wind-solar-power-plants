@@ -1,0 +1,15 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=60mm, xmin=0, xmax=360, ymin=0, ymax=640, xlabel={زاویه، درجه},
+      ylabel={ولتاژ، $\text{V}$}, xtick={0,60,...,360}, ytick={0,200,400,600}]
+    \addplot[sLimit, restrict y to domain=0:600, unbounded coords=jump] table[x=a, y=vab, col sep=comma] {data/ch09-r-rect.csv};
+    \addlegendentry{یک ولتاژ خط، $400\ \text{V}$ مؤثر}
+    \addplot[sPV, solid] table[x=a, y=vd, col sep=comma] {data/ch09-r-rect.csv};
+    \addlegendentry{خروجی پل}
+    \draw[sInk, densely dashed] (axis cs:0,540) -- (axis cs:360,540);
+    \node[note, text=cInk, anchor=south] at (axis cs:180,572) {میانگین $540\ \text{V}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

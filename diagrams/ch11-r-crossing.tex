@@ -1,0 +1,26 @@
+% Chapter 11 (from the approved pilot lesson) - thrust coefficient of one ring (r = 45 m) counted twice; the crossing gives a.
+% Data: diagrams/data/p11-crossing.csv (companion/pilot/numbers.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=80mm,
+      xlabel={ضریب القای محوری $a$}, ylabel={ضریب رانش حلقه},
+      xmin=0, xmax=0.5, ymin=0, ymax=1.6, xtick={0,0.1,0.267,0.333,0.398},
+      x tick label style={/pgf/number format/fixed, /pgf/number format/precision=3},
+      ytick={0,0.5,1,1.5}, unbounded coords=jump]
+    \addplot[sWind, line width=1.5pt] table[x=a, y=air, col sep=comma] {data/p11-crossing.csv};
+    \addplot[sPV] table[x=a, y=b64, col sep=comma] {data/p11-crossing.csv};
+    \addplot[sLoss, solid, line width=1.4pt] table[x=a, y=b80, col sep=comma] {data/p11-crossing.csv};
+    \addplot[sLoad] table[x=a, y=b95, col sep=comma] {data/p11-crossing.csv};
+    \draw[sLimit] (axis cs:0.2666,0) -- (axis cs:0.2666,0.782);
+    \draw[sLimit] (axis cs:0.3334,0) -- (axis cs:0.3334,0.889);
+    \draw[sLimit] (axis cs:0.3975,0) -- (axis cs:0.3975,0.958);
+    \fill[cInk] (axis cs:0.2666,0.782) circle (2.2pt) (axis cs:0.3334,0.889) circle (2.2pt) (axis cs:0.3975,0.958) circle (2.2pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.085,0.22) {نیرو از کند شدن هوا};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.075,1.46) {$\lambda=9.5$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.055,1.255) {$\lambda=8$};
+    \node[note, text=cInk, anchor=north east] at (axis cs:0.195,0.86) {$\lambda=6.4$};
+    \node[note, text=cInk, anchor=south west] at (axis cs:0.20,1.36) {نیرو از پره، در سه نسبت سرعت نوک};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

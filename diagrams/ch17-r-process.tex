@@ -1,0 +1,21 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWind, minimum width=33mm, text width=31mm, minimum height=16mm] (n0) at (12.0,-0.0) {\textbf{۱. پرسش نخست}\\{\footnotesize سند: فهرست پرسش‌ها}};
+  \node[blkWind, minimum width=33mm, text width=31mm, minimum height=16mm] (n1) at (8.0,-0.0) {\textbf{۲. درخواست اتصال}\\{\footnotesize سند: مشخصات نیروگاه}};
+  \node[blkLoad, minimum width=33mm, text width=31mm, minimum height=16mm] (n2) at (4.0,-0.0) {\textbf{۳. مطالعه شبکه}\\{\footnotesize سند: گزارش و مدل}};
+  \node[blkLoad, minimum width=33mm, text width=31mm, minimum height=16mm] (n3) at (0.0,-0.0) {\textbf{۴. پیشنهاد اتصال}\\{\footnotesize سند: شرایط و هزینه}};
+  \node[blkWind, minimum width=33mm, text width=31mm, minimum height=16mm] (n4) at (12.0,-2.9) {\textbf{۵. قرارداد اتصال}\\{\footnotesize سند: مرز و کنتور}};
+  \node[blkWind, minimum width=33mm, text width=31mm, minimum height=16mm] (n5) at (8.0,-2.9) {\textbf{۶. تأیید طراحی}\\{\footnotesize سند: نقشه‌ها و تنظیم‌ها}};
+  \node[blkWind, minimum width=33mm, text width=31mm, minimum height=16mm] (n6) at (4.0,-2.9) {\textbf{۷. ساخت و آزمون}\\{\footnotesize سند: گزارش آزمون‌ها}};
+  \node[blkLoad, minimum width=33mm, text width=31mm, minimum height=16mm] (n7) at (0.0,-2.9) {\textbf{۸. اجازه بهره‌برداری}\\{\footnotesize سند: سند پذیرش}};
+  \draw[flow] (n0) -- (n1);
+  \draw[flow] (n1) -- (n2);
+  \draw[flow] (n2) -- (n3);
+  \draw[flow] (n3.south) -- ++(0,-0.65) -| (n4.north);
+  \draw[flow] (n4) -- (n5);
+  \draw[flow] (n5) -- (n6);
+  \draw[flow] (n6) -- (n7);
+\end{tikzpicture}}
+\end{document}

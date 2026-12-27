@@ -1,0 +1,17 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, xmin=0, xmax=1850, ymin=0, ymax=1900, xlabel={کشش بیرونی یک پیچ، $\text{kN}$}, ylabel={نیروی پیچ، $\text{kN}$},
+     xtick={0,500,1000,1500}, ytick={0,500,1000,1500}]
+    \addplot[sWind, line width=1.6pt] table[col sep=comma, x=f, y=tight] {data/ch30-r-joint.csv};
+    \addplot[sLoss, line width=1.4pt, domain=0:1450, samples=2] {x};
+    \draw[cInkB, densely dotted, line width=1pt] (axis cs:1031,0) -- (axis cs:1031,1394);
+    \addplot[only marks, mark=*, mark size=2.8pt, cInk] coordinates {(1453,1453)};
+    \node[note, text=cInk, anchor=south] at (axis cs:500,1340) {پیش‌بار $1250\ \text{kN}$};
+    \node[note, text=cInk, anchor=west] at (axis cs:560,480) {بدون پیش‌بار};
+    \node[note, text=cInk, anchor=west] at (axis cs:1050,160) {بار طراحی $1031$};
+    \node[note, text=cInk, anchor=north west] at (axis cs:1470,1420) {اتصال باز می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

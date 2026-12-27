@@ -1,0 +1,16 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{pm/.style={minimum width=38mm, minimum height=10mm}}
+  \node[blk, pm] (p1) at (0,2.6) {کار برقی روی فیدر};
+  \node[blk, pm] (p2) at (0,1.2) {کار در ارتفاع، ناسل};
+  \node[blk, pm] (p5) at (0,-0.2) {فضای بسته، توپی};
+  \node[blkWarn, minimum width=34mm, minimum height=16mm] (q) at (5.6,1.2) {نقطه جداسازی\\$\text{T03-Q1}$};
+  \draw[flow] (p1.east) -- (q.150); \draw[flow] (p2.east) -- (q.west); \draw[flow] (p5.east) -- (q.210);
+  \node[blk, pm] (p3) at (11.2,2.2) {بالابری روی سکو}; \node[blk, pm] (p4) at (11.2,0.2) {کار گرم در پای برج};
+  \draw[flow, draw=cLoss] (p3.south) -- node[note, text=cInk, right=2mm, text width=24mm] {بار بالای سر} (p4.north);
+  \node[note, text=cInk, text width=62mm] at (2.8,-1.5) {یک نقطه، سه مجوز: تا هر سه پایان نیابد، نباید آزاد شود};
+  \node[note, text=cInk, text width=45mm] at (11.2,-1.2) {دو مجوز درست، یک تداخل};
+\end{tikzpicture}}
+\end{document}

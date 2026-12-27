@@ -1,0 +1,15 @@
+% Chapter 4 (rewrite) - thermal resistances in series, 494 W
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\w/\t/\tt/\s in {0/24/{تراشه}/{74.4}/blkWarn, 9.6/24/{آب خنک}/{45.0}/blkWind}
+    \node[\s, minimum width=\w mm, minimum height=13mm] at (\x,0) {\t\\ $\tt\,^\circ\text{C}$};
+  \node[blk, minimum width=17mm] (a) at (2.75,0) {بدنه\\ $0.028$};
+  \node[blk, minimum width=17mm] (b) at (4.85,0) {لایه رابط\\ $0.0156$};
+  \node[blk, minimum width=17mm] (c) at (6.95,0) {صفحه سرد\\ $0.016$};
+  \draw[flow, draw=cLoss] (1.2,0) -- (a.west); \draw[flow, draw=cLoss] (a.east) -- (b.west);
+  \draw[flow, draw=cLoss] (b.east) -- (c.west); \draw[flow, draw=cLoss] (c.east) -- (8.4,0);
+  \node[text=cInk, anchor=south, font=\footnotesize] at (4.85,0.75) {گرمای $494\,\text{W}$ از هر سه می‌گذرد};
+  \node[text=cInk, anchor=north, font=\footnotesize] at (4.85,-0.75) {مقاومت گرمایی به $\text{K/W}$};
+\end{tikzpicture}}
+\end{document}

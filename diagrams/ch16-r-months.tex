@@ -1,0 +1,12 @@
+% Chapter 16 (rewrite 2026-12). Numbers: companion/ch16/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=64mm, xmin=0.4, xmax=12.6, ymin=0, ymax=2300, xtick={1,2,...,12}, ytick={0,500,1000,1500,2000},
+      xlabel={ماه میلادی}, ylabel={پول آزاد ماه (هزار واحد)}]
+    \addplot[ybar, bar width=5.5mm, bar shift=0pt, fill=cWind!35, draw=cWind] table[x=m, y=cash, col sep=comma] {data/ch16r-cash.csv};
+    \draw[sLoss, line width=1.3pt] (axis cs:0.4,1065) -- (axis cs:12.6,1065);
+    \node[note, text=cInk, anchor=south] at (axis cs:8,1950) {قسط ماهانه $1065$ (خط‌چین)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

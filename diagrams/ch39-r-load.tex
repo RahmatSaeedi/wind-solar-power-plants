@@ -1,0 +1,13 @@
+% Chapter 39 (rewrite 2026-12) - waiting time of an order against the load of the factory (lessons.py, factory_load)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=0, xmax=100, ymin=0, ymax=28,
+      xlabel={بار کارخانه ($\%$)}, ylabel={میانگین انتظار (هفته)}]
+    \addplot[sWind] table[x=rho, y=w, col sep=comma] {data/ch39-r-load.csv};
+    \fill[cInk] (axis cs:72.8,5.35) circle (1.7pt) (axis cs:90,18) circle (1.7pt);
+    \node[note, text=cInk, anchor=south east] at (axis cs:72,5.6) {$\text{U-A}$، $5.3$ هفته};
+    \node[note, text=cInk, anchor=east] at (axis cs:88.5,18.4) {$\text{U-C}$، $18$ هفته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

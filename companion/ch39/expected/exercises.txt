@@ -1,0 +1,48 @@
+PRC-001 B1: first 21, renew 12.52, late 0, currency 0, total 33.52
+  on time B1: p 0.8879
+PRC-001 B2: first 24, renew 8.111, late 0, currency 0.576, total 32.69
+  on time B2: p 0.7191
+PRC-001 B3: first 17, renew 17.87, late 2.4, currency 0, total 37.27
+  on time B3: p 0.02756
+PRC-001 gap: k_u 0.8316, share 0.02544
+PRC-001 B2 with life 12: total 38.88
+PRC-001 B2 with life 13: total 33.95
+PRC-001 B2 with life 14: total 33.3
+PRC-001 B2 with life 15: total 32.69
+PRC-001 rule: life12 B1, life13 B1 (tie, delivery), life14 B1 (tie, delivery),
+    life15 B2
+PRC-001 damages: a_week 0.12, share 0.2, cap 2.4
+PRC-001 B1 factor: f12 0.4199, f24 0.1763, f15 0.338, f8 0.5607, f16 0.3144
+PRC-001 yearly: B1 3.007, B2 2.932
+offer U-E: price 1,120, deviations 10, no_load 246.2, load 440, late 145.9,
+    currency 35.84, total 1,998
+lead 20 for 24: p 0.8879, p90 24.24
+x13: n4 6, n8 28
+x14 chain: p 0.894, weakest 0.9317, best 0.9031
+x15 two suppliers: independent 0.0225, own 0.1053, shared 0.06053
+x17 queue: before 8, after 23
+x19 A against B: fixed 176.8, saved 185.2, price 66.81
+x20 the main transformers' factor: B 0.88, gap 8.783, own 11.67, flip 57.33
+x21 12 weeks: damages 120, loss 1,080
+x21 30 weeks: damages 200, loss 2,700
+x17 U-B on time: price 1,010, deviations 28, no_load 355.7, load 520, late 0,
+    currency 16.16, total 1,930
+x22 exposure: w0 160, w10 200, w24 -80
+x23 witness: p 0.7455
+x24 claim: prolong 38, hours 1,000, disrupt 45
+x26 target 99.2: hours 70.08, transformer 4.38, days 18.25
+x27 service: late 49.88, fast 16.63
+x28 rate 0.002: nothing 97.29, policy 118.1, spare 142.5
+x28 rate 0.005: nothing 243.2, policy 295.4, spare 152.2
+x28 rate 0.02: nothing 972.9, policy 1,181, spare 200.9
+x29 last buy: mean 18, k 25, reached 0.9554, before 0.9317
+x31 audits: n 19, raw 18.43
+x32 none of 40: upper 0.05594
+x33 footprint: u 7.8, gap 6
+x34 modules: low 549.1, low2 550.4
+x35 currency: foreign 480, allowance 38.4, p90 73.82, enough 0.7475
+x36: B_total 1,950
+x37 delay 0: performance 10, defects 6
+x37 delay 6: performance 4, defects 0
+x41 guarantees: epc 0.977, om 0.9678, ppa 0.9612
+x25 warranty A over B: k_u 13.5

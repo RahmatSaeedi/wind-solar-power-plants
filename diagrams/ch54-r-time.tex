@@ -1,0 +1,19 @@
+% Chapter 54 (rewrite 2026-12) - which text is in force
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=0.30cm, y=1cm]
+  % months from 2024-07-01; time runs right to left: x = 45 - month
+  \node[anchor=west, font=\small\bfseries] at (46,2.4) {متن پایه $2024$};
+  \fill[cLoad!18, draw=cLoad] (0,2.15) rectangle (45,2.65);
+  \node[anchor=west, font=\small\bfseries] at (46,1.5) {اصلاحیه \babelsublr{A1}};
+  \fill[cWind!18, draw=cWind] (0,1.25) rectangle (33,1.75);
+  \node[anchor=west, font=\footnotesize] at (33.4,1.5) {بند $6.2$: از ده درصد توان نامی};
+  \node[anchor=west, font=\small\bfseries] at (46,0.6) {اصلاحیه \babelsublr{A2}};
+  \fill[cPV!18, draw=cPV] (0,0.35) rectangle (19,0.85);
+  \node[anchor=west, font=\footnotesize] at (23.4,0.6) {بند $7.1$: هشت درصد در دقیقه};
+  \draw[flow] (46,-0.2) -- (-1.5,-0.2);
+  \foreach \x/\d in {45/{2024-07},33/{2025-07},19/{2026-09}} { \draw (\x,-0.1) -- (\x,-0.3); \node[note, anchor=north] at (\x,-0.3) {$\text{\d}$}; }
+  \foreach \x/\t/\d in {23/{درخواست اتصال}/{2026-05},13/{امروز}/{2027-03},1/{نخستین برق}/{2028-03}}
+    { \draw[sLoss] (\x,3.0) -- (\x,-0.95); \node[note, text=cInk, anchor=north] at (\x,-0.95) {\t\\$\text{\d}$}; }
+\end{tikzpicture}}
+\end{document}

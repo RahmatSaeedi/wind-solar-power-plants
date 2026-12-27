@@ -1,0 +1,12 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=-1, xmax=3, ymin=0, ymax=1150, width=116mm, height=62mm, xlabel={اختلاف بار و تولید، نسبت به تولید}, ylabel={ساعت در سال},
+      restrict x to domain=-1:2.9, yticklabel style={/pgf/number format/fixed, /pgf/number format/1000 sep={}}]
+    \fill[cLoss!15] (axis cs:-0.174,0) rectangle (axis cs:0.384,1150);
+    \addplot[ybar, bar width=2.1mm, draw=cWind, fill=cWind!35] table[x=x, y=n, col sep=comma] {data/ch28-r-ndz.csv};
+    \node[note, text=cLoss, anchor=south west] at (axis cs:0.4,800) {ناحیه کور: $1482$ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

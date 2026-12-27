@@ -1,0 +1,126 @@
+-- cell and energy
+cell 1.0048 kWh; system 40.13 MWh
+OCV 0.1: 3.181 V, slope 8.18 mV/%; NMC 3.441 V, 14.27
+OCV 0.2: 3.218 V, slope 1.59 mV/%; NMC 3.545 V, 8.42
+OCV 0.5: 3.250 V, slope 1.00 mV/%; NMC 3.775 V, 7.53
+OCV 0.8: 3.282 V, slope 1.42 mV/%; NMC 4.008 V, 8.34
+OCV 0.9: 3.311 V, slope 6.13 mV/%; NMC 4.097 V, 9.41
+0.25 C: 1009 Wh, 3.214 V
+0.5 C: 999 Wh, 3.183 V
+1 C: 980 Wh, 3.120 V
+2 C: 940 Wh, 2.994 V
+-- cell current at full power
+discharge new SOC 0.5: 161.2 A, 3.186 V, rack 1325 V, box 51.9 kW
+discharge new SOC 0.1: 164.9 A, 3.115 V, rack 1296 V, box 54.3 kW
+charge new SOC 0.5: 147.6 A, box 43.5 kW
+discharge mid SOC 0.5: 162.2 A, 3.166 V, rack 1317 V, box 68.3 kW
+discharge mid SOC 0.1: 165.9 A, 3.095 V, rack 1288 V, box 71.5 kW
+charge mid SOC 0.5: 146.8 A, box 55.9 kW
+discharge old SOC 0.5: 164.0 A, 3.132 V, rack 1303 V, box 96.7 kW
+discharge old SOC 0.1: 167.8 A, 3.060 V, rack 1273 V, box 101.2 kW
+charge old SOC 0.5: 145.6 A, box 76.2 kW
+-- round trip at 0.5 C
+new: cell 96.21 pcs 96.04 mv 99.00 ac 91.48 %
+mid: cell 95.10 pcs 96.04 mv 99.00 ac 90.42 %
+old: cell 93.28 pcs 96.04 mv 99.00 ac 88.69 %
+part load, converter curve of chapter 9 scaled to 98 % at full power, with the
+    MV path, new cell: 2 MW 91.7 %, 5 MW 94.3 %, 10 MW 93.9 %, 20 MW 91.5 %
+-- container temperature, real duty of the year
+growth 1.0 hvac 60: max 27.6 C, hours > 30: 0, peak removed 60 kW
+growth 1.0 hvac 100: max 25.0 C, hours > 30: 0, peak removed 75 kW
+growth 1.0 hvac 120: max 25.0 C, hours > 30: 0, peak removed 75 kW
+growth 1.3 hvac 60: max 30.3 C, hours > 30: 1, peak removed 60 kW
+growth 1.3 hvac 100: max 25.0 C, hours > 30: 0, peak removed 92 kW
+growth 1.3 hvac 120: max 25.0 C, hours > 30: 0, peak removed 92 kW
+growth 1.8 hvac 60: max 34.9 C, hours > 30: 478, peak removed 60 kW
+growth 1.8 hvac 100: max 28.3 C, hours > 30: 0, peak removed 100 kW
+growth 1.8 hvac 120: max 25.0 C, hours > 30: 0, peak removed 120 kW
+aux growth 1.0: cooling 177, heating 169, bms 35 MWh; cooling peak 201 mean 20
+    kW; heating peak 223 kW, cold hours 2516
+aux growth 1.3: cooling 216, heating 169, bms 35 MWh; cooling peak 244 mean 25
+    kW; heating peak 223 kW, cold hours 2516
+aux growth 1.8: cooling 287, heating 169, bms 35 MWh; cooling peak 319 mean 33
+    kW; heating peak 223 kW, cold hours 2516
+aux cooling+bms: 251 MWh = 2.3 % of 10817; round trip mid-life 90.4 -> 88.3 %
+aux all: 420 MWh = 3.9 % of 10817; round trip mid-life 90.4 -> 86.9 %
+hottest evening 38.9 C, hottest hour 40.7, coldest -8.6
+steady heat, old, hottest evening: 97 + 3 + 21 = 121 kW
+one of two 60 kW units left: 68 min for +10 K
+noon: 40.3 C, 146 A, cells 76 + 3 + sun 7 + walls 23 = 109 kW
+evening: 38.9 C, 164 A, cells 97 + 3 + sun 0 + walls 21 = 121 kW
+new battery, same evening: cells 52, sum 76 kW
+-- one cycle at 20 MW, small steps: charge less delivery is the sum of the
+    losses
+new: out 31.17, in 34.04, ratio 91.5 %; cells 1.24 + path 1.64 = 2.88; in -
+    out 2.88 MWh
+mid: out 30.97, in 34.22, ratio 90.5 %; cells 1.61 + path 1.64 = 3.26; in -
+    out 3.26 MWh
+old: out 30.63, in 34.51, ratio 88.8 %; cells 2.24 + path 1.64 = 3.88; in -
+    out 3.88 MWh
+-- idle battery, eight containers
+mean of the year 33 kW, 290 MWh; days of 15-20 C: 7.4 kW; hottest week 31 C 43
+    kW; coldest week 1 C 115 kW
+   a week in MWh: 1.3, 7.2, 19.3; self-discharge 0.24
+-- racks in parallel
+150 to 173 A, mean 161; rack 0.170 ohm; 10 against 15 %: 10.6 V, 31 A
+series count at the floor, same racks: 360: 1095 V, 377: 1149 V, 378: 1152 V,
+    416: 1273 V
+-- life
+cycle fade a year 1.36 %
+health year 1: 96.9 %
+health year 5: 89.2 %
+health year 10: 80.7 %
+health year 15: 72.7 %
+health year 20: 64.8 %
+band year 5: P90 85.3 P50 88.9 P10 91.6; below 80 %: 0 %
+band year 10: P90 73.6 P50 80.3 P10 85.4; below 80 %: 48 %
+band year 15: P90 62.2 P50 72.0 P10 79.4; below 80 %: 92 %
+the year each band line falls below 84 %: 6, 8, 12
+stored full ten years at 35 C: 16.7 %
+stored full ten years at 40 C: 22.5 %
+-- the year with the battery
+window (0.2, 0.8): net 295.14 -> 293.93 GWh; charge 9445, of it 114 from 227
+    MWh above the limit; revenue 14042 -> 14325, +283 k u
+window (0.1, 0.9): net 295.14 -> 293.50 GWh; charge 12578, of it 115 from 227
+    MWh above the limit; revenue 14042 -> 14417, +375 k u
+window (0.05, 0.95): net 295.14 -> 293.28 GWh; charge 14140, of it 115 from
+    227 MWh above the limit; revenue 14042 -> 14463, +421 k u
+-- sizing
+new at POC 29.68; short after 7.88 y; oversize 48.1 MWh
+augment 10664, oversize 12035 k u, gap 1371 = 11.4 %
+44 MWh with its real depth: 24.8 MWh in year 15; augment cheaper by 3.1 %
+45 MWh with its real depth: 25.5 MWh in year 15; augment cheaper by 5.2 %
+yearly cost 13032 x (0.1098 + 0.02) = 1692 k u; shares 22 and 27 %
+sums over 15 years: v^y 9.108, y v^y 61.55
+offer X: cost 15346 k u, energy 81772 MWh, 187.7 u/MWh, with charging at 35:
+    228.8
+offer Y: cost 16550 k u, energy 87939 MWh, 188.2 u/MWh, with charging at 35:
+    228.0
+year 7: no blocks 25.52, with 8/13 25.52
+year 8: no blocks 24.93, with 8/13 27.90
+year 12: no blocks 22.55, with 8/13 25.28
+year 13: no blocks 21.96, with 8/13 27.60
+year 15: no blocks 20.77, with 8/13 26.17
+-- offer of sheet BAT-001: 13 racks, 2.5 %/yr, HVAC 100 kW
+nominal 43.47 MWh; new at POC 32.25; short after 8.99 y; year 10 24.19 MWh
+old: 150.9 A, 89 kW + 3 + 21 = 113; year with 100 kW: max 27.0 C; with 120:
+    25.0 C
+bus fault 163 kA
+blocks of 4 MWh needed in years [9, 13]
+  with 2 %/yr [12]
+-- wear
+energy to 80 % health per MWh nominal 3966 MWh; 250 k u -> 63 u/MWh
+daily margin after losses: >0: 365 d, >10: 365 d, >20: 349 d, >30: 297 d
+-- leak and balancing
+extra leak 49 mA: 0.375 %/day = 1.18 Ah; teaching bleed 0.1 A x 2 h = 0.2 Ah =
+    0.064 %/day; net 0.31 %/day
+day 5: behind 1.6 points; gap at 90 % 8 mV, at 10 % 15 mV
+day 9: behind 2.8 points; gap at 90 % 13 mV, at 10 % 32 mV
+day 20: behind 6.2 points; gap at 90 % 22 mV, at 10 % 113 mV
+day 35: behind 10.9 points; gap at 90 % 30 mV, at 10 % 331 mV
+empty at the floor on day 32
+-- propagation
+p 0.3: 1.9 cells; infinite row 1.9
+p 0.5: 3.0 cells; infinite row 3.0
+p 0.7: 5.7 cells; infinite row 5.7
+p 0.9: 17.8 cells; infinite row 19.0

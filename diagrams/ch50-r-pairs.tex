@@ -1,0 +1,10 @@
+% Chapter 50 (rewrite 2026-12) - a fire signal has two ends
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=27mm, minimum height=12mm, text width=25mm}]
+  \node[c, blkWarn] (a) at (12,0) {آشکارساز}; \node[c, blk] (b) at (8,0) {تابلو حریق}; \node[c, blk] (d) at (4,0) {پیوند}; \node[c, blkLoad] (e) at (0,0) {فرد پاسخ‌دهنده};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d); \draw[flow] (d) -- (e);
+  \draw[dimline] (9.3,-1.15) -- (2.7,-1.15); \node[note] at (6,-1.55) {آزمونی که در تابلو آغاز می‌شود و پیش از گیرنده پایان می‌یابد};
+  \draw[dimline] (13.3,-2.25) -- (-1.3,-2.25); \node[note] at (6,-2.65) {آزمون سر تا سر: از آشکارساز تا پاسخ ثبت‌شده};
+\end{tikzpicture}}
+\end{document}

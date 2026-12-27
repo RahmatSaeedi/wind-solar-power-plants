@@ -1,0 +1,23 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/targets.txt and profile.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[name=q, plantp, ybar, bar width=9mm, xmin=0.4, xmax=5.6, ymin=0, ymax=49, width=126mm, height=54mm, xtick={1,2,3,4,5},
+      xticklabels={{\NodeRTL پایانه واحد},{\NodeRTL پس از\\ترانسفورماتور واحد},{\NodeRTL پس از کابل},{\NodeRTL پس از\\ترانسفورماتور اصلی},{\NodeRTL نقطه اتصال}},
+      xticklabel style={font=\footnotesize, align=center}, ylabel={توان راکتیو، $\text{Mvar}$}, nodes near coords, nodes near coords style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=1}, every node near coord/.append style={font=\footnotesize, text=cInk}]
+    \addplot[draw=cWind, fill=cWind!35] coordinates {(1,39.9) (2,34.6) (3,36.0) (4,24.4) (5,23.0)};
+  \end{axis}
+  \begin{axis}[at={(q.below south west)}, anchor=above north west, yshift=-3mm, plantp, xmin=0.4, xmax=5.6, ymin=0.98, ymax=1.12, width=126mm, height=54mm, xtick={1,3,4,5},
+      xticklabels={{\NodeRTL پایانه واحد},{\NodeRTL شینه $33\ \text{kV}$},{\NodeRTL شینه $132\ \text{kV}$},{\NodeRTL نقطه اتصال}},
+      xticklabel style={font=\footnotesize}, yticklabel style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=2},
+      ylabel={ولتاژ، $\text{pu}$}]
+    \addplot[sBESS, mark=*] coordinates {(1,1.068) (3,1.040) (4,1.009) (5,1.000)};
+    \draw[sLimit] (axis cs:0.4,1.10) -- (axis cs:5.6,1.10);
+    \node[note, anchor=south east, text=cLoss] at (axis cs:5.55,1.10) {حد پایانه: $1.10$};
+    \node[note, anchor=south] at (axis cs:1,1.071) {$1.068$};
+    \node[note, anchor=south] at (axis cs:3,1.043) {$1.040$};
+    \node[note, anchor=south] at (axis cs:4,1.012) {$1.009$};
+    \node[note, anchor=south] at (axis cs:5,1.003) {$1.000$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

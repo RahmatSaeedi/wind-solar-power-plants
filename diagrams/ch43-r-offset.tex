@@ -1,0 +1,18 @@
+% Chapter 43 (rewrite 2026-12) - windings with shifted centres and the axial force
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cInk!12] (-2.2,-0.5) rectangle (-1.5,4.7);
+  \fill[cInk!12] (-1.5,4.3) rectangle (4.4,4.7); \fill[cInk!12] (-1.5,-0.5) rectangle (4.4,-0.1);
+  \fill[cWind!18, draw=cWind] (-0.4,0.35) rectangle (0.6,3.95);
+  \fill[cLoad!14, draw=cLoad] (2.0,0.35) rectangle (3.4,3.55);
+  \draw[cWind, dash pattern=on 3pt off 2pt] (-0.7,2.15) -- (1.3,2.15);
+  \draw[cLoad, dash pattern=on 3pt off 2pt] (1.3,1.95) -- (3.7,1.95);
+  \draw[flow, draw=cLoss, line width=1.4pt] (0.1,3.1) -- (0.1,3.8);
+  \draw[flow, draw=cLoss, line width=1.4pt] (2.7,1.2) -- (2.7,0.5);
+  \node[note, text=cInk] at (0.1,1.1) {فشار\\ضعیف}; \node[note, text=cInk] at (2.7,2.7) {فشار\\قوی};
+  \node[anchor=west, text width=50mm, align=right] at (4.8,3.4) {فشار قوی $11\ \text{mm}$ کوتاه‌تر است؛ پایین‌ها هم‌تراز};
+  \node[anchor=west, text width=50mm, align=right] at (4.8,1.95) {دو مرکز $5.5\ \text{mm}$ فاصله دارند};
+  \node[anchor=west, text width=50mm, align=right] at (4.8,0.6) {نیرو در اوج خطا: $170\ \text{kN}$، در سوی دورتر شدن};
+\end{tikzpicture}}
+\end{document}

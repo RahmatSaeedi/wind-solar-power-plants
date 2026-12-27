@@ -1,0 +1,18 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=top, width=112mm, height=46mm, xmin=0, xmax=3, ymin=0, ymax=14,
+      xticklabels={}, ylabel={جریان، $\text{kA}$}, xtick={0,0.5,...,3}, ytick={0,4,8,12}]
+    \addplot[sLoss] table[x=t, y=i, col sep=comma] {data/ch09-r-dcfault.csv};
+    \fill[cInk] (axis cs:0.565,12.1) circle (1.5pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.75,12.6) {بیشینه $12.1\ \text{kA}$ پس از $0.56\ \text{ms}$};
+  \end{axis}
+  \begin{axis}[plantp, at={(top.south)}, anchor=north, yshift=-4mm, width=112mm, height=40mm, xmin=0, xmax=3, ymin=0, ymax=1.1,
+      xlabel={زمان، $\text{ms}$}, ylabel={ولتاژ، $\text{kV}$}, xtick={0,0.5,...,3},
+      xticklabels={$0$,$0.5$,$1.0$,$1.5$,$2.0$,$2.5$,$3.0$}, ytick={0,0.5,1}]
+    \addplot[sInk] table[x=t, y=v, col sep=comma] {data/ch09-r-dcfault.csv};
+    \node[note, text=cInk, anchor=south west] at (axis cs:1.42,0.05) {صفر پس از $1.4\ \text{ms}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

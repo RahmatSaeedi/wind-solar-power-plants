@@ -1,0 +1,12 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=108mm, height=58mm, xmin=0, xmax=9.6, ymin=0, ymax=62, xtick={1,2,...,8}, ytick={0,10,...,50}, xlabel={روز آزمون}, ylabel={نقص یافته‌شده، جمع}]
+    \addplot[only marks, mark=*, mark size=2pt, color=cWind] table[x=d, y=cum, col sep=comma] {data/ch34-r-defects.csv};
+    \addplot[sInk, domain=0:9.4, samples=60] {51.24*(1-exp(-0.3214*x))};
+    \draw[sLimit] (axis cs:0,51.24) -- (axis cs:9.6,51.24); \node[note, text=cInk, anchor=south west] at (axis cs:0.1,51.6) {برآورد همه نقص‌ها: $51$};
+    \draw[dimline] (axis cs:8.5,47) -- (axis cs:8.5,51.24); \node[note, text=cInk, anchor=north] at (axis cs:8.5,45) {نزدیک $4$\\مانده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

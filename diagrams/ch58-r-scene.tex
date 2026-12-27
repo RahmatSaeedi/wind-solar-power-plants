@@ -1,0 +1,22 @@
+% Chapter 58 (rewrite 2026-12) - one line of the test sheet and the four questions hidden in it (synthetic, chapter 43)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, q/.style={minimum width=36mm, minimum height=11mm, text width=34mm}]
+  \draw[cInk, fill=white, line width=0.7pt] (0,0) rectangle (12.6,2.5);
+  \node[anchor=west, font=\small\bfseries] at (2.6,2.05) {\babelsublr{T1 - Temperature-rise test}};
+  \draw[cInkB] (0.3,1.7) -- (12.3,1.7);
+  \node[anchor=west] (s) at (0.3,1.2) {\babelsublr{According to IEC 60076-2}};
+  \node[anchor=west] (v) at (0.3,0.5) {\babelsublr{Average winding rise: 62.0 K}};
+  \node[anchor=west] (l) at (6.4,0.5) {\babelsublr{Limit: 65 K}};
+  \node[anchor=west] (p) at (9.6,0.5) {\textbf{\babelsublr{PASSED}}};
+  \node[anchor=west] (n) at (6.4,1.2) {\babelsublr{Test laboratory: works bay 2}};
+  \node[q, blkWind] (a) at (1.7,4.1) {کدام ویرایش؟\\(گروه الف و ب)};
+  \node[q, blkBESS] (b) at (8.6,4.1) {چه کسی آزموده است؟\\(گروه پ)};
+  \node[q, blkPV] (c) at (3.0,-1.6) {عدد چگونه به دست آمده؟ (گروه ت)};
+  \node[q, blkWarn] (d) at (10.4,-1.6) {تا کی معتبر است؟\\(گروه ث)};
+  \draw[flow] (a.south) -- (1.7,1.45);
+  \draw[flow] (b.south) -- (8.6,1.45);
+  \draw[flow] (c.north) -- (3.0,0.25);
+  \draw[flow] (d.north) -- (10.4,0.25);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 40 (rewrite 2026-12) - control chart of the mean of five joints
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=125mm, height=76mm, ymin=8, ymax=21.6, xmin=0.4, xmax=12.6,
+    xtick={1,...,10}, ylabel={مقاومت، $\mu\Omega$}, xlabel={شماره اسکید}]
+  \addplot[only marks, mark=*, mark size=1pt, color=cMuted] table[col sep=comma, x=k, y=r] {data/ch40-r-joints.csv};
+  \draw[sInk] (axis cs:0.5,20) -- (axis cs:10.5,20);
+  \draw[sLimit] (axis cs:0.5,14.17) -- (axis cs:10.5,14.17);
+  \draw[cInkB, line width=0.5pt] (axis cs:0.5,12.32) -- (axis cs:10.5,12.32);
+  \draw[sLimit] (axis cs:0.5,10.47) -- (axis cs:10.5,10.47);
+  \addplot[sWind, mark=*, mark size=2.2pt] table[col sep=comma, x=k, y=mean] {data/ch40-r-xbar.csv};
+  \addplot[only marks, mark=o, mark size=4pt, line width=1pt, color=cLoss] coordinates {(5,15.04) (6,15.86) (7,16.64)};
+  \node[note, anchor=west, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:10.55,20) {حد اتصال};
+  \node[note, anchor=west, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:10.55,14.17) {حد کنترل بالا};
+  \node[note, anchor=west, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:10.55,12.32) {مرکز};
+  \node[note, anchor=west, text=cInk, fill=white, inner sep=1.5pt] at (axis cs:10.55,10.47) {حد کنترل پایین};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

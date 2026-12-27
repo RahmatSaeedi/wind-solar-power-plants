@@ -1,0 +1,14 @@
+% Chapter 46 (rewrite 2026-12) - resistance factor against heat cycles
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=118mm, height=64mm, xmin=0, xmax=1450, ymin=0.5, ymax=1.1, xtick={0,250,...,1250}, xlabel={شمار چرخه گرمایی}, ylabel={ضریب مقاومت}]
+  \draw[sLimit] (axis cs:0,1) -- (axis cs:1300,1);
+  \addplot[sWind, mark=*, mark size=2pt] table[x=n, y=a, col sep=comma] {data/ch46-r-cycle.csv};
+  \addplot[sPV, mark=square*, mark size=2pt, mark options={solid}] table[x=n, y=b, col sep=comma] {data/ch46-r-cycle.csv};
+  \draw[flowinfo] (axis cs:1000,0.95) -- (axis cs:1173,1.0);
+  \node[note, text=cInk, anchor=west] at (axis cs:1020,0.64) {کابل‌شوی \babelsublr{L-A}}; \node[note, text=cInk, anchor=west] at (axis cs:1020,0.90) {کابل‌شوی \babelsublr{L-B}};
+  \node[note, text=cInk, anchor=south west] at (axis cs:20,1.0) {به اندازه خود هادی};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

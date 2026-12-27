@@ -231,8 +231,10 @@ def npc_leg_losses(i_pk: float, m: float, phi_deg: float, v_dc: float,
     out["D2"] = np.where(pos & im, d_out * pc_d, 0.0)
     out["D3"] = np.where(neg & ip, d_out * pc_d, 0.0)
     out["D4"] = np.where(neg & ip, d_out * pc_d + e_rr, 0.0)
-    out["D5"] = np.where(pos & ip, d_mid * pc_d + e_rr, 0.0)
-    out["D6"] = np.where(neg & im, d_mid * pc_d + e_rr, 0.0)
+    # in state O a positive current always flows through D5 and T2, a negative
+    # one through D6 and T3, whatever the sign of the reference
+    out["D5"] = np.where(ip, d_mid * pc_d, 0.0) + np.where(pos & ip, e_rr, 0.0)
+    out["D6"] = np.where(im, d_mid * pc_d, 0.0) + np.where(neg & im, e_rr, 0.0)
     return {key: float(val.mean()) for key, val in out.items()}
 
 

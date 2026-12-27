@@ -1,0 +1,18 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=30mm, text width=28mm, minimum height=14mm, font=\footnotesize}}
+  \node[blkLoad, st] (a) at (12,0) {داده‌ها: توان، ولتاژ، امپدانس، هوا، صدا};
+  \node[blk, st] (b) at (8,0) {هسته: چگالی شار و سطح مقطع};
+  \node[blk, st] (c) at (4,0) {تعداد دور و سطح مقطع هادی};
+  \node[blk, st] (d) at (0,0) {عایق، فاصله و ارتفاع سیم‌پیچ};
+  \node[blkPV, st] (e) at (0,-2.6) {امپدانس و نیروی اتصال کوتاه};
+  \node[blkWarn, st] (f) at (4,-2.6) {تلفات، خنک‌کن و نقطه داغ};
+  \node[blkBESS, st] (g) at (8,-2.6) {صدا، جرم، حمل و بها};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \draw[flowinfo] (g.east) -| (12,-1.2) -- (12,-1.3) -| (8.9,-0.72);
+  \draw[flowinfo] (e.north east) -- (c.south west);
+  \node[note, text=cInk, text width=30mm] at (12,-3.1) {اگر شرطی برقرار نشد، به هسته یا دورها برمی‌گردیم};
+\end{tikzpicture}}
+\end{document}

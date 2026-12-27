@@ -76,27 +76,36 @@ def acceptance() -> dict:
 
 
 def basis() -> None:
-    lines = ["D-049 battery manufacturing and evidence basis",
-             "  1 coating weight, dry-room dew point, formation and rest",
-             "    records of the cell maker delivered with each lot",
-             "  2 every cell graded (capacity, resistance, K-value) and",
-             "    matched; bins and IDs recorded per module",
-             "  3 every weld's resistance measured and kept; torque and",
-             "    insulation of each module and rack recorded",
-             "  4 BMS limits checked against the cell data with margins;",
-             "    the configuration fingerprinted at factory and site",
-             "  5 OCV spread after a rest at site acceptance; balancing",
-             "    duty by module exported to monitoring",
-             "  6 transport SOC, isolation by division, replacement modules",
-             "    brought to the rack's SOC; take-back route in the contract",
-             "  7 later findings: lot files checked before use; lots kept",
-             "    together; BMS rules for alarm-before-trip; a site rest check",
-             "    sees strong leakers only (weeks), the duty signal the weak;",
-             "    standby drain of a waiting container; contactor and",
-             "    insulation trends in the rack record; a second cell factory",
-             "    is a product change",
-             "  open: the cell maker's qualification and lot data for the",
-             "    exact cell, the integrator's BMS records (U-126)"]
+    """D-049 as printed in chapter 45, section sec-ch45-data (chapter 59 prints
+    this file): every line at most 78 characters."""
+    lines = ["D-049 battery manufacture and evidence basis (alternative plan S1)",
+             "  1 cell maker: a file with each lot - for every cell its number,",
+             "    factory, capacity, resistance, two voltages, temperature and",
+             "    days of rest; the integrator checks it before use",
+             "  2 cell maker: seven days of rest at 30 % charge; lot median at",
+             "    most 0.21 mV a day, a cell at most 3.5 robust distances above",
+             "    its lot; a shorter test needs the owner's written consent",
+             "  3 integrator: keeps the cells of a lot together, lists the cell",
+             "    numbers of each module, records the resistance of every weld",
+             "  4 integrator: reads the settings of all 96 racks at the factory",
+             "    and at site; the trip lies below the cell limit by sensor",
+             "    error, heating while reacting and the farthest cell",
+             "  5 integrator: records every cell voltage at the end of the",
+             "    factory test and compares it again before the first charge",
+             "  6 one named person for each day of waiting; nobody charges a",
+             "    cell below its lowest state of charge without the cell",
+             "    maker's written permission",
+             "  7 operator: reads the balancing log every month; the battery",
+             "    rests at the floor or top of the window once a week, and three",
+             "    points are kept for the error in between; 0.4 more a day later",
+             "  8 owner's representative: accepts a certificate only for the",
+             "    same cell, factory and level; a second factory is a change",
+             "  9 operator: keeps a suspect rack isolated; only the owner's",
+             "    representative releases it, after the cell maker's letter",
+             " 10 owner: owns data and records to the end of life; the contract",
+             "    names who takes the battery back",
+             "  open: the maker's data for this cell and factory (U-126)"]
+    assert max(map(len, lines)) <= 78
     emit("int_basis", lines)
 
 

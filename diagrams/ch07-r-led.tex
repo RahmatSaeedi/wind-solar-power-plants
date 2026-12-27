@@ -1,0 +1,14 @@
+% Chapter 7 (rewrite 2026-12). Numbers: companion/ch07/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=66mm, xlabel={زمان (ms)}, ylabel={نسبت به مؤلفه اصلی جریان},
+      xmin=0, xmax=20, ymin=-3.4, ymax=3.9, xtick={0,5,...,20}, ytick={-3,-2,-1,0,1,2,3}]
+    \addplot[cInkB, line width=0.6pt, domain=0:20, samples=2] {0};
+    \addplot[sWind, domain=0:20, samples=100] {sin(18*x)};
+    \addplot[sPV, solid, domain=0:20, samples=400] {sin(18*x)-0.8*sin(54*x)+0.55*sin(90*x)-0.3*sin(126*x)+0.15*sin(162*x)-0.08*sin(198*x)};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:6.1,2.3) {جریان کل: ضربه‌ای کوتاه در قله ولتاژ};
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:8.4,0.75) {مؤلفه اصلی $50\,\text{Hz}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

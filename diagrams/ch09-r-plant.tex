@@ -1,0 +1,16 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{c/.style={minimum width=30mm, text width=28mm, minimum height=12mm}}
+  \node[blkLoad, c] (o) at (9.6,1.7) {بهره‌بردار شبکه};
+  \node[blk, c] (p) at (4.8,1.7) {کنترل‌گر نیروگاه};
+  \node[blkPV, c] (i) at (0,3.2) {ده اینورتر خورشیدی};
+  \node[blkWind, c] (w) at (0,1.7) {دوازده توربین};
+  \node[blkBESS, c] (b) at (0,0.2) {مبدل‌های باتری};
+  \node[blk, c] (m) at (9.6,-0.6) {کنتور نقطه اتصال};
+  \draw[flow] (o) -- node[note, above, text=cInk] {$100\ \text{MW}$} (p);
+  \draw[flow] (p.west) -- (i.east); \draw[flow] (p) -- (w); \draw[flow] (p.west) -- (b.east);
+  \draw[flowinfo] (m.west) -| node[note, pos=0.25, above, text=cInk] {$P$، $Q$، $V$، $f$} (p.south);
+\end{tikzpicture}}
+\end{document}

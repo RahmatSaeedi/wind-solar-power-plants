@@ -1,0 +1,21 @@
+% Chapter 44 (rewrite 2026-12) - groups of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={minimum width=42mm, minimum height=13mm, text width=40mm}]
+  \node[c, blkLoad] (a) at (10.8,0) {\textbf{الف. جعبه}\\پول، خرابی، داغ‌ترین کلید};
+  \node[c, blkWarn] (b) at (5.4,0) {\textbf{ب. راه گرما}\\لایه خمیر، دما، عمر};
+  \node[c, blkPV] (d) at (0,0) {\textbf{پ. حاشیه}\\خازن، شینه، فاصله، لحیم};
+  \node[c, blk] (e) at (10.8,-2.2) {\textbf{ت. کارخانه}\\آخرین فرصت دیدن هر عیب};
+  \node[c, blkWind] (f) at (5.4,-2.2) {\textbf{ث. آزمون}\\کدام آزمون کدام عیب را می‌بیند};
+  \node[c, blkLoad] (g) at (0,-2.2) {\textbf{ج. نسخه‌ها}\\برنامه، تنظیم، انتشار};
+  \node[c, blkBESS] (h) at (10.8,-4.4) {\textbf{چ. شبیه‌ساز}\\توالی راه‌اندازی، ردیاب};
+  \node[c, blkWarn] (i) at (5.4,-4.4) {\textbf{ح. تصمیم ترخیص}\\انرژی مانده، هزینه، یدک};
+  \node[c, blk] (j) at (0,-4.4) {\textbf{پروژه}\\برگه \babelsublr{CNV-001}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.45) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \draw[flow] (g.south) -- ++(0,-0.45) -| (h.north);
+  \draw[flow] (h) -- (i); \draw[flow] (i) -- (j);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=125mm, height=68mm, ybar, bar width=9mm, ymode=log, ymin=1e-6, ymax=1, log origin=infty, xmin=0.4, xmax=5.6, xtick={1,2,3,4,5}, xticklabels={آغاز در سلول, سامانه مدیریت, دما و جداسازی, حائل ماژول, گاز و تخلیه}, x tick label style={font=\footnotesize, text=cInkB, text width=20mm, align=center}, ytick={1e-6,1e-5,1e-4,1e-3,1e-2,1e-1,1}, ylabel={رویداد در سال، پس از این لایه}]
+    \addplot[draw=cBESS, fill=cBESS!35] coordinates {(1,0.16) (2,0.016) (3,0.0016) (4,0.00016) (5,0.000016)};
+    \draw[sLimit] (axis cs:0.4,1e-5) -- (axis cs:5.6,1e-5);
+    \node[note, text=cInk, anchor=west, text width=14mm] at (axis cs:5.6,1.0e-5) {هدف آموزشی $10^{-5}$};
+    \node[note, text=cInk, anchor=south] at (axis cs:5,1.7e-5) {$1.6\times10^{-5}$};
+    \node[note, text=cInk, anchor=south] at (axis cs:1,0.17) {$0.16$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

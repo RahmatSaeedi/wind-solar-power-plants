@@ -1,0 +1,18 @@
+% Chapter 48 (rewrite 2026-12) - drift of transducer PT-0718 against the family limit (companion/ch48/lessons.py, interval)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=64mm, xmin=0, xmax=4.6, ymin=0, ymax=0.24, xtick={0,1,2,3,4},
+      ytick={0,0.05,0.1,0.15,0.2}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={سال پس از کالیبراسیون}, ylabel={خطا، درصد پهنای گستره}]
+    \addplot[sPV, restrict y to domain=0:0.235] table[x=year, y=family, col sep=comma] {data/ch48-r-drift.csv};
+    \addplot[sInk] table[x=year, y=own, col sep=comma] {data/ch48-r-drift.csv};
+    \legend{بدترین عضو خانواده, سابقه همین مبدل}
+    \addplot[only marks, mark=*, mark size=2pt, cInk, forget plot] coordinates {(1,0.06) (2,0.10) (3,0.14)};
+    \draw[sLimit] (axis cs:0,0.20) -- (axis cs:4.6,0.20);
+    \node[note, anchor=south east] at (axis cs:4.6,0.20) {حد};
+    \draw[sLimit] (axis cs:0,0.15) -- (axis cs:4.6,0.15);
+    \node[note, anchor=south west] at (axis cs:0,0.15) {حد منهای عدم قطعیت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

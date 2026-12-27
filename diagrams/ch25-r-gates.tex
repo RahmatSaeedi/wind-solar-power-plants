@@ -1,0 +1,13 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=25mm, text width=23mm, minimum height=13mm, font=\footnotesize}}
+  \node[blk, st] (a) at (12.4,0) {برش و چیدن هسته}; \node[blk, st] (b) at (9.3,0) {پیچیدن سیم‌پیچ}; \node[blk, st] (c) at (6.2,0) {بستن بخش فعال};
+  \node[blkWarn, st] (d) at (3.1,0) {خشک کردن}; \node[blkPV, st] (e) at (0,0) {مخزن، خلأ و روغن};
+  \node[blkBESS, st] (f) at (0,-2.6) {آزمون کارخانه}; \node[blkWind, st] (g) at (3.1,-2.6) {آماده حمل};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \node[note, text=cInk, text width=26mm] at (12.4,-1.15) {گواهی فولاد و ابعاد}; \node[note, text=cInk, text width=26mm] at (9.3,-1.15) {تعداد دور و اتصال‌ها}; \node[note, text=cInk, text width=26mm] at (6.2,-1.15) {فاصله‌ها و گیره‌ها}; \node[note, text=cInk, text width=26mm] at (3.1,-1.15) {سابقه آب خارج‌شده};
+  \draw[cLoss, line width=1pt, densely dashed] (1.55,1.0) -- (1.55,-0.95); \node[note, text=cInk] at (3.0,1.25) {پس از اینجا درون آن دیگر دیده نمی‌شود};
+\end{tikzpicture}}
+\end{document}

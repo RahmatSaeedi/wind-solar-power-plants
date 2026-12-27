@@ -4,15 +4,15 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{loglogaxis}[plantp, width=118mm, height=66mm,
-      xlabel={گام $h$}, ylabel={خطای مشتقِ عددی},
+      xlabel={گام $h$}, ylabel={خطای مشتق عددی},
       xmin=1e-15, xmax=0.1, ymin=1e-12, ymax=10,
       xtick={1e-15,1e-12,1e-9,1e-6,1e-3}, ytick={1e-12,1e-9,1e-6,1e-3,1}]
     \addplot[sLoss, line width=0.9pt] table[x=h, y=forward, col sep=comma] {data/ch03-m-numdiff.csv};
-    \addlegendentry{تفاضلِ پیشرو}
+    \addlegendentry{نقطه‌ها در یک طرف}
     \addplot[sWind, line width=0.9pt] table[x=h, y=central, col sep=comma] {data/ch03-m-numdiff.csv};
-    \addlegendentry{تفاضلِ مرکزی}
+    \addlegendentry{نقطه‌ها در دو طرف}
     \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:1e-13,0.02) {خطای گرد کردن};
-    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:1e-3,1e-2) {خطای برش};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:1e-3,1e-2) {خطای گام};
   \end{loglogaxis}
 \end{tikzpicture}}
 \end{document}

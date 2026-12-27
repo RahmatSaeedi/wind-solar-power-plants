@@ -119,7 +119,7 @@ def plant_year(cfg: ModelConfig = ModelConfig()) -> dict:
     pv_av = pv_deg * cfg.av_pv
     # ---- plant
     mv = w_av + pv_av
-    loss = cfg.noload_mw + cfg.loadloss * cfg.export_mw * (mv / cfg.export_mw) ** 2
+    loss = cfg.noload_mw + cfg.loadloss * ym.LOSS_REF_MW * (mv / ym.LOSS_REF_MW) ** 2
     after_el = mv - loss
     aux = cfg.aux_wind_mw + cfg.aux_pv * pv_av
     poc = after_el - aux

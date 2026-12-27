@@ -24,6 +24,7 @@ amsfonts        amssymb.sty
 mathtools       mathtools.sty
 #   the book PDF (quarto render; _quarto.yml sets latex-auto-install: false, so
 #   every package must already be here -- the set was taken from index.log):
+etoolbox        etoolbox.sty
 fancyvrb        fancyvrb.sty
 fvextra         fvextra.sty
 framed          framed.sty
@@ -31,6 +32,7 @@ pdfpages        pdfpages.sty
 nameref         nameref.sty      # split out of hyperref in TeX Live 2026
 koma-script     scrreprt.cls
 lm              lmodern.sty
+libertine       LinLibertine_R.otf   # Cyrillic, with the Tajik letters
 lm-math         latinmodern-math.otf
 bookmark        bookmark.sty
 booktabs        booktabs.sty
@@ -52,3 +54,5 @@ trimspaces      trimspaces.sty
 upquote         upquote.sty
 #   circuit symbols in the figures (diagrams/_preamble.tex):
 circuitikz      circuitikz.sty
+#   keeps short tables on one page (theme/table-space.lua):
+needspace       needspace.sty

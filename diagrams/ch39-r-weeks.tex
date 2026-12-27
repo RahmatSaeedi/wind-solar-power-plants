@@ -1,0 +1,30 @@
+% Chapter 39 (rewrite 2026-12) - two clocks of one purchase: design weeks 41 to 44, then weeks after the order
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % upper clock: design weeks, 3 cm a week, week 41 starts at x = 0
+  \node[font=\bfseries, anchor=south] at (6,2.95) {هفته طراحی};
+  \foreach \x/\w in {0/41, 3/42, 6/43, 9/44} {
+    \draw[cInkB, fill=cFill] (\x,1.8) rectangle (\x+3,2.35);
+    \node at (\x+1.5,2.075) {$\w$};
+  }
+  \node[note, text=cInk, text width=27mm, align=center, anchor=north] at (1.5,1.7) {امضای تغییر، سپس فرستادن دعوت‌نامه};
+  \node[note, text=cInk, text width=52mm, align=center, anchor=north] at (6,1.7) {نوشتن پیشنهاد و ممیزی سه کارخانه};
+  \node[note, text=cInk, text width=29mm, align=center, anchor=north] at (10.5,1.7) {پرسش، ارزیابی و ثبت سفارش};
+  \draw[cLoss, line width=1pt] (12,2.6) -- (12,1.8);
+  % the zero of the second clock
+  \draw[flowinfo] (12,1.8) -- (12,0.2) -- (0,0.2) -- (0,-0.55);
+  % lower clock: weeks after the order, 0.3 cm a week
+  \draw[cInkB, line width=0.8pt, ->] (0,-0.7) -- (12.6,-0.7);
+  \foreach \w in {0,24,30,34,40} {
+    \draw[cInkB] (0.3*\w,-0.58) -- (0.3*\w,-0.82);
+    \node[anchor=north] at (0.3*\w,-0.85) {$\w$};
+  }
+  \node[note, text=cInk, anchor=north] at (0,-1.4) {سفارش};
+  \node[note, text=cInk, text width=17mm, align=center, anchor=north] at (6.75,-1.4) {آزمون کارخانه};
+  \node[note, text=cInk, text width=14mm, align=center, anchor=north] at (8.75,-1.4) {رسیدن، طبق وعده};
+  \node[note, text=cInk, text width=12mm, align=center, anchor=north] at (10.4,-1.4) {روز نیاز};
+  \node[note, text=cInk, text width=14mm, align=center, anchor=north] at (12.1,-1.4) {ثبت داده نگهداری};
+  \node[font=\bfseries, anchor=south] at (4,-0.6) {هفته سفارش};
+\end{tikzpicture}}
+\end{document}

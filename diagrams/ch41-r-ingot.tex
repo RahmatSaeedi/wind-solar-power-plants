@@ -1,0 +1,17 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=125mm, height=70mm, ymin=0, ymax=17, xmin=0, xmax=1.12,
+    xlabel={سهم یخ‌زده شمش از سر تا ته}, ylabel={غلظت نسبت به سر شمش}, xtick={0,0.25,0.5,0.75,1}]
+  \addplot[sLoss] table[col sep=comma, x=g, y=iron] {data/ch41-r-ingot.csv};
+  \addplot[sWind] table[col sep=comma, x=g, y=boron] {data/ch41-r-ingot.csv};
+  \legend{آهن یا گالیم, بور}
+  \addplot[only marks, mark=*, mark size=2pt, color=cInk, forget plot] coordinates {(0.5,2) (0.75,4) (0.9,10)};
+  \node[note, text=cInk, anchor=south east] at (axis cs:0.5,2.1) {دو برابر};
+  \node[note, text=cInk, anchor=south east] at (axis cs:0.75,4.1) {چهار برابر};
+  \node[note, text=cInk, anchor=south east] at (axis cs:0.9,10) {ده برابر};
+  \node[note, text=cInk, anchor=west] at (axis cs:0.95,1.8) {بور};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

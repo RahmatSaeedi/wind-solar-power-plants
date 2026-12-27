@@ -1,7 +1,9 @@
-releases and their checksum verification
-  1.0.0: all checksums match
-  1.1.0: all checksums match
-  change log entries: 1.1.0 of 2026-11-15; 1.0.0 of 2026-11-14
-  rule in the change log: additions only, backwards compatible ->
-  minor release; each entry states its reason and the dependent
-  artefacts (ch 5)
+releases, their checksums and their changed files
+  1.0.0: 15 files, all checksums match
+  1.1.0: 21 files, all checksums match
+      new files 6, removed 0, changed 5:
+        CHANGELOG.md
+        README.md
+        assumptions.csv
+        data_dictionary.csv
+        expected_results.json

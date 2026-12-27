@@ -1,0 +1,18 @@
+% Chapter 13 (rewrite 2026-12) - a low-level jet against the power law.
+% Numbers: companion/ch13/expected/lessons_more.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=96mm, height=66mm, xmin=4, xmax=11, ymin=0, ymax=185, xtick={4,5,...,11}, ytick={25,100,130,175},
+      xlabel={تندی باد ($\text{m/s}$)}, ylabel={ارتفاع ($\text{m}$)}, legend pos=south east]
+    \addplot[sInk, dash pattern=on 6pt off 2.5pt] table[x=law, y=z, col sep=comma] {data/ch13r-jet.csv};
+    \addplot[sWind] table[x=jet, y=z, col sep=comma] {data/ch13r-jet.csv};
+    \legend{قانون توانی, نیم‌رخ با جت}
+    \draw[cInkB, line width=0.6pt] (axis cs:4,25) -- (axis cs:5.1,25) (axis cs:4,175) -- (axis cs:7.2,175);
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.05,26) {پایین روتور};
+    \node[note, text=cInk, anchor=north west] at (axis cs:4.05,174) {بالای روتور};
+    \draw[cInkB, line width=0.5pt, dash pattern=on 2pt off 2pt] (axis cs:4,100) -- (axis cs:8,100);
+    \node[note, text=cInk, anchor=south west] at (axis cs:4.05,100) {بالای دکل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

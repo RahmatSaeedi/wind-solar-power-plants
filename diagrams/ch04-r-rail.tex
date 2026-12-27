@@ -1,0 +1,17 @@
+% Chapter 4 (rewrite) - a steel rail free and held, 74 K warmer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, fill=cFill] (0,1.6) rectangle (8,1.95);
+  \draw[cPV, fill=cPV!35] (8,1.6) rectangle (8.45,1.95);
+  \fill[cInk] (0.3,1.775) circle[radius=2pt];
+  \draw[cInk, fill=white, rounded corners=2pt] (7.2,1.7) rectangle (7.75,1.85);
+  \node[text=cInk, anchor=west] at (8.7,1.775) {آزاد: $26\,\text{mm}$ بلندتر، تنش صفر};
+  \draw[cInk, fill=cPV!35] (0,0) rectangle (8,0.35);
+  \fill[cInkB] (-0.25,-0.25) rectangle (0,0.6); \fill[cInkB] (8,-0.25) rectangle (8.25,0.6);
+  \draw[cLoss, ->, line width=1.3pt] (1.4,0.175) -- (0.1,0.175); \draw[cLoss, ->, line width=1.3pt] (6.6,0.175) -- (7.9,0.175);
+  \node[text=cInk, anchor=west] at (8.7,0.175) {گیردار: بلندتر نمی‌شود، تنش $187\,\text{MPa}$};
+  \node[text=cInkB, font=\footnotesize, anchor=south west] at (0.05,2.0) {پیچ ثابت};
+  \node[text=cInkB, font=\footnotesize, anchor=south] at (7.45,2.0) {سوراخ لوبیایی};
+\end{tikzpicture}}
+\end{document}

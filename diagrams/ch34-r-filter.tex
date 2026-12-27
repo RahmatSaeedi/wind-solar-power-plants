@@ -1,0 +1,13 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=64mm, xmin=-0.5, xmax=6, ymin=128, ymax=133.4, xtick={0,1,...,6}, ytick={128,129,...,133}, xlabel={زمان پس از افت (s)}, ylabel={ولتاژ (kV)}]
+    \addplot[color=cRule, line width=0.5pt] table[x=t, y=raw, col sep=comma] {data/ch34-r-filter.csv}; \addlegendentry{خام}
+    \addplot[sWind] table[x=t, y=f1, col sep=comma] {data/ch34-r-filter.csv}; \addlegendentry{صافی $0.1\,\text{s}$}
+    \addplot[sPV] table[x=t, y=f5, col sep=comma] {data/ch34-r-filter.csv}; \addlegendentry{صافی $0.5\,\text{s}$}
+    \addplot[sLoss] table[x=t, y=f20, col sep=comma] {data/ch34-r-filter.csv}; \addlegendentry{صافی $2\,\text{s}$}
+    \node[note, text=cInk, anchor=west] at (axis cs:2.1,131.5) {دو ثانیه: هنوز در راه است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

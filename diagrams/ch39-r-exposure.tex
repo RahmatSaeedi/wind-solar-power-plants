@@ -1,0 +1,16 @@
+% Chapter 39 (rewrite 2026-12) - share paid under two payment plans, and share built (lessons.py, exposure)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=64mm, xmin=0, xmax=40, ymin=0, ymax=105,
+      xlabel={هفته پس از سفارش}, ylabel={درصد قیمت},
+      legend style={at={(0.5,1.03)}, anchor=south}, legend cell align=right]
+    \addplot[sLoss, const plot] table[x=w, y=maker, col sep=comma] {data/ch39-r-exposure.csv};
+    \addplot[sWind, const plot, dash pattern=on 6pt off 2.5pt] table[x=w, y=buyer, col sep=comma] {data/ch39-r-exposure.csv};
+    \addplot[sInk] table[x=w, y=value, col sep=comma] {data/ch39-r-exposure.csv};
+    \legend{برنامه سازنده, برنامه ما, ساخته‌شده}
+    \draw[dimline] (axis cs:8,15.5) -- (axis cs:8,39.5);
+    \node[note, text=cInk, anchor=east] at (axis cs:7.7,28) {$25\,\%$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

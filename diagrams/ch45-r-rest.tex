@@ -1,0 +1,25 @@
+% Chapter 45 (rewrite 2026-12) - seven days and three days (lessons.py, rest); heights of the two groups drawn equal
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=a, width=118mm, height=36mm, xmin=0, xmax=2.6, ymin=0, ymax=4.6, ytick=\empty, xtick={0,0.5,1,1.5,2,2.5}, ymajorgrids=false, xticklabels=\empty]
+    \addplot[sBESS, solid, domain=0:1.4, samples=120] {exp(-((x-0.62)/0.12)^2/2)/(0.12*2.5066)};
+    \addplot[sLoss, domain=1.3:2.6, samples=120] {exp(-((x-1.99)/0.12)^2/2)/(0.12*2.5066)};
+    \draw[sLimit] (axis cs:1.5,0) -- (axis cs:1.5,4.3);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.86,3.0) {سالم};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.16,3.0) {نشت \babelsublr{35 mA}};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.02,4.2) {\textbf{هفت روز}};
+    \node[note, anchor=south] at (axis cs:1.5,4.3) {حد \babelsublr{1.5 mV}};
+  \end{axis}
+  \begin{axis}[plantp, at={(a.south west)}, anchor=north west, yshift=-7mm, width=118mm, height=36mm, xmin=0, xmax=2.6, ymin=0, ymax=4.6, ytick=\empty, xtick={0,0.5,1,1.5,2,2.5},
+      ymajorgrids=false, xlabel={افت ولتاژ ثبت‌شده، $\text{mV}$}]
+    \addplot[sBESS, solid, domain=0:1.0, samples=120] {exp(-((x-0.265)/0.12)^2/2)/(0.12*2.5066)};
+    \addplot[sLoss, domain=0.2:1.6, samples=120] {exp(-((x-0.846)/0.12)^2/2)/(0.12*2.5066)};
+    \draw[sLimit] (axis cs:1.5,0) -- (axis cs:1.5,4.3);
+    \node[note, text=cInk, anchor=west] at (axis cs:1.02,3.0) {نشت \babelsublr{35 mA}};
+    \node[note, text=cInk, anchor=west] at (axis cs:0.02,4.2) {\textbf{سه روز}};
+    \draw[draw=cInkB, line width=0.6pt, dash pattern=on 1.4pt off 1.8pt] (axis cs:0.643,0) -- (axis cs:0.643,3.8);
+    \node[note, anchor=south] at (axis cs:0.643,3.8) {حد متناسب \babelsublr{0.64 mV}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

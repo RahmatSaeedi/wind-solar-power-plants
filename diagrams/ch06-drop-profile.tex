@@ -1,0 +1,28 @@
+% Model lesson 1 - the DC feeder: circuit above, potential of the two conductors below.
+% Numbers: companion/pilot/expected/numbers.txt (240 mm2: 14.92 V in all, 7.46 V per conductor).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % --- circuit
+  \node[blkPV, minimum height=20mm, minimum width=26mm] (cb) at (0,5.2) {جعبه تجمیع};
+  \node[blk, minimum height=20mm, minimum width=26mm] (inv) at (10,5.2) {اینورتر};
+  \draw[line width=1.4pt, cInk] (1.3,5.9) -- (8.7,5.9);
+  \draw[line width=1.4pt, cInk] (8.7,4.5) -- (1.3,4.5);
+  \draw[flow, draw=cLoss, line width=1.2pt] (4.4,6.15) -- (5.6,6.15) node[midway, above, text=cInk] {$I$};
+  \draw[flow, draw=cLoss, line width=1.2pt] (5.6,4.25) -- (4.4,4.25) node[midway, below, text=cInk] {$I$};
+  \node[note, fill=white] at (5,5.2) {طول هر هادی: $L$};
+  % --- potential
+  \draw[cRule, line width=0.6pt] (1.3,-0.9) -- (1.3,3.0);
+  \draw[cRule, line width=0.6pt] (8.7,-0.9) -- (8.7,3.0);
+  \draw[sPV, solid, line width=1.4pt] (1.3,2.8) -- (8.7,1.9);
+  \draw[sWind, line width=1.4pt] (1.3,-0.7) -- (8.7,0.2);
+  \draw[cRule, densely dashed] (1.3,2.8) -- (8.7,2.8);
+  \draw[cRule, densely dashed] (1.3,-0.7) -- (8.7,-0.7);
+  \node[note, text=cInk] at (4.5,1.75) {پتانسیل هادی رفت};
+  \node[note, text=cInk] at (4.5,0.42) {پتانسیل هادی برگشت};
+  \draw[dimline] (0.95,-0.7) -- (0.95,2.8) node[midway, left, text=cInk] {$V_\text{s}=1091.0\,\text{V}$};
+  \draw[dimline] (9.05,0.2) -- (9.05,1.9) node[midway, right, text=cInk] {$V_\text{inv}=1076.1\,\text{V}$};
+  \draw[dimline, draw=cLoss] (9.05,1.9) -- (9.05,2.8) node[midway, right, text=cInk] {$\Delta V/2=7.46\,\text{V}$};
+  \draw[dimline, draw=cLoss] (9.05,-0.7) -- (9.05,0.2) node[midway, right, text=cInk] {$\Delta V/2=7.46\,\text{V}$};
+\end{tikzpicture}}
+\end{document}

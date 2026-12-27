@@ -1,0 +1,13 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, ybar stacked, bar width=30pt, ymin=0, ymax=2050, xmin=-0.6, xmax=2.6, ylabel={تلفات سال (MWh)}, xtick={0,1,2},
+      xticklabels={{دو واحد اصلی}, {۱۲ واحد توربین}, {۱۰ واحد خورشیدی}}, xticklabel style={text=cInk, font=\footnotesize}, ytick={0,500,1000,1500}]
+    \addplot[draw=cWind, fill=cWind!35] table[x=k, y=noload, col sep=comma] {data/ch25-r-lossyear.csv};
+    \addplot[draw=cLoss, fill=cLoss!30] table[x=k, y=load, col sep=comma] {data/ch25-r-lossyear.csv};
+    \node[note, text=cInk, anchor=south] at (axis cs:0,1375) {$1360$}; \node[note, text=cInk, anchor=south] at (axis cs:1,1880) {$1865$}; \node[note, text=cInk, anchor=south] at (axis cs:2,980) {$968$};
+    \legend{بی‌باری, بار}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

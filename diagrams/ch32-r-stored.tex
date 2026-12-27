@@ -1,0 +1,11 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={blkWarn, minimum width=39mm, text width=37mm, minimum height=15mm}}
+  \node[blkLoad, minimum width=30mm, minimum height=14mm] (s) at (5.5,3.1) {\textbf{کلید باز شد}\\از شبکه جدا};
+  \node[st] (a) at (0,0.6) {\textbf{نور}\\رشته خورشیدی ولتاژ دارد}; \node[st] (b) at (5.5,0.6) {\textbf{خازن پیوند} $\mathbf{DC}$\\چند دقیقه بار دارد}; \node[st] (c) at (11,0.6) {\textbf{باتری} (فقط طرح جایگزین)\\انرژی شیمیایی می‌ماند};
+  \node[st] (d) at (0,-1.6) {\textbf{ارتفاع}\\بار و پره می‌افتد}; \node[st] (e) at (5.5,-1.6) {\textbf{فنر، ترمز، فشار روغن}\\حرکت ناگهانی}; \node[st] (f) at (11,-1.6) {\textbf{روغن ترانسفورماتور}\\گرما و بار آتش می‌ماند};
+  \draw[flowinfo] (s.south west) -- (a.north); \draw[flowinfo] (s.south) -- (b.north); \draw[flowinfo] (s.south east) -- (c.north);
+\end{tikzpicture}}
+\end{document}

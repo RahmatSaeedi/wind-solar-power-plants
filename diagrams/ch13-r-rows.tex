@@ -1,0 +1,19 @@
+% Chapter 13 (rewrite 2026-12) - plan of two rows laid out with the true and with the offset wind rose.
+% Numbers: companion/ch13/expected/lessons_more.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\rows}{\foreach \i in {-2.5,-1.5,...,2.5}{ \foreach \j in {-0.95,0.95}{ \fill[cInk] (\j,\i*0.8) circle (0.09); \draw[cInk, line width=1pt] (\j,\i*0.8-0.2) -- (\j,\i*0.8+0.2); } } }
+  \begin{scope}[rotate=-15]
+    \rows
+    \foreach \y in {-1,0,1}{ \draw[cWind, line width=1.5pt, -{Stealth[length=2.6mm]}] (-3.3,\y) -- (-1.7,\y); }
+  \end{scope}
+  \node[note, text=cInk] at (0,-3.2) {آرایش از گلباد درست};
+  \begin{scope}[xshift=70mm]
+    \begin{scope}[rotate=-45] \rows \end{scope}
+    \begin{scope}[rotate=-15] \foreach \y in {-1,0,1}{ \draw[cWind, line width=1.5pt, -{Stealth[length=2.6mm]}] (-3.7,\y) -- (-2.1,\y); } \end{scope}
+    \node[note, text=cInk] at (0,-3.2) {آرایش از گلباد خطادار};
+  \end{scope}
+  \node[note, text=cInk, anchor=south] at (-2.7,2.0) {باد غالب};
+\end{tikzpicture}}
+\end{document}

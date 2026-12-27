@@ -1,0 +1,23 @@
+Plant P without the battery, thousand units, nominal money
+
+uses and sources
+  capital cost                 142,800
+  interest, construction         5,783
+  loan fee                       1,703
+  reserve account                5,357
+  sum of uses                  155,643
+  loan                         113,526
+  equity                        42,117
+  loan share of uses 72.9 %, limited by gearing
+
+year 1
+  revenue                       20,453
+  operating cost                 4,110
+  tax                              504
+  working capital                2,184
+  cash for debt service         13,655
+  interest                       6,812
+  principal                      3,903
+  debt service                  10,714
+  cover ratio 1.27; smallest 1.27, mean 1.38; loan life 1.38, smallest 1.31
+  equity IRR 12.76 %, project IRR 8.90 %, NPV 19,610

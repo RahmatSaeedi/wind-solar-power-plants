@@ -1,0 +1,18 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt, ->] (-1.3,0) -- (14.1,0) node[right, text=cInkB] {سال};
+  \foreach \t in {-2,0,5,10,15,20,25} {\draw[cInkB] (\t*0.52,0.09) -- (\t*0.52,-0.09);
+     \node[note, anchor=north] at (\t*0.52,-0.1) {$\t$};}
+  \draw[cInk, line width=0.9pt, dash pattern=on 4pt off 2pt] (-1.04,-0.1) -- (-1.04,3.5);
+  \node[anchor=south west, font=\small] at (-1.2,3.5) {نهایی شدن تأمین مالی};
+  \draw[cInk, line width=0.9pt, dash pattern=on 4pt off 2pt] (0,-0.1) -- (0,3.0);
+  \node[anchor=south west, font=\small] at (-0.05,3.0) {آغاز بهره‌برداری تجاری};
+  \fill[cPV!35, draw=cPV] (-1.04,0.35) rectangle (0,0.95); \node[font=\small] at (-0.52,0.65) {ساخت};
+  \fill[cLoad!22, draw=cLoad] (0,0.35) rectangle (7.8,0.95); \node[font=\small] at (3.9,0.65) {بازپرداخت وام، ۱۵ سال};
+  \fill[cBESS!25, draw=cBESS] (0,1.2) rectangle (10.4,1.8); \node[font=\small] at (5.2,1.5) {قرارداد فروش، ۲۰ سال};
+  \fill[cMuted!25, draw=cMuted] (10.4,1.2) rectangle (13,1.8); \node[font=\small] at (11.7,1.5) {قیمت بازار};
+  \fill[cWind!18, draw=cWind] (0,2.05) rectangle (13,2.65); \node[font=\small] at (6.5,2.35) {بهره‌برداری، ۲۵ سال؛ برچیدن در پایان};
+\end{tikzpicture}}
+\end{document}

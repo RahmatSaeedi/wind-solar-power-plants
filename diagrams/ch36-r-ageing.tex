@@ -1,0 +1,12 @@
+% Chapter 36 (rewrite 2026-12). Numbers: companion/ch36/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=0, xmax=60, ymin=0, ymax=140, xlabel={ماه}, ylabel={شمار قاعده‌های بی‌مصرف}, xtick={0,12,...,60}]
+    \addplot[sLoss] table[col sep=comma, x=month, y=never] {data/ch36-r-ageing.csv};
+    \addplot[sPV] table[col sep=comma, x=month, y=year] {data/ch36-r-ageing.csv};
+    \addplot[sWind] table[col sep=comma, x=month, y=quarter] {data/ch36-r-ageing.csv};
+    \node[note, text=cInk, anchor=east] at (axis cs:44,94) {بدون بازبینی}; \node[note, text=cInk, anchor=south] at (axis cs:41,34) {هر سال}; \node[note, text=cInk, fill=white, inner sep=1pt, anchor=south west] at (axis cs:60.5,2) {هر سه ماه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

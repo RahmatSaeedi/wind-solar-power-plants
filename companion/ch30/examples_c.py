@@ -55,6 +55,7 @@ def pullout() -> None:
     ld = post_loads()
     need = 2 * ld["up"]
     rng = np.random.default_rng(300)
+    # north = the WEST part of the field (BH-09), south = the EAST part (BH-10)
     zones = {"PV north (BH-09)": 26 + 5 * rng.standard_normal(10),
              "PV south (BH-10)": 19 + 6 * rng.standard_normal(10)}
     lines = [f"pull-out tests on posts driven 1.6 m (required 2 x design = {need:.1f} kN)",

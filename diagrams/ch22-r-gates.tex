@@ -1,0 +1,16 @@
+% Chapter 22 (rewrite 2026-12). Numbers: companion/ch22/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkWarn, minimum width=30mm, text width=28mm, minimum height=17mm] (g1) at (12.6,0) {\textbf{دروازه ۱}\\غربالگری};
+  \node[blkWind, minimum width=30mm, text width=28mm, minimum height=17mm] (g2) at (8.9,0) {\textbf{دروازه ۲}\\اندازه‌گیری و مطالعه};
+  \node[blkPV, minimum width=30mm, text width=28mm, minimum height=17mm] (g3) at (5.2,0) {\textbf{دروازه ۳}\\مجوز، شبکه، زمین};
+  \node[blkBESS, minimum width=30mm, text width=28mm, minimum height=17mm] (g4) at (1.5,0) {\textbf{دروازه ۴}\\فروش، طراحی، وام};
+  \node[blkLoad, minimum width=26mm, text width=24mm, minimum height=17mm] (i) at (-2.1,0) {تصمیم\\سرمایه‌گذاری};
+  \draw[flow] (g1) -- (g2); \draw[flow] (g2) -- (g3); \draw[flow] (g3) -- (g4); \draw[flow] (g4) -- (i);
+  \foreach \x/\v in {12.6/300, 8.9/{1\,800}, 5.2/{4\,000}, 1.5/{6\,500}} {\node[note] at (\x,-1.25) {$\v$};}
+  \node[note] at (7.05,-1.85) {پول خرج‌شده تا هر دروازه (هزار واحد)};
+  \draw[cInk, line width=0.8pt, -{Stealth[length=2mm]}] (6.0,1.75) -- (6.0,0.95);
+  \node[note, text=cInk, above] at (6.0,1.7) {P-Central امروز: دو سند از پنج};
+\end{tikzpicture}}
+\end{document}

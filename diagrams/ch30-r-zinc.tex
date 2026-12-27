@@ -1,0 +1,16 @@
+% Chapter 30 (rewrite 2026-12). Numbers: companion/ch30/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xmin=0, xmax=30, ymin=0, ymax=3.4, xlabel={سال}, ylabel={ضخامت فولاد شمع، $\text{mm}$}, xtick={0,5,...,30}, ytick={0,1,2,3}]
+    \addplot[sBESS, line width=1.5pt] coordinates {(0,3)(30,3)};
+    \addplot[sWind, line width=1.5pt] coordinates {(0,2.97)(28.3,2.97)(30,2.92)};
+    \addplot[sLoss, line width=1.5pt] coordinates {(0,2.94)(10.6,2.94)(25,1.79)(30,1.39)};
+    \draw[cInkB, densely dotted] (axis cs:25,0) -- (axis cs:25,3.4);
+    \node[note, text=cInk, anchor=south] at (axis cs:8,3.02) {خشک و مرطوب};
+    \node[note, text=cInk, anchor=east] at (axis cs:17.0,2.0) {شور و گچی};
+    \node[note, text=cInk, anchor=north] at (axis cs:9.6,2.85) {پایان روی};
+    \node[note, text=cInk, anchor=east] at (axis cs:24.8,0.35) {پایان عمر طراحی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,81 @@
+[worked]
+int-1: long term 2.99 %, year 2.73 %; one year 4.05, ten 3.11; P90 94.8 and 96.0
+int-2: long term 7.20 1.60 -> 7.38; years 6.00 1.40 -> 6.30; one year 9.70; P90 157.6
+  apart 108.0 + 47.3 = 155.3
+int-3 P50: 210.0 GWh, cash 10,650, service 7,889, debt 76,618
+int-3 P90: 193.3 GWh, cash 9,567, service 7,654, debt 74,334
+int-3 P99: 179.8 GWh, cash 8,684, service 8,684, debt 84,343
+[steps]
+module power: 0.87 %, energy 0.72 %
+power-curve test: part 2.32 GWh, sigma 14.50, P90 276.56 (+0.40)
+[sheet]
+wind long term 5.27 % = 10.18; plant 10.79; years 11.97 3.03 -> 12.70
+P50 293.65; one year 16.32 (5.6 %), ten 11.27; P90 272.7, P99 255.7, ten-year P90 279.2
+  P50: cash 16,556, service 12,735, debt 123,685
+  P90: cash 15,092, service 12,073, debt 117,259
+  share of the years 58 %
+  without the two measurements: sigma 17.01, P90 271.8, debt 116,775 (at 1.20: 121,641)
+  yearly spread 2.6 %, measured: sigma 14.00, P90 275.7, debt 118,875 (at 1.20: 123,828)
+  yearly spread 2.6 %, not measured: sigma 14.80, P90 274.7, debt 118,315 (at 1.20: 123,245)
+  measured, 3.5 %, at 1.20: 122,145
+[exercises]
+2: S 1.55; 2.33 % = 3.26 GWh
+3: 2.38 3.06 1.53 1.50 2.50 -> 5.09 % = 4.58 GWh
+4: reference 20 years: 1.47 %
+4: reference 10 years: 1.66 %
+5: 1.73 %; module of the text 0.83 x = 1.44 %
+6: year 20 2.40 GWh; equal to 2.0 GWh in year 16.7
+7: 11.22; shares 0.643 0.032; without the 2: 11.05
+8: half of 9: 8.08; half of 4: 10.68
+9: r 0: 10.00
+9: r 0.3: 11.35
+9: r 1: 14.00
+10: apart 74.9 56.2 sum 131.0; together 133.6
+11: noise 0.48; for 0.2 GWh 29,241
+12: 0.544; one failure 0.62 %; mean 0.37 %
+14: 1 turbines 4.27 %
+14: 6 turbines 2.22 %
+14: 60 turbines 1.59 %
+15: P75 171.5 P90 163.9 P99 150.7; above 170: 79 %
+16: 1: 12.81
+16: 5: 9.17
+16: 20: 8.31
+17: 8.1 years; 8.41 -> 8.74
+18: independent, none in 20: 0.122; limit 183.6; mean 192: 20.0 %, 4.0 years
+20: weight 0.31; 156.9 +/- 4.99; gap 0.92 sigma
+21: sigma 16.4 = 7.8 %; P99 171.9
+23: 232.6 +/- 6.1; P90 one year 217.6, before 220.0
+24: healthy fails 10.6 %; 8 % short caught 77 %
+26: P50 180.0: cash 10,100, debt 75,456
+26: P90 163.9: cash 8,970, debt 72,596
+27: P90 needed 168.90; sigma 8.66 = 4.81 %
+28: mean shortfall 0.47 GWh = 43 k u; P99 10.4 GWh = 940 k u
+29: price for cover 1 56.8 (-19 %)
+30: A P90 174.4; debt P50 85,916, P90 78,554
+30: B P90 178.5; debt P50 80,686, P90 80,875
+31: one plant 5.12 %; two, all independent 3.62; shared long term 4.60
+[raw_claims]
+certificate 1.02 %, tolerance 2.31 %, wake 1.5 %: long term 2.94 %, one year 5.80 %, P90 92.6 GWh; claimed 0.6 and 4 taken as they stand
+  with a long-term correction of 2.0 % speed: 4.49 %, one year 6.72 %, P90 91.4
+[self_tests]
+sens 3: 1.35 GWh; wind 2: 6.19 %
+mcp 2: 0.93 %, period share 39 %
+mcp 3, 12 months: r 0.95 and 4 years 1.58; r 0.8 and 20 years 1.83
+mcp 3, 24 months: r 0.95 and 4 years 1.45; r 0.8 and 20 years 1.36
+pv 2: 0.29 %
+rate 2: year 9.2; rate 3: 2.72 GWh
+rss 2: 5.1 %; 3: 14.1
+mc 2: 64,136
+bell 2: 13 %; 3: 91.5
+p 2: 314.1; 3: 7.8 %
+horizon 2: 12.7; 3: 8.5 -> 3.9
+years 2: 20.6 %
+digits 2: P90 -1.9, P99 -3.4
+two 2: 206 +/- 7.1; months 1: 1844
+budget 2: 4.9 %; 3: 15.4
+update 2: 290.8
+bank 2: 120,330
+value 2: 483
+value 3: 121,979 -> 122,728 = +749
+guarantee 2: 6.4 %
+pair 2: 2.5 %

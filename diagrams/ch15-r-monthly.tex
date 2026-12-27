@@ -1,0 +1,11 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=66mm, xlabel={ماه}, ylabel={انرژی ماه (GWh)}, ybar stacked, bar width=6mm,
+      xmin=0.4, xmax=12.6, ymin=0, ymax=35, xtick={1,...,12}, ytick={0,5,...,35}, legend style={at={(0.5,-0.24)}}]
+    \addplot[draw=cWind, fill=cWind!45] table[col sep=comma, x=m, y=wind] {data/ch15-monthly.csv}; \addlegendentry{باد، فشار متوسط}
+    \addplot[draw=cPV, fill=cPV!50, postaction={pattern=north east lines, pattern color=cPV}] table[col sep=comma, x=m, y=pv] {data/ch15-monthly.csv}; \addlegendentry{خورشید، فشار متوسط}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

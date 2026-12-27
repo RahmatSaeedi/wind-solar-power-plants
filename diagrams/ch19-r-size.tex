@@ -1,0 +1,17 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=64mm, xmin=0, xmax=15, ymin=19, ymax=31, xtick={0,1,...,15}, ytick={20,22,...,30},
+      xlabel={سال}, ylabel={انرژی تحویلی یک شب، $\text{MWh}$}]
+    \addplot[sLoss, const plot] table[x=y, y=none, col sep=comma] {data/ch19-r-size.csv};
+    \addlegendentry{بدون افزایش}
+    \addplot[sBESS, solid, const plot] table[x=y, y=add, col sep=comma] {data/ch19-r-size.csv};
+    \addlegendentry{دو افزایش $4\ \text{MWh}$}
+    \draw[sLimit] (axis cs:0,25) -- (axis cs:15,25);
+    \node[note, anchor=north west] at (axis cs:0.2,25) {نیاز: $25\ \text{MWh}$};
+    \draw[flowinfo] (axis cs:8,30) node[above, note] {سال $8$} -- (axis cs:8,28.2);
+    \draw[flowinfo] (axis cs:13,30) node[above, note] {سال $13$} -- (axis cs:13,27.9);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=64mm, xlabel={سال قرارداد}, ylabel={ارزش تعرفه به پول سال اول},
+      xmin=1, xmax=24, ymin=0, ymax=80, xtick={1,5,10,15,20}, ytick={0,20,40,60,80}]
+    \addplot[sInk] table[x=y, y=i25, col sep=comma] {data/ch21-index.csv};
+    \addplot[sLoss] table[x=y, y=i60, col sep=comma] {data/ch21-index.csv};
+    \node[anchor=west, text=cInk, font=\footnotesize, align=right] at (axis cs:20.2,63.8) {$63.8$\\تورم $2.5\,\%$};
+    \node[anchor=west, text=cInk, font=\footnotesize, align=right] at (axis cs:20.2,33.7) {$33.7$\\تورم $6\,\%$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

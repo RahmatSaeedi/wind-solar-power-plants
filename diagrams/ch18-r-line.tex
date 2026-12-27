@@ -1,0 +1,16 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=52mm, xbar stacked, bar width=6mm, xmin=0, xmax=1420, ymin=0.4, ymax=3.6,
+      ytick={1,2,3}, yticklabels={کابل زمینی, خط دومداره, خط یک‌مداره}, xlabel={هزینه سال (هزار واحد پول)}, ymajorgrids=false, xtick={0,300,...,1200},
+      legend style={at={(0.5,-0.42)}, anchor=north},
+      legend entries={هزینه سالانه سرمایه, ارزش انرژی ازدست‌رفته}]
+    \addplot[draw=white, fill=cInkB!55] coordinates {(336.2,3) (508.0,2) (1195.2,1)};
+    \addplot[draw=white, fill=cLoss!70] coordinates {(55.7,3) (28.1,2) (21.2,1)};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:395,3) {$392$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:540,2) {$536$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1222,1) {$1216$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 34 (rewrite 2026-12). Numbers: companion/ch34/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmode=log, width=118mm, height=58mm, xmin=1, xmax=130, ymin=0, ymax=1.15, ytick=\empty, xtick={1,2,5,10,20,50,100}, xticklabels={1,2,5,10,20,50,100}, ymajorgrids=false, xlabel={جریان، درصد جریان نامی}, ylabel={خطای مجاز (بدون مقیاس)}]
+    \addplot[sWind] coordinates {(5,0.92) (20,0.46) (100,0.27) (120,0.27)};
+    \addplot[sBESS] coordinates {(1,0.92) (5,0.46) (20,0.27) (120,0.27)};
+    \draw[cInkB, line width=0.6pt, densely dotted] (axis cs:1.47,0) -- (axis cs:1.47,1.0);
+    \draw[cInkB, line width=0.6pt, densely dotted] (axis cs:72.9,0) -- (axis cs:72.9,1.0);
+    \node[note, text=cInk, anchor=south] at (axis cs:2.0,1.02) {شب آرام: $1.5\,\%$};
+    \node[note, text=cInk, anchor=south] at (axis cs:58,1.02) {سقف صادرات: $73\,\%$};
+    \node[note, text=cInk, anchor=west] at (axis cs:9.5,0.8) {کلاس معمولی};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.6,0.2) {کلاس با برد گسترده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

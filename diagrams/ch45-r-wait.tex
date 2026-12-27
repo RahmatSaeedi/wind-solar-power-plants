@@ -1,0 +1,21 @@
+% Chapter 45 (rewrite 2026-12) - state of charge while the container waits without supply (lessons.py, waiting)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=60mm, xmin=0, xmax=120, ymin=-0.3, ymax=32, xtick={0,30,60,90,120}, ytick={0,10,20,30},
+      xlabel={روز انتظار}, ylabel={حالت شارژ، $\%$}]
+    \addplot[sBESS, solid] table[x=day, y=ok, col sep=comma] {data/ch45-r-wait.csv};
+    \addplot[sWind, dash pattern=on 6pt off 2.5pt] table[x=day, y=okbms, col sep=comma] {data/ch45-r-wait.csv};
+    \addplot[sLoss] table[x=day, y=bad, col sep=comma] {data/ch45-r-wait.csv};
+    \addplot[sLoad] table[x=day, y=badbms, col sep=comma] {data/ch45-r-wait.csv};
+    \draw[sLimit] (axis cs:0,5) -- (axis cs:120,5);
+    \node[note, anchor=west] at (axis cs:1,2.5) {کمترین مقدار مجاز سازنده};
+    \node[note, text=cInk, anchor=south] at (axis cs:92,23.0) {سالم، با تغذیه بیرونی};
+    \node[note, text=cInk, anchor=south west] at (axis cs:78,13.0) {نشتی، با تغذیه بیرونی};
+    \node[note, text=cInk, anchor=west] at (axis cs:49,8.3) {سالم، بدون تغذیه};
+    \draw[draw=cInkB, line width=0.4pt] (axis cs:48.8,8.4) -- (axis cs:46.2,9.0);
+    \node[note, text=cInk, anchor=east] at (axis cs:28,7.6) {نشتی، بدون تغذیه};
+    \draw[draw=cInkB, line width=0.4pt] (axis cs:28.3,7.6) -- (axis cs:33.6,8.2);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

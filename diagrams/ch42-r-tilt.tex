@@ -1,0 +1,22 @@
+% Chapter 42 (rewrite 2026-12) - pull on tilted fibres
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \clip (0,0) rectangle (4,4.6);
+    \fill[cPV!10] (0,0) rectangle (4,4.6);
+    \foreach \x in {-2.2,-1.7,...,4.4} \draw[cWind, line width=1.3pt] (\x,0) -- ++(1.675,4.6);
+  \end{scope}
+  \draw[cInkB] (0,0) rectangle (4,4.6);
+  \draw[flow, line width=1.4pt] (2,4.75) -- (2,6.0);
+  \draw[flow, line width=1.4pt] (2,-0.15) -- (2,-1.4);
+  \node[anchor=west] at (2.2,5.6) {کشش};
+  \draw[flow, line width=1.4pt] (6.2,1.0) -- (6.2,4.4);
+  \draw[flow, draw=cWind, line width=1.4pt] (6.2,1.0) -- (7.234,3.84);
+  \draw[flow, draw=cLoss, line width=1.4pt] (7.234,3.84) -- (6.2,4.36);
+  \draw (6.2,2.2) arc (90:70:1.2); \node at (6.48,2.5) {$\theta$};
+  \node[anchor=west, text=cInk] at (7.0,2.4) {در امتداد رشته};
+  \node[anchor=west, text=cInk] at (7.1,4.45) {برش رزین};
+  \node[anchor=east] at (6.05,2.7) {کشش};
+\end{tikzpicture}}
+\end{document}

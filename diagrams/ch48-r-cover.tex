@@ -1,0 +1,22 @@
+% Chapter 48 (rewrite 2026-12) - which stations lie between the entry point and the reading point of four tests
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=17.6mm, y=1cm,
+    s/.style={blk, minimum width=16mm, minimum height=13mm, text width=14.6mm, font=\footnotesize, inner sep=1pt},
+    b/.style={line width=3.2pt, line cap=round}]
+  \foreach \i/\t in {1/{۱\\{\scriptsize جریان و ولتاژ}},2/{۲\\مبدل},3/{۳\\کابل},4/{۴\\کارت},5/{۵\\ثبات},6/{۶\\برچسب},7/{۷\\ساعت},8/{۸\\جمع ماه}}
+    \node[s] (n\i) at (8-\i,0) {\t};
+  \foreach \i [evaluate=\i as \j using int(\i+1)] in {1,...,7} \draw[flow] (n\i) -- (n\j);
+  \node[blkPV, minimum width=22mm, minimum height=8mm] (m) at (5.3,1.55) {کنتور فروش};
+  \node[blkPV, minimum width=22mm, minimum height=8mm] (bill) at (3.2,1.55) {صورت‌حساب};
+  \draw[flow] (n1.north) |- (m.east); \draw[flow] (m) -- (bill);
+  \draw[b, cPV] (5.6,-1.25) -- (6.4,-1.25);
+  \node[note, text=cInk, anchor=east] at (5.45,-1.25) {گواهی مبدل};
+  \draw[b, cWind] (1.6,-1.95) -- (4.4,-1.95);
+  \node[note, text=cInk, anchor=west] at (4.55,-1.95) {سه نقطه روی ترمینال تابلو};
+  \draw[b, cBESS] (1.6,-2.65) -- (5.4,-2.65);
+  \node[note, text=cInk, anchor=west] at (5.5,-2.65) {سه نقطه از محل مبدل};
+  \draw[b, cLoad] (-0.4,-3.35) -- (0.4,-3.35);
+  \node[note, text=cInk, anchor=west] at (0.55,-3.35) {شمردن بازه‌های ماه};
+\end{tikzpicture}}
+\end{document}

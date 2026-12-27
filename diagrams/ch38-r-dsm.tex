@@ -1,0 +1,21 @@
+% Chapter 38 (rewrite 2026-12) - two loops among design tasks (examples_s.NEEDS)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    d/.style={blk, minimum width=30mm, minimum height=10mm, text width=28mm, font=\footnotesize}]
+  \node[d] (lf) at (10.8,0) {پخش بار};
+  \node[d, blkWarn] (sc) at (6.6,1.1) {اتصال کوتاه};
+  \node[d, blkWarn] (tr) at (6.6,-1.7) {مشخصات ترانسفورماتور};
+  \node[d, blkPV] (ca) at (1.2,1.1) {سطح مقطع کابل};
+  \node[d, blkPV] (pr) at (1.2,-1.7) {حفاظت};
+  \draw[flow] (lf) -- (tr);
+  \draw[flow] (lf.west) -- (sc.east);
+  \draw[flow] (lf.north) |- ++(0,1.5) -| (ca.north);
+  \draw[flow] (sc.250) -- node[note, left] {جریان خطا} (tr.110);
+  \draw[flow, cLoss] (tr.70) -- node[note, right, text=cInk] {امپدانس} (sc.290);
+  \draw[flow] (sc) -- (ca);
+  \draw[flow] (sc.200) -- (pr.35);
+  \draw[flow] (ca.250) -- node[note, left] {جریان مجاز} (pr.110);
+  \draw[flow, cLoss] (pr.70) -- node[note, right, text=cInk] {زمان قطع} (ca.290);
+\end{tikzpicture}}
+\end{document}

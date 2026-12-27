@@ -1,0 +1,32 @@
+% Chapter 54 (rewrite 2026-12) - approvals as a network
+% Numbers: companion/ch54/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    n/.style={minimum width=20.5mm, minimum height=16mm, text width=19.5mm, align=center},
+    s/.style={font=\footnotesize, text=cInk, anchor=south}]
+  \node[n, blkWarn] (a) at (13.8,0.00) {پاسخ ولتاژ صفر\\$2$};
+  \node[n, blkWarn] (s) at (11.04,0.00) {مطالعه شبکه\\$2$};
+  \node[n, blkWarn] (r) at (8.28,0.00) {بررسی بهره‌بردار\\$3$};
+  \node[n, blkWarn] (c) at (5.52,0.00) {قرارداد اتصال\\$1$};
+  \node[n, blkWarn] (g) at (2.76,0.00) {تأیید تنظیم‌ها\\$2$};
+  \node[n, blkWarn] (t) at (0.00,0.00) {آزمون پیش از برق‌دار کردن\\$1$};
+  \node[n, blkWarn] (e) at (-2.76,0.00) {اجازه برق‌دار کردن\\$1$};
+  \node[n, blk, dashed] (q) at (13.8,-2.45) {پاسخ شیب\\تا پایان ماه $1$};
+  \node[n, blk] (o) at (11.04,-2.45) {سفارش تجهیز\\$1$};
+  \node[n, blk] (b) at (8.28,-2.45) {ساخت پست و خط\\$8$};
+  \node[n, blk] (w) at (13.8,-4.75) {مجوز آب\\$5$};
+  \node[n, blk] (i) at (13.8,-6.85) {مرجع حریق کیست؟ $1$};
+  \node[n, blk] (f) at (11.04,-6.85) {بررسی طرح حریق\\$4$};
+  \node[n, blk] (v) at (8.28,-5.80) {بازدید حریق\\$1$};
+  \foreach \x/\y in {a/s,s/r,r/c,c/g,g/t,t/e} \draw[flow, draw=cLoss, line width=1.2pt] (\x) -- (\y);
+  \draw[flow, dashed] (q) -- (o); \draw[flow] (o) -- (b);
+  \draw[flow] (b.west) -| (t.south);
+  \draw[flow] (w.west) -- (9.75,-4.75) |- ([yshift=2.5mm]v.east);
+  \draw[flow] (i) -- (f); \draw[flow] (f.west) -- (9.75,-6.85) |- ([yshift=-2.5mm]v.east);
+  \draw[flow] (v.west) -| (e.south);
+  \node[s] at (3.8,-2.45) {شناوری سفارش و ساخت: ۱ ماه};
+  \node[s] at (3.8,-5.80) {شناوری آب و حریق: ۵ ماه};
+  \node[s, text=cLoss] at (5.52,0.90) {بدون شناوری: ۱۲ ماه};
+\end{tikzpicture}}
+\end{document}

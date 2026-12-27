@@ -1,0 +1,16 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=a, clip=false, width=114mm, height=50mm, xmin=5, xmax=12, ymin=77.5, ymax=82.8, ylabel={دما ($^\circ\text{C}$)}, xtick={5,...,12}, xticklabels={}]
+    \addplot[color=cWind, line width=0.6pt] table[x=min, y=temp, col sep=comma] {data/ch35-r-chatter.csv};
+    \draw[sLimit] (axis cs:5,80) -- (axis cs:12,80); \node[note, text=cInk, anchor=west] at (axis cs:12.05,80) {حد\\هشدار $80$};
+  \end{axis}
+  \begin{axis}[plantp, at={(a.below south west)}, anchor=north west, yshift=-3mm, width=114mm, height=26mm, xmin=5, xmax=12, ymin=0, ymax=1.3, ytick={}, yticklabels={}, ymajorgrids=false, xtick={5,...,12}, xticklabels={}, ylabel={خام}]
+    \addplot[const plot, color=cLoss, line width=0.5pt] table[x=min, y=on, col sep=comma] {data/ch35-r-chatter-raw.csv};
+  \end{axis}
+  \begin{axis}[plantp, at={(a.below south west)}, anchor=north west, yshift=-21mm, width=114mm, height=26mm, xmin=5, xmax=12, ymin=0, ymax=1.3, ytick={}, yticklabels={}, ymajorgrids=false, xtick={5,...,12}, xlabel={زمان (min)}, ylabel={با قاعده}]
+    \addplot[const plot, color=cBESS, line width=1.1pt] table[x=min, y=on, col sep=comma] {data/ch35-r-chatter-both.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

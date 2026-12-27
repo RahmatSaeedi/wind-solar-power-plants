@@ -1,0 +1,46 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/tables.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=96mm, xlabel={کمترین نسبت پوشش}, xmin=0, xmax=1.48,
+      ymin=0.4, ymax=7.6, y dir=reverse, ymajorgrids=false, xmajorgrids=true, ytick={1,...,7}, xtick={0,0.2,0.4,0.6,0.8,1.0},
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill},
+      yticklabel style={font=\small, text=cInk},
+      yticklabels={مبنا, انرژی P90 هر سال, انرژی P99 هر سال, تعرفه $-10\,\%$, نرخ وام $+2$ واحد درصد, خریدار شش ماه دیر می‌پردازد, چند اتفاق با هم}]
+    \fill[cBESS!70] (axis cs:0,0.66) rectangle (axis cs:1.2,0.97);
+    \fill[cWind!70] (axis cs:0,1.03) rectangle (axis cs:1.27,1.34);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.2,0.81) {$1.20$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.27,1.19) {$1.27$};
+    \fill[cBESS!70] (axis cs:0,1.66) rectangle (axis cs:1.12,1.97);
+    \fill[cWind!70] (axis cs:0,2.03) rectangle (axis cs:1.2,2.34);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.13,1.81) {$1.12$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.2,2.19) {$1.20$};
+    \fill[cBESS!70] (axis cs:0,2.66) rectangle (axis cs:1.03,2.97);
+    \fill[cWind!70] (axis cs:0,3.03) rectangle (axis cs:1.11,3.34);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.13,2.81) {$1.03$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.13,3.19) {$1.11$};
+    \fill[cBESS!70] (axis cs:0,3.66) rectangle (axis cs:1.06,3.97);
+    \fill[cWind!70] (axis cs:0,4.03) rectangle (axis cs:1.15,4.34);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.13,3.81) {$1.06$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.15,4.19) {$1.15$};
+    \fill[cBESS!70] (axis cs:0,4.66) rectangle (axis cs:1.01,4.97);
+    \fill[cWind!70] (axis cs:0,5.03) rectangle (axis cs:1.09,5.34);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.13,4.81) {$1.01$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.13,5.19) {$1.09$};
+    \fill[cBESS!70] (axis cs:0,5.66) rectangle (axis cs:0.47,5.97);
+    \fill[cWind!70] (axis cs:0,6.03) rectangle (axis cs:0.5,6.34);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:0.47,5.81) {$0.47$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:0.5,6.19) {$0.50$};
+    \fill[cBESS!70] (axis cs:0,6.66) rectangle (axis cs:1.01,6.97);
+    \fill[cWind!70] (axis cs:0,7.03) rectangle (axis cs:1.1,7.34);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.13,6.81) {$1.01$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:1.13,7.19) {$1.10$};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:0.02,0.84) {با باتری};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:0.02,1.21) {بدون باتری};
+    \draw[cInk, line width=0.9pt, dash pattern=on 8pt off 3pt] (axis cs:1.10,0.4) -- (axis cs:1.10,7.6);
+    \draw[cLoss, line width=0.9pt, dash pattern=on 2pt off 2pt] (axis cs:1.05,0.4) -- (axis cs:1.05,7.6);
+  \end{axis}
+  \node[anchor=south west, text=cInk, font=\footnotesize] at (6.9,8.05) {حد قفل $1.10$};
+  \node[anchor=south east, text=cInk, font=\footnotesize] at (6.7,8.05) {حد نکول $1.05$};
+\end{tikzpicture}}
+\end{document}

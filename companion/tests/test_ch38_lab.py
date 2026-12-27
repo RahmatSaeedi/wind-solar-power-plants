@@ -1,5 +1,5 @@
 """Chapter 38 lab: the checks find exactly the planted defects."""
-from companion.ch38 import lab_d, sources as src
+from companion.ch38 import lab_d, sources_first as src
 from plantp import docctl as dc
 
 

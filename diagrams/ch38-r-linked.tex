@@ -1,0 +1,25 @@
+% Chapter 38 (rewrite 2026-12) - PV block PVF2-3 in three drawings joined by one tag
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    e/.style={blk, minimum width=31mm, minimum height=9mm, text width=29mm, font=\footnotesize}]
+  \foreach \x/\t in {9.6/{نمودار تک‌خطی}, 4.8/{نقشه کنترل}, 0/{نقشه شبکه داده}} {
+    \draw[boundary] (\x-2.0,-2.0) rectangle (\x+2.0,3.6);
+    \node[font=\small\bfseries] at (\x,3.2) {\t};
+  }
+  \draw[bus] (8.2,2.6) -- (11.0,2.6);
+  \node[e, blkLoad] (q) at (9.6,1.7) {\babelsublr{=PVF2-Q1}\\کلید فیدر};
+  \node[e, blkPV] (t) at (9.6,0.2) {\babelsublr{=PVF2-3-T1}\\ترانسفورماتور};
+  \node[e, blkPV] (u) at (9.6,-1.3) {\babelsublr{=PVF2-3-U1}\\اینورتر};
+  \draw[line width=0.9pt] (9.6,2.6) -- (q.north) (q.south) -- (t.north) (t.south) -- (u.north);
+  \node[e, blkWind] (p) at (4.8,1.7) {\babelsublr{=C1-A1}\\کنترل‌گر نیروگاه};
+  \node[e, blkPV] (uc) at (4.8,-1.3) {\babelsublr{=PVF2-3-U1}\\فرمان توان};
+  \draw[flow] (p) -- (uc);
+  \node[e, blkLoad] (c) at (0,1.7) {\babelsublr{=N1-A1}\\سوئیچ مرکزی};
+  \node[e, blkLoad] (s) at (0,0.2) {\babelsublr{=N1-A7}\\سوئیچ حلقه};
+  \node[e, blkPV] (un) at (0,-1.3) {\babelsublr{=PVF2-3-U1}\\درگاه ۷};
+  \draw[line width=0.9pt] (c.south) -- (s.north) (s.south) -- (un.north);
+  \draw[flowinfo, <->] (u.west) -- (uc.east);
+  \draw[flowinfo, <->] (uc.west) -- (un.east);
+\end{tikzpicture}}
+\end{document}

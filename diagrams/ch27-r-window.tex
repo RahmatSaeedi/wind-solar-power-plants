@@ -1,0 +1,15 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ymode=log, xmin=90, xmax=400, ymin=0.003, ymax=3, width=116mm, height=64mm,
+      xlabel={بسامد، $\text{Hz}$}, ylabel={درصد مؤلفه اصلی}, ytick={0.01,0.1,1}, yticklabels={0.01,0.1,1}]
+    \addplot[sLoss, mark=*, mark size=1pt] table[x=f, y=fixed, col sep=comma] {data/ch27-r-window.csv};
+    \addlegendentry{پنجره ثابت}
+    \addplot[sInk, mark=square*, mark size=1pt] table[x=f, y=locked, col sep=comma] {data/ch27-r-window.csv};
+    \addlegendentry{پنجره همگام با شبکه}
+    \node[note, anchor=south] at (axis cs:249,1.45) {هارمونیک پنجم};
+    \node[note, anchor=south] at (axis cs:182,0.45) {میان‌هارمونیک};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

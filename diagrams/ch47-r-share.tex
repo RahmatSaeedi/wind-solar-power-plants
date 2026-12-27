@@ -1,0 +1,17 @@
+% Chapter 47 (rewrite 2026-12) - chance of finding a cracked attachment
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}\begin{axis}[plantp, width=118mm, height=64mm, xmin=0, xmax=100, ymin=0, ymax=105,
+    xlabel={سهم جوش‌های وارسی‌شده، درصد از ۶۰ جوش}, ylabel={احتمال یافتن دست‌کم یکی، درصد}]
+  \addplot[sWind] table[col sep=comma, x=pct, y=find] {data/ch47-r-share.csv};
+  \addplot[sLimit] coordinates {(0,0) (100,100)};
+  \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(3.33,9.83) (10,27.52) (53.33,90.4)};
+  \node[note, text=cInk, anchor=west] at (axis cs:15,5.5) {انجام‌شده: ۲ جوش};
+  \draw[cMuted, line width=0.4pt] (axis cs:15.3,6) -- (axis cs:4.3,9.4);
+  \node[note, text=cInk, anchor=east] at (axis cs:9.2,34) {طرح};
+  \node[note, text=cInk, anchor=south east] at (axis cs:53,91) {۳۲ جوش، $90\,\%$};
+  \node[note, text=cInk, anchor=east] at (axis cs:27,76) {سه جوش ترک‌دار};
+  \node[note, text=cInk, anchor=west] at (axis cs:66,60) {یک جوش ترک‌دار};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=122mm, height=64mm, xlabel={زمان پس از آغاز خطا (ms)}, ylabel={جریان (kA)}, xmin=0, xmax=100, ymin=-20, ymax=38, legend entries={جریان خطا, بخش مستقیم}]
+    \addplot[sWind] table[x=t, y=i, col sep=comma] {data/ch24-r-dc.csv}; \addplot[sLoss] table[x=t, y=dc, col sep=comma] {data/ch24-r-dc.csv};
+    \draw[cRule] (axis cs:0,0) -- (axis cs:100,0);
+    \node[note, text=cInk, anchor=west] at (axis cs:11,32.5) {قله نخست: $32\,\text{kA}$};
+    \draw[sLimit] (axis cs:40,-20) -- (axis cs:40,33); \node[note, text=cInk, anchor=west] at (axis cs:41,31) {کنتاکت‌ها جدا می‌شوند: بخش مستقیم $41\,\%$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

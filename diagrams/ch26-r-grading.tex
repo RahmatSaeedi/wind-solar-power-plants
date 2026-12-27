@@ -1,0 +1,15 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=126mm, height=82mm, xmode=log, ymode=log, xmin=0.5, xmax=16, ymin=0.15, ymax=12, xlabel={جریان در $33\,\text{kV}$ (kA)}, ylabel={زمان عمل (s)}, xtick={0.5,1,2,5,10}, xticklabels={$0.5$,$1$,$2$,$5$,$10$}, ytick={0.2,0.5,1,2,5,10}, yticklabels={$0.2$,$0.5$,$1$,$2$,$5$,$10$}, unbounded coords=jump]
+    \addplot[sWind] table[x=ka, y=feeder, col sep=comma] {data/ch26-r-grading.csv};
+    \addplot[sPV] table[x=ka, y=incomer, col sep=comma] {data/ch26-r-grading.csv};
+    \addplot[sLoad] table[x=ka, y=hv, col sep=comma] {data/ch26-r-grading.csv};
+    \addplot[sLimit] table[x=ka, y=cable, col sep=comma] {data/ch26-r-grading.csv};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.68,1.55) {فیدر}; \node[note, text=cInk, anchor=east] at (axis cs:1.72,8) {ورودی}; \node[note, text=cInk, anchor=west] at (axis cs:2.15,7.4) {سوی $132\,\text{kV}$}; \node[note, text=cInk, anchor=east] at (axis cs:8.6,4.4) {تحمل کابل $240$};
+    \fill[cInk] (axis cs:7.14,0.256) circle (2pt); \fill[cInk] (axis cs:6.40,0.598) circle (2pt); \fill[cInk] (axis cs:6.40,0.996) circle (2pt);
+    \draw[cInkB, line width=0.4pt] (axis cs:7.14,0.256) -- (axis cs:12.4,0.256) (axis cs:6.40,0.598) -- (axis cs:12.4,0.598); \draw[dimline] (axis cs:11.6,0.256) -- (axis cs:11.6,0.598); \node[note, text=cInk, anchor=east] at (axis cs:11.2,0.335) {$0.34\,\text{s}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/lessons_more.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=84mm, height=78mm, xlabel={توان راکتیو (Mvar)}, ylabel={توان اکتیو (MW)}, xmin=0, xmax=60, ymin=0, ymax=60, xtick={0,10,...,60}, ytick={0,10,...,60}]
+    \addplot[sPV, domain=0:90, samples=91] ({55*sin(x)},{55*cos(x)});
+    \addplot[sLimit] coordinates {(0,49) (60,49)};
+    \addplot[only marks, mark=*, mark size=2pt, cInk] coordinates {(32.9,44.1) (14.9,52.9)};
+    \draw[cInkB, line width=0.4pt, densely dotted] (axis cs:32.9,0) -- (axis cs:32.9,44.1) -- (axis cs:0,44.1);
+    \node[text=cInk, anchor=south west, font=\footnotesize] at (axis cs:33.5,42.8) {(الف) $44.1$};
+    \node[text=cInk, anchor=south west, font=\footnotesize] at (axis cs:15.5,52.9) {(ب) $52.9$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:15,20) {شعاع $55\,\text{MVA}$};
+    \draw[->, cInkB] (axis cs:0,0) -- (axis cs:45,31.6);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

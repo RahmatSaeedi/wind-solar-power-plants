@@ -1,0 +1,16 @@
+% Chapter 6 (rewrite 2026-12). Numbers: companion/ch06/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=58mm,
+      xlabel={زمان پس از آغاز جریان (دقیقه)}, ylabel={دمای هادی ($^\circ\text{C}$)},
+      xmin=0, xmax=35, ymin=20, ymax=82, xtick={0,6.2,10,20,30}, ytick={30,58,74.3}]
+    \addplot[sLoss, solid] table[x=t, y=temp, col sep=comma] {data/ch06-heat-step.csv};
+    \addplot[sLimit, domain=0:35, samples=2] {74.3};
+    \draw[sLimit] (axis cs:6.19,20) -- (axis cs:6.19,58) -- (axis cs:0,58);
+    \fill[cLoss] (axis cs:6.19,58) circle (2pt);
+    \node[note, text=cInk, anchor=west] at (axis cs:7.0,55) {پس از یک ثابت زمانی: $63\,\%$ افزایش نهایی};
+    \node[note, text=cInk, anchor=south] at (axis cs:8,74.6) {دمای پایا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

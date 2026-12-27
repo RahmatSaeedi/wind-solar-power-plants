@@ -16,10 +16,13 @@
     \draw[centre] (0,0) circle (2.5);
     \foreach \a in {0,45,...,315} {\draw[thick line, fill=white] (\a:2.5) circle (0.20);}
     \draw[dimline] (-3.0,-3.35) -- (3.0,-3.35);
-    \node[note, anchor=north, fill=white] at (0,-3.4) {قطرِ خارجی $600$};
+    \node[note, anchor=north, fill=white] at (0,-3.4) {قطر خارجی $600$};
     \draw[thin line] (45:2.5) ++(0.14,0.14) -- (2.6,2.9) -- (3.6,2.9);
-    \node[note, anchor=south] at (3.1,2.9) {هشت سوراخِ $39^{+0.62}_{0}$};
-    \node[note, anchor=south] at (0,3.65) {نمای روبه‌رو};
+    \node[note, anchor=south] at (3.1,2.9) {هشت سوراخ $39^{+0.62}_{0}$};
+    \node[note, anchor=south] at (-1.6,3.45) {نمای روبه‌رو};
+    \draw[thin line] (157.5:2.5) -- (-3.3,1.75) -- (-4.1,1.75);
+    \node[note, anchor=south] at (-3.75,1.75) {قطر $500$};
+    \node[note, anchor=south] at (0,3.6) {$C$}; \node[note, anchor=west] at (0.12,-3.12) {$C$};
   \end{scope}
   % ---- section A-A ----
   \begin{scope}[shift={(5.6,0)}]
@@ -30,7 +33,9 @@
     \draw[centre] (-0.4,0) -- (1.2,0);
     \draw[dimline] (0,-3.35) -- (0.8,-3.35);
     \node[note, anchor=north] at (0.4,-3.4) {$80$};
-    \node[note, anchor=south] at (0.4,3.65) {برشِ الف-الف};
+    \draw[thin line] (0.8,2.85) -- (1.35,2.85); \draw[thin line] (1.35,2.6) rectangle (1.85,3.1); \node[font=\footnotesize] at (1.6,2.85) {$A$};
+    \draw[thin line] (1.2,0) -- (1.35,0); \draw[thin line] (1.35,-0.25) rectangle (1.85,0.25); \node[font=\footnotesize] at (1.6,0) {$B$};
+    \node[note, anchor=south] at (0.4,3.65) {برش $C$-$C$};
   \end{scope}
   % ---- position tolerance frame ----
   \begin{scope}[shift={(-1.6,-4.6)}]
@@ -44,16 +49,16 @@
     \node[font=\footnotesize] at (1.45,0.275) {$0.5$};
     \node[font=\footnotesize] at (2.5,0.275) {$A$};
     \node[font=\footnotesize] at (3.1,0.275) {$B$};
-    \node[note, anchor=west] at (3.55,0.275) {موقعیتِ سوراخ‌ها نسبت به مبناهای الف و ب};
+    \node[note, anchor=west] at (3.55,0.275) {موقعیت سوراخ‌ها نسبت به $A$ و $B$};
   \end{scope}
   % ---- title block ----
   \begin{scope}[shift={(3.0,-6.6)}]
     \draw[thin line] (0,0) rectangle (5.6,1.5);
     \draw[thin line] (0,0.5) -- (5.6,0.5);
     \draw[thin line] (0,1.0) -- (5.6,1.0);
-    \node[font=\footnotesize] at (2.8,1.25) {فلنجِ حلقوی (آموزشی)};
-    \node[font=\footnotesize] at (2.8,0.75) {یکا: میلی‌متر؛ مقیاس $1:100$؛ نمای زاویهٔ اول};
-    \node[font=\footnotesize] at (2.8,0.25) {شماره: \texttt{PLP-MEC-DWG-0001} بازنگریِ \texttt{A}};
+    \node[font=\footnotesize] at (2.8,1.25) {فلنج حلقوی (آموزشی)};
+    \node[font=\footnotesize] at (2.8,0.75) {میلی‌متر؛ $1:10$؛ فرجه اول؛ رواداری عمومی $\pm1$};
+    \node[font=\footnotesize] at (2.8,0.25) {شماره: \texttt{PLP-MEC-DWG-0001} بازنگری \texttt{A}};
   \end{scope}
 \end{tikzpicture}}
 \end{document}

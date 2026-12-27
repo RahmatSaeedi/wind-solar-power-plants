@@ -1,0 +1,18 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xmin=0, xmax=2, ymin=49.6, ymax=50.15, xtick={0,0.5,...,2}, ytick={49.6,49.7,...,50.1},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill},
+      xlabel={توان هر مبدل، $\text{MW}$}, ylabel={بسامد جزیره، $\text{Hz}$}]
+    \addplot[sWind, domain=0:2, samples=2] {50.1-0.2*x}; \addlegendentry{مبدل ۱، تنظیم بالاتر}
+    \addplot[sBESS, domain=0:2, samples=2] {50-0.2*x}; \addlegendentry{مبدل‌های ۲ تا ۴}
+    \draw[sLimit] (axis cs:0,49.825) -- (axis cs:2,49.825);
+    \fill[cWind] (axis cs:1.375,49.825) circle[radius=2pt]; \fill[cBESS] (axis cs:0.875,49.825) circle[radius=2pt];
+    \draw[sLimit, densely dotted] (axis cs:1.375,49.6) -- (axis cs:1.375,49.825);
+    \draw[sLimit, densely dotted] (axis cs:0.875,49.6) -- (axis cs:0.875,49.825);
+    \node[note, anchor=south west] at (axis cs:1.4,49.83) {$1.375$};
+    \node[note, anchor=north east] at (axis cs:0.86,49.82) {$0.875$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

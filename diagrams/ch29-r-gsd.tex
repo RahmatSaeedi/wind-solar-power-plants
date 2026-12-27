@@ -1,0 +1,19 @@
+% Chapter 29 (rewrite 2026-12). Numbers: companion/ch29/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cGridline] (0,0) rectangle (9,-0.25);
+  \draw[cInk, line width=1.2pt] (0,0) -- (9,0);
+  \draw[cInkB, line width=0.8pt] (1.2,0) -- (4.5,3.6) -- (7.8,0);
+  \draw[cInkB, line width=0.8pt] (4.5,3.6) -- (3.86,4.3) (4.5,3.6) -- (5.14,4.3);
+  \draw[cWind, line width=2.4pt] (3.86,4.3) -- (5.14,4.3);
+  \fill[cLoss] (4.5,3.6) circle[radius=2pt];
+  \draw[cLoss, line width=1pt] (4.5,3.6) -- (4.2,0) (4.5,3.6) -- (4.8,0) ;
+  \draw[cLoss, line width=3pt] (4.2,0) -- (4.8,0);
+  \node[note, text=cInk, anchor=south] at (4.5,4.4) {حس‌گر دوربین};
+  \draw[dimline] (8.4,0) -- node[note, right, text=cInk] {$H$} (8.4,3.6);
+  \draw[dimline] (5.7,3.6) -- node[note, right, text=cInk] {$f$} (5.7,4.3);
+  \node[note, text=cInk, anchor=north] at (4.5,-0.3) {یک پیکسل روی زمین: $\text{GSD}$};
+  \node[note, text=cInk, anchor=east] at (4.2,3.6) {عدسی};
+\end{tikzpicture}}
+\end{document}

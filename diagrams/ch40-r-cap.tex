@@ -1,0 +1,18 @@
+% Chapter 40 (rewrite 2026-12) - two processes against one limit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=125mm, height=68mm, ymin=0, ymax=0.36, xmin=8, xmax=23.4, ytick=\empty, ymajorgrids=false,
+    xlabel={مقاومت اتصال، $\mu\Omega$}, ylabel={چگالی احتمال}]
+  \addplot[draw=none, fill=cLoss!45, domain=20:23, samples=60] {exp(-((x-15.85)/2.00)^2/2)/2.00/2.5066} \closedcycle;
+  \addplot[sWind, domain=8.2:17.5, samples=120] {exp(-((x-12.44)/1.31)^2/2)/1.31/2.5066};
+  \addplot[sPV, domain=9:23, samples=120] {exp(-((x-15.85)/2.00)^2/2)/2.00/2.5066};
+  \draw[sInk] (axis cs:20,0) -- (axis cs:20,0.31);
+  \node[note, anchor=south, text=cInk] at (axis cs:20,0.31) {حد $20$};
+  \node[note, anchor=south, text=cInk] at (axis cs:12.44,0.308) {هفت اسکید، $5.8$ انحراف معیار تا حد};
+  \node[note, anchor=south, text=cInk] at (axis cs:17.8,0.2) {سه اسکید مشکوک\\$2.1$ انحراف معیار};
+  \node[note, anchor=west, text=cInk] at (axis cs:20.7,0.055) {$1.9\,\%$};
+  \draw[flowinfo] (axis cs:20.95,0.042) -- (axis cs:20.4,0.012);
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 2 (rewrite): 230 V rms sine (50 Hz) and the constant voltage with the same heating.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[plantp, width=108mm, height=64mm, xlabel={زمان (ms)}, ylabel={ولتاژ (V)},
+      xmin=0, xmax=40, ymin=-400, ymax=430, xtick={0,10,20,30,40}, ytick={-325,0,230,325}, clip=false]
+    \addplot[sWind, domain=0:40, samples=161] {325*sin(18*x)};
+    \addplot[sLimit, domain=0:40, samples=2] {230};
+    \node[note, text=cInk, anchor=south] at (axis cs:15,232) {ثابت $230\,\text{V}$: همان گرما};
+    \node[note, text=cWind, anchor=south] at (axis cs:5,330) {بیشینه $325\,\text{V}$};
+    \draw[cInk, line width=0.5pt] (axis cs:0,0) -- (axis cs:40,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=128mm, height=66mm, ybar stacked, bar width=11mm, xmin=0.4, xmax=4.6, ymin=0, ymax=12.5, xtick={1,2,3,4}, xticklabel style={text width=27mm, align=center, text=cInk}, xticklabels={{بی‌بار هر ماه\\بار: هر سال},{بی‌بار هر هفته\\بار: هر سال},{بی‌بار هر ماه\\بار: هر سه ماه},{بی‌بار هر ماه\\بار: هر چهار هفته}}, ylabel={احتمال خرابی هنگام نیاز (\%)}]
+    \addplot[draw=cBESS, fill=cBESS!45] table[col sep=comma, x=x, y=seen] {data/ch52-r-hidden.csv};
+    \addplot[draw=cLoss, fill=cLoss!40, postaction={pattern=north east lines, pattern color=cLoss}] table[col sep=comma, x=x, y=unseen] {data/ch52-r-hidden.csv};
+    \addplot[sLimit, sharp plot, stack plots=false] coordinates {(0.4,2) (4.6,2)};
+    \node[note, text=cInk] at (axis cs:1,9.6) {$9.0$}; \node[note, text=cInk] at (axis cs:2,8.5) {$7.8$}; \node[note, text=cInk] at (axis cs:3,4.0) {$3.3$}; \node[note, text=cInk] at (axis cs:4,2.8) {$2.0$};
+    \node[note, text=cInk] at (axis cs:3.5,2.0) [anchor=south, yshift=0.6mm] {هدف};
+  \end{axis}
+  \fill[cBESS!45, draw=cBESS] (4.6,4.75) rectangle (4.95,5.0); \node[note, text=cInk, anchor=west] at (5.05,4.87) {خرابی‌هایی که آزمون بی‌بار نشان می‌دهد};
+  \fill[cLoss!40, draw=cLoss, postaction={pattern=north east lines, pattern color=cLoss}] (4.6,4.2) rectangle (4.95,4.45); \node[note, text=cInk, anchor=west] at (5.05,4.32) {خرابی‌هایی که فقط آزمون با بار نشان می‌دهد};
+\end{tikzpicture}}
+\end{document}

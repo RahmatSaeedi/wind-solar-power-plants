@@ -1,0 +1,55 @@
+hour 18: 19.79, 17.23, 15.15
+hour 19: 35.81, 30.97, 27.86
+hour 20: 52.76, 46.2, 41.97
+hour 21: 45.59, 39.83, 36.07
+hour 22: 45.56, 39.87, 36.11
+hour 23: 45.58, 40.65, 36.83
+hour 00: 58.13, 52.39, 47.71
+hour 01: 58.8, 52.81, 48.11
+hour 02: 58.13, 52.14, no data
+hour 03: 58.12, 53.28, 48.54
+hour 04: 56.33, 51.88, 47.24
+hour 05: 59.61, 53.46, 48.71
+sums expected, meter, station, shown 11 h, shown 12 h: 594.213, 530.691, 531.935, 434.305, 481.786
+apparent and real shortage: 159.908, 63.5221
+parts of the apparent shortage: scale 11 h, hour, line: 45.3587, 52.2717, 1.2442
+scale 12 h: 50.1489
+line through hours 18 and 05: slope, zero: 0.0769231, -10
+current, right number, wrong number at 05: 11.8284, 53.6056, 48.7128
+hour 02: line between neighbours, counter: 53.0428, 52.1358
+completeness: 0.916667
+clock 95 s: 0.95623
+month: hours, error, meter, share, ratio right, ratio wrong: 271, 844.069, 21847.2, 0.038635, 0.957893, 0.920885
+neighbours, T07, T12: 49.7354, 48.7259, 0
+T12, allowance, T12 beyond it, T07, model, rest, rest share: 49.7354, 11.4564, 38.279, 1.00947, 6.94598, 17.2877, 0.0290933
+money: real loss, T12, wrong number: 4.44655, 3.48148, 0
+night scatter of the model, sd: 0.0465948
+uncertainty at 100 MW, lag, together: 0.447214, 0.36, 0.807214
+alarm sees the wrong scale above, MW: 3
+share of the year below that: 0.127854
+cap 60: station, connection point, over: 65.8333, 65.6227, 5.62265
+morning 06: available, on the screen's number, on the larger: 54.8798, 54.8798, 54.8798
+morning 07: available, on the screen's number, on the larger: 56.8889, 56.8889, 56.8889
+morning 08: available, on the screen's number, on the larger: 71.9151, 65.8333, 60
+morning 09: available, on the screen's number, on the larger: 89.3112, 65.8333, 60
+morning 10: available, on the screen's number, on the larger: 95.3582, 65.8333, 60
+morning 11: available, on the screen's number, on the larger: 83.3425, 65.8333, 60
+morning 12: available, on the screen's number, on the larger: 83.9969, 65.8333, 60
+morning 13: available, on the screen's number, on the larger: 67.9683, 65.8333, 60
+morning 14: available, on the screen's number, on the larger: 70.8739, 65.8333, 60
+morning 15: available, on the screen's number, on the larger: 58.923, 58.923, 58.923
+morning 16: available, on the screen's number, on the larger: 51.4504, 51.4504, 51.4504
+morning 17: available, on the screen's number, on the larger: 51.6689, 51.6689, 51.6689
+hours over the cap, MWh over: 7, 39.3586
+larger reading 5 % too high: export, MWh lost in an hour, u: 57.1429, 2.85714, 200
+one phase lost: power for 60 shown; with the wrong scale too: 90, 98.75
+losses units to station at 55 to 65 MW: least, mean, most: 1.01966, 1.3783, 1.53058
+largest over the year, least: 2.04221, 0.610261
+largest of three with one phase lost: at most: 60.6
+local limits: 50
+set: BCDEFG, 31
+set: ABCDEFG, 37
+set: BCEFGI, 38
+next cheapest without B: none
+answer with the third number: 34
+rival CDEFG: 22

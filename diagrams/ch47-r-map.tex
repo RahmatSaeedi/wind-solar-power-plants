@@ -1,0 +1,17 @@
+% Chapter 47 (rewrite 2026-12) - groups of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=46mm, minimum height=13mm, text width=44mm}]
+  \node[c, blkLoad] (a) at (11.6,0) {\textbf{الف. اندازه کار}\\مقادیر، وزن، مسیر بار};
+  \node[c, blkWind] (b) at (5.8,0) {\textbf{ب. ورق و جوش}\\گواهی، ذوب، ترک، بازرسی};
+  \node[c, blkWind] (d) at (0,0) {\textbf{پ. خطای شکل}\\پله، فلنج، قفسه مهار};
+  \node[c, blk] (e) at (11.6,-2.3) {\textbf{ت. میلگرد و بتن}\\جدول خم، بارنامه، مکعب};
+  \node[c, blkPV] (f) at (5.8,-2.3) {\textbf{ث. میدان خورشیدی}\\پوشش روی، ردیاب، شمع};
+  \node[c, blkWarn] (g) at (0,-2.3) {\textbf{ج. ترخیص}\\آخرین فرصت، پرونده، امضا};
+  \node[c, blkLoad] (h) at (5.8,-4.6) {\textbf{پروژه}\\برگه \babelsublr{TW-001}};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.5) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g);
+  \draw[flow] (g.south) |- (h.west);
+\end{tikzpicture}}
+\end{document}

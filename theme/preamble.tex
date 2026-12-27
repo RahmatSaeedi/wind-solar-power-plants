@@ -65,7 +65,7 @@
 % and no arrows (U+2190, U+2192), so "[4 Ω]{.ltr}" printed as "4 " with the ohm sign
 % silently missing. Characters the body font lacks are taken from Latin Modern
 % Roman, then Latin Modern Math (both in TeX Live: packages lm and lm-math).
-\directlua{luaotfload.add_fallback("bodyfallback", {"[lmroman10-regular.otf]:mode=node;", "[latinmodern-math.otf]:mode=node;"})}
+\directlua{luaotfload.add_fallback("bodyfallback", {"[lmroman10-regular.otf]:mode=node;", "[latinmodern-math.otf]:mode=node;", "[LinLibertine_R.otf]:mode=node;"})}
 \babelfont{rm}[Renderer=Node, RawFeature={invisible=8204;fallback=bodyfallback}, Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold]{Vazirmatn}
 \babelfont{sf}[Renderer=Node, RawFeature={invisible=8204;fallback=bodyfallback}, Path=fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-Bold]{Vazirmatn}
 
@@ -80,7 +80,7 @@
 \makeatletter
 \def\zerowidthnonjoiner{%
   \texorpdfstring{%
-    \TextOrMath{\nobreak\discretionary{-}{}{\char"200C\kern.03em}%
+    \TextOrMath{\nobreak\discretionary penalty 5000 {}{}{\char"200C\kern.03em}%
       \ifvmode\else\nobreak\hskip\z@skip\fi}{}%
   }{}%
 }
@@ -128,6 +128,10 @@
 % only (TeX uses it as a last resort) removes the overfull lines that
 % tools/check_overflow.py reports, without changing well-set paragraphs.
 \setlength{\emergencystretch}{3em}
+% \needspace, written before short tables by theme/table-space.lua
+\usepackage{needspace}
+% a short inline formula broken over two right-to-left lines is hard to read
+\AtBeginDocument{\relpenalty=10000 \binoppenalty=10000 }
 
 % --- Table of contents: number column width (RTL) ----------------------------
 % In the RTL ToC, multi-part section numbers (e.g. "78.10") are wider than the
@@ -150,6 +154,12 @@
 % `Shaded` box), which both fixes reading order and left-aligns the block,
 % without disturbing the framed/verbatim internals. Inline `code` is wrapped
 % in \babelsublr there as well.
+
+% --- The reference list (all entries are English) reads left-to-right; ------
+% otherwise the closing full stop of each entry prints on the wrong side.
+\usepackage{etoolbox}
+% No hanging indent: in a right-to-left page it would hang outside the margin.
+\AtBeginEnvironment{CSLReferences}{\selectlanguage{english}\setlength{\cslhangindent}{0pt}}
 
 % --- Page numbers are always set left-to-right. -----------------------------
 % When a page breaks INSIDE a code block, the output routine runs while the

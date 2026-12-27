@@ -4,8 +4,8 @@
 \begin{document}
 \babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
   \begin{axis}[plantp, width=122mm, height=64mm,
-      xlabel={ساعتِ روز}, ylabel={توانِ میانگین (MW)},
-      xmin=0, xmax=24, ymin=0, ymax=32, xtick={0,3,...,24}, ytick={0,5,...,30}]
+      xlabel={ساعت روز}, ylabel={توان میانگین (MW)},
+      xmin=0, xmax=24, ymin=0, ymax=38, xtick={0,3,...,24}, ytick={0,5,...,30}]
     \addplot[sPV, const plot mark left] table[x=hour, y=pv, col sep=comma] {data/ch03-m-diurnal.csv};
     \addlegendentry{خورشیدی}
     \addplot[sWind, const plot mark left] table[x=hour, y=wind, col sep=comma] {data/ch03-m-diurnal.csv};

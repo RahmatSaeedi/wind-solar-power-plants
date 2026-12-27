@@ -1,0 +1,17 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=36mm, text width=34mm] (a) at (12.6,0) {\textbf{الف. پول و زمان}\\ارزش فعلی، قسط، بازده، تورم};
+  \node[blkWind, minimum width=36mm, text width=34mm] (b) at (8.4,0) {\textbf{ب. نیروگاه P}\\هزینه‌ها، درآمد، هزینه ترازشده};
+  \node[blkLoad, minimum width=36mm, text width=34mm] (c) at (4.2,0) {\textbf{پ. وام}\\پاسخ $170$ و $121$؛ نسبت پوشش};
+  \node[blkBESS, minimum width=36mm, text width=34mm] (d) at (0,0) {\textbf{ت. مدل کامل}\\پاسخ $5$؛ وارسی، شش طرح، باتری};
+  \node[blk, minimum width=36mm, text width=34mm] (e) at (12.6,-2.7) {\textbf{ث. قرارداد ساخت}\\خسارت، بیمه، تعدیل};
+  \node[blk, minimum width=36mm, text width=34mm] (f) at (8.4,-2.7) {\textbf{ج. قرارداد فروش}\\پرداخت خریدار، کاهش تولید};
+  \node[blkWarn, minimum width=36mm, text width=34mm] (g) at (4.2,-2.7) {\textbf{چ. آزمون مدل}\\حساسیت، تنش، سندهای بانک};
+  \node[blkWind, minimum width=36mm, text width=34mm] (h) at (0,-2.7) {\textbf{پروژه}\\یک صفحه برای بانک};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d);
+  \draw[flow] (d.south) -- ++(0,-0.45) -| (e.north);
+  \draw[flow] (e) -- (f); \draw[flow] (f) -- (g); \draw[flow] (g) -- (h);
+\end{tikzpicture}}
+\end{document}

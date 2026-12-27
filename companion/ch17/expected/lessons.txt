@@ -1,0 +1,74 @@
+metrics: energy=245178, mean=27.9884, peak=51.8316, low=16.3862, lf=0.539987, day=190, hour=17, month=7, dow=0, use_h=4730.29, lowday=217, lowhour=2
+quarter: peak=53.3298, at_day=190, at=17.5, ratio=2.89037, hour_of_it=51.8316, quarters=50.5 50.6 53.3 52.9
+duration: h10=48.9207, h100=45.656, h1000=38.5839, h4380=26.9656, above40=763, above45=142
+week: work=29.1165, weekend=25.1573, peak_weekend=43.0077, jul17_work=45.8487, jul17_weekend=38.4399, more=0 1 2 3 4 5 8 9 10 11 12 13 14 15
+night in July: load=18.6306, plant=23.0524
+daily: jul_max=43.6977, jul_at=17, jan_max=33.4554, jan_at=8, gjul12=61.6641, gjul20=21.0569
+months: gwh=20.4 17.9 18.7 20.1 21.8 22.7 24.0 23.4 20.5 17.9 17.9 19.8, peak=38.9 38.8 34.4 41.9 45.1 48.0 51.8 47.9 43.5 34.2 34.2 37.3
+parts: town=35.0312, pump=8.70601, industry=13.1813, total=56.9186, cf=0.910628, df=1.09814, town_at_peak=31.633, pump_at_peak=8.07946, industry_at_peak=12.1192, town_hour=20, pump_hour=6, industry_hour=15, town_gwh=167.563, pump_gwh=17.5253, industry_gwh=60.0902
+mva: s=56.3387, q=22.0802, two=44.7133, one=89.4266, s98=52.8894, q98=10.5249
+growth 0.02: peak10=63.1825, years_mw=9.85395, years_mva=5.64331, years_pf98=8.83374, double=35.0028
+growth 0.035: peak10=73.1136, years_mw=5.67227, years_mva=3.24848, years_pf98=5.085, double=20.1488
+growth 0.05: peak10=84.4283, years_mw=3.99945, years_mva=2.29047, years_pf98=3.58538, double=14.2067
+growth limit: rate=1.12379
+capacitor: mvar=11.5553
+plant after ten years: low_h=19.9747, low_q=18.4131, cap=108.413, up=78.9888, up_gwh=90.0055
+qc clean: length=8760, gaps=0, spikes=0, stuck_runs=0, energy_vs_median=1.03794
+qc faulty: length=8761, gaps=6, spikes=127, stuck_runs=1, energy_vs_median=1.10161
+qc meaning: total_clean=245.178, total_bad=260.851, week=5.23109, week_extra=15.6933, spike_extra=222.854, gap=146.648
+model: base=22.5524, cool=1.35193, heat=0.355385, work=7.95844, rmse=2.74747, bias=0.681044, rel=10.572
+model without pumps: cool=0.891425
+hot year, model: peak=52.929, peak_hot=54.9569, gwh=247.173, gwh_hot=250.929
+hot year, generator: peak=51.8316, peak_hot=53.195, gwh=245.178, gwh_hot=246.538
+without noise: peaks=53.9125, peak=51.3219, cf=0.951948
+own rows: protection,_control,_telecom=394.2, SCADA_servers_and_network=175.2, substation_lighting_and_security=65.7, turbine_auxiliaries=2014.8, cleaning_robots_charging=175.2, water_pumping_and_treatment=146, buildings_cooling_and_heating=255.5, workshop_and_stores=114.975, staff_housing=146
+own total: without=3487.58, battery=420, with_battery=3907.58, peak=445, peak_battery=765, night=395
+own compare: model=2343.47, turbines_model=2018.4, rest_model=325.074, turbines=2014.8, rest=1472.78, gap=1144.1, gap_pct=0.387647
+own import: covered=3318.82, imported=168.757, hours=458, peak=385
+model import: mwh=150.749, hours=457
+aux transformer: kw=215, kva=298.611
+aux transformer: kw=535, kva=743.056
+critical: none=80, mild=87, week=195, cold=303
+critical 87 kW: h90=342.069, h50=171.034, h20=42.7586, soc24=15.6129
+critical 195 kW: h90=152.615, h50=76.3077, h20=19.0769, soc24=22.5806
+critical 300 kW: h90=99.2, h50=49.6, h20=12.4, soc24=29.3548
+worst 24 h: battery=3.438, station=1.92, total=5.358, hour_times_24=7.2, floor=7.69677
+net: up_h=4652, up=116.208, local=179.084, gen=295.292, down=66.0948, load=245.178, largest=82.7635, at_load=17.2365, at_gen=100, lowest=-43.2845, share_plant=60.6464, share_load=73.0422, balance=50.1131
+not covered: longest=63, calm=1384, at_peak=56.1155, top100=35.4345, top100_min=7.01784
+quarter-hour minimum: low=15.1052, hour_low=16.3862, day=249, up=83.6109, bound90=105.105, bound90_h=106.386
+upstream 50: hours=365.25, gwh=4.50801, static=65.1052, static_h=772, static_gwh=13.2749, saved=8.7669, value=613683
+upstream 60: hours=210.75, gwh=1.64296, static=75.1052, static_h=514, static_gwh=7.0076, saved=5.36464, value=375525
+upstream 90: hours=0, gwh=0, static=105.105, static_h=0, static_gwh=0, saved=0, value=0
+moving cap from hourly means: quarters_over_60=444
+dynamic days: first=341
+line: R=0.8472, X=2.824, s95=105.263, i95=460.407, load95=75.188, x_pu=0.0162075, i132=437.387, i33=1749.55
+voltage S_sc 1000 Q 0.0: line=0.469445, bus=0.338994, plant=0.80844, line_formula=0.486226
+voltage S_sc 1000 Q 32.9: line=0.965687, bus=3.52739, plant=4.49308, line_formula=1.01894
+voltage S_sc 1000 Q -32.9: line=-0.065469, bus=-3.11119, plant=-3.17665, line_formula=-0.0464898
+fault level 1000: scr=10, scr110=9.09091, plant_end=857.225, scr_plant=8.57225, dv_formula=3.28684
+voltage S_sc 900 Q 0.0: line=0.469547, bus=0.315695, plant=0.785242, line_formula=0.486226
+voltage S_sc 900 Q 32.9: line=0.962741, bus=3.8565, plant=4.81924, line_formula=1.01894
+voltage S_sc 900 Q -32.9: line=-0.0659249, bus=-3.54759, plant=-3.61352, line_formula=-0.0464898
+fault level 900: scr=9, scr110=8.18182, plant_end=782.701, scr_plant=7.82701, dv_formula=3.65205
+voltage S_sc 1500 Q 0.0: line=0.469462, bus=0.335129, plant=0.804591, line_formula=0.486226
+voltage S_sc 1500 Q 32.9: line=0.975287, bus=2.46847, plant=3.44375, line_formula=1.01894
+voltage S_sc 1500 Q -32.9: line=-0.0642553, bus=-1.91943, plant=-1.98369, line_formula=-0.0464898
+fault level 1500: scr=15, scr110=13.6364, plant_end=1199.9, scr_plant=11.999, dv_formula=2.19123
+hosting: upstream=107.2, bound=106.386, thermal=133, thermal1=140, voltage=226.232, voltage95_at_1.0=98.141, voltage95_at_1.1=107.955, voltage95_at_2.0=196.282
+line loss: full=0.486226, full95=0.538754, half=0.121556, year=753.87, pct=0.255297, value=52770.9, mean=0.0860582, at_mean=0.05525, year95=835.313, mean_p=33.7091
+matrix: assets=11, P=31, S=11, ?=7, U=17
+cost: own=12.68, shallow=14.48, share=8.75, deep=23.23, own_mw=115.273, shallow_mw=131.636, deep_mw=211.182
+first proof: design=2, procurement=4, construction=1, commissioning=1, operation=4
+register status: assumed=5, open=7
+register priority: must=9, should=2, could=1
+register kind: limit=3, performance=3, function=4, interface=1, quality=1
+register method: test=5, analysis=4, demonstration=1, inspection=2
+register final: commissioning=8, operation=4
+REQ-002: model_error=2.92935, healthy_fails_at_97=15.289, healthy_fails_at_96=8.60495, healthy_fails_at_95=4.39238
+years below the P50: without_ageing=10, with_ageing=12.5601
+cap 100 today: hours=79, mwh=226.888, mean_cut=2.87199
+limit 85: hours=327, total=3176.08, extra=2949.19, value=206443, share=0.999251
+limit 90: hours=226, total=1794.81, extra=1567.93, value=109755, share=0.531248
+factory: gwh=167.011, peak=25.6936, lf=0.742021, covered=127.214, share=76.1713, imports=39.7965, surplus=168.077, full_h=5702, ratio=1.7681, import_peak=24.5017
+GR-001 fixed: cap=75.1052, hours=514, gwh=7.0076, value=490532, line=696.324, at_bay=287.436
+GR-001 moving: cap=75.1052, hours=210.75, gwh=1.64296, value=115007, line=739.3, at_bay=292.758

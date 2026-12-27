@@ -1,0 +1,25 @@
+small PV: 31,080 MWh, u 5.0 %, U 3,108, P90 29,088, CF 0.222
+mast: v50 7.46, v100 8.28 m/s, 312 W/m2, u(v) 3.25 %, u(P) 9.8 % = 30 W/m2
+loss test: u 4.4 kW, U 8.8, chance above 290 = 0.75
+80 MW page: 287,479 MWh, CF 0.410, U 20.2, P90 274.5 GWh; page CF 0.301, page P90 302.7
+E06 toe: 24.9 thousand t; fuel at 40 % 62.3
+E07 100.0 m, 15.4 m/s, 101 kPa
+E08 CF 0.3309 and 0.3300
+E09 cell 1004.8 Wh, cells 39,809
+E10 45.5 MWh
+E11 1620 N m
+E12 728 against 512: 1.42
+E13 worst 1.7, rss 0.78 mm
+E14 4.24 m/s
+E16 worst 0.6 %, rss 0.346 %, 1.00 GWh
+E17 4.87 V = 0.52%
+E18 mean 7.07, s 0.040, u 0.018
+E19 parts [0.75, 1.15, 0.29] u 1.41 %, U 2.8 %
+E20 u 6.3, U 12.6, P90 117.9
+E21 u 10.1 -> A 7.3, B 9.6; P90 up A 3.6, B 0.7 GWh
+E22 chance below 98.5 at 98.6: 0.24
+E23 u 4.4 W each, difference 6.2 W, ratio 0.6
+E24 rho 0.996, ratio 0.813
+E27 12.7 s
+E28 [3.61, 2.21, 2.02, 2.0]
+self tests: 343 A 5.64 A; 7.10 mV 824 and 789 W/m2; P90 262; 94,000 MWh 0.179 0.268; 33 kV peak 46.7; torque

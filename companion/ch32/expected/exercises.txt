@@ -1,0 +1,56 @@
+exercises of chapter 32: numbers of the answers
+ self-tests
+  barriers: 5.0e-05 a year, once in 20,000 years
+  zero events in 100,000 h: 6.0
+  classes for 38: 4
+  body: 120 mA
+  fall 1.5 + 1.2: 5.5 m
+  purge half: 8.3 min
+  heat hours avoided, 05-13 for 11-19: 83%
+  thunder 12 s: 4.1 km
+  stop 40 km/h, 2.5 s: 41.8 m
+  noise 2 h of 95: 89 dB(A)
+  climb 90 kg 60 m: 53 kJ
+  detector 1 MW vs 100 kW: 100 s
+  flame length at half fuel: x0.73
+  spurious: 1.8 a year
+  water 240 m3 at 2,000: 120 min
+  runoff: 90 m3
+  PFD: 0.005
+  door 10 people: 7.7 s, RSET 149 s
+  sample of 30: 90.5%
+  camp at 60 % local: 22.7 m3/day
+  buses, city at 70 km: 0.13 accidents
+  night team at 2 min: 42 min
+  tower at 11 km: 32.4 min
+  check-in 45 min: mean 57.5, worst 80
+  AED 200 m: 7 min
+  faults left after 5: 27
+ exercises
+  9  rate 4 in 250,000 h: 3.2
+     zero in 250,000 h: 2.4
+  10 mean 1.2, none: 30%
+  11 barriers 3: 1.6e-04, 1 out 1.6e-03
+  12 body 48 V wet: 60 mA
+  13 fall 2.0 m: 6.55 m
+  14 purge 30 m3 at 300 to 1 %: 28 min
+  15 stop 50: 43 m, 50 and wet .3 54 m
+  16 noise 98 x1, 90 x2, 80 x4: 90.4
+     1/2 h at 98: 88.4
+  17 growth medium .0117 to 100 kW: 92 s
+  18 pool 90: 161 MW, flux at 25 m 6.2, r12.5 17.6
+  19 water 100 m3 at 2,000: 50 min; refill 180 at 39: 77 h
+  20 runoff 120 x .7 + 1,800 x .025: 129 m3
+  21 PFD .02 six months: 0.005; two 3.3e-05
+  22 RSET 20 people, drill: 126 s
+  23 sample 60 clean: 95.1%
+  24 T07 at 40 km/h: 14 min, down 54 min
+  25 radio 1.5 and 50: 29.6 km
+  26 store 0.5 x 40: 20, benefit 16, net 10
+  27 theft hidden, 14 days: 7; two a year 14
+  28 noise 110 at 500 m: 47.0
+  29 actions 9 of 12, 7 with proof: 75%, 58%
+  33 RSET 8 people: 147 s, with drill 117 s
+  tower 18 at 20 km/h: line 21.5 min, road 36.2 min; needed on the road 25.1
+    km/h
+  hub at T02: 63 min

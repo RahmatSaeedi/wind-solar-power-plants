@@ -1,15 +1,11 @@
 name: deploy-book
 
-# Publishes the committed, locally built book (_book/) to GitHub Pages.
+# Publishes the committed website _site/ to GitHub Pages: a landing page and two
+# books, learn/ (the textbook) and reference/ (the first edition).
 #
-# This book does not render on CI: the whole-book render takes about 7 hours
-# (5,600+ PDF pages), longer than a GitHub-hosted job may run. The editions are
-# built and checked locally with `python tools/build_all.py` (HTML, PDF, EPUB,
-# Kindle EPUB, epubcheck, Kindle audit; see docs/BUILD.md), then _book/ is
-# committed. This workflow only uploads that folder as the Pages site, so the
-# website at https://rahmatsaeedi.github.io/wind-solar-power-plants/ always
-# matches the committed build. The PDF and EPUB files in _book/ are served at
-# the site's root as well.
+# Nothing is rendered here: a whole book takes hours, longer than a GitHub-hosted
+# job may run. Locally: `python tools/build_all.py`, `python tools/build_site.py`,
+# then commit _site/. The PDF and EPUB files lie in each book's folder.
 #
 # One-time setting in the repository: Settings -> Pages -> Source: GitHub Actions.
 
@@ -17,7 +13,7 @@ on:
   push:
     branches: [main]
     paths:
-      - '_book/**'
+      - '_site/**'
       - '.github/workflows/build.yml'
   workflow_dispatch:
 
@@ -53,14 +49,14 @@ jobs:
 
       - name: Check the committed build is there
         run: |
-          test -f _book/index.html || { echo "::error:: _book/index.html missing: build locally and commit _book/"; exit 1; }
-          echo "site files: $(find _book -type f | wc -l), size: $(du -sh _book | cut -f1)"
-          ls -la _book/*.pdf _book/*.epub
+          test -f _site/index.html || { echo "::error:: _site/index.html missing: build locally and commit _site/"; exit 1; }
+          echo "site files: $(find _site -type f | wc -l), size: $(du -sh _site | cut -f1)"
+          ls -la _site/*/*.pdf _site/*/*.epub
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: _book
+          path: _site
 
   deploy:
     needs: build

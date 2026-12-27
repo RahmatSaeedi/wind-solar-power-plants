@@ -1,0 +1,24 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \xs/\h/\t/\s/\v in {0/2.67/در تاریکی/{$0.89\ \mathrm{V}$}/{ولت‌سنج: $0$}, 8.2/0.6/در نور/{$0.20\ \mathrm{V}$}/{ولتاژ سلول: $0.69\ \mathrm{V}$}}{
+    \begin{scope}[xshift=\xs cm]
+      \fill[cPV!14] (0,-0.5) rectangle (2.6,3.4);
+      \fill[cWind!14] (3.8,-0.5) rectangle (6.4,3.4);
+      \fill[cFill] (2.6,-0.5) rectangle (3.8,3.4);
+      \draw[sInk, line width=1.5pt] (0,0) -- (2.6,0) .. controls (3.2,0) and (3.2,\h) .. (3.8,\h) -- (6.4,\h);
+      \draw[cInkB, line width=0.4pt, densely dotted] (3.8,0) -- (5.6,0);
+      \draw[dimline] (5.2,0) -- (5.2,\h);
+      \node[text=cInk, anchor=north] at (5.2,-0.02) {\s};
+      \node[note, text=cInk] at (1.3,-0.85) {سمت \babelsublr{p}};
+      \node[note, text=cInk] at (5.1,-0.85) {سمت \babelsublr{n}};
+      \node[note, text=cInk] at (3.2,-0.85) {پیوند};
+      \node[text=cInk, font=\small\bfseries] at (3.2,4.25) {\t};
+      \node[note, text=cInk] at (3.2,3.75) {\v};
+    \end{scope}}
+  \draw[cInkB, line width=0.4pt, densely dotted] (10.8,2.67) -- (14.6,2.67);
+  \draw[dimline, draw=cLoss] (13.4,0.6) -- (13.4,2.67);
+  \node[note, text=cInk, anchor=east, align=right] at (13.25,1.65) {کوتاه شده:\\$0.69\ \mathrm{V}$};
+\end{tikzpicture}}
+\end{document}

@@ -33,8 +33,11 @@ def chapter_files(ch: dict) -> list[str]:
 
 def appendix_files(outline: dict | None = None) -> list[str]:
     outline = outline or load_outline()
-    return [os.path.join(ROOT, "appendices", f"{a['id']}-{a['slug']}.qmd")
-            for a in outline.get("appendices") or []]
+    out = []
+    for a in outline.get("appendices") or []:
+        out.append(os.path.join(ROOT, "appendices", f"{a['id']}-{a['slug']}.qmd"))
+        out += sorted(glob.glob(os.path.join(ROOT, "appendices", a["id"], "_*.qmd")))
+    return out
 
 
 def all_source_files(outline: dict | None = None) -> list[str]:
@@ -118,3 +121,13 @@ def inline_math_spans(line: str) -> list[tuple[int, int]]:
 
 def rel(path: str) -> str:
     return os.path.relpath(path, ROOT).replace("\\", "/")
+
+
+def utf8_console() -> None:
+    """The Windows console cannot print Persian unless told to."""
+    import sys
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, OSError, ValueError):
+            pass

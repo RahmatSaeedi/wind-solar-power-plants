@@ -1,0 +1,30 @@
+% Chapter 31 (rewrite 2026-12). Numbers: companion/ch31/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=0.082cm, y=0.082cm, yshift=-36mm]
+    \fill[cFill] (38:57) arc[start angle=38, end angle=128, radius=57] -- (128:63) arc[start angle=128, end angle=38, radius=63] -- cycle;
+    \draw[cInk, line width=0.9pt] (38:57) arc[start angle=38, end angle=128, radius=57] (38:63) arc[start angle=38, end angle=128, radius=63];
+    \draw[cInkB, dash pattern=on 6pt off 2pt on 1pt off 2pt] (38:60) arc[start angle=38, end angle=128, radius=60];
+    \draw[cWind, line width=3pt] (-26,54.07)--(48,54.07);
+    \filldraw[cInk] (-26,54.07) circle (0.9) (26,54.07) circle (0.9);
+    \draw[dimline, cLoss] (0,54.8)--(0,60); \node[note, text=cInk, anchor=west] at (1,50.6) {$5.9\,\text{m}$};
+    \draw[dimline, cLoss] (48.4:60)--(48.4:71.6); \node[note, text=cInk, anchor=west] at (52,54) {$12.3\,\text{m}$};
+    \draw[dimline] (-26,47)--(26,47) node[midway, below, note, text=cInk] {\strut دو تکیه‌گاه: $52\,\text{m}$};
+    \draw[dimline] (26,47)--(48,47); \node[note, text=cInk, anchor=north] at (18,41) {آویزان: $22\,\text{m}$};
+    \draw[cInkB, densely dotted] (-26,54)--(-26,46) (26,54)--(26,46) (48,54)--(48,46);
+    \node[note, text=cInk, anchor=south] at (-4,64) {راه $6\,\text{m}$، شعاع خط وسط $60\,\text{m}$};
+  \end{scope}
+  \begin{axis}[plantp, xshift=66mm, yshift=-3mm, width=84mm, height=68mm, xmin=40, xmax=200, ymin=0, ymax=26, xlabel={شعاع قوس، $\text{m}$}, ylabel={فاصله از خط وسط راه، $\text{m}$}]
+    \addplot[sWind] table[col sep=comma, x=r, y=tip] {data/ch31-r-bend.csv};
+    \addplot[sLoss] table[col sep=comma, x=r, y=inside] {data/ch31-r-bend.csv};
+    \addplot[sPV] table[col sep=comma, x=r, y=ends] {data/ch31-r-bend.csv};
+    \addplot[sLimit, domain=40:200, samples=2] {3};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(60,12.3)(60,5.9)(60,12.8)};
+    \node[note, text=cInk, anchor=west] at (axis cs:96,12.3) {آبی: نوک پره، بیرون};
+    \node[note, text=cInk, anchor=west] at (axis cs:96,14.6) {سرخ: وسط پره، درون};
+    \node[note, text=cInk, anchor=west] at (axis cs:96,16.9) {نارنجی: دو سر ثابت، درون};
+    \node[note, text=cInk, anchor=south east] at (axis cs:92,0.2) {لبه راه، $3\,\text{m}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

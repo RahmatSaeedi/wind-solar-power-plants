@@ -1,0 +1,17 @@
+% Chapter 13 (rewrite 2026-12) - monthly means against the mean of the same year.
+% Numbers: companion/ch13/expected/lessons_more.txt
+\input{_preamble}
+\usepgfplotslibrary{fillbetween}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=58mm, xmin=0.7, xmax=12.3, ymin=0.6, ymax=1.5, xtick={1,...,12}, ytick={0.6,0.8,1.0,1.2,1.4},
+      yticklabel style={/pgf/number format/.cd, fixed, precision=1, zerofill}, xlabel={ماه}, ylabel={میانگین ماه تقسیم بر میانگین سال}, legend columns=3]
+    \addplot[draw=none, forget plot, name path=lo] table[x=month, y=lo, col sep=comma] {data/ch13r-season.csv};
+    \addplot[draw=none, forget plot, name path=hi] table[x=month, y=hi, col sep=comma] {data/ch13r-season.csv};
+    \addplot[cInkB!18, area legend] fill between[of=lo and hi];
+    \addplot[sInk, dash pattern=on 6pt off 2.5pt] table[x=month, y=typical, col sep=comma] {data/ch13r-season.csv};
+    \addplot[sWind, mark=*, mark size=1.6pt] table[x=month, y=y2023, col sep=comma] {data/ch13r-season.csv};
+    \legend{نود درصد سال‌ها, ماه معمول, سال $2023$}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

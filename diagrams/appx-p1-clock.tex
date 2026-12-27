@@ -1,0 +1,11 @@
+% Appendix X, Part I test - model minus meter, one clear day, clock one hour off
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ybar, bar width=9pt, width=122mm, height=58mm, xlabel={ساعت روز}, ylabel={مدل منهای کنتور (MW)},
+      xmin=3.5, xmax=20.5, ymin=-12, ymax=12, xtick={4,6,...,20}, ytick={-10,-5,0,5,10}]
+    \addplot[draw=cPV, fill=cPV!45] table[col sep=comma, x=hour, y=diff] {data/appx-p1-clock.csv};
+    \draw[cInkB] (axis cs:3.5,0) -- (axis cs:20.5,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

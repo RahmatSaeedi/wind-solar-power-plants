@@ -1,0 +1,19 @@
+% Chapter 24 (rewrite 2026-12). Numbers: companion/ch24/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cInkB!35] (0,0) circle (1.0); \foreach \r in {0.2,0.4,0.6,0.8} \draw[cInkB!60, line width=0.3pt] (0,0) circle (\r);
+  \draw[fill=black!75, even odd rule] (0,0) circle (1.1) (0,0) circle (1.0);
+  \draw[fill=cPV!15, even odd rule] (0,0) circle (2.0) (0,0) circle (1.1);
+  \draw[fill=black!75, even odd rule] (0,0) circle (2.1) (0,0) circle (2.0);
+  \draw[fill=cLoss!60, even odd rule] (0,0) circle (2.22) (0,0) circle (2.1);
+  \foreach \y/\x/\py/\t in {2.0/0.3/0.5/{هادی آلومینیومی، قطر $23.8\,\text{mm}$}, 1.0/0.95/0.45/{پرده هادی}, 0.0/1.6/0.0/{عایق پلی‌اتیلن، $8\,\text{mm}$}, -1.0/1.9/-0.8/{پرده عایق}, -2.0/1.75/-1.32/{پرده فلزی، سیم مسی}} {
+    \draw[cInkB, line width=0.4pt] (\x,\py) -- (3.1,\y); \node[note, text=cInk, anchor=west] at (3.15,\y) {\t}; }
+  \begin{scope}[shift={(-5.2,0)}]
+    \draw[fill=cInkB!55] (0,0) circle (2.1); \draw[fill=cFill] (0,0) circle (1.9);
+    \foreach \a in {90,210,330} { \begin{scope}[shift={(\a:1.0)}] \draw[fill=cLoss!60] (0,0) circle (0.85); \draw[fill=cPV!15] (0,0) circle (0.79); \fill[cInkB!55] (0,0) circle (0.45); \end{scope} }
+    \draw[dimline] (-2.1,-2.45) -- (2.1,-2.45) node[midway, note, below] {$106\,\text{mm}$ با غلاف};
+  \end{scope}
+  \node[note] at (0,-2.7) {یک رشته: $44\,\text{mm}$};
+\end{tikzpicture}}
+\end{document}

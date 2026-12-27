@@ -1,0 +1,42 @@
+sheet loop as is: wn=0.5774 zeta=0.9021 limit=2.148 share=0.2793 over=6.901
+sheet loop 1.0/0.5: wn=0.4564 zeta=0.9129 limit=3.242 share=0.1851 over=1.83
+    t90=3.1
+sheet loop 1.2/0.6: wn=0.5 zeta=0.9167 limit=2.745 share=0.2186 over=2.755
+    t90=2.4
+sheet loop 0.9/0.45: wn=0.433 zeta=0.9141 limit=3.572 share=0.168 over=1.403
+    t90=3.55
+sheet cloud 35 MW in 100 s, limit 8.0: R=21 p=21.67 e=0.7899
+sheet cloud 35 MW in 100 s, limit 10.0: R=21 p=18.33 e=0.5347
+sheet holdable limit with 20 and 12 MW: r20=9 r12=13.8
+sheet floor: floor=16.94 share=0.4044 recharge=13.95 min20=41.86
+sheet battery Q while 8 and 20 MW: q8=18.33 q20=0
+sheet island 24 h: floor300=11.76
+sheet export room in window: least=32.57
+sheet year controller: held=1460 window=1460 share=100 cost=118 per=10.11
+    alarms=1119
+sheet year plan: held=1460 window=1460 share=100 cost=-2.608e-11
+    per=-2.233e-12 alarms=85
+int1 h12: charge=6.47 curt=9.53
+int2: floor=11.7 left=8 sell=14.08 hours=1.76 recharge=9.452 hours12=0.7876
+int3: wn=0.5 zeta=1 limit=1.901 quarter=0.4752 over=4.017
+p only with losses: y=0.6599
+loop tau 3: wn=0.5774 zeta=0.866
+ki for zeta 1: ki=0.5
+hour: charge=8.627 curt=14.37
+cloud 24 MW in 90 s: p=15 e=0.5
+Q: poc=23.01 unit=2.291
+voltage droop 1.03: v=0.01575 q=-13
+floor 12 MW 45 min: floor=13.7 top=27.65
+step: dis=4.274
+droop: a=15.4 b=-7.15
+inertia: p=2.4
+island 220 kW: e=5.694 floor=9.694 h20=67.44
+sync .15: cycle=6.667 win=0.3704
+dp free: value=1600
+dp floor: value=1300
+quantile: q=0.2727
+evidence: held=98.36
+forecast error covered, triple penalties: net=983.6
+margin 40/45: gain=-1.512
+self tests: floor10=9.392 floor200=9.176 big80=20 q101=8.25 calls=5.935
+    calls_after_floor=29.68

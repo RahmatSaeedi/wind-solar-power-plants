@@ -1,0 +1,14 @@
+% Chapter 15 (rewrite 2026-12). Numbers: companion/ch15/expected/lessons.txt and the first outputs there
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, xlabel={آستانه شست‌وشو (\%)}, ylabel={هزینه سال (هزار واحد)}, xmin=1.5, xmax=12.5, ymin=0, ymax=570,
+      xtick={2,4,...,12}, ytick={0,100,...,500}, legend style={at={(0.5,-0.24)}}]
+    \addplot[sPV] table[col sep=comma, x=trig, y=lost] {data/ch15r-cleaning.csv}; \addlegendentry{ارزش انرژی ازدست‌رفته}
+    \addplot[sBESS] table[col sep=comma, x=trig, y=cost] {data/ch15r-cleaning.csv}; \addlegendentry{شست‌وشو}
+    \addplot[sInk, mark=*, mark size=1.5pt] table[col sep=comma, x=trig, y=sum] {data/ch15r-cleaning.csv}; \addlegendentry{جمع}
+    \node[text=cInk, anchor=south west, font=\footnotesize] at (axis cs:4.1,355) {فرض مدل: $350$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:7.2,255) {کمترین: حدود $315$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

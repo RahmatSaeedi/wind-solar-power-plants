@@ -1,0 +1,19 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=125mm, height=74mm, ymin=0, ymax=5, xmin=0.4, xmax=2.9,
+    xlabel={فاصله انگشتی‌ها، mm}, ylabel={زیان، درصد توان}, xtick={0.5,1,1.5,2,2.5}]
+  \addplot[sPV] table[col sep=comma, x=s, y=shade] {data/ch41-r-grid.csv};
+  \addplot[sLoad] table[col sep=comma, x=s, y=ohm] {data/ch41-r-grid.csv};
+  \addplot[sInk] table[col sep=comma, x=s, y=total] {data/ch41-r-grid.csv};
+  \legend{سایه, مقاومت, جمع}
+  \addplot[only marks, mark=*, mark size=2.2pt, color=cInk, forget plot] coordinates {(1.03,2.18)};
+  \draw[sLimit] (axis cs:1.03,0) -- (axis cs:1.03,2.18);
+  \node[note, text=cInk, anchor=south] at (axis cs:1.2,2.35) {کمترین جمع};
+  \node[note, text=cInk, anchor=west] at (axis cs:2.52,0.6) {سایه};
+  \node[note, text=cInk, anchor=west] at (axis cs:2.12,2.6) {مقاومت};
+  \node[note, text=cInk, anchor=east] at (axis cs:2.05,3.75) {جمع};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=23mm, text width=21mm, minimum height=10mm}, fx/.style={flow, draw=cLoss, densely dashed}}
+  \node[blk, st] (off) at (11,0) {خاموش};
+  \node[blk, st] (stb) at (7.4,0) {آماده‌به‌کار};
+  \node[blkWind, st] (grd) at (3.6,0) {متصل};
+  \node[blkBESS, st] (isl) at (3.6,2.3) {جزیره};
+  \node[blkLoad, st] (lim) at (3.6,-2.8) {محدود};
+  \node[blkWarn, st] (fb) at (-0.8,-1.4) {پشتیبان};
+  \node[blkWarn, st] (trp) at (11,-2.8) {قطع حفاظتی};
+  \draw[flow] ([yshift=2mm]off.west) -- ([yshift=2mm]stb.east); \draw[flow] ([yshift=-2mm]stb.east) -- ([yshift=-2mm]off.west);
+  \draw[flow] (stb) -- (grd);
+  \draw[flow] ([xshift=-3mm]grd.south) -- node[left, note, pos=0.6] {سقف کمتر شد} ([xshift=-3mm]lim.north); \draw[flow] ([xshift=3mm]lim.north) -- ([xshift=3mm]grd.south);
+  \draw[flow] (grd) -- node[left, note, font=\small] {قطع شبکه} (isl); \draw[flow] (isl.east) -| node[pos=0.25, below, note, font=\small] {شبکه برگشت} (stb.north);
+  \draw[flow] ([yshift=2mm]isl.east) -- ++(9.2,0) |- (trp.east);
+  \draw[flow] ([yshift=1mm]grd.west) -| node[pos=0.25, above, note, font=\small] {قطع ارتباط} ([xshift=-3mm]fb.north);
+  \draw[flow] (lim.west) -| ([xshift=-3mm]fb.south);
+  \draw[flow] (lim) -- (trp); \draw[flow] (grd.south east) -- (trp.north west);
+  \draw[flow] (trp) -- node[right, note, font=\small, text width=16mm] {بازنشانی} (off);
+\end{tikzpicture}}
+\end{document}

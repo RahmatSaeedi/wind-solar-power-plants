@@ -1,0 +1,19 @@
+% Chapter 5 (rewrite) - cell addresses in the monthly energy sheet
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=1mm, y=1mm,
+    cell/.style={draw=cInkB!60, minimum height=7mm, inner sep=1pt, anchor=west, text=cInk},
+    hd/.style={cell, fill=cInkB!14}]
+  \foreach \c/\x/\w in {A/8/34, B/42/30, C/72/54} {\node[hd, minimum width=\w mm] at (\x,0) {$\mathsf{\c}$};}
+  \foreach \r/\y in {2/-7, 3/-14, 4/-21, 9/-34, 10/-41} {\node[hd, minimum width=8mm] at (0,\y) {$\r$};}
+  \foreach \t/\b/\y in {ظرفیت/60/-7, نسبت عملکرد/0.85/-14, بازده اینورتر/0.98/-21} {
+    \node[cell, minimum width=34mm] at (8,\y) {\t};
+    \node[cell, minimum width=30mm, draw=cWind, fill=cWind!12] at (42,\y) {$\b$};
+    \node[cell, minimum width=54mm] at (72,\y) {};}
+  \node[text=cInk] at (57,-27.5) {$\cdots$};
+  \foreach \t/\b/\y/\f in {ژانویه/83.3/-34/{=\$B\$2*B9*\$B\$3*\$B\$4}, فوریه/103.5/-41/{=\$B\$2*B10*\$B\$3*\$B\$4}} {
+    \node[cell, minimum width=34mm] at (8,\y) {\t};
+    \node[cell, minimum width=30mm] at (42,\y) {$\b$};
+    \node[cell, minimum width=54mm, fill=cBESS!12] at (72,\y) {$\texttt{\f}$};}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 46 (rewrite 2026-12) - a flat void and a sharp point in the insulation
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % left: flat void
+  \fill[cFill] (7.4,0) rectangle (13.2,4.2); \fill[cInkB!55] (7.4,4.2) rectangle (13.2,4.6); \fill[cInkB!55] (7.4,-0.4) rectangle (13.2,0);
+  \foreach \x in {7.8,8.5,9.2,9.9,10.6,11.3,12.0,12.7} { \draw[draw=cMuted, line width=0.6pt] (\x,4.2) -- (\x,2.5) (\x,1.9) -- (\x,0); }
+  \draw[draw=cInk, line width=0.7pt, fill=white] (10.3,2.2) ellipse (2.7 and 0.33);
+  \foreach \x in {8.5,8.85,9.2,9.55,9.9,10.25,10.6,10.95,11.3,11.65,12.0} \draw[draw=cLoss, line width=0.8pt] (\x,2.46) -- (\x,1.94);
+  \node[note, text=cInk, fill=cFill, inner sep=1.5pt] at (10.3,3.4) {عایق: $E=3.1$}; \node[note, text=cInk, fill=cFill, inner sep=1.5pt] at (10.3,1.05) {درون حباب: $2.3\times3.1=7.1$};
+  \node[font=\small\bfseries, text=cInk] at (10.3,5.05) {حباب پهن}; \node[note] at (10.3,-0.75) {هادی پایین، پرده بالا};
+  % right: sharp point
+  \fill[cFill] (0,0) rectangle (5.8,4.2); \fill[cInkB!55] (0,4.2) rectangle (5.8,4.6); \fill[cInkB!55] (0,-0.4) rectangle (5.8,0);
+  \fill[cInkB!75] (2.3,0) .. controls (2.7,0.2) and (2.75,1.1) .. (2.9,1.25) .. controls (3.05,1.1) and (3.1,0.2) .. (3.5,0) -- cycle;
+  \foreach \a/\b in {0.4/0.2,1.1/0.9,1.75/1.65} { \draw[draw=cMuted, line width=0.6pt] (\b,4.2) .. controls (\b,2.5) .. (\a+0.15,0); \draw[draw=cMuted, line width=0.6pt] (5.8-\b,4.2) .. controls (5.8-\b,2.5) .. (5.8-\a-0.15,0); }
+  \foreach \t/\x/\y in {2.2/2.62/0.6,2.55/2.74/1.0,2.9/2.9/1.25,3.25/3.06/1.0,3.6/3.18/0.6} \draw[draw=cLoss, line width=0.8pt] (\t,4.2) .. controls (\t,2.6) .. (\x,\y);
+  \node[font=\small\bfseries, text=cInk] at (2.9,5.05) {سیم برجسته}; \node[note, text=cInk, fill=cFill, inner sep=1.5pt] at (4.6,1.7) {خط‌ها در نوک\\جمع می‌شوند};
+\end{tikzpicture}}
+\end{document}

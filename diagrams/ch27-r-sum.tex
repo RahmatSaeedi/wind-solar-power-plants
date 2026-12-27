@@ -1,0 +1,18 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=1, xmax=22, ymin=0, ymax=24, width=112mm, height=64mm, xtick={1,5,10,15,22},
+      xlabel={تعداد واحدهای برابر}, ylabel={جریان همه نسبت به یک واحد}]
+    \addplot[sLoss] table[x=n, y=a1, col sep=comma] {data/ch27-r-sum.csv};
+    \addplot[sInk] table[x=n, y=a14, col sep=comma] {data/ch27-r-sum.csv};
+    \addplot[sLoad] table[x=n, y=a2, col sep=comma] {data/ch27-r-sum.csv};
+    \node[note, anchor=south east, text=cInk] at (axis cs:15.5,16) {همه هم‌فاز، نمای ۱};
+    \node[note, anchor=south east, text=cInk] at (axis cs:21.8,9.4) {نمای $1.4$};
+    \node[note, anchor=north east, text=cInk] at (axis cs:21.8,4.0) {زاویه‌های تصادفی، نمای ۲};
+    \node[note, anchor=west] at (axis cs:22.2,22) {$22$};
+    \node[note, anchor=west] at (axis cs:22.2,9.1) {$9.1$};
+    \node[note, anchor=west] at (axis cs:22.2,4.7) {$4.7$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

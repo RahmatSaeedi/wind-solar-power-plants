@@ -1,0 +1,17 @@
+% Chapter 4 (rewrite) - same mass near and far from the axis
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\r/\t in {0/0.75/{جرم در فاصله $r$}, 6/1.5/{همان جرم در فاصله $2r$}} {
+    \begin{scope}[shift={(\x,0)}]
+      \draw[cMuted, dashed] (0,0) circle[radius=\r];
+      \draw[cInkB, line width=1pt] (0,0) -- (\r,0);
+      \fill[cInk] (0,0) circle[radius=2pt];
+      \draw[cWind, fill=cWind!45] (\r,0) circle[radius=0.2];
+      \draw[cPV, ->, line width=1.4pt] (\r,0.22) -- ++(0,0.8*\r);
+      \node[text=cInk] at (0,-2.05) {\t};
+    \end{scope}}
+  \node[text=cInk, font=\footnotesize, anchor=west] at (1.05,0.45) {تندی $v$};
+  \node[text=cInk, font=\footnotesize, anchor=west] at (7.75,0.75) {تندی $2v$، انرژی چهار برابر};
+\end{tikzpicture}}
+\end{document}

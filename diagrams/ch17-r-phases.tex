@@ -1,0 +1,24 @@
+% Chapter 17 (rewrite 2026-12). Numbers: companion/ch17/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blk, minimum width=24mm, minimum height=9mm] (h0) at (11.6,0) {\textbf{طراحی}};
+  \node[draw=cWind, fill=cWind!9, rounded corners=1pt, minimum width=24mm, minimum height=21mm, align=center, font=\footnotesize] at (11.6,-1.9) {$004$\\$012$};
+  \node[blk, minimum width=24mm, minimum height=9mm] (h1) at (8.8,0) {\textbf{خرید}};
+  \node[draw=cWind, fill=cWind!9, rounded corners=1pt, minimum width=24mm, minimum height=21mm, align=center, font=\footnotesize] at (8.8,-1.9) {$001$\\$003$\\$005$\\$007$};
+  \node[blk, minimum width=24mm, minimum height=9mm] (h2) at (6.0,0) {\textbf{ساخت}};
+  \node[draw=cWind, fill=cWind!9, rounded corners=1pt, minimum width=24mm, minimum height=21mm, align=center, font=\footnotesize] at (6.0,-1.9) {$008$};
+  \node[blk, minimum width=24mm, minimum height=9mm] (h3) at (3.2,0) {\textbf{راه‌اندازی}};
+  \node[draw=cWind, fill=cWind!9, rounded corners=1pt, minimum width=24mm, minimum height=21mm, align=center, font=\footnotesize] at (3.2,-1.9) {$006$};
+  \node[draw=cBESS, fill=cBESS!9, rounded corners=1pt, minimum width=24mm, minimum height=21mm, align=center, font=\footnotesize] at (3.2,-4.3) {$001$، $003$\\$004$، $005$\\$006$، $007$\\$008$، $012$};
+  \node[blk, minimum width=24mm, minimum height=9mm] (h4) at (0.4,0) {\textbf{بهره‌برداری}};
+  \node[draw=cWind, fill=cWind!9, rounded corners=1pt, minimum width=24mm, minimum height=21mm, align=center, font=\footnotesize] at (0.4,-1.9) {$002$\\$009$\\$010$\\$011$};
+  \node[draw=cBESS, fill=cBESS!9, rounded corners=1pt, minimum width=24mm, minimum height=21mm, align=center, font=\footnotesize] at (0.4,-4.3) {$002$\\$009$\\$010$\\$011$};
+  \node[note, text=cInk, text width=20mm, align=center] at (14.2,-1.9) {نخستین اثبات};
+  \node[note, text=cInk, text width=20mm, align=center] at (14.2,-4.3) {اثبات نهایی};
+  \draw[flow] (h0) -- (h1);
+  \draw[flow] (h1) -- (h2);
+  \draw[flow] (h2) -- (h3);
+  \draw[flow] (h3) -- (h4);
+\end{tikzpicture}}
+\end{document}

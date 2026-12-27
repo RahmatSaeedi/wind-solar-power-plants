@@ -1,0 +1,29 @@
+% Chapter 21 (rewrite 2026-12). Numbers: companion/ch21/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % upper: constant money; lower: money of the day, after tax
+  \begin{scope}
+    \node[anchor=west, text=cInk] at (0.3,2.0) {\textbf{حساب سریع: پول ثابت، پیش از مالیات، نرخ $7\,\%$}};
+    \draw[cInkB, ->] (-0.3,0) -- (13.0,0) node[right, text=cInkB] {سال};
+    \draw[cLoss, line width=2.4pt, -{Stealth[length=3mm]}] (0,0) -- (0,-1.5) node[below, text=cInk] {$-1000$};
+    \foreach \k in {1,...,25} {\draw[cBESS, line width=1.5pt, -{Stealth[length=1.8mm]}] (\k*0.48,0) -- (\k*0.48,0.95);}
+    \node[note, anchor=south west] at (0.35,0.95) {$+100$};
+    \node[note, anchor=south east] at (12.2,0.95) {$+100$};
+    \node[note, anchor=west] at (2.4,-0.75) {ارزش فعلی خالص: $+165$};
+  \end{scope}
+  \begin{scope}[yshift=-52mm]
+    \node[anchor=west, text=cInk] at (0.3,2.35) {\textbf{مدل فصل: پول همان سال، پس از مالیات، نرخ $7.5\,\%$}};
+    \draw[cInkB, ->] (-0.3,0) -- (13.0,0) node[right, text=cInkB] {سال};
+    \draw[cLoss, line width=2.4pt, -{Stealth[length=3mm]}] (0,0) -- (0,-1.5) node[below, text=cInk] {$-1000$};
+    \foreach \k in {1,...,20} {\pgfmathsetmacro{\h}{0.0095*(75*1.025^(\k-1)+12.5)}
+      \draw[cBESS, line width=1.5pt, -{Stealth[length=1.8mm]}] (\k*0.48,0) -- (\k*0.48,\h);}
+    \foreach \k in {21,...,25} {\pgfmathsetmacro{\h}{0.0095*(75*1.025^(\k-1))}
+      \draw[cBESS, line width=1.5pt, -{Stealth[length=1.8mm]}] (\k*0.48,0) -- (\k*0.48,\h);}
+    \node[note, anchor=south west] at (0.3,0.92) {$+87.5$};
+    \node[note, anchor=south] at (9.45,1.36) {$+132$};
+    \node[note, anchor=south west] at (12.05,1.27) {$+136$};
+    \node[note, anchor=west] at (2.4,-0.75) {ارزش فعلی خالص: $+171$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

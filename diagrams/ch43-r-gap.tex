@@ -1,0 +1,16 @@
+% Chapter 43 (rewrite 2026-12) - one wide oil gap against ducts between boards
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\n in {0/a, 7.2/b}{
+    \fill[cWind!18, draw=cWind] (\x,0) rectangle (\x+0.7,2.8);
+    \fill[cBESS!8] (\x+0.7,0) rectangle (\x+4.7,2.8);
+    \fill[cLoad!14, draw=cLoad] (\x+4.7,0) rectangle (\x+5.4,2.8);}
+  \foreach \b in {8.76, 9.84, 10.92}{\fill[cPV!55] (\b,0) rectangle (\b+0.16,2.8);}
+  \draw[dimline] (0.7,1.4) -- (4.7,1.4) node[midway, above] {$75\ \text{mm}$};
+  \draw[dimline] (7.9,1.4) -- (8.76,1.4) node[midway, above, font=\footnotesize] {$16.5$};
+  \node[note, text=cInk] at (2.7,-0.45) {روغن تنها: میدان $1.33$، استقامت $2.43$};
+  \node[note, text=cInk] at (9.9,-0.45) {با سه مانع: میدان $1.42$، استقامت $4.25$};
+  \node[note] at (6.3,-1.05) {همه به \babelsublr{kV/mm}};
+\end{tikzpicture}}
+\end{document}

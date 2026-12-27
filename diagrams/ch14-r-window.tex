@@ -1,0 +1,30 @@
+% Chapter 14 - the west row before and after the shift, the 600 m circle round the camp and the wadi strip; allowed shift 947 to 1475 m.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=96mm, height=130mm, xmin=2.2, xmax=5.2, ymin=0.8, ymax=6.2, axis equal image,
+      xlabel={شرق، $\text{km}$}, ylabel={شمال، $\text{km}$}, xtick={3,4,5}, ytick={1,2,3,4,5,6}, ymajorgrids=false, clip=true]
+    \fill[cLoad!20] (axis cs:2.2,0.975) -- (axis cs:5.2,1.08) -- (axis cs:5.2,1.28) -- (axis cs:2.2,1.175) -- cycle;
+    \draw[cLoad, line width=1pt, densely dotted] (axis cs:2.2,1.076) -- (axis cs:5.2,1.18);
+    \draw[cLoss, line width=1pt, fill=cLoss!12] (axis cs:3.2,5.2) circle[radius=0.6];
+    \node[regular polygon, regular polygon sides=3, fill=cLoss, inner sep=1.7pt] at (axis cs:3.2,5.2) {};
+    \pgfplotsinvokeforeach{0,...,5}{\draw[cInkB, line width=0.8pt, fill=white] (axis cs:3.6,{2.7+0.6*#1}) circle[radius=2.6pt]; \fill[cWind] (axis cs:4.8,{2.7+0.6*#1}) circle[radius=2.4pt];}
+    \pgfplotsinvokeforeach{0,...,5}{\fill[cWind] (axis cs:3.6,{1.5+0.6*#1}) circle[radius=2.4pt];}
+    \draw[cLoad, line width=3pt] (axis cs:4.15,4.225) -- (axis cs:4.15,4.753);
+    \draw[cInk, line width=0.8pt, ->] (axis cs:4.0,5.7) -- (axis cs:4.0,4.5);
+    \draw[cInkB, line width=0.4pt, densely dashed] (axis cs:3.6,5.7) -- (axis cs:4.0,5.7) (axis cs:3.6,4.5) -- (axis cs:4.15,4.5);
+  \end{axis}
+  \node[note, text=cInk, anchor=west] at (7.3,8.6) {دایره $600\ \text{m}$ دور اردوگاه};
+  \draw[cLoss, line width=1pt, fill=cLoss!12] (13.2,8.6) circle (4pt);
+  \node[note, text=cInk, anchor=west] at (7.3,7.6) {ردیف غربی پیش از جابه‌جایی};
+  \draw[cInkB, line width=0.8pt, fill=white] (13.2,7.6) circle (2.6pt);
+  \node[note, text=cInk, anchor=west] at (7.3,6.6) {توربین‌ها پس از جابه‌جایی};
+  \fill[cWind] (13.2,6.6) circle (2.4pt);
+  \node[note, text=cInk, anchor=west] at (7.3,5.6) {جابه‌جایی $1200\ \text{m}$};
+  \draw[cInk, line width=0.8pt, ->] (13.2,5.85) -- (13.2,5.35);
+  \node[note, text=cInk, anchor=west] at (7.3,4.6) {جاهای مجاز شمالی‌ترین توربین};
+  \draw[cLoad, line width=3pt] (13.2,4.4) -- (13.2,4.8);
+  \node[note, text=cInk, anchor=west] at (7.3,3.6) {وادی و حریم $100\ \text{m}$ آن};
+  \fill[cLoad!20] (12.9,3.45) rectangle (13.5,3.75); \draw[cLoad, line width=1pt, densely dotted] (12.9,3.6) -- (13.5,3.6);
+\end{tikzpicture}}
+\end{document}

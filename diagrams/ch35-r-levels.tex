@@ -1,0 +1,22 @@
+% Chapter 35 (rewrite 2026-12). Numbers: companion/ch35/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, b/.style={blk, minimum width=29mm, minimum height=11mm}, h/.style={note, text=cInk, font=\small\bfseries}]
+  \foreach \x/\t in {0/میدان, -4/ایستگاه, -8/سامانه اسکادا, -12/بیرون} {
+    \draw[boundary, draw=cRule] (\x-1.75,-3.9) rectangle (\x+1.75,1.25); \node[h] at (\x,1.6) {\t}; }
+  \node[b, draw=cWind, fill=cWind!9] (w) at (0,0) {کنترل‌گر توربین\\توان};
+  \node[b, draw=cPV, fill=cPV!9] (p) at (0,-1.5) {اینورتر};
+  \node[b] (r) at (0,-3.0) {رله، کنتور};
+  \node[b] (g) at (-4,0) {دروازه ارتباطی};
+  \node[b] (k) at (-4,-3.0) {کنترل‌گر نیروگاه};
+  \node[b, draw=cLoad, fill=cLoad!8] (s) at (-8,-1.5) {سرور};
+  \node[b, draw=cLoad, fill=cLoad!8] (h) at (-8,0) {صفحه بهره‌بردار};
+  \node[b, draw=cLoad, fill=cLoad!8] (t) at (-8,-3.0) {تاریخ‌نگار};
+  \node[b] (o) at (-12,0) {مرکز کنترل شبکه};
+  \node[b] (m) at (-12,-3.0) {نگهداری، گزارش};
+  \draw[flow] (w) -- (g); \draw[flow] (p.west) -- ++(-0.45,0) |- ([yshift=-2mm]g.east); \draw[flow] (r) -- (k);
+  \draw[flow] (r.north west) -- (g.south east);
+  \draw[flow] (g.west) -- ++(-0.55,0) |- (s.east); \draw[flow] (s) -- (h); \draw[flow] (s) -- (t);
+  \draw[flow] (g.north) -- ++(0,0.4) -| (o.north); \draw[flow] (t) -- (m); \draw[flow] ([xshift=-10mm]k.north) -- ++(0,0.2) -| ([xshift=-2mm]p.south);
+\end{tikzpicture}}
+\end{document}

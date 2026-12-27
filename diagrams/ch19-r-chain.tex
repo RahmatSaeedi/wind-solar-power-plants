@@ -1,0 +1,26 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \foreach \i in {-4,...,4} {
+      \pgfmathtruncatemacro{\a}{abs(\i)}
+      \ifnum\a=0 \draw[draw=cLoss, fill=cLoss!55] (\i*1.05-0.42,0) rectangle ++(0.84,1.2);
+      \else\ifnum\a<3 \draw[draw=cLoss, fill=cLoss!18] (\i*1.05-0.42,0) rectangle ++(0.84,1.2);
+      \else \draw[draw=cInkB, fill=cFill] (\i*1.05-0.42,0) rectangle ++(0.84,1.2);\fi\fi
+    }
+    \node[note, text=cInk] at (0,0.6) {آغاز};
+    \draw[flow, draw=cLoss] (0.2,1.45) to[bend left=35] node[above, note] {$p$} (1.05,1.45);
+    \draw[flow, draw=cLoss] (1.15,1.45) to[bend left=35] node[above, note] {$p$} (2.1,1.45);
+    \draw[flow, draw=cLoss] (-0.2,1.45) to[bend right=35] node[above, note] {$p$} (-1.05,1.45);
+    \draw[flow, draw=cLoss] (-1.15,1.45) to[bend right=35] node[above, note] {$p$} (-2.1,1.45);
+  \end{scope}
+  \begin{axis}[plantp, at={(-5.4cm,-4.9cm)}, anchor=south west, width=112mm, height=52mm, xmin=0, xmax=1, ymin=0, ymax=20,
+      xtick={0,0.3,0.5,0.7,0.9,1}, ytick={0,5,10,15,20}, xlabel={احتمال رسیدن به سلول بعد، $p$}, ylabel={میانگین سلول‌های درگیر}]
+    \addplot[sLoss, solid] table[x=p, y=n, col sep=comma, restrict y to domain=0:20] {data/ch19-r-chain.csv};
+    \addplot[only marks, mark=*, mark size=1.6pt, color=cInk] coordinates {(0.3,1.86) (0.5,3) (0.7,5.67) (0.9,17.8)};
+    \node[note, text=cInk, anchor=east] at (axis cs:0.89,17.8) {$17.8$};
+    \node[note, text=cInk, anchor=south east] at (axis cs:0.5,3.2) {$3$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

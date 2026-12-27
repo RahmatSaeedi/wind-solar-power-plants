@@ -1,0 +1,12 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/lessons.py and the first-draft outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=36mm, text width=34mm, minimum height=9.5mm}}
+  \node[blk, b] (r) at (10,0) {الزام}; \node[blk, b] (n) at (8.6,-1.6) {روایت کنترل}; \node[blk, b] (l) at (7.2,-3.2) {منطق و تنظیم};
+  \node[blkBESS, b] (c) at (4,-4.8) {برنامه کنترل‌گر};
+  \node[blkWind, b] (s) at (0.8,-3.2) {شبیه‌سازی منطق}; \node[blkWind, b] (f) at (-0.6,-1.6) {آزمون کارخانه}; \node[blkWind, b] (a) at (-2,0) {آزمون ساختگاه و پایش};
+  \draw[flow] (r) -- (n); \draw[flow] (n) -- (l); \draw[flow] (l) -- (c); \draw[flow] (c) -- (s); \draw[flow] (s) -- (f); \draw[flow] (f) -- (a);
+  \draw[flowinfo] (r) -- node[above, note, font=\small] {آیا الزام برآورده می‌شود؟} (a); \draw[flowinfo] (n) -- node[above, note, font=\small] {آیا رفتار همان است؟} (f); \draw[flowinfo] (l) -- (s);
+\end{tikzpicture}}
+\end{document}

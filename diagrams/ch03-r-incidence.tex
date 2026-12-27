@@ -1,0 +1,22 @@
+% Chapter 3 (rewrite) - the same plate catches 8 rays or 4 rays
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \k in {0,...,7} \draw[cPV, line width=0.8pt, -{Stealth[length=1.8mm]}] (0.25+0.5*\k,3.6) -- (0.25+0.5*\k,0.06);
+  \draw[cInk, line width=2.6pt] (0,0) -- (4,0);
+  \draw[cWind, line width=1.1pt, -{Stealth[length=2.2mm]}] (2,0) -- (2,2) node[anchor=west, text=cInk, fill=white, inner sep=1pt, xshift=1mm] {$\mathbf n$};
+  \node[text=cInk, anchor=north] at (2,-0.3) {$\theta=0$: هر هشت پرتو};
+  \begin{scope}[shift={(7,0)}]
+  \foreach \k in {0,...,7} {
+     \pgfmathsetmacro{\x}{0.25+0.5*\k-1}
+     \pgfmathsetmacro{\hit}{(\x>0 && \x<2) ? 1.732*\x : 0}
+     \draw[cPV, line width=0.8pt, -{Stealth[length=1.8mm]}] (\x,4.3) -- (\x,\hit+0.06);
+  }
+  \draw[cInk, line width=2.6pt] (0,0) -- (2,3.464);
+  \draw[cWind, line width=1.1pt, -{Stealth[length=2.2mm]}] (1,1.732) -- ++(150:1.7) node[anchor=east, text=cInk] {$\mathbf n$};
+  \draw[cInk] (1,2.55) arc[start angle=90, end angle=150, radius=0.818];
+  \node[text=cInk, fill=white, inner sep=1pt] at (0.52,2.86) {$60^\circ$};
+  \node[text=cInk, anchor=north] at (1,-0.3) {$\theta=60^\circ$: چهار پرتو، چون $\cos60^\circ=\frac12$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

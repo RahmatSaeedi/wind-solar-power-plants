@@ -1,0 +1,20 @@
+% Chapter 20 (rewrite 2026-12). Numbers: companion/ch20/planner.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=48mm, xmin=16.5, xmax=21.6, restrict x to domain=17:21, ymin=0, ymax=23, xtick={17,18,...,21}, ytick={0,5,...,20}, ybar, bar width=7mm, name=a,
+      ylabel style={yshift=2mm}, ylabel={تخلیه، $\text{MW}$}, legend image code/.code={\draw[#1] (0,-1mm) rectangle (3mm,1.5mm);}]
+    \addplot[draw=cInkB, fill=cFill, bar shift=-4mm] table[x=h, y=plan, col sep=comma] {data/ch20-r-evening.csv}; \addlegendentry{خواست برنامه}
+    \addplot[draw=cBESS, fill=cBESS!60, bar shift=4mm] table[x=h, y=done, col sep=comma] {data/ch20-r-evening.csv}; \addlegendentry{اجرای کنترل‌گر}
+    \node[note, anchor=south] at (axis cs:18,18.7) {هشدار ۱: حد $15$};
+    \node[note, anchor=south] at (axis cs:19,10.4) {هشدار ۲: کف انرژی};
+    \node[note, anchor=south] at (axis cs:20,1.2) {هشدار ۳: کف انرژی};
+  \end{axis}
+  \begin{axis}[plantp, width=118mm, height=40mm, xmin=16.5, xmax=21.6, restrict x to domain=17:21, ymin=0, ymax=40, xtick={17,18,...,21}, ytick={0,10,...,40}, xlabel={ساعت}, ylabel style={yshift=2mm}, ylabel={موجودی، $\text{MWh}$}, at={(a.below south west)}, anchor=above north west, yshift=-2mm]
+    \addplot[sBESS, solid, mark=*, mark size=1.6pt] table[x=h, y=soc, col sep=comma] {data/ch20-r-evening.csv};
+    \draw[sLimit] (axis cs:16.5,9.39) -- (axis cs:21.6,9.39);
+    \node[note, anchor=north] at (axis cs:17.2,9) {کف تعهد $9.4$};
+    \node[note, anchor=south west] at (axis cs:18.1,20) {پایان هر ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 44 (rewrite 2026-12) - defects left after each station
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, ybar, ymode=log, log origin=infty, width=124mm, height=68mm, ymin=5, ymax=5000, xmin=0.4, xmax=6.6, bar width=20pt,
+    ylabel={عیب در هر میلیون برد}, xtick={1,...,6}, x dir=reverse, axis y line=left,
+    xticklabels={ورودی,بازرسی خمیر لحیم,بازرسی نوری,پرتو ایکس,آزمون درون‌مداری,آزمون کارکرد},
+    xticklabel style={text=cInk, font=\footnotesize, text width=17mm, align=center},
+    ytick={10,100,1000}, yticklabels={$10$,$100$,$1000$}]
+  \addplot[fill=cLoss!35, draw=cLoss, bar shift=0pt] coordinates {(1,1750) (2,1020) (3,208) (4,86.9) (5,35.2) (6,14.1)};
+  \foreach \x/\y/\t in {1/1750/1750,2/1020/1020,3/208/208,4/86.9/87,5/35.2/35,6/14.1/14}{
+    \edef\tmp{\noexpand\node[font=\noexpand\footnotesize, text=cInk, anchor=south] at (axis cs:\x,\y) {$\t$};}\tmp}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 13 (rewrite 2026-12) - concurrent hours with least-squares and variance-ratio lines.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=104mm, height=70mm, xmin=0, xmax=20, ymin=0, ymax=23, clip=true,
+      xlabel={تندی منبع مرجع ($\text{m/s}$)}, ylabel={تندی دکل در $100$ متر ($\text{m/s}$)}]
+    \addplot[only marks, mark=*, mark size=0.6pt, cWind!55, forget plot] table[x=ref, y=site, col sep=comma] {data/ch13r-mcp.csv};
+    \addplot[sInk, dash pattern=on 6pt off 3pt, domain=0:20] {0.356+1.0332*x};
+    \addplot[sLoss, solid, domain=0:20] {0.012+1.0862*x};
+    \legend{کمترین مربعات, نسبت واریانس}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

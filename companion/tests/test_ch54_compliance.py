@@ -10,14 +10,14 @@ def test_rank_order():
 
 
 def test_conflicts():
-    reqs = [dict(id="a", source_type="grid code", parameter="pf", kind="min", value=0.95),
-            dict(id="b", source_type="contract", parameter="pf", kind="min", value=0.93),
-            dict(id="c", source_type="utility rule", parameter="pf", kind="max", value=1.0)]
-    r = cp.conflicts(reqs, "pf")
-    assert r["lo"] == 0.95 and r["hi"] == 1.0 and r["feasible"]
-    reqs.append(dict(id="d", source_type="owner specification", parameter="pf", kind="max",
-                     value=0.94))
-    assert not cp.conflicts(reqs, "pf")["feasible"]
+    # A power factor is compared as the reactive power it asks at 100 MW: 0.93 asks more than 0.95.
+    ask = lambda pf: 100 * (1 / pf ** 2 - 1) ** 0.5
+    reqs = [dict(id="a", source_type="grid code", parameter="q", kind="min", value=ask(0.95)),
+            dict(id="b", source_type="contract", parameter="q", kind="min", value=ask(0.93))]
+    r = cp.conflicts(reqs, "q")
+    assert abs(r["lo"] - 39.5) < 0.05 and r["feasible"]
+    reqs.append(dict(id="c", source_type="utility rule", parameter="q", kind="max", value=36.0))
+    assert not cp.conflicts(reqs, "q")["feasible"]
 
 
 def test_applies():

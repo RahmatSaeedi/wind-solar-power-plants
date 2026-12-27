@@ -1,4 +1,5 @@
-expected results recomputed from the hourly file (tolerance 0.05 %)
+release 1.1.0: values recomputed from the hourly file
+(allowed difference 0.05 % or 0.01, whichever is larger)
   quantity                 expected   computed  check
   hours                     8760.00    8760.00  pass
   annual_ghi_kwh_m2         1947.20    1947.18  pass
@@ -10,4 +11,4 @@ expected results recomputed from the hourly file (tolerance 0.05 %)
   mean_ws_100m_ms              7.10       7.10  pass
   max_ws_100m_ms              24.28      24.28  pass
   mean_p_hpa                 877.67     877.67  pass
-  10 of 10 pass; a failed check means the file or the reader changed
+  10 of 10 pass; FAIL: the file, or the way it is read, changed

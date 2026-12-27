@@ -1,9 +1,8 @@
 """Battery cell, module and container manufacture arithmetic (chapter 45):
-electrode balance and capacity from loading, self-discharge from a rest
-test (K-value), cell matching into series strings, pack limits from the
+self-discharge from a rest test (K-value), cell matching into series strings, pack limits from the
 cell, a BMS settings check against the cell data, an educational state-of-
-charge simulator with invariants, moisture in the dry room, and material
-accounting at the end of life.
+charge simulator with invariants, and material accounting at the end of
+life. No process value of cell manufacture is kept here.
 
 Teaching relations only. Nothing here is a cell-making recipe or a
 battery-management program; real values come from the cell maker and the
@@ -11,27 +10,7 @@ integrator with test evidence.
 """
 from __future__ import annotations
 
-import math
 from dataclasses import dataclass, field
-
-
-# ------------------------------------------------------------ electrode balance
-def areal_capacity(loading_mg_cm2: float, active: float,
-                   spec_mah_g: float) -> float:
-    """Areal capacity (mAh/cm2) of an electrode coating: loading x active
-    share x specific capacity of the active material."""
-    return loading_mg_cm2 * active * spec_mah_g / 1000.0
-
-
-def np_ratio(neg_mah_cm2: float, pos_mah_cm2: float) -> float:
-    """Negative-to-positive capacity ratio of facing electrodes."""
-    return neg_mah_cm2 / pos_mah_cm2
-
-
-def cell_capacity_ah(pos_mah_cm2: float, area_cm2: float, first_eff: float) -> float:
-    """Cell capacity (Ah) from the positive electrode's areal capacity, the
-    total facing area and the share kept after the first cycle."""
-    return pos_mah_cm2 * area_cm2 * first_eff / 1000.0
 
 
 # ------------------------------------------------------------ rest test
@@ -118,14 +97,6 @@ class SocSim:
         kept = self.ah_in * self.eta_c - self.ah_out
         return kept - (self.soc - soc0) * self.q_ah
 # [end: socsim]
-
-
-# ------------------------------------------------------------ dry room
-def abs_humidity_g_m3(dew_c: float) -> float:
-    """Water in air (g/m3) at a dew point, from the Magnus vapour pressure
-    and the ideal gas (teaching accuracy)."""
-    p_hpa = 6.112 * math.exp(17.62 * dew_c / (243.12 + dew_c))
-    return 216.7 * p_hpa / (dew_c + 273.15)
 
 
 # ------------------------------------------------------------ end of life

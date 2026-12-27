@@ -1,0 +1,335 @@
+240 mm2 at 20 C: r=0.125, ratio=1
+240 mm2 at 40 C: r=0.135075, ratio=1.0806
+240 mm2 at 65 C: r=0.147669, ratio=1.18135
+240 mm2 at 90 C: r=0.160263, ratio=1.2821
+rho: al=0.03, cu=0.018096
+al for cu: area=1.63573, mass=0.496791
+skin 630 Al: extra=2.23441
+skin 1000 Cu: extra=13.8277
+skin 1000 Cu in segments: extra=2.87434
+thermal 240: r=0.160263, w=80.8204, t_all=0.866118, t4=0.56486, ti=0.301259
+thermal 400: r=0.100745, w=81.7242, t_all=0.856539, t4=0.542315, ti=0.314224
+thermal 630: r=0.0613331, w=80.1501, t_all=0.873361, t4=0.521251, ti=0.352111
+factor depth: t=0.556765, amps=646.977, circuit=0.980268, table=0.97
+factor soil: t=0.781876, amps=579.211, circuit=0.877593, table=0.88
+factor ground: t=0.521251, amps=611.041, circuit=0.92582, table=0.93
+factor pair: t=0.746711, amps=588.406, circuit=0.891525, table=0.85
+in place 240: circuit=280.092, ratio=0.683152, out=1.28947, table=276.656
+in place 400: circuit=355.608, ratio=0.683861, out=1.25565, table=350.881
+in place 630: circuit=454.848, ratio=0.689164, out=1.22405, table=445.349
+steps 630: s0=660, s1=640.2, s2=563.376, s3=523.94, s4=445.349, f=0.674771
+4 units on 630 95: a=368.326, iz=445.349, pct=82.705, temp=71.0407
+4 units on 630 poc: a=389.504, iz=445.349, pct=87.4605, temp=75.8961
+4 units on 630 rated: a=384.9, iz=445.349, pct=86.4267, temp=74.8174
+4 units on 630 low: a=427.667, iz=445.349, pct=96.0297, temp=85.3302
+3 units on 400 95: a=276.244, iz=350.881, pct=78.7288, temp=67.1893
+3 units on 400 poc: a=292.128, iz=350.881, pct=83.2557, temp=71.5891
+3 units on 400 rated: a=288.675, iz=350.881, pct=82.2716, temp=70.6117
+3 units on 400 low: a=320.75, iz=350.881, pct=91.4128, temp=80.1379
+3 units on 240 95: a=276.244, iz=276.656, pct=99.8511, temp=89.8215
+3 units on 240 poc: a=292.128, iz=276.656, pct=105.593, temp=96.8988
+3 units on 240 rated: a=288.675, iz=276.656, pct=104.344, temp=95.3266
+3 units on 240 low: a=320.75, iz=276.656, pct=115.938, temp=110.65
+2 units on 240 95: a=184.163, iz=276.656, pct=66.5674, temp=56.5873
+2 units on 240 poc: a=194.752, iz=276.656, pct=70.3951, temp=59.7328
+2 units on 240 rated: a=192.45, iz=276.656, pct=69.5629, temp=59.034
+2 units on 240 low: a=213.833, iz=276.656, pct=77.2922, temp=65.8445
+1 units on 240 95: a=92.0814, iz=276.656, pct=33.2837, temp=36.6468
+1 units on 240 poc: a=97.3761, iz=276.656, pct=35.1975, temp=37.4332
+1 units on 240 rated: a=96.225, iz=276.656, pct=34.7815, temp=37.2585
+1 units on 240 low: a=106.917, iz=276.656, pct=38.6461, temp=38.9611
+probes: n=20, mean=1.1315, median=1.06, p90=1.465, top=1.75, above15=2
+630 with soil mean: rho=1.1315, a=505.632
+630 with soil p90: rho=1.465, a=459.026
+630 with soil basis: rho=1.5, a=454.848
+630 with soil top: rho=1.75, a=427.993
+630 with soil dry: rho=2.5, a=369.206
+row of 1 at 0.4: a=524.077
+row of 2 at 0.4: a=454.848
+row of 3 at 0.4: a=407.36
+row of 4 at 0.4: a=384.862
+row of 6 at 0.4: a=354.373
+row of 1 at 0.2: a=524.077
+row of 2 at 0.2: a=433.136
+row of 3 at 0.2: a=377.434
+row of 4 at 0.2: a=348.953
+row of 6 at 0.2: a=311.317
+crossing 240 s=None: a=275.131
+crossing 240 s=0.4: a=241.953
+crossing 240 s=1.0: a=254.716
+crossing 240 filled s=0.4: a=257.525
+crossing 400 s=None: a=349.227
+crossing 400 s=0.4: a=306.669
+crossing 400 s=1.0: a=323.019
+crossing 400 filled s=0.4: a=326.62
+trench 400 alone: a=410.001
+fibre: usual=69.3443, duct=78.081, dry=89.7142
+soil after 1 h: k=0.0656214, pct=7.85746
+soil after 6 h: k=0.235636, pct=28.2149
+soil after 24 h: k=0.393724, pct=47.1443
+soil after 168 h: k=0.622788, pct=74.5722
+soil after 720 h: k=0.758241, pct=90.7912
+soil after 8760 h: k=0.827703, pct=99.1086
+cable after 1 h: pct=48.6583
+cable after 3 h: pct=86.4665
+cable after 6 h: pct=98.1684
+cyclic: loss_factor=0.25, factor=1.36843, peak_hour=13.6, simple=1.45489, only_mean=2
+overload start: t=73.35
+overload 1.1: hours=13.13, final=102.6, after1=79.1877
+overload 1.2: hours=2.89, final=116.4, after1=81.9419
+overload 1.3: hours=1.65, final=131.4, after1=84.9356
+overload 1.5: hours=0.9, final=165, after1=91.6415
+life at 70: ratio=5.65685, years=226.274
+life at 80: ratio=2.37841, years=95.1366
+life at 90: ratio=1, years=40
+life at 98: ratio=0.5, years=20
+life at 106: ratio=0.25, years=10
+rise section 1 pf 0.95: pct=0.326385, sum=0.326385, i=368.326, kw=46.9286
+rise section 2 pf 0.95: pct=0.225195, sum=0.55158, i=276.244, kw=27.6765
+rise section 3 pf 0.95: pct=0.109306, sum=0.660886, i=184.163, kw=9.78381
+rise section 4 pf 0.95: pct=0.0546529, sum=0.715538, i=92.0814, kw=2.44595
+rise section 1 pf 1: pct=0.211765, sum=0.211765, i=349.909, kw=42.3531
+rise section 2 pf 1: pct=0.16652, sum=0.378286, i=262.432, kw=24.9781
+rise section 3 pf 1: pct=0.0882989, sum=0.466585, i=174.955, kw=8.82989
+rise section 4 pf 1: pct=0.0441494, sum=0.510734, i=87.4773, kw=2.20747
+one section by hand: r=0.0613331, i=368.326, kw=46.9286, volts=107.701
+last section 240: pct=0.684982, kw=122.624
+last section 630: pct=0.326385, kw=46.9286
+wind year: gwh=193.136, cf=0.367459, loss_load=0.259959, square_cf=0.135026, ratio=1.92525
+last section of a year: mwh630=106.868, full=411.095, by_mean=55.5084
+beside the roads: ratio=1.60935, pct=1.15155
+section for 12.5 kA 1.0 s: mm2=132.979
+section for 12.5 kA 0.5 s: mm2=94.0302
+section for 6.0 kA 1.0 s: mm2=63.8298
+withstand 240: ka=22.56
+withstand 400: ka=37.6
+withstand 630: ka=59.22
+k by hand: al=94.6696, temp_12=131.752
+two phase: closed=10.8253, open_=6.72036
+screen for 6.7 kA 0.3 s: mm2=25.7405
+screen for 6.7 kA 0.5 s: mm2=33.2308
+screen for 10.8 kA 0.3 s: mm2=41.4634
+screen for 10.8 kA 1.0 s: mm2=75.7015
+35 mm2 screen, coupler closed: s=0.21376
+35 mm2 screen 0.3 s: ka=9.13784
+35 mm2 screen 0.5 s: ka=7.07814
+35 mm2 screen 1.0 s: ka=5.005
+resistor fault: mm2=8.84553
+year temperature wind 4 units 630: top=58.961, mean=40.1313, steady=69.9937, top_amp=371.353, above80=0
+year temperature wind 3 units 400: top=55.8782, mean=39.1337, steady=66.0641, top_amp=278.515, above80=0
+year temperature wind 3 units 240: top=70.6871, mean=44.406, steady=86.8864, top_amp=278.515, above80=0
+year temperature PV 4 units 630: top=47.2571, mean=36.8627, steady=64.7253, top_amp=346.03, above80=0
+PV string: v=1090.96, isc=13.98, fuse=20.97, hours=1747.72
+string cable 4: r=0.666, dv=8.73126, pct=0.800328, w=114.467, mwh=840.236, value=58.8165, extra=0, yearly=0, both=58.8165
+string cable 6: r=0.444, dv=5.82084, pct=0.533552, w=76.3112, mwh=560.157, value=39.211, extra=126, yearly=13.3321, both=52.5431
+string cable 10: r=0.2664, dv=3.4925, pct=0.320131, w=45.7867, mwh=336.094, value=23.5266, extra=352.8, yearly=37.33, both=60.8566
+sun pv: sun=4.55, own=0.635927, share=87.7375
+sun riser: sun=55.2, own=36.633, share=60.1091
+field: mean=2.38157, inner=3.07084, outer=1.88404
+field thickness 8.0: inner=3.07084
+field thickness 6.9: inner=3.45726
+strands: n=61, area=620.904
+eccentric drum 1: mean=8.18, ecc=4.77327, minimum=99.75
+eccentric drum 2: mean=8.23, ecc=14.6396, minimum=94.75
+eccentric drum 3: mean=8.12, ecc=2.43309, minimum=100.25
+capability: cpk=1.14583, k133=0.150376
+dielectric: w33=0.410562, w132=1.09478, joule=36.5184
+pull forward: t=5.18 8.98 12.86 16.93
+pull reverse: t=0.00 3.88 6.73 11.91
+bend: e90=1.73287, e45=1.31639
+limits: kn=36, side=10.5815, side_r=4.20762, radius=1.59, rad630=1.815, rad240=1.38
+PV section: units=4, km=0.951972, crosses=False
+PV section: units=3, km=0.17, crosses=False
+PV section: units=2, km=0.17, crosses=False
+PV section: units=1, km=0.17, crosses=False
+PV section: units=3, km=0.854078, crosses=False
+PV section: units=2, km=0.73, crosses=True
+PV section: units=1, km=0.17, crosses=False
+PV section: units=3, km=1.65736, crosses=True
+PV section: units=2, km=0.17, crosses=False
+PV section: units=1, km=0.17, crosses=False
+lengths 630: n=4, km=6.6402, route=6.51, max=2.0094, cost=1074.15
+pieces 630: km=2.009 1.918 1.744 0.969
+drum 630 0.5 km: drums=14, joints=11, left=0.3598, pct=5.14, gross=6.6
+drum 630 1.0 km: drums=7, joints=4, left=0.3598, pct=5.14, gross=11.2
+drum 630 1.2 km: drums=7, joints=3, left=1.7598, pct=20.95, gross=13.04
+drum 630 1.4 km: drums=5, joints=3, left=0.3598, pct=5.14, gross=14.88
+drum 630 1.5 km: drums=5, joints=3, left=0.8598, pct=11.464, gross=15.8
+drum 630 2.1 km: drums=4, joints=0, left=1.7598, pct=20.95, gross=21.32
+lengths 400: n=6, km=5.1816, route=5.08, max=1.6932, cost=635
+pieces 400: km=1.693 1.224 0.867 0.612 0.612 0.173
+drum 400 0.5 km: drums=11, joints=8, left=0.3184, pct=5.78909, gross=5.6
+drum 400 1.0 km: drums=6, joints=2, left=0.8184, pct=13.64, gross=9.2
+drum 400 1.2 km: drums=5, joints=2, left=0.8184, pct=13.64, gross=10.64
+drum 400 1.4 km: drums=4, joints=1, left=0.4184, pct=7.47143, gross=12.08
+drum 400 1.5 km: drums=4, joints=1, left=0.8184, pct=13.64, gross=12.8
+drum 400 2.1 km: drums=3, joints=0, left=1.1184, pct=17.7524, gross=17.12
+lengths 240: n=12, km=7.0176, route=6.88, max=1.734, cost=653.6
+pieces 240: km=1.734 1.224 0.745 0.612 0.612 0.612 0.612 0.173 0.173 0.173 0.173 0.173
+drum 240 0.5 km: drums=15, joints=10, left=0.4824, pct=6.432, gross=4.7
+drum 240 1.0 km: drums=8, joints=2, left=0.9824, pct=12.28, gross=7.4
+drum 240 1.2 km: drums=7, joints=2, left=1.3824, pct=16.4571, gross=8.48
+drum 240 1.4 km: drums=6, joints=1, left=1.3824, pct=16.4571, gross=9.56
+drum 240 1.5 km: drums=5, joints=1, left=0.4824, pct=6.432, gross=10.1
+drum 240 2.1 km: drums=4, joints=0, left=1.3824, pct=16.4571, gross=13.34
+route: km=18.47, wind=13.26, pv=5.21341
+faults with 0 joints: cable=4.6175, joints=0
+faults with 10 joints: cable=4.6175, joints=0.5
+faults with 25 joints: cable=4.6175, joints=1.25
+markers: posts=454, tape=19.3935
+echo: v=164.885, m=2201.21, late=110.06
+depth: mean=0.967895, low=0.76, below=2, n=19
+repair 68 h: mwh=499.744
+repair 120 h: mwh=881.901
+duty 33: ik=12.5, kappa=1.81098, ip=32.0138, of=50.8156
+duty 132: ik=7.2, kappa=1.82236, ip=18.5558, of=23.1948
+duty 0.4: ik=9.45, kappa=1.48292, ip=19.8182, of=66.0607
+132 highest: poc=6.5608, conv=0.57735
+dc part 10 ms: tau=44.5634, pct=79.8996
+dc part 40 ms: tau=44.5634, pct=40.7547
+dc part 60 ms: tau=44.5634, pct=26.0176
+dc part X/R 10: tau=31.831, p40=28.461
+dc part X/R 30: tau=95.493, p40=65.7784
+dc part X/R 45: tau=143.239, p40=75.6349
+dc curve: peak=31.8021, phi=85.9144
+bar force 0.15 m: kn=5.292, today=1.36533
+bar force 0.25 m: kn=3.1752, today=0.8192
+cleats: kn=4.8195
+bar 100x10: w=148.046, rise=74.7708
+bar 2x100x10: w=74.0231, rise=18.6927
+bar 120x10: w=50.5331, rise=21.5954
+arc: mj1=18.75, mj01=1.875, mj25=37.5, tnt=4.07609
+wear: budget=18750, load=320, feeder=360, close=432, used=5.93067
+spring: one=540, two=960
+SF6 0.1 %: kg=54, year=1.296, life=38.88
+SF6 0.5 %: kg=54, year=6.48, life=194.4
+SF6 1.0 %: kg=54, year=12.96, life=388.8
+SF6 pressure -25 C: bar=1.18498
+SF6 pressure 20 C: bar=1.4
+SF6 pressure 55 C: bar=1.56724
+chop 1 A 5000: kv=5, ratio=0.185567
+chop 3 A 10000: kv=30, ratio=1.1134
+chop 3 A 20000: kv=60, ratio=2.22681
+chop 5 A 20000: kv=100, ratio=3.71135
+charging WS1: c=1.116, a=6.67986
+charging all: c=4.66875, a=27.945, mvar=1.59727
+dc gaps 250 V: n=6, with_margin=8
+dc gaps 300 V: n=5, with_margin=7
+dc gaps 400 V: n=4, with_margin=5
+torque 70: kn=29.1667, r=1, heat=5
+torque 50: kn=20.8333, r=1.18322, heat=5.91608
+torque 35: kn=14.5833, r=1.41421, heat=7.07107
+torque 20: kn=8.33333, r=1.87083, heat=9.35414
+contact: loss=104.96, bad=133.12
+heater: w=315
+incomer: rated=1102.21, over=1212.44, low=1160.23
+earth bar: mm2=174.825, three=302.806
+interlock: n=5
+terminals: n=458, spare=549.6
+LV fault: ka250=5.95, ka400=9.45, s250=13.1577, s400=20.8976
+LV trip: i=5, m=120, heat=10, drop=10, mm2=25, pct=0.203049, zs=0.232765, fault=988.12
+LV drain: i=14, m=200, heat=10, drop=10, mm2=25, pct=0.947563, zs=0.371942, fault=618.376
+LV dc: i=19, m=15, heat=10, drop=10, mm2=25, pct=0.0964484, zs=0.0500957, fault=4591.22
+LV light: i=23, m=150, heat=10, drop=10, mm2=25, pct=1.16753, zs=0.284957, fault=807.14
+LV staff: i=38, m=250, heat=10, drop=35, mm2=35, pct=2.36567, zs=0.337483, fault=681.516
+LV ups: i=48, m=20, heat=10, drop=10, mm2=25, pct=0.324879, zs=0.0587942, fault=3911.95
+LV hvac: i=51, m=80, heat=10, drop=16, mm2=25, pct=1.38074, zs=0.163177, fault=1409.51
+LV water: i=68, m=350, heat=16, drop=95, mm2=95, pct=2.45735, zs=0.185647, fault=1238.91
+LV robots: i=91, m=400, heat=25, drop=185, mm2=185, pct=2.25309, zs=0.118859, fault=1935.07
+tray 1: a=158
+tray 3: a=129.56
+tray 6: a=115.34
+tray 12: a=107.44
+water loop: zs=0.185647, i=1238.91, c=1000, d=2000, z_d=0.115
+motor start 70: i=324, board=3.15414, motor=12.3449, torque=76.8341
+motor start 95: i=324, board=3.15414, motor=10.8027, torque=79.5616
+motor start 185: i=324, board=3.15414, motor=8.87179, torque=83.0435
+trip coil 2.5 80: dv=7.0304, v=89.1696, pct=81.0633
+trip coil 2.5 200: dv=17.576, v=78.624, pct=71.4764
+trip coil 4 200: dv=10.985, v=85.215, pct=77.4682
+battery cable 35: pct=1.71429
+battery cable 50: pct=1.2
+battery cable 70: pct=0.857143
+battery fault: mm2=3.06578
+ups: i=47.6314, limit=95.2628
+generator: rated=180.422, first=1503.52, mid=902.11, steady=90.211, boost=541.266
+neutral 0.2: ratio=0.588348
+neutral 0.33: ratio=0.940132
+neutral 0.5: ratio=1.34164
+inverter link: i=5292.38, per=376.6, n=15, n_uneven=18
+room 5 K: m3h=3970.15
+room 10 K: m3h=1985.07
+room hill: m3h=2268.66
+string plan 240: mwh=1140.54, value=79.8378, cost=1259.7, yearly=133.29, both=213.127
+string plan 630 240: mwh=645.843, value=45.209, cost=1648.9, yearly=174.471, both=219.68
+string plan 630 400: mwh=570.455, value=39.9318, cost=1720.9, yearly=182.089, both=222.021
+string plan 630 630: mwh=525.727, value=36.8009, cost=1816.9, yearly=192.247, both=229.048
+string plan 630: mwh=456.216, value=31.9351, cost=2187.9, yearly=231.503, both=263.438
+630/400/240/240 with r of this chapter: mwh=558.15
+string plan at real temperature: mwh=500.401
+loss budget: cables=661.644, unit=1662.91, main=538.485, line=753.692, idle_main=613.2, idle_unit=1130.04, load=3616.73, idle=1743.24, all=5359.97
+by boundary: cables=661.644, main=1151.68, line=753.692, from_33kv=2567.02, wind_units=1825.08, pv_units=967.872, wind_load=1089.24, pv_load=573.672, all=5359.97
+shortfall of the model: curve_at_33kv=242.255, curve_at_unit=2067.34, need_if_33kv=3534.89
+model: all=3292.64, idle=876, load=2416.64, poc=295292
+sheath 460 A 300 m: v=8.50457
+sheath 460 A 800 m: v=22.6789
+sheath 7200 A 800 m: v=354.973
+sheath 20000 A 800 m: v=986.037
+sheath per m: mv=28.3486, m=1.96166e-07
+both ends: x_uohm_m=61.6273, z_uohm_m=143.868, i=197.046, kw=12.1141, core=13.2038
+charging 132: cable=33.8063, mvar=7.72916, line=0.347812
+sag span 250: m=4.52303
+sag span 300: m=6.51316
+sag span 350: m=8.86513
+sag at 15 C elastic=False: kn=19, m=6.51316
+sag at 15 C elastic=True: kn=19, m=6.51316
+sag at 50 C elastic=False: kn=15.3619, m=8.05563
+sag at 50 C elastic=True: kn=15.8511, m=7.80703
+sag at 75 C elastic=False: kn=13.7547, m=8.99692
+sag at 75 C elastic=True: kn=14.2856, m=8.6626
+length: l0=300.377, extra=0.34243
+tower: cold=15.5132, hot=17.9969
+wind 30: n=13.5056, sum=17.4184, deg=50.838
+wind 40: n=24.01, sum=26.4098, deg=65.3855
+creepage 16: mm=2320, discs=8
+creepage 20: mm=2900, discs=10
+creepage 25: mm=3625, discs=13
+creepage 31: mm=4495, discs=16
+footing 5: kv=600
+footing 10: kv=750
+footing 20: kv=1050
+corona air 1.0 surface 0.85: e=16.6962, onset=32.4118, margin=1.94127
+corona air 0.85 surface 0.85: e=16.6962, onset=28.0474, margin=1.67986
+corona air 0.85 surface 0.5: e=16.6962, onset=16.4985, margin=0.988155
+line 25 C 0.6 m/s: a=708.476
+line 35 C 0.6 m/s: a=621.017
+line 45 C 0.6 m/s: a=517.161
+line 35 C 0 m/s: a=424.529
+line 45 C 0 m/s: a=321.293
+line 45 C 0.3 m/s: a=427.034
+line 35 C 2 m/s: a=853.91
+line 45 C 2 m/s: a=723.628
+wind needed 35 C: for437=0.15, for460=0.19
+wind needed 45 C: for437=0.33, for460=0.4
+wire across: still=321.293, at06=517.161, for437=0.33, for460=0.4
+wire 45 deg: still=321.293, at06=474.994, for437=0.45, for460=0.54
+wire along: still=321.293, at06=321.293, for437=2.02, for460=2.36
+wire dark .9/.7: still=234.043, at06=467.977, for437=0.5, for460=0.58
+wire dark .9/.5: still=151.691, at06=432.708, for437=0.62, for460=0.71
+balance 45 C 0.6: r=0.122165, sun=12.25, rad=9.70173, conv=35.222, joule437=23.3725, joule460=25.8951
+balance 45 C 0.4: a=462.603, conv=28.6917, by_root=28.7586
+heat way: wire=32.6737, wire_k=0.91817, core=12.4119, core_k=4.83408, ratio=5.26491
+year, half across: lowest=499.53, worst=44.369, over=0
+year, half along: lowest=408.227, worst=71.0707, over=0
+year, half along dark .9/.7: lowest=358.157, worst=74.4354, over=0
+year, no wind: lowest=377.676, worst=111.86, over=15
+line in the data year: hottest=40.7, lowest=499.53, at_t=31.4, v_half=0.18605, need_then=205.013, worst=44.369, worst_t=36.2, worst_need=460.407, worst_have=1037.68
+full export hours: n=157, least_v10=6.3517, median_v10=8.89595, lowest=1036.33, hottest=38.3
+pv alone: a=230.203
+below 437: hours=0, below460=0, bins=13
+tied with 8: a=736.651, iz=445.349, share=60.4559, mw=24.1823
+tied with 7: a=644.57, iz=350.881, share=54.4364, mw=21.7746
+tied with 6: a=552.488, iz=276.656, share=50.0746, mw=20.0298
+tied with 5: a=460.407, iz=276.656, share=60.0895, mw=24.0358
+ring, only the far units reduced: units=4.81055, mw=24.0528, extra=4.05276, rooms=4.84 3.81 3.00 3.00
+ring in all winds: mean_kept=4.28567, string=7.34917

@@ -1,0 +1,21 @@
+% Chapter 52 (rewrite 2026-12). Numbers: companion/ch52/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=1pt, draw=cInk] (0,0) -- (13.6,0);
+  \fill[cBESS!25, draw=cBESS] (0.2,0) rectangle (3.2,0.8);
+  \fill[cInkB!25, draw=cInkB] (3.2,0) rectangle (7.0,0.8);
+  \fill[cLoss!35, draw=cLoss] (7.0,0) rectangle (8.4,0.8);
+  \fill[cBESS!25, draw=cBESS] (8.4,0) rectangle (10.2,0.8);
+  \fill[cInkB!25, draw=cInkB] (10.2,0) rectangle (11.0,0.8);
+  \fill[cWind!35, draw=cWind] (11.0,0) rectangle (12.4,0.8);
+  \fill[cBESS!25, draw=cBESS] (12.4,0) rectangle (13.4,0.8);
+  \node[text=cInk] at (1.7,0.4) {کار}; \node[text=cInk] at (5.1,0.4) {انتظار، $60\,\text{h}$}; \node[text=cInk] at (7.7,0.4) {$12\,\text{h}$}; \node[text=cInk] at (9.3,0.4) {کار}; \node[text=cInk] at (10.6,0.4) {$8\,\text{h}$}; \node[text=cInk] at (11.7,0.4) {$16\,\text{h}$};
+  \node[note, text=cInk] at (7.7,1.15) {تعمیر}; \node[note, text=cInk] at (11.75,1.15) {سرویس}; \node[note, text=cInk] at (10.55,1.15) {انتظار};
+  \node[note, text=cInk] at (12.9,-0.3) {زمان $\rightarrow$};
+  \foreach \y/\t in {-0.8/{ذاتی}, -1.4/{حاصل}, -2.0/{عملیاتی}} {\node[text=cInk, anchor=east] at (0.1,\y) {\t}; \draw[cRule] (0.2,\y) -- (13.4,\y);}
+  \draw[cLoss, line width=4pt] (7.0,-0.8) -- (8.4,-0.8);
+  \draw[cLoss, line width=4pt] (7.0,-1.4) -- (8.4,-1.4) (11.0,-1.4) -- (12.4,-1.4);
+  \draw[cLoss, line width=4pt] (3.2,-2.0) -- (8.4,-2.0) (10.2,-2.0) -- (12.4,-2.0);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 6 (rewrite 2026-12). Numbers: companion/ch06/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.7pt, fill=cFill] (0,0) rectangle (9,1.6);
+  \draw[cInkB, line width=0.7pt, fill=cWind!12] (4.5,0.8) ellipse (0.28 and 0.8);
+  \node[note, anchor=south] at (4.5,1.7) {سطح مقطع $A$};
+  \foreach \x/\y in {0.9/0.4, 1.7/1.2, 2.7/0.7, 3.7/1.15, 5.7/0.45, 6.5/1.2, 7.4/0.65, 8.4/1.05}{
+    \fill[cWind] (\x,\y) circle (0.11);
+    \draw[-{Stealth[length=1.6mm]}, cWind, line width=0.6pt] (\x-0.15,\y) -- (\x-0.6,\y);
+  }
+  \draw[flow, line width=1.1pt] (3.4,-0.55) -- (5.6,-0.55);
+  \node[note, text=cInk, anchor=north] at (4.5,-0.65) {جهت قراردادی جریان $I$};
+  \node[note, text=cInk, anchor=north] at (4.5,-1.3) {الکترون‌ها با سرعت رانش $v_\text{d}$ در خلاف این جهت می‌روند};
+\end{tikzpicture}}
+\end{document}

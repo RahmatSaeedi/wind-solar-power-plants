@@ -1,0 +1,22 @@
+% Chapter 54 (rewrite 2026-12) - who can change each kind of text
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={minimum height=9.5mm, minimum width=54mm, text width=52mm, align=center},
+    t/.style={font=\small, text=cInk, text width=62mm, align=center}]
+  \node[font=\small\bfseries] at (6.6,5.95) {متن};
+  \node[font=\small\bfseries] at (0,5.95) {چه کسی می‌تواند آن را عوض کند؟};
+  \foreach \y/\st/\a/\b in {
+      5/blkLoad/{قانون و آیین‌نامه}/{مجلس، دولت یا نهاد تنظیم‌گر},
+      3.8/blkLoad/{شرط مجوز}/{همان مرجعی که مجوز را داده است},
+      2.6/blkWind/{کد شبکه و قاعده شرکت برق}/{بهره‌بردار شبکه، با روال خودش},
+      1.4/blkPV/{قرارداد امضاشده}/{دو طرف، با هم و کتبی},
+      0.2/blkBESS/{مشخصات مالک}/{مالک، با درخواست تغییر},
+      -1.0/blkBESS/{روش‌نامه پروژه}/{مدیر پروژه، با بازنگری},
+      -2.2/blk/{ایمیل و اسلاید}/{فرستنده؛ خودش الزام نمی‌سازد}}
+    { \node[s, \st] at (6.6,\y) {\a}; \node[t] at (0,\y) {\b}; }
+  \draw[cRule] (-3.2,5.55) -- (9.6,5.55);
+  \node[blk, minimum height=9.5mm, minimum width=54mm, text width=52mm, dashed] at (6.6,-3.5) {استاندارد ملی};
+  \node[t] at (0,-3.5) {وقتی الزام می‌سازد که متنی الزام‌آور آن را بخواهد};
+\end{tikzpicture}}
+\end{document}

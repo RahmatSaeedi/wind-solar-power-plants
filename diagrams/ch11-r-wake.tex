@@ -1,0 +1,19 @@
+% Chapter 11 - Jensen wake: a straight cone behind the rotor, from above (k 0.05, C_T 0.852, 8D).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cWind!12] (0,-1) -- (8,-1.8) -- (8,1.8) -- (0,1) -- cycle;
+  \draw[cWind, line width=0.7pt] (0,1) -- (8,1.8) (0,-1) -- (8,-1.8);
+  \draw[cInkB, line width=3pt] (0,-1) -- (0,1);
+  \draw[cInkB, line width=3pt] (8,-1) -- (8,1);
+  \foreach \y in {-0.7,0,0.7} \draw[->, cInk, line width=1.1pt] (-2.0,\y) -- (-0.4,\y);
+  \node[text=cInk, anchor=south] at (-1.2,0.75) {$9\ \text{m/s}$};
+  \draw[->, cInk, line width=1.1pt] (5.9,0) -- (7.2,0) node[midway, above] {$7.3\ \text{m/s}$};
+  \draw[->, cInk, line width=1.1pt] (1.0,0) -- (1.85,0);
+  \draw[dimline] (0,-2.3) -- node[note, fill=white, inner sep=2pt] {$8D=1200\ \text{m}$} (8,-2.3);
+  \draw[dimline] (-0.25,-1) -- (-0.25,1); \node[note, text=cInk, anchor=south] at (0,1.15) {$150\ \text{m}$};
+  \draw[dimline] (8.45,-1.8) -- node[note, right] {$270\ \text{m}$} (8.45,1.8);
+  \node[note, text=cInk] at (3.6,2.3) {دنباله پهن‌تر و کم‌اثرتر می‌شود};
+  \node[note, text=cInk] at (0,-1.55) {ردیف جلو}; \node[note, text=cInk] at (8,2.2) {ردیف پشت};
+\end{tikzpicture}}
+\end{document}

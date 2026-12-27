@@ -1,0 +1,17 @@
+% Chapter 49 (rewrite 2026-12) - a ring of ten bonds with one open joint (hidden)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \c/\n in {0/ok, 7.6/bad} {
+    \foreach \k in {0,...,9} {\fill[cInkB] ({\c+2.1*cos(36*\k+18)},{2.1*sin(36*\k+18)}) circle (2.4pt);}
+    \foreach \k in {0,1,3,4,5,6,7,8,9} {\draw[cBESS, line width=1.3pt] ({\c+2.1*cos(36*\k+18)},{2.1*sin(36*\k+18)}) -- ({\c+2.1*cos(36*\k+54)},{2.1*sin(36*\k+54)});}
+  }
+  \draw[cBESS, line width=1.3pt] ({2.1*cos(90)},{2.1*sin(90)}) -- ({2.1*cos(126)},{2.1*sin(126)});
+  \draw[cLoss, line width=1.3pt] ({7.6+2.1*cos(90)},{2.1*sin(90)}) -- ++(-0.35,-0.05) (7.6-1.0,1.78) -- ({7.6+2.1*cos(126)},{2.1*sin(126)});
+  \node[note, text=cInk] at (0,0.35) {همه سالم}; \node[text=cInk] at (0,-0.25) {$0.018\,\Omega$};
+  \node[note, text=cInk] at (7.6,0.35) {یک اتصال باز}; \node[text=cInk] at (7.6,-0.25) {$0.18\,\Omega$};
+  \draw[flowinfo] (7.85,1.75) .. controls (8.9,1.3) and (9.1,-1.2) .. (7.6,-1.6) .. controls (6.1,-1.2) and (6.1,0.6) .. (6.5,1.35);
+  \node[note, text=cInk] at (3.8,2.6) {اهم‌سنج روی همین اتصال}; \draw[flowinfo] (2.7,2.4) -- (-0.45,2.15); \draw[flowinfo] (4.9,2.4) -- (6.75,2.1);
+  \node[note, text=cInk] at (3.8,-2.6) {حد پذیرش: $0.2\,\Omega$؛ هر دو از آن کمترند};
+\end{tikzpicture}}
+\end{document}

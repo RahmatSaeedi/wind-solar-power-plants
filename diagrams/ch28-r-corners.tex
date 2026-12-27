@@ -1,0 +1,16 @@
+% Chapter 28 (rewrite 2026-12). Numbers: companion/ch28/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, xmin=0.5, xmax=4.5, ymin=0.9, ymax=1.12, width=118mm, height=66mm, xtick={1,2,3,4},
+      xticklabels={{\NodeRTL بی‌بار، $0.95$},{\NodeRTL بی‌بار، $1.05$},{\NodeRTL توان کامل، $0.95$},{\NodeRTL توان کامل، $1.05$}},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=2},
+      xlabel={بار نیروگاه و ولتاژ منبع شبکه، $\text{pu}$}, ylabel={ولتاژ نیمه نخست شینه، $\text{pu}$}, legend pos=north east]
+    \addplot[only marks, mark=*, mark size=3pt, cWind] coordinates {(1,0.951) (2,1.051) (3,0.933) (4,1.044)};
+    \addlegendentry{نسبت تبدیل ثابت}
+    \addplot[only marks, mark=square*, mark size=3pt, cBESS] coordinates {(1,1.001) (2,1.001) (3,1.002) (4,1.003)};
+    \addlegendentry{با تپ‌چنجر}
+    \foreach \x/\y/\t in {1/0.951/-5,2/1.051/+5,3/0.933/-6.25,4/1.044/+3.75} {\edef\tmp{\noexpand\node[note, anchor=west] at (axis cs:\x.08,1.013) {$\t\,\%$};}\tmp}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

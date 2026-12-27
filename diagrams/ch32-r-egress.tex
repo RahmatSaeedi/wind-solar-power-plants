@@ -1,0 +1,12 @@
+% Chapter 32 (rewrite 2026-12). Numbers: companion/ch32/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=126mm, height=78mm, xbar stacked, bar width=6.5mm, xmin=0, xmax=225, ymin=0.4, ymax=5.6, ytick={1,2,3,4,5}, yticklabels={{همان دو، با آشکارساز گرما},{در دوم و تمرین},{فقط تمرین},{فقط در دوم},{طرح امروز}}, y tick label style={font=\footnotesize, text=cInkB}, xlabel={زمان از آغاز آتش (s)}, ymajorgrids=false, legend style={at={(0.5,-0.2)}}]
+    \addplot[draw=cLoss, fill=cLoss!40] coordinates {(120,1) (30,2) (30,3) (30,4) (30,5)}; \addplot[draw=cPV, fill=cPV!40] coordinates {(30,1) (30,2) (30,3) (30,4) (30,5)};
+    \addplot[draw=cLoad, fill=cLoad!30] coordinates {(30,1) (30,2) (30,3) (60,4) (60,5)}; \addplot[draw=cWind, fill=cWind!40] coordinates {(20.8,1) (20.8,2) (20.8,3) (20.8,4) (20.8,5)}; \addplot[draw=cInkB, fill=cRule] coordinates {(11.5,1) (11.5,2) (23.1,3) (11.5,4) (23.1,5)};
+    \legend{آشکارسازی,هشدار,تصمیم,راه رفتن,عبور از در}
+    \draw[sLimit, line width=1.2pt] (axis cs:137,0.4) -- (axis cs:137,5.6); \node[note, text=cInk, anchor=south] at (axis cs:137,5.6) {دود به ارتفاع سر می‌رسد: $137$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

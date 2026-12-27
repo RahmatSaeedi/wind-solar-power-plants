@@ -1,0 +1,15 @@
+% Chapter 1 (rewrite): capacity factor as an area ratio. Data: diagrams/data/ch01-summer-day.csv
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=60mm, xlabel={ساعت روز}, ylabel={توان خورشیدی (MW)},
+      xmin=0, xmax=24, ymin=0, ymax=60, xtick={0,6,12,18,24}, ytick={0,25,50}, clip=true]
+    \fill[cInk!7] (axis cs:0,0) rectangle (axis cs:24,50);
+    \addplot[draw=cPV, fill=cPV!30, line width=1pt] table[x=hour, y=pv_mw, col sep=comma] {data/ch01-summer-day.csv} \closedcycle;
+    \draw[cInk, dashed] (axis cs:0,50) -- (axis cs:24,50);
+    \node[note, text=cInk, anchor=south] at (axis cs:12,50.5) {توان نامی $50\,\text{MW}$};
+    \node[note, text=cInk] at (axis cs:12,20) {انرژی واقعی};
+    \node[note, text=cInk, text width=22mm] at (axis cs:20.6,32) {اگر همیشه با توان نامی کار می‌کرد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

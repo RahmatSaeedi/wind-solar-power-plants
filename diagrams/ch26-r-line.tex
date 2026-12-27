@@ -1,0 +1,14 @@
+% Chapter 26 (rewrite 2026-12). Numbers: companion/ch26/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\cb}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-0.16,#2-0.16) rectangle (#1+0.16,#2+0.16);}
+  \draw[bus] (0,-0.9) -- (0,0.9); \draw[bus] (12,-0.9) -- (12,0.9); \draw[line width=1.1pt] (0,0) -- (12,0); \cb{0.8}{0} \cb{11.2}{0}
+  \node[note, text=cInk] at (0,1.25) {پست منطقه}; \node[note, text=cInk] at (12,1.25) {نیروگاه};
+  \node[blkLoad, minimum width=26mm] (l) at (1.6,-2.3) {رله سر شبکه}; \node[blkWind, minimum width=26mm] (r) at (10.4,-2.3) {رله سر نیروگاه};
+  \draw[line width=0.7pt] (0.8,-0.16) -- (0.8,-1.75) (11.2,-0.16) -- (11.2,-1.75);
+  \draw[flowinfo, {Stealth[length=2mm]}-{Stealth[length=2mm]}] (l) -- node[note, text=cInk, above] {فیبر: مقدار جریان و فرمان قطع} (r);
+  \draw[cLoss, line width=1.6pt] (6.0,0.4) -- (6.25,0.05) -- (6.05,0.05) -- (6.3,-0.4);
+  \draw[flow, cLoad, line width=2.6pt] (2.0,0.4) -- (4.6,0.4); \node[note, text=cInk] at (3.3,0.8) {$3.9$ تا $6.6\,\text{kA}$}; \draw[flow, cWind, line width=1pt] (9.9,0.4) -- (7.5,0.4); \node[note, text=cInk] at (8.7,0.8) {$0.58\,\text{kA}$};
+\end{tikzpicture}}
+\end{document}

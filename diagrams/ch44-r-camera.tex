@@ -1,0 +1,14 @@
+% Chapter 44 (rewrite 2026-12) - true temperature and what the camera shows
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, ybar, width=112mm, height=62mm, ymin=0, ymax=105, xmin=0.5, xmax=2.5, bar width=20pt,
+    ylabel={دما (\babelsublr{°C})}, xtick={1,2}, xticklabels={اتصال سالم، رنگ‌شده,اتصال معیوب، مس لخت},
+    xticklabel style={text=cInk, font=\footnotesize}, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk},
+    legend image code/.code={\draw[#1] (0mm,-0.8mm) rectangle (3.2mm,1.4mm);}]
+  \addplot[fill=cLoss!40, draw=cLoss] coordinates {(1,55) (2,90)};
+  \addplot[fill=cWind!30, draw=cWind] coordinates {(1,54) (2,38)};
+  \legend{دمای واقعی, عدد دوربین}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

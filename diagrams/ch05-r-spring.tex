@@ -1,0 +1,17 @@
+% Chapter 5 (rewrite) - clamped tower and tower on a rotational spring
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\t in {0/{پای گیردار},6/{پای روی فنر چرخشی}} {\node[text=cInk, font=\small\bfseries] at (\x,4.6) {\t};}
+  \draw[cInk, fill=cFill] (-0.14,0) rectangle (0.14,3.6); \draw[cInk, fill=cWind!20] (-0.5,3.6) rectangle (0.5,4.1);
+  \fill[cRule] (-1.2,-0.3) rectangle (1.2,0); \draw[cInkB] (-1.2,0) -- (1.2,0);
+  \begin{scope}[shift={(6,0)}]
+    \fill[cRule] (-1.2,-0.3) rectangle (1.2,0); \draw[cInkB] (-1.2,0) -- (1.2,0);
+    \begin{scope}[rotate=-7] \draw[cInk, fill=cFill] (-0.14,0) rectangle (0.14,3.6); \draw[cInk, fill=cWind!20] (-0.5,3.6) rectangle (0.5,4.1);\end{scope}
+    \draw[cMuted, densely dashed] (0,0) -- (0,3.6);
+    \draw[cLoss, line width=1.3pt, -{Stealth[length=2mm]}] (0,0.8) arc (90:-20:0.8);
+    \node[text=cInk, anchor=west] at (0.95,0.75) {$k_\theta$};
+  \end{scope}
+  \node[text=cInk] at (0,-0.8) {$0.215\,\text{Hz}$}; \node[text=cInk] at (6,-0.8) {$0.208\,\text{Hz}$};
+\end{tikzpicture}}
+\end{document}

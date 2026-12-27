@@ -1,0 +1,16 @@
+% Chapter 42 (rewrite 2026-12) - time of the resin front
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=118mm, height=66mm, xmin=0, xmax=2.2, ymin=0, ymax=240,
+    xlabel={فاصله از لوله ورودی (\babelsublr{m})}, ylabel={زمان رسیدن (\babelsublr{min})}]
+  \addplot[sWind] table[col sep=comma, x=l, y=t] {data/ch42-r-infusion.csv};
+  \addplot[sLimit] coordinates {(0,120) (2.2,120)};
+  \node[note, anchor=south west, text=cInk] at (axis cs:0.05,121) {رزین دیگر روان نیست};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(1,52.1) (1.518,120) (2,208.3)};
+  \node[note, anchor=north west, text=cInk] at (axis cs:1.03,52) {$1\ \text{m}:\ 52$};
+  \node[note, anchor=north west, text=cInk] at (axis cs:1.54,117) {$1.5\ \text{m}$};
+  \node[note, anchor=east, text=cInk] at (axis cs:1.96,212) {$2\ \text{m}:\ 208$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

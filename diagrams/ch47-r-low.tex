@@ -1,0 +1,14 @@
+% Chapter 47 (rewrite 2026-12) - what follows a low cube result
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, c/.style={minimum width=38mm, minimum height=13mm, text width=36mm}]
+  \node[c, blkWarn] (a) at (12.6,2.4) {\textbf{نگه داریم}\\بخش اول نصب نشود};
+  \node[c, blk] (b) at (8.4,2.4) {\textbf{نمونه درست بود؟}\\ساخت، نگهداری، شکستن};
+  \node[c, blk] (d) at (4.2,2.4) {\textbf{کدام بتن؟}\\کامیون، ساعت، لایه};
+  \node[c, blk] (e) at (0,2.4) {\textbf{مغزه}\\از خود سازه};
+  \node[c, blkLoad] (f) at (0,0) {\textbf{حساب دوباره}\\مهندس سازه};
+  \node[c, blkBESS] (g) at (6.3,0.75) {پذیرش با امضا}; \node[c, blkPV] (h) at (6.3,-0.75) {تقویت یا برداشتن};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (d); \draw[flow] (d) -- (e); \draw[flow] (e) -- (f);
+  \draw[flow] (f.east) -- (g.west); \draw[flow] (f.east) -- (h.west);
+\end{tikzpicture}}
+\end{document}

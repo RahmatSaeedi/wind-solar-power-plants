@@ -1,0 +1,14 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=66mm, xmin=0, xmax=366, ymin=-2, ymax=34, xtick={0,60,120,180,240,300,360},
+      xlabel={روز سال}, ylabel={کاهش جریان (درصد)}]
+    \addplot[only marks, mark=*, mark size=0.5pt, color=cInkB] table[x=d, y=meas, col sep=comma] {data/ch10-soiling.csv};
+    \addplot[sLoss, line width=0.8pt] table[x=d, y=loss, col sep=comma] {data/ch10-soiling.csv};
+    \draw[sLimit] (axis cs:120,-2) -- (axis cs:120,33) (axis cs:300,-2) -- (axis cs:300,33);
+    \node[note, text=cInk, anchor=south] at (axis cs:210,31) {فصل خشک};
+    \node[note, text=cInk, anchor=west, text width=30mm] at (axis cs:5,14) {هر افت ناگهانی یک باران است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

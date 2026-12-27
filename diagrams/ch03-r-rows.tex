@@ -1,0 +1,25 @@
+% Chapter 3 (rewrite) - side view of two rows at winter noon
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[scale=1.35]
+  \draw[cInkB, line width=0.8pt] (-0.9,0) -- (9.4,0);
+  \draw[cPV, line width=2.6pt] (0,0) -- (4.17,1.94);
+  \draw[cPV, line width=2.6pt] (7.22,0) -- (9.3,0.968);
+  \draw[cInkB, dashed] (4.17,1.94) -- (4.17,0);
+  \draw[cLoss, line width=1pt, dash pattern=on 4pt off 2pt, -{Stealth[length=2.2mm]}] (2.6,2.94) -- (7.22,0);
+  \draw[cInk] (0.95,0) arc[start angle=0, end angle=24.95, radius=0.95];
+  \node[text=cInk, font=\footnotesize] at (1.35,0.27) {$25^\circ$};
+  \draw[cInk] (6.32,0) arc[start angle=180, end angle=147.45, radius=0.9];
+  \node[text=cInk, font=\footnotesize] at (5.82,0.3) {$32.55^\circ$};
+  \node[text=cInk, font=\footnotesize, rotate=25] at (1.95,1.16) {$4.6\,\text{m}$};
+  \node[text=cInk, font=\footnotesize, anchor=east] at (4.12,0.85) {$h=1.94\,\text{m}$};
+  \draw[dimline] (0,-0.28) -- node[below, text=cInk, font=\footnotesize] {$b=4.17\,\text{m}$} (4.17,-0.28);
+  \draw[dimline] (4.17,-0.28) -- node[below, text=cInk, font=\footnotesize] {$s=3.05\,\text{m}$} (7.22,-0.28);
+  \draw[dimline] (0,-0.95) -- node[below, text=cInk, font=\footnotesize] {فاصله تکرار ردیف‌ها $7.22\,\text{m}$} (7.22,-0.95);
+  \node[text=cInk, font=\footnotesize, anchor=south] at (2.6,2.96) {پرتو خورشید ظهر};
+  \node[text=cInkB, font=\footnotesize, anchor=north] at (-0.55,-0.1) {جنوب};
+  \node[text=cInkB, font=\footnotesize, anchor=north] at (9.1,-0.1) {شمال};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

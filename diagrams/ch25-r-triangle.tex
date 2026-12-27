@@ -1,0 +1,15 @@
+% Chapter 25 (rewrite 2026-12). Voltage triangle of the drop lesson; the drop is drawn larger than it is.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[->, cInk, line width=1.6pt] (0,0) -- (6.6,0);
+  \draw[->, cPV, line width=1.6pt] (6.6,0) -- (8.6,0);
+  \draw[->, cWind, line width=1.6pt] (8.6,0) -- (8.6,2.0);
+  \draw[->, cLoad, line width=1.6pt, densely dashed] (0,0) -- (8.55,1.98);
+  \draw[cInkB] (8.35,0) -- (8.35,0.25) -- (8.6,0.25);
+  \node[note, text=cInk, anchor=north] at (3.3,-0.1) {ولتاژ شبکه: $1$};
+  \node[note, text=cInk, anchor=north] at (7.6,-0.1) {بخش هم‌راستا: $a$};
+  \node[note, text=cInk, anchor=west] at (8.7,1.0) {بخش عمود: $c$};
+  \node[note, text=cInk, anchor=south, rotate=13] at (4.0,1.05) {ولتاژ شینه: $v$};
+\end{tikzpicture}}
+\end{document}

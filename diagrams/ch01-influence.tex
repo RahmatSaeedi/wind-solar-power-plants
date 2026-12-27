@@ -1,5 +1,5 @@
 % Chapter 1 — conceptual curves: ability to influence the outcome falls while
-% committed spending rises. No scale: the shapes carry the message.
+% the cost of one change rises. No scale: the shapes carry the message.
 % Time runs right-to-left, like the life-cycle figure.
 \input{_preamble}
 \begin{document}
@@ -14,13 +14,13 @@
       ytick=\empty,
       legend style={at={(0.5,-0.2)}}]
     \addplot[sWind, domain=0:1, samples=80] {exp(-4.2*x)};
-    \addlegendentry{توانِ اثرگذاری بر هزینه و عملکردِ نهایی}
-    \addplot[sLoss, domain=0:1, samples=80] {1/(1+exp(-13*(x-0.60)))};
-    \addlegendentry{هزینهٔ انباشتهٔ انجام‌شده}
+    \addlegendentry{امکان اثرگذاری بر هزینه و عملکرد نهایی}
+    \addplot[sLoss, domain=0:1, samples=80] {exp(3.6*(x-1))};
+    \addlegendentry{هزینه یک تغییر معین}
     \draw[sLimit] (axis cs:0.48,0) -- (axis cs:0.48,1.04);
-    \node[note, anchor=south] at (axis cs:0.48,1.04) {تصمیمِ نهاییِ سرمایه‌گذاری (G4)};
+    \node[note, anchor=south] at (axis cs:0.48,1.04) {تصمیم نهایی سرمایه‌گذاری (G4)};
     \node[font=\footnotesize, text=cInk, anchor=east] at (axis cs:0.12,0.74) {اثرگذاری};
-    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:0.90,0.99) {هزینه};
+    \node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:0.86,0.70) {هزینه تغییر};
     \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:0,1.0) {زیاد};
     \node[font=\footnotesize, text=cInkB, anchor=west] at (axis cs:0,0.04) {کم};
   \end{axis}

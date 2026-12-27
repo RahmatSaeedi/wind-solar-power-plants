@@ -1,0 +1,15 @@
+% Chapter 3 (rewrite) - one week of wind with a zero, a spike and a stuck sensor
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=124mm, height=62mm, xlabel={روز}, ylabel={تندی باد (m/s)},
+      xmin=0, xmax=7, ymin=0, ymax=50, xtick={0,1,...,7}, ytick={0,10,...,40}]
+    \addplot[sWind, line width=0.8pt] table[col sep=comma, x expr=\thisrow{h}/24, y=v] {data/ch03-r-outlier.csv};
+    \node[text=cInk, anchor=north, font=\footnotesize] at (axis cs:1.00,36) {افت به صفر};
+    \draw[cInkB, -{Stealth[length=1.6mm]}] (axis cs:1.00,31) -- (axis cs:1.00,14);
+    \node[text=cInk, anchor=west, font=\footnotesize] at (axis cs:3.56,43) {پرش به $44$};
+    \node[text=cInk, anchor=south, font=\footnotesize] at (axis cs:5.50,24) {دوازده ساعت ثابت};
+    \draw[cInkB, -{Stealth[length=1.6mm]}] (axis cs:5.50,24) -- (axis cs:5.50,8.20);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

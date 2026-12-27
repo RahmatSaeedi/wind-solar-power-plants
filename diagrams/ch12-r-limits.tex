@@ -1,0 +1,18 @@
+% Chapter 12 (rewrite 2026-12). Numbers: companion/ch12/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=66mm, xmin=4, xmax=20, ymin=0, ymax=2300, clip=true, xtick={6,9,12,15,18},
+      xlabel={ساعت (۲۳ ژوئن)}, ylabel={تابش افقی ($\text{W/m}^2$)}]
+    \addplot[sLoss] table[x=h, y=phys, col sep=comma] {data/ch12r-limits.csv};
+    \addplot[sLoad] table[x=h, y=rare, col sep=comma] {data/ch12r-limits.csv};
+    \addplot[sPV, solid] table[x=h, y=ghi, col sep=comma] {data/ch12r-limits.csv};
+    \node[note, text=cInk, anchor=south] at (axis cs:12,2060) {حد ممکن فیزیکی};
+    \node[note, text=cInk, anchor=east] (rr) at (axis cs:9.9,1980) {حد بسیار نادر};
+    \node[note, text=cInk, anchor=north] at (axis cs:12,980) {اندازه‌گیری};
+    \foreach \x in {7.5,12.5} {\edef\tmp{\noexpand\draw[cInk, line width=0.9pt] (axis cs:\x-0.15,1410) -- (axis cs:\x+0.15,1490) (axis cs:\x-0.15,1490) -- (axis cs:\x+0.15,1410);}\tmp}
+    \node[note, text=cInk, anchor=east] at (axis cs:7.25,1450) {$1450$}; \node[note, text=cInk, anchor=north] at (axis cs:12.5,1400) {$1450$};
+    \draw[cInkB, line width=0.4pt] (axis cs:9.2,1900) -- (axis cs:10.3,1400);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

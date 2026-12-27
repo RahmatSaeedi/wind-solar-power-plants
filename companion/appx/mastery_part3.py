@@ -1,90 +1,120 @@
-"""Appendix X - answers of the Part III diagnostic mastery test (chapters
-12-16): explain the source, the loss assumptions, the uncertainty and the
-limitations behind a production estimate of Plant P.
+"""Appendix X - numbers of the Part III mastery test (chapters 12 to 16).
 
 Run from the project root:   python -m companion.appx.mastery_part3
-Writes companion/appx/expected/mastery_part3.txt.
-Data pack 1.1.0 (synthetic), S0; model 15.1 (D-019) and the budget of
-chapter 16 (D-020). Test values marked (test) are used only here.
+Writes companion/appx/expected/mastery_part3.txt and the data of one figure.
+The plant "Gardaneh" (40 MW wind, 30 MW sun, cap 60 MW) is invented for the test.
 """
 from __future__ import annotations
 
 import math
 
-from companion.appx.common import emit
-from companion.ch16 import lab_d, sources as s16
-from companion.ch16.examples_f import u_mcp
-from plantp import yieldrisk as yr
+from companion.appx.common import csv
+from companion.appx.mastery import Sheet
 
-OUT: list[str] = []
-
-
-def p(pid: str, text: str) -> None:
-    OUT.append(f"{pid}: {text}")
+S = 1.7                                           # energy sensitivity to wind speed
+WIND, SUN, NET = 150.0, 64.0, 212.0               # GWh
+# duration curve of the available power: hour, MW
+CURVE = [(0, 70), (300, 60), (900, 50), (3000, 30), (6500, 10), (8000, 0), (8760, 0)]
+Z90 = 1.2816
 
 
-def source() -> None:
-    ghi = 1920.0                                    # ch 12, long-term P50 (kWh/m2)
-    u_lt, iav = 0.028, 0.027
-    p("M30", f"GHI P90 one year: 1,920 x (1 - 1.2816 x {100 * math.hypot(u_lt, iav):.1f} %)"
-             f" = {ghi * (1 - 1.2816 * math.hypot(u_lt, iav)):,.0f} kWh/m2")
-    p("M31", f"wind long term against the mast year: 191.87 / 186.69 ="
-             f" {191.87 / 186.69:.4f} ({100 * (191.87 / 186.69 - 1):+.2f} %)")
-    u = u_mcp(12, 0.80)
-    p("M32", f"MCP 12 months, r 0.80: speed {100 * u:.2f} %; energy x 1.82 ="
-             f" {100 * 1.82 * u:.2f} %")
-    p("M33", f"cross-prediction W2b 1.35 % and W1 7.64 % of speed: energy"
-             f" {1.82 * 1.35:.2f} % and {1.82 * 7.64:.2f} %")
-    p("M34", "Part II test against model 15.1 at MV: wind 184.58 -> 193.14 GWh"
-             f" ({193.14 - 184.58:+.2f}), PV 110.23 -> 108.36 GWh ({108.36 - 110.23:+.2f})")
+def clipped(cap):
+    """Energy above the cap (MWh) under a piecewise linear duration curve."""
+    e = 0.0
+    for (h1, p1), (h2, p2) in zip(CURVE, CURVE[1:]):
+        a, b = max(p1 - cap, 0), max(p2 - cap, 0)
+        width = h2 - h1 if b > 0 or p1 == p2 else (h2 - h1) * a / (p1 - p2)
+        e += width * (a + b) / 2
+    return e
 
 
-def losses() -> None:
-    w = [218.79, 200.12, 199.56, 191.56, 196.88, 193.14]
-    steps = [100 * (b / a - 1) for a, b in zip(w[:-1], w[1:])]
-    p("M35", "wind steps %: " + ", ".join(f"{x:+.2f}" for x in steps)
-          + f"; total {100 * (w[-1] / w[0] - 1):+.2f} %")
-    pv = [129.15, 108.36]
-    p("M36", f"PV from STC to MV: {100 * (pv[1] / pv[0] - 1):+.2f} %; of it availability"
-             " -1.00 % and degradation -0.50 % (A-275)")
-    p("M37", f"plant MV 301.49 -> POC 295.14 GWh: {100 * (295.14 / 301.49 - 1):+.2f} %"
-             f" ({301.49 - 295.14:.2f} GWh)")
-    p("M38", f"losses 2 % and 3 % in a row: {100 * (1 - 0.98 * 0.97):.2f} % (not 5 %)")
+def parts(cup=1.2, long=2.2, shear=1.8, sun=3.5):
+    """Uncertainty shares (GWh); speed shares in % of speed."""
+    k = S * WIND / 100
+    return {"cup": cup * k, "long": long * k, "shear": shear * k,
+            "wake": 0.03 * WIND, "sun": sun / 100 * SUN, "plant": 0.01 * 210}
 
 
-def uncertainty() -> None:
-    parts = [3.0, 2.0, 2.5, 1.0, 1.5]                # % (test)
-    u = yr.combine(parts)
-    p("M39", f"RSS of 3, 2, 2.5, 1, 1.5 %: {u:.2f} %; P90 of 200 GWh:"
-             f" {yr.p_value(200, u / 100):.2f} GWh")
-    p("M40", f"same parts fully correlated: {sum(parts):.1f} %; P90"
-             f" {yr.p_value(200, sum(parts) / 100):.2f} GWh")
-    s = s16.sigmas()
-    r = s["ratio"]
-    b = s16.base()
-    lt, iav = s["lt"] * r, s["iav"] * r
-    p("M41", f"Plant P at the POC: long-term {lt:.2f}, year-to-year {iav:.2f} GWh;"
-             f" P90 1y {b['net'] - 1.2816 * math.hypot(lt, iav):.1f},"
-             f" P90 10y {b['net'] - 1.2816 * yr.n_year(lt, iav, 10):.1f} GWh")
-    p("M42", "hybrid P90 one year at MV 281.93 GWh against wind + PV P90s"
-             " 174.84 + 102.20 = 277.04 GWh")
-    it = lab_d.items()
-    top = sorted(it, key=lambda x: -x[2])[:3]
-    tot = lab_d.total(it)
-    p("M43", "largest shares: " + "; ".join(f"{n} {100 * v * v / tot ** 2:.1f} %"
-                                           for n, _, v in top))
+def total(**kw):
+    return math.sqrt(sum(v * v for v in parts(**kw).values()))
 
 
-def limits() -> None:
-    p("M44", "one-year P90 exceeded in 9 of 10 years; at least one year below it"
-             f" in 15 years: {1 - 0.9 ** 15:.2f}")
-    p("M45", "forecast RMSE 10.72 MW (31 % of mean power, hourly) against the"
-             " one-year yield sigma 14.99 GWh (5.1 %)")
+def sheet() -> Sheet:
+    s = Sheet(3)
+    # 1 from the mast to the long term
+    f = 0.992 / 1.03
+    s.put(1, "speed at hub", 6.9 * 1.5 ** 0.18, ".2f", "m/s")
+    s.put(1, "speed factor", f, ".3f")
+    s.put(1, "long-term speed", 6.9 * 1.5 ** 0.18 * f, ".2f", "m/s")
+    s.put(1, "energy factor", f ** S, ".3f")
+    s.put(1, "energy", 160 * f ** S, ".0f", "GWh")
+    # 2 loss register: thin air counted twice, soiling already in the sensor
+    given = [0.06, 0.05, 0.03, 0.025, 0.01]
+    keep = [0.05, 0.03, 0.025, 0.01]
+    s.put(2, "sum", 100 * sum(given), ".1f", "%")
+    net = math.prod(1 - x for x in keep)
+    s.put(2, "net", 170 * net, ".1f", "GWh")
+    s.put(2, "loss", 100 * (1 - net), ".1f", "%")
+    s.put(2, "draft", 170 * (1 - sum(given)), ".1f", "GWh")
+    # 3 duration curve
+    all_e = clipped(0)
+    s.put(3, "available", all_e / 1000, ".0f", "GWh")
+    for cap in (60, 50):
+        s.put(3, f"clipped {cap}", clipped(cap) / 1000, ".1f", "GWh")
+        s.put(3, f"share {cap}", 100 * clipped(cap) / all_e, ".1f", "%")
+    # 4 what to measure better
+    p = parts()
+    for k, v in p.items():
+        s.put(4, k, v, ".1f", "GWh")
+    s0 = total()
+    s.put(4, "sigma", s0, ".1f", "GWh")
+    for name, cost, kw in (("mast year", 120, {"long": 1.7}), ("lidar", 90, {"shear": 0.6}),
+                           ("solar station", 60, {"sun": 2.0})):
+        x = total(**kw)
+        s.put(4, f"{name} sigma", x, ".1f", "GWh")
+        s.put(4, f"{name} P90 gain", Z90 * (s0 - x), ".1f", "GWh")
+        s.put(4, f"{name} cost", cost / (Z90 * (s0 - x)), ".0f")
+    # 5 time and energy availability of one turbine
+    s.put(5, "hours", 0.03 * 8760, ".0f", "h")
+    s.put(5, "lost", 263 * 3.9, ",.0f", "MWh")
+    s.put(5, "year", 1.9 * 8760, ",.0f", "MWh")
+    s.put(5, "share", 100 * 263 * 3.9 / (1.9 * 8760), ".1f", "%")
+    # 6 layouts
+    s.put(6, "yearly worth", 9 * 60, ".0f")
+    s.put(6, "delay cost", 129 * 60, ",.0f")
+    s.put(6, "expected delay", 0.35 * 129 * 60, ",.0f")
+    s.put(6, "expected gain", 0.65 * 9 * 60, ".0f")
+    s.put(6, "years to win back", 0.35 * 129 / (0.65 * 9), ".1f")
+    # 7 forecasts
+    for h, a, b, per in ((1, 5.1, 4.0, 3.6), (6, 5.2, 6.3, 8.0), (24, 5.1, 8.1, 10.5), (48, 5.3, 9.0, 12.0)):
+        s.put(7, f"skill {h}", 100 * (1 - b / per), ".0f", "%")
+    s.put(7, "skill A", 100 * (1 - 5.1 / 10.5), ".0f", "%")
+    # 8 first year
+    w, x = WIND * 0.97 ** S, SUN * 1.01
+    s.put(8, "wind of the year", w, ".1f", "GWh")
+    s.put(8, "sun of the year", x, ".1f", "GWh")
+    # only the part of a loss beyond the allowance of the model
+    cable, orders = 3.4 - 0.4, 3.5 - 0.01 * WIND
+    s.put(8, "cable beyond the model", cable, ".1f", "GWh")
+    s.put(8, "orders beyond the model", orders, ".1f", "GWh")
+    y = w + x - cable - orders - 1.5
+    s.put(8, "expected", y, ".1f", "GWh")
+    s.put(8, "rest", 203 - y, ".1f", "GWh")
+    s.put(8, "rest share", 100 * (203 - y) / y, ".1f", "%")
+    s.put(8, "simple gap", 100 * (1 - 203 / NET), ".1f", "%")
+    # 9 statement
+    s1 = math.hypot(s0, 8)
+    s.put(9, "one-year sigma", s1, ".1f", "GWh")
+    s.put(9, "P90 one year", NET - Z90 * s1, ".0f", "GWh")
+    s10 = math.hypot(s0, 8 / math.sqrt(10))
+    s.put(9, "P90 ten years", NET - Z90 * s10, ".0f", "GWh")
+    return s
+
+
+def main() -> None:
+    sheet().emit()
+    csv("appx-p3-duration.csv", "h,p", CURVE)
 
 
 if __name__ == "__main__":
-    source()
-    losses()
-    uncertainty()
-    limits()
-    emit("mastery_part3", OUT)
+    main()

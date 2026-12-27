@@ -1,0 +1,18 @@
+% Chapter 54 (rewrite 2026-12) - exemption, derogation, deviation, or none
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    q/.style={blk, minimum width=37mm, text width=35mm, minimum height=19mm},
+    r/.style={minimum width=37mm, text width=35mm, minimum height=21mm}]
+  \node[q] (a) at (13.2,0) {بیرون از دامنه متن\\هستیم، یا متن ما را\\بیرون گذاشته است؟};
+  \node[q] (b) at (8.8,0) {می‌خواهیم الزام برای\\ما عوض شود، و متن\\نهادی را نام برده است؟};
+  \node[q] (c) at (4.4,0) {کمبود موقت است، و\\صاحب الزام کتبی\\می‌پذیرد؟};
+  \node[r, blkBESS] (d) at (13.2,-3.3) {\textbf{کاربرد ندارد}\\یا \textbf{استثنای متن}\\اثبات می‌خواهد};
+  \node[r, blkWind] (e) at (8.8,-3.3) {\textbf{معافیت از الزام}\\با تصمیم کتبی آن نهاد؛\\دیگر بدهکار نیستیم};
+  \node[r, blkPV] (f) at (4.4,-3.3) {\textbf{عدول}\\شرط و تاریخ پایان؛\\هنوز بدهکاریم};
+  \node[r, blkWarn] (g) at (0,-3.3) {\textbf{هیچ‌کدام}\\الزام را برآورده کنید،\\یا کار نکنید، یا طرح\\را عوض کنید};
+  \draw[flow] (a) -- node[font=\footnotesize, above] {نه} (b); \draw[flow] (b) -- node[font=\footnotesize, above] {نه} (c);
+  \draw[flow] (c.west) -| node[font=\footnotesize, above, pos=0.25] {نه} (g.north);
+  \foreach \x/\y in {a/d,b/e,c/f} \draw[flow] (\x) -- node[font=\footnotesize, right] {بله} (\y);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 42 (rewrite 2026-12) - air gap at eight points
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=68mm, xmin=0, xmax=360, ymin=3.4, ymax=4.6, xtick={0,45,...,360},
+    xlabel={زاویه دور استاتور (\babelsublr{deg})}, ylabel={فاصله هوایی (\babelsublr{mm})}]
+  \addplot[sWind] table[col sep=comma, x=deg, y=fit] {data/ch42-r-gap.csv};
+  \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(0,4.21) (45,4.34) (90,4.30) (135,4.06) (180,3.79) (225,3.66) (270,3.71) (315,3.94)};
+  \addplot[sLimit] coordinates {(0,4.001) (360,4.001)};
+  \node[note, anchor=south, text=cInk] at (axis cs:300,4.02) {میانگین $4.00$};
+  \node[note, anchor=north, text=cInk] at (axis cs:235,3.62) {کمترین نزدیک $235^\circ$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

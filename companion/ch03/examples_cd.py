@@ -299,9 +299,9 @@ def main() -> None:
     clip_1 = float(np.sum(np.maximum(cloudy[:-1] - limit, 0)) / 60)
     hour_means = cloudy[:-1].reshape(24, 60).mean(axis=1)
     clip_h = float(np.sum(np.maximum(hour_means - limit, 0)))
-    csv("ch03-clip.csv", "minute,p_1min", [(m_, f"{x:.3f}") for m_, x in zip(tmin[600:840], cloudy[600:840])])
+    csv("ch03-clip.csv", "minute,p_1min", [(m_, f"{x:.3f}") for m_, x in zip(tmin[780:960], cloudy[780:960])])
     csv("ch03-clip-hourly.csv", "minute,p_hour",
-        [(60 * h, f"{hour_means[h]:.3f}") for h in range(10, 14)] + [(840, f"{hour_means[13]:.3f}")])
+        [(60 * h, f"{hour_means[h]:.3f}") for h in range(13, 16)] + [(960, f"{hour_means[15]:.3f}")])
     emit("d_clip", [
         "synthetic day with 10 % minute-to-minute fluctuations, 50 MW inverter limit",
         f"  energy above the limit from 1-minute data: {clip_1:.3f} MWh",

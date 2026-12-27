@@ -1,0 +1,12 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=56mm, xmin=1, xmax=365, ymin=0, ymax=65, xlabel={روز سال},
+      ylabel={نوسان روزانه دما، $\text{K}$}, xtick={1,60,...,361}, ytick={0,20,40,60}]
+    \addplot[only marks, mark=*, mark size=0.9pt, color=cLoss] table[x=day, y=swing, col sep=comma] {data/ch09-r-tjyear.csv};
+    \draw[sLimit] (axis cs:1,46) -- (axis cs:365,46);
+    \node[note, text=cInk, anchor=south east] at (axis cs:365,56) {خط: میانه $46\ \text{K}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

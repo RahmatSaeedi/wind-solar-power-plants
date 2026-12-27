@@ -1,0 +1,14 @@
+% Chapter 2 (rewrite): four quarter-hour mean powers; energy is the area.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=104mm, height=62mm, xlabel={زمان (دقیقه)}, ylabel={توان میانگین (MW)},
+      xmin=0, xmax=60, ymin=0, ymax=110, xtick={0,15,30,45,60}, ytick={0,20,...,100}, clip=false]
+    \foreach \x/\p/\e in {0/80/20, 15/84/21, 30/90/22.5, 45/86/21.5} {
+      \edef\t{\noexpand\draw[draw=cWind, fill=cWind!22, line width=0.7pt] (axis cs:\x,0) rectangle (axis cs:\x+15,\p);
+        \noexpand\node[text=cInk, anchor=south] at (axis cs:\x+7.5,\p) {$\p$};
+        \noexpand\node[text=cInk] at (axis cs:\x+7.5,38) {$\e\,\text{MWh}$};}
+      \t}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

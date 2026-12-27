@@ -1,0 +1,21 @@
+% Chapter 40 (rewrite 2026-12) - back from the joint, forward from each input
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    s/.style={blk, minimum width=30mm, minimum height=9mm, text width=29mm},
+    o/.style={blk, minimum width=11mm, minimum height=8mm, inner sep=1pt}]
+  \node[s, blkWarn] (j) at (12.2,-2.4) {اتصال داغ\\\babelsublr{S-06}};
+  \node[s] (a) at (7.6,0)    {آچار \babelsublr{TW-14}\\پس از روز ۱۱};
+  \node[s] (b) at (7.6,-1.6) {مونتاژکار \babelsublr{E3}};
+  \node[s] (d) at (7.6,-3.2) {کابل‌شو \babelsublr{L-2208}};
+  \node[s] (e) at (7.6,-4.8) {تسمه مسی \babelsublr{K-32}};
+  \foreach \n in {a,b,d,e} \draw[flowinfo] (j.west) -- (\n.east);
+  \foreach \k/\y in {04/0.4,05/-0.98,06/-2.36,07/-3.74,08/-5.12}
+    \node[o] (s\k) at (0.8,\y) {\babelsublr{S-\k}};
+  \foreach \k in {05,06,07} {\draw[line width=0.8pt, draw=cLoss] (a.west) -- (s\k.east); \draw[line width=0.8pt, draw=cLoss] (b.west) -- (s\k.east);}
+  \foreach \k in {05,06,07,08} \draw[line width=0.6pt, draw=cWind, dashed] (d.west) -- (s\k.east);
+  \foreach \k in {04,05,06} \draw[line width=1.3pt, draw=cBESS!80!black, densely dotted] (e.west) -- (s\k.east);
+  \node[note, text=cInk] at (9.9,1.1) {رو به عقب};
+  \node[note, text=cInk] at (3.6,1.1) {رو به جلو};
+\end{tikzpicture}}
+\end{document}

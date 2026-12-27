@@ -1,0 +1,15 @@
+% Part I studio - the tail of the duration curve above 80 MW
+\input{_preamble}
+\usepgfplotslibrary{fillbetween}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=118mm, height=62mm, xlabel={تعداد ساعت در سال}, ylabel={توان (MW)},
+      xmin=0, xmax=260, ymin=70, ymax=102, xtick={0,50,...,250}, ytick={70,80,90,100}]
+    \addplot[name path=p, cWind, line width=1.1pt] table[col sep=comma, x=h, y=p] {data/ch05-r-studio.csv};
+    \addplot[name path=c, cInkB, densely dashed, domain=0:260, samples=2] {80};
+    \addplot[cWind!18] fill between[of=p and c, soft clip={domain=0:213}];
+    \node[text=cInk, anchor=south east, font=\footnotesize] at (axis cs:258,80.3) {سقف $80\,\text{MW}$};
+    \node[text=cInk, font=\footnotesize] at (axis cs:55,85) {انرژی بالای سقف};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

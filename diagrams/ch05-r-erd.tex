@@ -1,0 +1,11 @@
+% Chapter 5 (rewrite) - records linked to the place and records linked to the part
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkLoad, minimum width=42mm, minimum height=14mm] (l) at (7.6,0) {\textbf{جایگاه}\\ $\texttt{PLP-WTG-07-GEN}$};
+  \node[blkWind, minimum width=42mm, minimum height=14mm] (c) at (0.6,0) {\textbf{قطعه نصب‌شده}\\ سریال $\texttt{GEN-22817}$};
+  \draw[flow] (c.east) -- (l.west) node[midway, above, text=cInk, font=\footnotesize] {از تاریخ، تا تاریخ};
+  \foreach \x/\t in {5.4/{نقشه و مدرک},7.6/{الزام},9.8/{دستور کار}} {\node[blk, minimum width=20mm, minimum height=9mm, font=\footnotesize] (a) at (\x,1.9) {\t}; \draw[flowinfo] (a.south) -- (\x,0.72);}
+  \foreach \x/\t in {-0.8/{ضمانت},2.0/{آزمون کارخانه}} {\node[blk, minimum width=24mm, minimum height=9mm, font=\footnotesize] (a) at (\x,1.9) {\t}; \draw[flowinfo] (a.south) -- (\x,0.72);}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 16 (rewrite 2026-12). Numbers: companion/ch16/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=120mm, height=72mm, xmin=0, xmax=16, ymin=250, ymax=342, xtick={1,5,10,15}, ytick={260,280,300,320},
+      xlabel={سال وام}, ylabel={انرژی سال (GWh)}, clip marker paths=true]
+    \draw[sLimit] (axis cs:0,276) -- (axis cs:16,276);
+    \addplot[cWind!60, line width=0.8pt, forget plot] coordinates {(0.5,307) (15.5,307)};
+    \addplot[cLoss!60, line width=0.8pt, forget plot] coordinates {(0.5,283) (15.5,283)};
+    \addplot[only marks, mark=*, mark size=1.9pt, cWind] table[x=y, y=high, col sep=comma] {data/ch16r-projects.csv};
+    \addplot[only marks, mark=square*, mark size=1.9pt, cLoss] table[x=y, y=low, col sep=comma] {data/ch16r-projects.csv};
+    \node[note, text=cInk, anchor=west] at (axis cs:15.6,307) {میانگین واقعی $307$};
+    \node[note, text=cInk, anchor=west] at (axis cs:15.6,284.5) {میانگین واقعی $283$};
+    \node[note, text=cInk, anchor=west] at (axis cs:15.6,274.5) {حد $276$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

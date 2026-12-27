@@ -1,0 +1,19 @@
+% Chapter 22 (rewrite 2026-12). Numbers: companion/ch22/expected/lessons.txt and the older outputs
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, sq/.style={draw=cInk, fill=cWind!15, minimum size=6mm},
+    ci/.style={draw=cInk, circle, fill=cFill, minimum size=6mm}, every node/.append style={text=cInk}]
+  \node[sq] (d1) at (12.4,0) {}; \node[ci] (c1) at (9.2,0) {};
+  \node[sq] (d2) at (5.6,0) {}; \node[ci] (c2) at (2.5,0) {};
+  \node[blkBESS, minimum width=34mm, text width=32mm] (v) at (-1.9,0) {\textbf{ارزش پایان}\\با باتری: $6\,598$\\بدون باتری: $18\,497$};
+  \draw[flow] (d1) -- node[above] {ادامه} node[below] {$-2\,200$} (c1);
+  \draw[flow] (c1) -- node[above] {$0.75$} (d2);
+  \draw[flow] (d2) -- node[above] {ادامه} node[below] {$-2\,500$} (c2);
+  \draw[flow] (c2) -- node[above] {$0.80$} (v);
+  \foreach \n in {d1, d2} {\draw[flow] (\n) -- ++(0,-1.4) node[below] {توقف: $0$};}
+  \draw[flow] (c1) -- ++(0,-1.4) node[below] {باز نشد: $0.25$};
+  \draw[flow] (c2) -- ++(0,-1.4) node[below] {باز نشد: $0.20$};
+  \node[above=3mm of d1, align=center] {\textbf{امروز، پس از دروازه ۲}\\با باتری: $-116$\\بدون باتری: $7\,023$};
+  \node[above=3mm of d2, align=center] {\textbf{دروازه ۳}\\با باتری: $2\,778$\\بدون باتری: $12\,298$};
+\end{tikzpicture}}
+\end{document}

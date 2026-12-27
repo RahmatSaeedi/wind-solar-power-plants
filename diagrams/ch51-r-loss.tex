@@ -1,0 +1,18 @@
+% Chapter 51 (rewrite 2026-12). Numbers: companion/ch51/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{c/.style={minimum width=38mm, minimum height=13mm, text width=36mm}}
+  \node[font=\bfseries] at (10.3,3.9) {جا کم آمد};
+  \node[c, blkPV] (a) at (12.5,2.6) {مازاد رسید:\\$1\ \text{MWh}$ جا لازم بود};
+  \node[c, blkWarn] (b) at (8.1,2.6) {جا نبود؛\\مازاد محدود شد};
+  \node[c, blkLoad] (d) at (11.3,0.6) {فروش پیش از سقف از دست رفت:\\$c_\text{u}=64.9$};
+  \draw[flow] (a) -- (b); \draw[flow] (b.south) |- (d.west);
+  \draw[cInkB, dash pattern=on 3pt off 2pt] (5.9,-0.3) -- (5.9,4.1);
+  \node[font=\bfseries] at (1.5,3.9) {جا زیاد آمد};
+  \node[c, blkBESS] (e) at (3.7,2.6) {پیش از سقف فروختیم:\\$0.927\ \text{MWh}$};
+  \node[c, blkWarn] (f) at (-0.7,2.6) {مازاد نیامد؛ با برق خودمان پر شد: $1.079$};
+  \node[c, blkLoad] (g) at (2.5,0.6) {فقط اختلاف، $0.151$، از دست رفت: $c_\text{o}=10.6$};
+  \draw[flow] (e) -- (f); \draw[flow] (f.south) |- (g.west);
+\end{tikzpicture}}
+\end{document}

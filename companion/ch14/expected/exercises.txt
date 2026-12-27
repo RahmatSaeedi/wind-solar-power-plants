@@ -1,0 +1,41 @@
+int-1 T07 (4800.0, 2700.0): dwelling 943, road 2100, 20 kV line 2000, raptor nest 3867, wetland 1569, cemetery 2419, spring 2816, channel 800, wadi 1533
+int-1 slope 0.74 %, pad long side downhill 56 m3; to farm 1 edge 100 m; alone at A 36.6; hub seen 6.1 deg; bearing from A 302
+int-1 flicker at farmhouse A within 1500 m: 0.0 h, days -
+int-2 house (2800.0, 2700.0): T03 at 800 m, alone 38.3, the other eleven 41.4, all 43.1; hub 7.1 deg up, r 806.2; rotor radius 5.3 deg
+int-2 flicker 47 h (T03 alone 29), worst day 44 min; sun at bearing 90 deg on the equinox at -0.2 deg
+int-2 day 80: due east at -0.6 deg
+int-2 day 90: due east at 6.6 deg
+int-2 day 100: due east at 13.5 deg
+int-2 day 110: due east at 20.3 deg
+int-3 cost 630 k u, gain 172.2 k u/yr, payback 3.7 yr; six turbines 98 GWh, share 2.5 %, wind 1.4 %
+slope: 7.3 %
+degrees at 50: 500 m -> 321 m; area x1.56
+hill: 9.7 %, energy 16 %; ground 20 %
+water: need 0.29 L/s; spare July 0.2, Jan 1.9
+turbulence: added 5D 0.122, total 0.194; limit 0.107, d 5.9
+cable: one 70 A, six 420, most on 277 A 3, four 280
+pitch 4 % north 13.41 m, +18 %; 8 % south 8.75 m
+pad 50x25 at 6 %: long 469, short 234 m3
+noise: 700 m 39.6, 1200 m 34.0, two+one 43.2; quiet two 41.5
+flicker: hub 11.3 deg, radius 8.5
+score: 7; project step W1 7.29, W2b 4.25
+weights threshold: 1.19
+weighted length: 26.4
+three sources 38 35 35: 41.0; first -2: 40.1
+one turbine 1500 m 31.5; hub at 600 m 9.5 deg
+ice/tip 1 deg 10.0 km; shift 3 steps 6.3 GWh
+added at 8D total 0.155; hill L 700 13.0 %
+pad 4 % short 202; GCR .5 70.5 ha; strip 120 m 108.8 ha
+road 120 m at 8 %: 1500 m; raster diag 2.83; slope 30 m cells 4 %
+half step: angle 14.0 deg, distance 1237 m, wake radius 137 m, half window 6.4 deg (to the hub)
+design: loss of 3.2 GWh at 70 u: 224 k u
+path: straight 13.0, round 6.24
+corridor: 0.034; self-test 0.034
+station A 27.8, B 26.6
+option Z 5.8 6.0 7.5 3.0 6.0 6.0 = 5.65
+grazing 1.6%, ice 221 ha 44%
+twelve equal 10.8 dB, distance x3.46
+tank 1200 m3, filled at 0.9 L/s in 15 days
+38+38 = 41.0; slope limit to south none; s=0.2: 4.1 x
+degree circle area at 50: 0.64
+half step angle at farther pairs: 900 m 37 deg

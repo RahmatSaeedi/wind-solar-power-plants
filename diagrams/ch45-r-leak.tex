@@ -1,0 +1,24 @@
+% Chapter 45 (rewrite 2026-12) - three weak cells: a small tank, a narrow pipe, a hole (picture of the idea)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\h/\c in {0/2.6/cBESS,3.1/1.7/cBESS,6.2/2.6/cBESS,9.3/2.6/cBESS}{
+    \fill[\c!22] (\x,0) rectangle (\x+2,\h*0.78);
+    \draw[line width=1pt, draw=cInkB] (\x,\h) -- (\x,0) -- (\x+2,0) -- (\x+2,\h);}
+  % pipes
+  \draw[line width=3pt, draw=cInkB] (2,0.3) -- (2.7,0.3);
+  \draw[line width=3pt, draw=cInkB] (5.1,0.3) -- (5.7,0.3);
+  \draw[line width=1pt, draw=cLoss] (8.2,0.3) -- (8.8,0.3);
+  \draw[line width=3pt, draw=cInkB] (11.3,0.3) -- (11.9,0.3);
+  % drops
+  \draw[flow, draw=cLoss] (10.3,0) -- (10.3,-0.75);
+  \fill[cLoss] (10.3,-0.95) circle (1.2pt); \fill[cLoss] (10.3,-1.15) circle (1.2pt);
+  \node[note, text=cInk, text width=29mm] at (1,3.25) {\textbf{سالم}};
+  \node[note, text=cInk, text width=29mm] at (4.1,3.25) {\textbf{کم‌ظرفیت}\\باک کوچک‌تر};
+  \node[note, text=cInk, text width=29mm] at (7.2,3.25) {\textbf{پرمقاومت}\\لوله باریک‌تر};
+  \node[note, text=cInk, text width=29mm] at (10.3,3.25) {\textbf{نشتی}\\سوراخ کوچک};
+  \node[note, text width=29mm] at (4.1,-0.85) {آزمون ظرفیت\\آن را می‌بیند};
+  \node[note, text width=29mm] at (7.2,-0.85) {آزمون پالس\\آن را می‌بیند};
+  \node[note, text width=30mm, anchor=north] at (10.3,-1.35) {فقط زمان\\آن را نشان می‌دهد};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 2: anatomy of a calculation sheet (flow right to left).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    d/.style={blk, minimum height=17mm, inner sep=3pt, text width=32mm}]
+  \draw[cInkB, line width=0.8pt, rounded corners=2pt] (-2.3,-3.1) rectangle (12.3,2.3);
+  \node[text=cInk, anchor=east] at (12.1,1.9) {سربرگ: شماره، بازنگری، وضعیت، تهیه‌کننده، بازبین};
+  \draw[cInkB, line width=0.5pt] (-2.3,1.5) -- (12.3,1.5);
+  \node[d, blkWind] (in)  at (10,0) {ورودی‌ها\\یکا، وضعیت، منبع};
+  \node[d]          (m)   at (5,0)  {روش و محاسبه\\بدون عدد پنهان};
+  \node[d, blkPV]   (out) at (0,0)  {نتیجه\\مبنا، عدم قطعیت};
+  \node[d, blkWarn, minimum height=11mm] (chk) at (5,-2.1) {وارسی با راهی دیگر};
+  \draw[flow] (in) -- (m);
+  \draw[flow] (m) -- (out);
+  \draw[flowinfo, cLoss] (in.south) |- (chk.east);
+  \draw[flowinfo, cLoss] (chk.west) -| (out.south);
+\end{tikzpicture}}
+\end{document}

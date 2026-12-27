@@ -1,0 +1,12 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, ybar, bar width=9mm, nodes near coords, every node near coord/.append style={font=\footnotesize, text=cInk}, width=128mm, height=62mm, ymin=85, ymax=102, xmin=0.4, xmax=6.6,
+      xtick={1,2,3,4,5,6}, xticklabels={گرفته از شبکه, وارد سلول, ذخیره در سلول, بیرون از سلول, بازگشت به شبکه, پس از مصرف کمکی},
+      xticklabel style={text width=16mm, align=center, font=\footnotesize, text=cInkB}, ytick={85,90,95,100},
+      ylabel={انرژی، $\text{MWh}$}]
+    \addplot[draw=cBESS, fill=cBESS!35] coordinates {(1,100) (2,97.5) (3,95.1) (4,92.7) (5,90.4) (6,88.3)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

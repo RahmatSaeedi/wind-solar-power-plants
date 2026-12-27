@@ -1,0 +1,15 @@
+% Chapter 19 (rewrite 2026-12). Numbers: companion/ch19/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=115mm, height=56mm, xmin=0, xmax=5, ymin=0, ymax=3.7, xtick={0,1,1.5,2,3,4,5}, ytick=\empty,
+      xlabel={افت ولتاژ در هفت روز، $\text{mV}$}, ylabel={فراوانی نسبی}]
+    \addplot[sBESS, solid, domain=0:1.6, samples=120] {exp(-((x-0.62)/0.12)^2/2)/(0.12*2.5066)};
+    \addplot[sLoss, domain=1.2:5, samples=120] {4*exp(-((x-3.45)/0.5)^2/2)/(0.5*2.5066)};
+    \draw[sLimit] (axis cs:1.5,0) -- (axis cs:1.5,3.5);
+    \node[note, text=cInk, anchor=west] at (axis cs:0.85,2.9) {سالم};
+    \node[note, text=cInk, anchor=south] at (axis cs:3.45,3.2) {نشتی، ده‌هزار برابر کمیاب‌تر};
+    \node[note, anchor=south] at (axis cs:1.5,3.5) {حد رد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

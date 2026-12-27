@@ -1,0 +1,24 @@
+% Chapter 38 (rewrite 2026-12) - interfaces of the PV inverter skid; dashed = open item (table of the lesson)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    c/.style={blk, minimum width=34mm, minimum height=12mm, text width=32mm, font=\footnotesize}]
+  \node[blkPV, minimum width=44mm, minimum height=26mm, text width=42mm] (s) at (0,0)
+    {\textbf{اسکید اینورتر}\\اینورتر، ترانسفورماتور بلوک، کلید $33\ \text{kV}$};
+  \node[c] (me) at (5.4,2.2) {مکانیکی: ابعاد، پیچ‌ها، ورود کابل};
+  \node[c] (el) at (5.4,0) {الکتریکی: توان، جریان خطا};
+  \node[c] (pr) at (5.4,-2.2) {حفاظت: مرز سه وسیله};
+  \node[c] (co) at (-5.4,2.2) {کنترل: فهرست نقطه‌ها، ساعت};
+  \node[c] (th) at (-5.4,0) {گرما: $83.8\ \text{kW}$، راه هوا};
+  \node[c] (gr) at (-5.4,-2.2) {شبکه: عبور از خطا، توان راکتیو};
+  \node[c] (ci) at (0,-2.9) {عمران: بار فونداسیون، زهکشی};
+  \draw[flow, <->] (me.west) -- (s.20);
+  \draw[flowinfo, <->, draw=cLoss, line width=0.9pt] (el.west) -- (s.east);
+  \draw[flow, <->] (pr.west) -- (s.-20);
+  \draw[flow, <->] (co.east) -- (s.160);
+  \draw[flowinfo, <->, draw=cLoss, line width=0.9pt] (th.east) -- (s.west);
+  \draw[flowinfo, <->, draw=cLoss, line width=0.9pt] (gr.east) -- (s.200);
+  \draw[flow, <->] (ci.north) -- (s.south);
+  \node[note, text=cInk] at (0,2.6) {خط‌چین قرمز: مورد تعیین‌نشده};
+\end{tikzpicture}}
+\end{document}

@@ -326,7 +326,9 @@ def rewrite_math(text: str, plan: dict, images: dict, nav: bool) -> tuple[str, d
         unicode_text = None if display else mathml_to_unicode(fragment)
         if unicode_text is not None:
             stats["unicode"] += 1
-            return html.escape(unicode_text)
+            # Left-to-right island: bare text in a Persian paragraph is reordered by
+            # the bidi algorithm, and 1/(1-Y) is then displayed as (Y-1)/1.
+            return f'<span dir="ltr">{html.escape(unicode_text)}</span>'
         if nav:
             stats["flattened"] += 1
             return html.escape(flatten_math(fragment))

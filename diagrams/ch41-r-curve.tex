@@ -1,0 +1,21 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=135mm, height=80mm, xmin=11.1, xmax=13.95, ymin=13, ymax=14.6,
+    restrict y to domain=13:15, restrict x to domain=11.1:13.95,
+    xlabel={جریان رشته، A}, ylabel={توان رشته، kW}, xtick={11.5,12,12.5,13,13.5}]
+  \addplot[sInk] table[col sep=comma, x=i, y=d0] {data/ch41-r-curve.csv};
+  \addplot[sBESS] table[col sep=comma, x=i, y=d1] {data/ch41-r-curve.csv};
+  \addplot[sPV] table[col sep=comma, x=i, y=d7] {data/ch41-r-curve.csv};
+  \addplot[sLoss] table[col sep=comma, x=i, y=d15] {data/ch41-r-curve.csv};
+  \legend{بدون کمبود, ۱ درصد, ۷ درصد, ۱۵ درصد}
+  \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(13.08,14.302)};
+  \addplot[only marks, mark=*, mark size=2pt, color=cPV] coordinates {(12.72,14.121)};
+  \addplot[only marks, mark=*, mark size=2pt, color=cLoss] coordinates {(13.11,13.733)};
+  \node[note, text=cInk, anchor=south] at (axis cs:13.08,14.32) {$14.30$};
+  \node[note, text=cInk, anchor=north east] at (axis cs:12.70,14.08) {$14.12$};
+  \node[note, text=cInk, anchor=south west] at (axis cs:13.13,13.74) {$13.73$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

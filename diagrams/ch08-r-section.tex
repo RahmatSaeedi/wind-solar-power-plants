@@ -1,0 +1,35 @@
+% Chapter 8 (rewrite) - one third of the cross-section of the 54-slot, six-pole generator with
+% the names of the parts and the electrical degree (simplified, gap enlarged)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % stator: yoke and teeth, 30 to 150 degrees, 18 slots
+  \fill[cInkB!35] (30:4.2) arc (30:150:4.2) -- (150:6.2) arc (150:30:6.2) -- cycle;
+  \foreach \i in {0,...,17} {
+    \begin{scope}[rotate={33.333+6.6667*\i}]
+      \fill[white] (4.15,-0.13) rectangle (5.15,0.13);
+      \fill[cLoad!70] (4.3,-0.10) rectangle (5.1,0.10);
+    \end{scope}
+  }
+  % rotor core and two magnets
+  \fill[cInkB!20] (30:2.3) arc (30:150:2.3) -- (150:3.45) arc (150:30:3.45) -- cycle;
+  \foreach \a/\c in {60/cWind,120/cLoss} {
+    \fill[\c!55] (\a-24:3.45) arc (\a-24:\a+24:3.45) -- (\a+24:3.85) arc (\a+24:\a-24:3.85) -- cycle;}
+  \node[text=cInk] at (60:3.65) {N};
+  \node[text=cInk] at (120:3.65) {S};
+  % electrical degree
+  \draw[cInk, line width=0.7pt, <->] (31:1.95) arc (31:89:1.95);
+  \draw[cInk, line width=0.7pt, <->] (91:1.95) arc (91:149:1.95);
+  \draw[cRule, densely dotted, line width=0.6pt] (30:1.4) -- (30:6.4) (90:0.9) -- (90:6.4) (150:1.4) -- (150:6.4);
+  \node[note, text=cInk, align=center] at (1.55,0.45) {$180^\circ$ الکتریکی};
+  \node[note, text=cInk, align=center] at (-1.55,0.45) {$180^\circ$ الکتریکی};
+  \node[note, text=cInk] at (0,-0.15) {هر قطب $60^\circ$ از محیط};
+  % names
+  \draw[cInkB, line width=0.4pt] (45:5.75) -- (6.0,5.2) node[note, text=cInk, anchor=west] {یوغ استاتور};
+  \draw[cInkB, line width=0.4pt] (36.6667:4.8) -- (6.0,3.4) node[note, text=cInk, anchor=west] {دندانه};
+  \draw[cInkB, line width=0.4pt] (143.333:4.8) -- (-6.0,3.4) node[note, text=cInk, anchor=east] {شیار و سیم‌پیچ};
+  \draw[cInkB, line width=0.4pt] (147:4.02) -- (-6.0,1.9) node[note, text=cInk, anchor=east] {فاصله هوایی};
+  \draw[cInkB, line width=0.4pt] (38:3.65) -- (6.0,1.9) node[note, text=cInk, anchor=west] {آهنربا};
+  \draw[cInkB, line width=0.4pt] (145:2.8) -- (-6.0,0.8) node[note, text=cInk, anchor=east] {هسته روتور};
+\end{tikzpicture}}
+\end{document}

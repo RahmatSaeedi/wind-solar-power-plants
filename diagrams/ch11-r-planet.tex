@@ -1,0 +1,17 @@
+% Chapter 11 - one planetary stage: the ring gear is fixed, the carrier is the input, the sun the output.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=5pt] (0,0) circle (3.05);
+  \draw[cInkB, line width=0.8pt, densely dotted] (0,0) circle (2.9);
+  \fill[cWind!25, draw=cWind, line width=0.8pt] (0,0) circle (0.55);
+  \draw[cPV, line width=5pt, line cap=round] (0,0) -- (90:1.72) (0,0) -- (210:1.72) (0,0) -- (330:1.72);
+  \foreach \a in {90,210,330} {\fill[cFill, draw=cInkB, line width=0.8pt] (\a:1.72) circle (1.16); \fill[cPV] (\a:1.72) circle (0.16);}
+  \fill[cWind!35, draw=cWind, line width=0.8pt] (0,0) circle (0.55);
+  \node[note, text=cInk] at (90:2.35) {سیاره};
+  \draw[->, cWind, line width=1.3pt] (70:0.8) arc[start angle=70, end angle=-20, radius=0.8];
+  \node[note, text=cInk, anchor=west] (s) at (4.2,0.9) {خورشید: خروجی، تند}; \draw[cWind] (s.west) -- (0.5,0.12);
+  \node[note, text=cInk, anchor=west] (c) at (4.2,-0.2) {حامل: ورودی از روتور، کند}; \draw[cPV] (c.west) -- (330:1.72);
+  \node[note, text=cInk, anchor=west] (r) at (4.2,2.2) {حلقه دندانه‌دار: ثابت}; \draw[cInkB] (r.west) -- (43:3.1);
+\end{tikzpicture}}
+\end{document}

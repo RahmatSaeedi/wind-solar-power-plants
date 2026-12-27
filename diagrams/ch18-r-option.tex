@@ -1,0 +1,16 @@
+% Chapter 18 (rewrite 2026-12). Numbers: companion/ch18/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=112mm, height=62mm, xlabel={احتمال توسعه (\,\%)}, ylabel={هزینه انتظاری (هزار واحد پول)},
+      xmin=0, xmax=78, ymin=0, ymax=1000, xtick={0,10,24,34,50,60}, ytick={0,200,400,600,800}, clip=true]
+    \addplot[sInk, domain=0:60, samples=2] {400};
+    \addplot[sLoss, domain=0:60, samples=2] {16.70*x};
+    \addplot[sWind, domain=0:60, samples=2] {11.91*x};
+    \draw[cInkB, densely dotted] (axis cs:24,0) -- (axis cs:24,400); \draw[cInkB, densely dotted] (axis cs:33.6,0) -- (axis cs:33.6,400);
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:60.5,400) {آماده کردن امروز};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:60.5,715) {بعداً، با ارزش زمانی};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:58.8,955) {بعداً، بدون آن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

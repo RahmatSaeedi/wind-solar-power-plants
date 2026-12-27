@@ -1,0 +1,21 @@
+% Chapter 16 (rewrite 2026-12). Numbers: companion/ch16/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\normalsize]
+  \tikzset{q/.style={blk, minimum width=44mm, text width=42mm, minimum height=13mm},
+           ans/.style={minimum width=34mm, text width=32mm, minimum height=17mm}}
+  \node[q] (q1) at (10.6,0) {اندازه و علامت خطا را می‌دانیم؟};
+  \node[q] (q2) at (5.3,-1.9) {می‌توانیم برای آن انحراف معیار بنویسیم؟};
+  \node[q] (q3) at (10.6,-3.9) {در همه سال‌ها همان مقدار است؟};
+  \node[blkWarn, ans] (a1) at (16.0,-1.9) {\textbf{تصحیح}\\\small عدد میانه را جابه‌جا کنید};
+  \node[blkBESS, ans] (a4) at (0,-3.9) {\textbf{سناریو}\\\small «اگر چنین شود»};
+  \node[blkWind, ans] (a2) at (12.4,-6.5) {\textbf{سهم بلندمدت}\\\small با میانگین گرفتن کم نمی‌شود};
+  \node[blkPV, ans] (a3) at (8.7,-6.5) {\textbf{سهم سال‌به‌سال}\\\small در میانگین چند سال کم می‌شود};
+  \draw[flow] (q1.east) -| node[note, pos=0.25, above, text=cInk] {بله} (a1.north);
+  \draw[flow] (q1.west) -| node[note, pos=0.25, above, text=cInk] {نه} (q2.north);
+  \draw[flow] (q2.west) -| node[note, pos=0.25, above, text=cInk] {نه} (a4.north);
+  \draw[flow] (q2.south) |- node[note, pos=0.72, above, text=cInk] {بله} (q3.west);
+  \draw[flow] (q3.south -| a2.north) -- node[note, right, text=cInk] {بله} (a2.north);
+  \draw[flow] (q3.south -| 8.6,0) -- node[note, left, text=cInk] {نه} (8.6,-5.62);
+\end{tikzpicture}}
+\end{document}

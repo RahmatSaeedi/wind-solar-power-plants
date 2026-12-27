@@ -1,0 +1,16 @@
+% Chapter 11 - rotor speed after loss of the grid at 12 m/s, blades start to turn after 0.3 s or 2 s
+% (8 deg/s). Data: ch11-r-stop3.csv, ch11-r-stop20.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=114mm, height=62mm, xmin=0, xmax=12, ymin=0, ymax=14,
+      xlabel={زمان پس از قطع شبکه، $\text{s}$}, ylabel={دور روتور، $\text{rpm}$}, xtick={0,2,...,12}, ytick={0,5,10}]
+    \addplot[sLimit] coordinates {(0,11.5) (12,11.5)};
+    \addplot[sWind, line width=1.4pt] table[x=t, y=rpm, col sep=comma] {data/ch11-r-stop3.csv};
+    \addplot[sLoss, line width=1.4pt] table[x=t, y=rpm, col sep=comma] {data/ch11-r-stop20.csv};
+    \node[note, text=cInk, anchor=south east] at (axis cs:12,11.55) {دور نامی};
+    \node[note, text=cInk, anchor=south] at (axis cs:3.0,13.0) {تأخیر دو ثانیه};
+    \node[note, text=cInk, anchor=north east] at (axis cs:3.7,8.3) {تأخیر سه‌دهم ثانیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

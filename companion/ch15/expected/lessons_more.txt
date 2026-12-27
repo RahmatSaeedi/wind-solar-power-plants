@@ -1,0 +1,74 @@
+[limits]
+all speeds x 1.0204: wind energy x 1.0375; the model uses 1.0277; net 297.05 GWh
+wind above 60 MW: 656 h, 250 MWh, highest 60.49
+  factor of the hours below rating 1.0365
+  model 15.1: net 295.14 GWh, cut 227 MWh in 79 h
+  wind held at rating, sum kept: net 295.19 GWh, cut 184 MWh in 76 h
+  solar losses before the inverter limit: net 295.52 GWh, cut 277 MWh in 88 h
+  both: net 295.57 GWh, cut 238 MWh in 87 h
+[sanity]
+energy left over after all rows: 0.000000 MWh
+highest hour: wind 60.49 of 60 MW, PV 46.97 of 49 MW, POC 100.00 of 100 MW; PV at night 0.000
+hub speed above 25 m/s: 0 h, above 20: 8 h, max 24.3
+[knee]
+knee: ('8.00', '1.623', '1.738') ('11.50', '5.000', '4.244') ('15.00', '5.000', '4.934')
+[reactive]
+reactive at the POC, PV alone: 529 MWh less at MV in 188 h; net -305 MWh
+reactive at the POC, shared 50 of 110: 0 MWh less at MV in 0 h; net 0 MWh
+  load loss x 1.108: 2417 -> 2678 MWh, 261 more
+[shares]
+POC, share of 876 GWh: wind alone 21.5, PV alone 11.9, sum 33.5, together 33.7 %
+hourly correlation of wind and PV -0.115
+[cleaning]
+trigger 2 %: 28 washes, lost 981 MWh = 69 k u at 70, wash 459, sum 527.3; at 50: 507.7
+trigger 3 %: 18 washes, lost 1407 MWh = 99 k u at 70, wash 295, sum 393.4; at 50: 365.2
+trigger 4 %: 14 washes, lost 1718 MWh = 120 k u at 70, wash 229, sum 349.6; at 50: 315.2
+trigger 5 %: 11 washes, lost 2074 MWh = 145 k u at 70, wash 180, sum 325.4; at 50: 283.9
+trigger 6 %: 9 washes, lost 2395 MWh = 168 k u at 70, wash 147, sum 315.1; at 50: 267.2
+trigger 7 %: 8 washes, lost 2779 MWh = 195 k u at 70, wash 131, sum 325.6; at 50: 270.0
+trigger 8 %: 6 washes, lost 3105 MWh = 217 k u at 70, wash 98, sum 315.7; at 50: 253.5
+trigger 9 %: 6 washes, lost 3374 MWh = 236 k u at 70, wash 98, sum 334.4; at 50: 267.0
+trigger 10 %: 5 washes, lost 3932 MWh = 275 k u at 70, wash 82, sum 357.2; at 50: 278.5
+trigger 12 %: 4 washes, lost 4289 MWh = 300 k u at 70, wash 66, sum 365.7; at 50: 280.0
+  price 50: best trigger 7.75 %, 250.9 k u; within 10 k u of it 6.25..8.50 %
+  price 70: best trigger 6.25 %, 306.6 k u; within 10 k u of it 5.25..8.00 %
+  price 100: best trigger 5.25 %, 374.8 k u; within 10 k u of it 4.25..6.50 %
+  dust x0.5, price 70: best whole step 4 %, 6 washes, 207 k u; 4 %: 6 washes, 207 k u
+  dust x1.0, price 70: best whole step 6 %, 9 washes, 315 k u; 4 %: 14 washes, 350 k u
+  dust x1.5, price 70: best whole step 8 %, 10 washes, 385 k u; 4 %: 20 washes, 465 k u
+  trigger 4 %, gain over no washing at 70: removal 95 % 400 k u (14 washes); removal 80 % 351 k u (16 washes);
+  trigger 6 %, gain over no washing at 70: removal 95 % 435 k u (9 washes); removal 80 % 401 k u (10 washes);
+  trigger 8 %, gain over no washing at 70: removal 95 % 434 k u (6 washes); removal 80 % 391 k u (7 washes);
+  policy truck every 30 d: gain at 70 329 k u, water 1310 m3, 12 times
+  policy truck every 14 d: gain at 70 215 k u, water 2839 m3, 26 times
+  policy manual dry every 10 d: gain at 70 186 k u, water 0 m3, 36 times
+  policy robot every 12 d: gain at 70 550 k u, water 0 m3, 30 times
+  policy truck at 4 % loss: gain at 70 400 k u, water 1529 m3, 14 times
+  half the dust, truck every 30 d: gain at 70 66 k u
+  half the dust, truck every 14 d: gain at 70 -105 k u
+  half the dust, manual dry every 10 d: gain at 70 -143 k u
+  half the dust, robot every 12 d: gain at 70 226 k u
+  half the dust, truck at 4 % loss: gain at 70 168 k u
+[one_forecast_hour]
+  hour 6176 (day 258, 08 h): forecast speed 8.52 m/s -> 30.58 MW; clear sky 32.96 x 0.738 = 24.34; sum 54.92; real 7.26 m/s 16.91 + 30.53 = 47.44
+  hour 7328 (day 306, 08 h): forecast speed 8.54 m/s -> 30.75 MW; clear sky 29.82 x 0.814 = 24.28; sum 55.03; real 6.94 m/s 14.18 + 25.55 = 39.73
+  hour 8314 (day 347, 10 h): forecast speed 7.85 m/s -> 23.55 MW; clear sky 40.99 x 0.764 = 31.33; sum 54.88; real 10.05 m/s 41.44 + 39.01 = 80.45
+farm curve (m/s: MW): 3.0:0.6 3.5:1.3 4.0:2.3 4.5:3.7 5.0:4.7 5.5:6.8 6.0:9.3 6.5:12.4 7.0:16.0 7.5:20.2 8.0:25.0 8.5:30.4 9.0:35.5 9.5:42.6 10.0:47.6 10.5:51.0 11.0:55.8 11.5:57.7 12.0:59.2 12.5:60.0 13.0:60.2 13.5:60.4 14.0:60.5 14.5:60.5 15.0:60.5
+[horizon_mw]
+[levels]
+  forecast 0-20 MW: 2102 training hours, offsets -4.4 +10.2 MW
+  forecast 20-50 MW: 2021 training hours, offsets -13.9 +14.8 MW
+  forecast 50-80 MW: 1443 training hours, offsets -17.9 +7.5 MW
+  forecast 80-200 MW: 266 training hours, offsets -25.9 +8.4 MW
+[rolling]
+correction fixed Jan-Aug: bias -0.69 -0.64 +1.41 -0.39; RMSE 9.59 9.18 11.41 11.17
+correction last 60 days: bias -0.01 -0.60 +2.07 -1.39; RMSE 9.55 9.25 11.54 11.35
+[ramps_tolerance]
+ramps, tolerance 0 h: observed 324, hit 139, alarms 430, right 139
+ramps, tolerance 1 h: observed 324, hit 236, alarms 430, right 235
+[reserve]
+P50 offer: shortfall in 1333 h of 2928, 10872 MWh; above 20 MW in 137 h with 3849 MWh in all, 1109 MWh of it above 20 MW
+  battery 20 MW, 32 MWh: removes 30 %
+  battery 20 MW, unlimited energy: removes 90 %
+  battery unlimited power, 32 MWh: removes 30 %
+  distance median to level 10: mean 9.9, largest 12.2 MW

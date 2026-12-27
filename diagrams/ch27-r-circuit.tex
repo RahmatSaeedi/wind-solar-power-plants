@@ -1,0 +1,54 @@
+% Chapter 27 (rewrite 2026-12). Numbers: companion/ch27/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=1.6pt, cInk] (-4.6,3.0) -- (4.6,3.0);
+  \node[note, anchor=south east, text=cInk] at (4.6,3.05) {شینه $132\ \text{kV}$};
+  \node[blkLoad, minimum width=34mm, text width=32mm] (g) at (0,4.6) {شبکه و خط};
+  \draw (g.south) -- (0,3.0);
+  \begin{scope}[shift={(3.4,0)}]
+    \draw[line width=1.6pt, cInk] (-2.7,0) -- (2.7,0);
+    \node[blk, minimum width=26mm, text width=24mm] (t) at (0,1.75) {ترانسفورماتور\\$63\ \text{MVA}$};
+    \draw (0,3.0) -- (t.north) (t.south) -- (0,0);
+    \draw (-1.7,0) -- (-1.7,-0.62);
+    \draw[line width=1.2pt] (-2.0,-0.62) -- (-1.4,-0.62) (-2.0,-0.78) -- (-1.4,-0.78);
+    \draw (-1.7,-0.78) -- (-1.7,-1.2); \draw (-1.95,-1.2) -- (-1.45,-1.2) (-1.85,-1.28) -- (-1.55,-1.28) (-1.75,-1.36) -- (-1.65,-1.36);
+    \node[note, anchor=north, text=cInk] at (-1.7,-1.45) {خازن کابل‌ها};
+    \draw[draw=cInk] (1.0,0) -- (1.0,-0.3);
+    \foreach \y in {-0.45,-0.75,-1.05} \draw[line width=0.8pt] (1.0,\y+0.15) arc (90:-90:0.15);
+    \draw (1.0,-1.2) -- (1.0,-1.55) (0.35,-1.55) -- (1.75,-1.55);
+    \draw (0.35,-1.55) -- (0.35,-1.95); \draw[line width=1.2pt] (0.08,-1.95) -- (0.62,-1.95) (0.08,-2.11) -- (0.62,-2.11);
+    \draw (0.35,-2.11) -- (0.35,-2.75);
+    \draw (1.75,-1.55) -- (1.75,-1.8); \draw[cLoss, line width=0.9pt] (1.75,-2.1) circle (0.3);
+    \draw[-{Stealth}, cLoss] (1.75,-2.32) -- (1.75,-1.88); \draw (1.75,-2.4) -- (1.75,-2.75);
+    \draw (0.15,-2.75) -- (1.95,-2.75); \draw (0.85,-2.83) -- (1.25,-2.83) (0.95,-2.91) -- (1.15,-2.91);
+    \draw[cInkB, densely dotted] (-0.25,-0.2) rectangle (2.35,-3.1);
+    \node[note, anchor=north, text=cInk] at (1.05,-3.15) {۱۱ واحد: ۸ توربین، ۳ اینورتر};
+  \end{scope}
+  \begin{scope}[shift={(-3.4,0)}]
+    \draw[line width=1.6pt, cInk] (-2.7,0) -- (2.7,0);
+    \node[blk, minimum width=26mm, text width=24mm] (t) at (0,1.75) {ترانسفورماتور\\$63\ \text{MVA}$};
+    \draw (0,3.0) -- (t.north) (t.south) -- (0,0);
+    \draw (-1.7,0) -- (-1.7,-0.62);
+    \draw[line width=1.2pt] (-2.0,-0.62) -- (-1.4,-0.62) (-2.0,-0.78) -- (-1.4,-0.78);
+    \draw (-1.7,-0.78) -- (-1.7,-1.2); \draw (-1.95,-1.2) -- (-1.45,-1.2) (-1.85,-1.28) -- (-1.55,-1.28) (-1.75,-1.36) -- (-1.65,-1.36);
+    \node[note, anchor=north, text=cInk] at (-1.7,-1.45) {خازن کابل‌ها};
+    \draw[draw=cInk] (1.0,0) -- (1.0,-0.3);
+    \foreach \y in {-0.45,-0.75,-1.05} \draw[line width=0.8pt] (1.0,\y+0.15) arc (90:-90:0.15);
+    \draw (1.0,-1.2) -- (1.0,-1.55) (0.35,-1.55) -- (1.75,-1.55);
+    \draw (0.35,-1.55) -- (0.35,-1.95); \draw[line width=1.2pt] (0.08,-1.95) -- (0.62,-1.95) (0.08,-2.11) -- (0.62,-2.11);
+    \draw (0.35,-2.11) -- (0.35,-2.75);
+    \draw (1.75,-1.55) -- (1.75,-1.8); \draw[cLoss, line width=0.9pt] (1.75,-2.1) circle (0.3);
+    \draw[-{Stealth}, cLoss] (1.75,-2.32) -- (1.75,-1.88); \draw (1.75,-2.4) -- (1.75,-2.75);
+    \draw (0.15,-2.75) -- (1.95,-2.75); \draw (0.85,-2.83) -- (1.25,-2.83) (0.95,-2.91) -- (1.15,-2.91);
+    \draw[cInkB, densely dotted] (-0.25,-0.2) rectangle (2.35,-3.1);
+    \node[note, anchor=north, text=cInk] at (1.05,-3.15) {۱۱ واحد: ۴ توربین، ۷ اینورتر};
+  \end{scope}
+  \draw (0.7,0) -- (0.3,0) (-0.7,0) -- (-0.3,0); \draw[line width=1pt] (-0.3,0) -- (0.2,0.4);
+  \node[note, anchor=south, text=cInk] at (0,0.42) {کلید میان‌بخش باز};
+  \node[note, anchor=south west, text=cInk] at (4.6,0.05) {نیمه نخست، $33\ \text{kV}$};
+  \node[note, anchor=south east, text=cInk] at (-4.6,0.05) {نیمه دوم، $33\ \text{kV}$};
+  \node[note, anchor=west, text=cInk, text width=26mm] at (6.0,-0.75) {سلف ترانسفورماتور واحد};
+  \node[note, anchor=west, text=cInk, text width=26mm] at (6.0,-2.2) {خازن صافی $0.2\ \text{Mvar}$ و منبع جریان};
+\end{tikzpicture}}
+\end{document}

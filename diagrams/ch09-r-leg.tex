@@ -1,0 +1,15 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=58mm, xmin=0, xmax=360, ymin=0, ymax=1.12, xlabel={زاویه موج خروجی، درجه},
+      ylabel={ولتاژ ساق نسبت به $V_\text{dc}$}, xtick={0,90,...,360}, ytick={0,0.5,1}]
+    \addplot[draw=cPV!55, line width=0.6pt, const plot] table[x=a, y=s, col sep=comma] {data/ch09-r-leg.csv};
+    \addlegendentry{ولتاژ لحظه‌ای}
+    \addplot[sInk, const plot] table[x=a, y=mean, col sep=comma] {data/ch09-r-leg.csv};
+    \addlegendentry{میانگین هر دوره کلیدزنی}
+    \addplot[sLoad] table[x=a, y=ref, col sep=comma] {data/ch09-r-leg.csv};
+    \addlegendentry{مرجع}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

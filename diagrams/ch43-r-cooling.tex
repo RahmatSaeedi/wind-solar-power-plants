@@ -1,0 +1,16 @@
+% Chapter 43 (rewrite 2026-12) - winding rise after shut-down: readings and curve
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=122mm, height=74mm, xmin=-0.3, xmax=21, ymin=46, ymax=69,
+    xlabel={دقیقه پس از قطع جریان}, ylabel={افزایش دمای سیم‌پیچ (\babelsublr{K})}]
+  \addplot[sLimit] coordinates {(0,65) (20.5,65)};
+  \addplot[sWind] table[x=t, y=rise, col sep=comma] {data/ch43-r-cooling.csv};
+  \addplot[only marks, mark=*, mark size=2.1pt, color=cInk] table[x=t, y=rise, col sep=comma] {data/ch43-r-coolpts.csv};
+  \addplot[only marks, mark=square*, mark size=2.8pt, color=cLoss] coordinates {(0,66.54)};
+  \node[note, anchor=west, text=cInk] at (axis cs:0.4,67.2) {لحظه قطع: $66.5$};
+  \node[note, anchor=west, text=cInk] at (axis cs:2.4,62.3) {عدد گزارش: $62.0$};
+  \node[note, anchor=south east] at (axis cs:20.5,65) {ضمانت: $65$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 9 (rewrite 2026-12). Numbers: companion/ch09/lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, name=top, width=118mm, height=42mm, xmin=0, xmax=20, ymin=-650, ymax=650,
+      xticklabels={}, ylabel={ولتاژ ساق، $\text{V}$}, xtick={0,5,...,20}, ytick={-500,0,500}]
+    \addplot[sPV, solid, const plot, line width=0.35pt] table[x=t, y=v, col sep=comma] {data/ch09-r-filtered.csv};
+  \end{axis}
+  \begin{axis}[plantp, at={(top.south)}, anchor=north, yshift=-4mm, width=118mm, height=42mm, xmin=0, xmax=20, ymin=-2200, ymax=2200,
+      xlabel={زمان، $\text{ms}$}, ylabel={جریان شبکه، $\text{A}$}, xtick={0,5,...,20}, ytick={-1700,0,1700}]
+    \addplot[sInk] table[x=t, y=i, col sep=comma] {data/ch09-r-filtered.csv};
+    \node[note, text=cInk, anchor=north east] at (axis cs:19.7,2050) {اعوجاج $1.42\%$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

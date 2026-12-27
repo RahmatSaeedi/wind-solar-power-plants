@@ -1,0 +1,30 @@
+% Chapter 57 (rewrite 2026-12, round two) - one dam on two days: room left, and full
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % #1 = x shift, #2 = water level
+  \newcommand{\DamBase}[2]{%
+    \begin{scope}[xshift=#1]
+      \fill[cWind!14] (0,0) rectangle (3.4,#2);
+      \draw[cWind, line width=0.9pt] (0,#2) -- (3.4,#2);
+      \draw[line width=0.9pt] (0,4.2) -- (0,0) -- (7.0,0);
+      \fill[black!22] (3.4,0) -- (3.4,3.6) -- (3.9,3.6) -- (5.0,0) -- cycle;
+      \draw[line width=0.7pt] (3.4,0) -- (3.4,3.6) -- (3.9,3.6) -- (5.0,0) -- cycle;
+      \node[draw, circle, fill=white, minimum size=7mm, inner sep=0pt] at (5.5,0.42) {};
+      \draw[line width=0.7pt] (5.28,0.42) -- (5.72,0.42) (5.5,0.2) -- (5.5,0.64);
+    \end{scope}}
+  \DamBase{8.6cm}{2.1}
+  \DamBase{0cm}{3.6}
+  % right panel: room left
+  \draw[<->] (9.6,2.15) -- (9.6,3.6);
+  \node[note, anchor=west] at (9.7,2.85) {جای خالی};
+  \node[note] at (10.3,1.0) {آب می‌ماند};
+  \node[note, anchor=south] at (15.2,1.05) {توربین\\کمتر می‌چرخد};
+  % left panel: full
+  \draw[->, cWind, line width=1.8pt] (3.0,3.72) .. controls (4.4,3.95) and (4.7,2.2) .. (6.1,1.25);
+  \node[note, text=cWind, anchor=west] at (4.75,2.75) {سرریز};
+  \node[note] at (1.7,1.9) {جایی نمانده};
+  \node[anchor=north, text width=68mm, align=center] at (12.1,-0.25) {\textbf{سد جا دارد}\\برق ما $\leftarrow$ آب برای زمستان};
+  \node[anchor=north, text width=68mm, align=center] at (3.5,-0.25) {\textbf{سد پر است}\\یا آب هدر می‌رود، یا برق ما محدود می‌شود};
+\end{tikzpicture}}
+\end{document}

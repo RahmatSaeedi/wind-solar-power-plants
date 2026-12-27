@@ -1,0 +1,174 @@
+-- losses
+trend: naive=0.286712, naive_hw=0.0395456, rate=0.403242, step=1.39404, hw=0.079461, first5=0.329986, hw5=0.275261, first9=0.338983, hw9=0.112375
+half widths: n3=0.615503, n5=0.275261, n8=0.134314, n9=0.112375, n10=0.0958336, n18=0.0395456
+short: total=23.1, percent=7.78827, per_year=0.458133, rest=1.30482, age=7.36835, down=5.02684, cap=4.6, dirt=2.1, inverters=1.2, sensor=1.5
+ageing: share=31.8976, half_percent=9.21043, pv_share=35.9403
+can come back: gwh=8.32684, now=533.767, later=374.708, share=36.0469
+downtime: total=4728, mean=394, top3=2870, share=60.7022, others=206.444, avail=95.5023, availability_without=97.6433
+against year 1: first=295.14, lost=21.64, percent=7.33211, ageing_half_width=1.47367, to_25=0.7
+action yaw check: gain19=38.4612, payback=1.17084
+action one more wash: gain19=51.2816, payback=0.319803
+action blade edges: gain19=30.769, payback=4.25056
+availability trend: slope=-0.198333, hw=0.0961854, without_T03=96.6544, slope2=-0.12137, hw2=0.0571739
+neighbour: like_for_like=96.1872
+luck: one=0.00390625, any_of_12=0.0458809, two_years=0.539048
+ratios: values=98.9 100.4 99.4 98.3 98.3 98.7 97.9 97.2 96.8 98.4 97.3 97.4 96.2 96.2 95.4 95.7 94.8 94.3
+-- inverters
+one inverter: mwh_year=10835.8, mwh_hour=1.23696, four_days=118.749, four_days_ku=7.61202, late_mwh=6251.42, late_ku=281.314, ratio=52.5
+failures: total=44, first=0.5, now=1.1
+need after support: all_ten=14, p_within_10=0.175681, one=0.753403
+replace 0: need=14, stock=10, unmet=4.22522, buy=0, late=2963.21, total=2963.21
+replace 1: need=12.6, stock=11, unmet=2.3207, buy=420, late=1627.54, total=2047.54
+replace 2: need=11.2, stock=12, unmet=0.978959, buy=840, late=686.558, total=1526.56
+replace 3: need=9.8, stock=13, unmet=0.282654, buy=1260, late=198.229, total=1458.23
+replace 4: need=8.4, stock=14, unmet=0.0480925, buy=1680, late=33.7279, total=1713.73
+replace 5: need=7, stock=15, unmet=0.00392171, buy=2100, late=2.75035, total=2102.75
+replace 6: need=5.6, stock=16, unmet=0.000111574, buy=2520, late=0.0782482, total=2520.08
+replace 10: need=0, stock=20, unmet=0, buy=4200, late=0, total=4200
+late failure: cost=701.314
+plan base: best=1, cost=1046.56, row=1286 1047 1068 1316 1688 2101 2520 2940 3360 3780 4200
+plan rate 0.12: best=0, cost=3.37696, row=3 420 840 1260 1680 2100 2520 2940 3360 3780 4200
+plan rate 0.15: best=0, cost=16.9954, row=17 423 840 1260 1680 2100 2520 2940 3360 3780 4200
+plan rate 0.25: best=0, cost=336.882, row=337 532 866 1264 1680 2100 2520 2940 3360 3780 4200
+plan rate 0.50: best=3, cost=1731.92, row=3125 2511 1993 1732 1804 2117 2521 2940 3360 3780 4200
+plan half of the old sets good: best=2, cost=1199.14, row=1286 1297 1199 1362 1716 2109 2520 2940 3360 3780 4200
+plan to year 30: best=6, cost=2624.47, row=5896 5451 4910 4218 3397 2737 2624 2944 3360 3780 4200
+plan to year 35: best=7, cost=3152.49, row=6819 6510 6182 5818 5370 4714 3773 3152 3363 3780 4200
+plan no last order: best=6, cost=2734.27, row=4767 4458 4105 3691 3230 2841 2734 2966 3361 3780 4200
+plan discounted: best=1, cost=934.7, row=1068 935 1026 1305 1686 2100 2520 2940 3360 3780 4200
+ten sets are worth: total=1687.71, each=168.771
+draws 0: mean=1305.23, bad=3152.21
+draws 1: mean=1061.21, bad=2425.1
+draws 2: mean=1075.05, bad=1690.13
+draws 3: mean=1318.19, bad=1337.92
+draws 4: mean=1688.47, bad=1680
+leave it off: yearly=487.611, cheaper_below_years=1.43827
+yearly cost over 4: crf=0.295228, eac=123.996
+yearly cost over 7: crf=0.185553, eac=77.9324
+yearly cost over 12: crf=0.125902, eac=52.8788
+yearly cost over 15: crf=0.109795, eac=46.1137
+four years of fifteen: used=0.266667, value_left_year_4=345.792, pv=263.803, true_yearly=46.1137
+-- gearbox
+survivors of 100: y18=46.3739, y19=41.4929, y25=17.4309, average_rate=0.05
+old one: h18=0.768433, h25=1.74693, seven=0.375877, fail7=0.624123, next_year=0.105253, new7=0.0699082, new1=0.000558861
+life left at 18: q05=0.471308, q25=2.44159, median=5.27872, q75=9.18861, q95=15.9858, new_median=17.2727, mean_new=17.7453
+twelve: next_year=0.909668, seven=5.9081, all_old=1.26304, none_next=0.384495, three_or_more=0.0550914
+stops: long_mwh=2645.7, long_ku=169.595, long_45=119.057, short_ku=16.9595
+years 7: repair=299.085, fails_a=0.724979, new_at_failure=390.819, now=674.43, fails_c=0.0703418
+years 12: repair=423.878, fails_a=1.19724, new_at_failure=511.537, now=743.221, fails_c=0.249648
+years 17: repair=507.876, fails_a=1.64361, new_at_failure=581.83, now=817.766, fails_c=0.519207
+turning point: extra=709.782, one_failure=499.057
+by hand: simple=253.534, rows=0.105 0.101 0.097 0.091 0.084 0.077 0.069
+where a look pays: three_crane_days=5.65633, equal=0.0316987, age5=0.0178832, age7=0.0283124, age8=0.0340549, age11=0.0530555, age13=0.0669841
+age left after repair 0.4: y7=299.085, y17=507.876
+age left after repair 0.8: y7=349.323, y17=691.857
+age left after repair 1.0: y7=385.612, y17=877.333
+draws repair: mean=301.415, p90=653.573, none=0.37575
+draws new at failure: mean=392.363, p90=745.678, none=0.3749
+draws new now: mean=674.139, p90=636.959, none=0.930325
+look: bad=0.105253, late=549.595, early=316.959, saves=232.635, gain=17.14, false=1.0737, net=12.0663, after_clean=0.0377321, after_alarm=0.451587, new_bad=0.00553655, net_new=-4.29176
+-- later
+account at 18: used=0.6696
+tower T02: ratio=0.9, life=45.5244, load5up=35.6696, load5down=58.8337, used=0.395392, used5up=0.504632, one_slope=27.2171
+tower T05: ratio=0.94, life=36.6284, load5up=28.6993, load5down=47.3369, used=0.491422, used5up=0.627193, one_slope=23.8883
+tower T07: ratio=1.04, life=22.0948, load5up=17.3119, load5down=28.5544, used=0.814671, used5up=1.03975, one_slope=17.6388
+tower T11: ratio=1.01, life=25.577, load5up=20.0403, load5down=33.0546, used=0.703756, used5up=0.898191, one_slope=19.2577
+T07 at the edge: load_error=0.0418461
+new 12: wind=245.4, cut=3.03996, mw=74.4, together=121.373, against_old=52.2636, per_turbine=20.45
+new 11: wind=224.95, cut=1.56333, mw=68.2, together=115.173, against_old=31.8136, per_turbine=20.45
+new 10: wind=204.5, cut=0.536666, mw=62, together=108.973, against_old=11.3636, per_turbine=20.45
+new 9: wind=184.05, cut=0.0268934, mw=55.8, together=102.773, against_old=-9.0864, per_turbine=20.45
+new 8: wind=163.6, cut=0, mw=49.6, together=96.5734, against_old=-29.5364, per_turbine=20.45
+old turbine: gwh=16.0947, area_ratio=1.28444, rating_ratio=1.24
+old base: scale=1.47711, prod=140.473, storm=279.868, e_dry=2.84359, e_wet=4.14375, e_old_wet=2.92049, resist_dry=1.90633, resist_wet=1.24173, needs_radius=13.58, clearance_100=15, clearance_115=30
+clock: talk=3, survey=15, review=23, apply=3, study=12, agree=16, order=37, bases=29, erect=42, test=44, before_first_stop=37, total=44, years=3.66667
+clock dates: to_end_20=24, latest_start_for_25=40, grid_float=7
+alive: revenue=8466.13, keep=5396.13
+new nine: capital=72540, yearly=6224.69, gross=6607.04, net=382.341, crf=0.0858105, price_equal=72.2455
+without T07 and T11: keep=4367.61, one=514.261
+to year 30: yearly=4684.28, at_25=19206.5, today=11960.8
+two new for three: mw=57.4, gwh_out=43.8418, gwh_in=40.9, new_keeps=85.2345, old_kept=1342.88
+switch: old_may_fall=5013.79, gwh=111.418, percent=59.2218, energy_gain=-4.1133
+-- land
+masses: total=16011.1, trucks=640.445, tower_steel=5004, nacelles_and_hubs=2460, blades=792, turbine_transformers=96, PV_modules=3068.52, PV_steel=2900, cables=510, main_transformers_without_oil=133.2, unit_transformers_and_inverters=280, oil=76.2, concrete_top_metre=691.2
+routes: steel_mill=7904, dismantler=3479.2, module_recycler=3068.52, crusher=691.2, blade_route=792, oil=76.2
+shares: blades=4.94656, blades_and_modules=24.1115, full_total=41038.3, concrete_share=62.6692, blades_in_full=1.9299, carbon=52.2
+concrete: top=691.2, full=25718.4, trucks_top=27.648, trucks_full=1028.74, extra_ku=1001.09
+oil paper: total=76.2, received=73, gap=4.19948, scale=0.762
+fund: target=4521.81, from1=124.024, from8=193.121, from19=590.126, from16=394.44, ratio=4.75817, sum1=3100.59, sum19=4130.88, rate0_1=180.873, rate0_19=645.974
+fund when the firm fails: early=78.6535, late=40.3382, early22=83.7559, late22=54.599
+target closing: today=2500, target=4521.81, from19=590.126, from1=124.024
+target closing, 27 months: today=3850, target=6963.59, from19=908.793, from1=190.997
+target closing, 27 months, all concrete: today=4851.09, target=8774.29, from19=1145.1, from1=240.66
+fund shocks: half_scrap=5878.36, yearly=767.163, up=30, full_concrete=6332.51, yearly_full=826.433, no_scrap=7234.9
+fund with 25 payments: 124.0
+fund with 20 payments: 168.3
+fund with 15 payments: 243.1
+fund with 10 payments: 394.4
+fund with 7 payments: 590.1
+fund with 5 payments: 851.7
+footprint top metre: tkm=8482.1, total=3874.4, g=0.536454, sd=619.346, low=2855.58, high=4893.23, book=87464.4, book_g=12.1104, machines=1134, road=1696.42, crushing=227.144, blades=475.2, sf6=44.64, works=297
+footprint all concrete: tkm=9232.92, total=5290.98, g=0.732594, sd=770.646, low=4023.26, high=6558.69, book=88881, book_g=12.3065, machines=2025, road=1846.58, crushing=602.552, blades=475.2, sf6=44.64, works=297
+other footprints: sf6_all=2232, avoided_year18=54700, avoided_old=147570, credit_ch33=3747, gearbox_new=225, nine_new=24840
+-- closing
+traffic: loads=640.445, over_months=3.20222, with_full=8.3459
+sample 50: none=0.715405
+sample 200: none=0.260469
+sample 450: none=0.047437
+modules at year 25: left=90.4
+records: bad=120, share=0.666667, need=447.86
+staff: start=28, left=11.4429, needed=18, year_short=3.45632
+calendar: stop=84, dismantle=93, land_ready=96, two_springs=111, years=27.25
+-- sheet
+T11 tower: life=25.577, load5up=20.0403, load5down=33.0546, one_slope=19.2577
+T11 gearbox: to22=0.606152, to25=0.375877, next_year=0.105253
+T11 year: energy=16.0947, revenue=724.261, running=210, keeps=514.261, wait=119.057
+T11 to 23 at the start: y23=0.522156
+repair with 1 years left: pv=369.35, net=-10.65
+repair with 2 years left: pv=818.526, net=438.526
+repair with 3 years left: pv=1238.32, net=858.316
+T11 masses: total=754.8, trucks=30.192, all_concrete=85.728, weigh_gap=4, scale=2.05
+-- exercises
+ex luck: one=0.001, any20=0.0198111
+ex half: n12=0.0727909
+ex eac: a=88.5684, b=123.996, three=68.5893, ten=56.951
+ex poisson: mean=3.6, within4=0.706438
+ex survive: cond=0.622533, new=0.984496, median=3.95762
+ex exponential: old=0.704688
+ex life: l97=31.3039, l102=24.3476, t07_reduced=6.42704, yearly=0.0287847, same=4.08754
+ex T07 at 100 m: e=3.61905
+ex rotor: area=1.13778, need=10.2746
+ex fund: s=84.5545, late=286.832, zero=100, ten=394.44
+ex trucks: tkm=200, t=20
+ex sample: p30=0.472071, need30=1795.94
+ex staff: left6=18.1574, left20=17.92
+ex look: net=1.372, equal=0.0316494
+ex cards: five=7, k1=0.704688
+ex step: biased=0.282972
+ex concrete: extra=0.196206
+ex worth: old3000=2946, at75=5904.75
+-- studio
+day 0: poc=1182.77, t07=67.9884, v_day=9.33, v_all=16.19, window=True
+day 1: poc=1762.58, t07=117.583, v_day=16.29, v_all=16.29, window=False
+day 2: poc=1472.79, t07=92.6397, v_day=10.89, v_all=13.08, window=False
+day 3: poc=994.539, t07=53.301, v_day=8.49, v_all=13.12, window=True
+day 4: poc=472.719, t07=9.31039, v_day=5.58, v_all=6.86, window=True
+day 5: poc=386.655, t07=1.80455, v_day=3.36, v_all=5.01, window=True
+day 6: poc=501.734, t07=11.6607, v_day=7.46, v_all=7.46, window=True
+T1 out at hour 6: forecast=772.912, real=753.165
+T1 out at hour 18: forecast=713.113, real=667.521
+T1 out at hour 30: forecast=685.224, real=638.389
+T1 out at hour 42: forecast=409.467, real=252.604
+T1 out at hour 54: forecast=394.321, real=241.731
+T1 out at hour 66: forecast=90.2157, real=40.6504
+plan kaveh: lost=344.477, energy=22.0816, crane=116, cost=138.082, first=True, second=True, open_max=16.29, open_ok=False, sick_hours=0
+plan wait: lost=69.3719, energy=4.44688, crane=174, cost=178.447, first=True, second=True, open_max=7.34, open_ok=True, sick_hours=44
+plan wait, parked: lost=330.217, energy=21.1676, crane=174, cost=195.168, first=True, second=True, open_max=7.34, open_ok=True, sick_hours=0
+plan all on monday: lost=906.89, energy=58.1335, crane=116, cost=174.133, first=True, second=True, open_max=16.29, open_ok=False, sick_hours=0
+plan one day later: lost=339.436, energy=21.7585, crane=203, cost=224.759, first=True, second=True, open_max=5.84, open_ok=True, sick_hours=0
+overlap: apart=344.289, together=330.217
+monday night above 15: chance=0.260826
+monday lift: chance=0.625667
+tuesday above 15: chance=0.374333
+thursday lift: chance=0.831774
+T07 money: exchange=183.041, repair=35.4274, more=500, one_failure=499.057, t11=494.43, to_20=342.917, to_20b=66.371, weeks=6.63828, years=3.59481

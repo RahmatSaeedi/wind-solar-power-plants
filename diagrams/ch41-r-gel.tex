@@ -1,0 +1,20 @@
+% Chapter 41 (rewrite 2026-12)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=130mm, height=70mm, xmin=0, xmax=37, ymin=73.5, ymax=89, xtick={1,5,10,15,20,25,30},
+    xlabel={روز}, ylabel={درصد ژل}]
+  \draw[sInk] (axis cs:0,75) -- (axis cs:30.5,75);
+  \draw[sLimit] (axis cs:0,80.03) -- (axis cs:30.5,80.03);
+  \draw[sLimit] (axis cs:0,87.21) -- (axis cs:30.5,87.21);
+  \draw[cInkB, line width=0.5pt] (axis cs:0,83.62) -- (axis cs:30.5,83.62);
+  \addplot[sWind, mark=*, mark size=1.6pt] table[col sep=comma, x=day, y=gel] {data/ch41-gel.csv};
+  \addplot[only marks, mark=o, mark size=4pt, line width=1pt, color=cLoss] coordinates {(25,79.2)};
+  \node[note, text=cInk, anchor=north] at (axis cs:25,78.6) {نخستین هشدار، روز ۲۵};
+  \node[note, text=cInk, anchor=west] at (axis cs:30.7,75) {حد مشخصات};
+  \node[note, text=cInk, anchor=west] at (axis cs:30.7,80.03) {حد کنترل پایین};
+  \node[note, text=cInk, anchor=west] at (axis cs:30.7,83.62) {مرکز};
+  \node[note, text=cInk, anchor=west] at (axis cs:30.7,87.21) {حد کنترل بالا};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

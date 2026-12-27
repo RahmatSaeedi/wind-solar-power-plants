@@ -1,0 +1,48 @@
+% Chapter 14 - rows of W2, a shift of half the spacing and W2b: pairs that face each other in a due-west wind.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[xshift=0cm]
+    \fill[cWind] (0,1.20) circle (3pt); \fill[cWind] (2.6,1.20) circle (3pt);
+    \fill[cWind] (0,2.00) circle (3pt); \fill[cWind] (2.6,2.00) circle (3pt);
+    \fill[cWind] (0,2.80) circle (3pt); \fill[cWind] (2.6,2.80) circle (3pt);
+    \fill[cWind] (0,3.60) circle (3pt); \fill[cWind] (2.6,3.60) circle (3pt);
+    \fill[cWind] (0,4.40) circle (3pt); \fill[cWind] (2.6,4.40) circle (3pt);
+    \fill[cWind] (0,5.20) circle (3pt); \fill[cWind] (2.6,5.20) circle (3pt);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,1.20) -- (2.4,1.20);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,2.00) -- (2.4,2.00);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,2.80) -- (2.4,2.80);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,3.60) -- (2.4,3.60);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,4.40) -- (2.4,4.40);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,5.20) -- (2.4,5.20);
+    \node[note, text=cInk] at (1.3,6.0) {بدون جابه‌جایی};
+    \node[note, text=cInk] at (1.3,-1.0) {شش جفت\\$193.0\ \text{GWh}$};
+  \end{scope}
+  \begin{scope}[xshift=4.6cm]
+    \fill[cWind] (0,0.80) circle (3pt); \fill[cWind] (2.6,1.20) circle (3pt);
+    \fill[cWind] (0,1.60) circle (3pt); \fill[cWind] (2.6,2.00) circle (3pt);
+    \fill[cWind] (0,2.40) circle (3pt); \fill[cWind] (2.6,2.80) circle (3pt);
+    \fill[cWind] (0,3.20) circle (3pt); \fill[cWind] (2.6,3.60) circle (3pt);
+    \fill[cWind] (0,4.00) circle (3pt); \fill[cWind] (2.6,4.40) circle (3pt);
+    \fill[cWind] (0,4.80) circle (3pt); \fill[cWind] (2.6,5.20) circle (3pt);
+    \node[note, text=cInk] at (1.3,6.0) {جابه‌جایی $300\ \text{m}$};
+    \node[note, text=cInk] at (1.3,-1.0) {بدون جفت\\$193.3\ \text{GWh}$};
+  \end{scope}
+  \begin{scope}[xshift=9.2cm]
+    \fill[cWind] (0,-0.40) circle (3pt); \fill[cWind] (2.6,1.20) circle (3pt);
+    \fill[cWind] (0,0.40) circle (3pt); \fill[cWind] (2.6,2.00) circle (3pt);
+    \fill[cWind] (0,1.20) circle (3pt); \fill[cWind] (2.6,2.80) circle (3pt);
+    \fill[cWind] (0,2.00) circle (3pt); \fill[cWind] (2.6,3.60) circle (3pt);
+    \fill[cWind] (0,2.80) circle (3pt); \fill[cWind] (2.6,4.40) circle (3pt);
+    \fill[cWind] (0,3.60) circle (3pt); \fill[cWind] (2.6,5.20) circle (3pt);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,1.20) -- (2.4,1.20);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,2.00) -- (2.4,2.00);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,2.80) -- (2.4,2.80);
+    \draw[cLoss, line width=0.9pt, ->] (0.2,3.60) -- (2.4,3.60);
+    \node[note, text=cInk] at (1.3,6.0) {جابه‌جایی $1200\ \text{m}$};
+    \node[note, text=cInk] at (1.3,-1.0) {چهار جفت\\$197.0\ \text{GWh}$};
+  \end{scope}
+  \foreach \y in {1.6,3.2} \draw[->, cInk, line width=1pt] (-2.0,\y) -- (-0.7,\y);
+  \node[note, text=cInk] at (-1.4,3.7) {باد غربی};
+\end{tikzpicture}}
+\end{document}

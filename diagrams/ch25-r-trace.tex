@@ -1,0 +1,11 @@
+% Chapter 25 (rewrite 2026-12). Numbers: companion/ch25/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{st/.style={minimum width=27mm, text width=25mm, minimum height=20mm, font=\small}}
+  \node[blkLoad, st] (a) at (13.2,0) {نیاز\\[1pt] نیروی خطا، توان راکتیو و افت ولتاژ}; \node[blk, st] (b) at (9.9,0) {محاسبه\\[1pt] $u_\text{k}=12\,\%$}; \node[blk, st] (c) at (6.6,0) {بند سفارش\\[1pt] $12\,\%$ با رواداری};
+  \node[blkPV, st] (d) at (3.3,0) {آزمون\\[1pt] سنجش امپدانس}; \node[blkBESS, st] (e) at (0,0) {پذیرش\\[1pt] امضا یا عدم‌انطباق};
+  \draw[flow] (a) -- (b); \draw[flow] (b) -- (c); \draw[flow] (c) -- (d); \draw[flow] (d) -- (e);
+  \draw[flowinfo] (e.south) -- (0,-1.5) -- (9.9,-1.5) -- (b.south); \node[note, text=cInk] at (5,-1.85) {عدد سنجیده به محاسبه برمی‌گردد: مطالعه با $13.4$ هم برقرار است؟};
+\end{tikzpicture}}
+\end{document}

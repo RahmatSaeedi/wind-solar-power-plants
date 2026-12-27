@@ -1,0 +1,14 @@
+% Chapter 48 (rewrite 2026-12) - four equally likely meetings of two errors of size 1
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1cm, y=1cm]
+  \foreach \k/\a/\b/\s in {0/1/1/{+2},1/1/-1/{0},2/-1/1/{0},3/-1/-1/{-2}} {
+    \begin{scope}[shift={(3.5*\k,0)}]
+      \draw[cRule] (-1.35,0) -- (1.35,0);
+      \draw[-{Stealth[length=2mm]}, line width=1.2pt, cWind] (-0.45,0) -- ++(0,\a);
+      \draw[-{Stealth[length=2mm]}, line width=1.2pt, cPV] (0.45,0) -- ++(0,\b);
+      \node[note, text=cInk] at (0,-1.45) {جمع: $\s$};
+    \end{scope}}
+  \node[note] at (5.25,1.55) {آبی: خطای نخست، نارنجی: خطای دوم};
+\end{tikzpicture}}
+\end{document}

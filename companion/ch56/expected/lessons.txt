@@ -1,0 +1,150 @@
+-- islands
+share for 49 Hz: share=0.052305, per_percent=0.19119
+island 300 loses 100: share=0.33333, nadir=43.627, rate=2.7778
+island 300 loses 55: share=0.18333, nadir=46.495, rate=1.5278
+island 300 loses 50: share=0.16667, nadir=46.814, rate=1.3889
+island 300: largest=15.691
+island 600 loses 100: share=0.16667, nadir=46.814, rate=1.3889
+island 600 loses 55: share=0.091667, nadir=48.247, rate=0.76389
+island 600 loses 50: share=0.083333, nadir=48.407, rate=0.69444
+island 600: largest=31.383
+island 1000 loses 100: share=0.1, nadir=48.088, rate=0.83333
+island 1000 loses 55: share=0.055, nadir=48.948, rate=0.45833
+island 1000 loses 50: share=0.05, nadir=49.044, rate=0.41667
+island 1000: largest=52.305
+island 1200 loses 100: share=0.083333, nadir=48.407, rate=0.69444
+island 1200 loses 55: share=0.045833, nadir=49.124, rate=0.38194
+island 1200 loses 50: share=0.041667, nadir=49.203, rate=0.34722
+island 1200: largest=62.766
+island 1500 loses 100: share=0.066667, nadir=48.725, rate=0.55556
+island 1500 loses 55: share=0.036667, nadir=49.299, rate=0.30556
+island 1500 loses 50: share=0.033333, nadir=49.363, rate=0.27778
+island 1500: largest=78.457
+island 2000 loses 100: share=0.05, nadir=49.044, rate=0.41667
+island 2000 loses 55: share=0.0275, nadir=49.474, rate=0.22917
+island 2000 loses 50: share=0.025, nadir=49.522, rate=0.20833
+island 2000: largest=104.61
+island 4000 loses 100: share=0.025, nadir=49.522, rate=0.20833
+island 4000 loses 55: share=0.01375, nadir=49.737, rate=0.11458
+island 4000 loses 50: share=0.0125, nadir=49.761, rate=0.10417
+island 4000: largest=209.22
+size needed for 100: mw=1911.9
+size needed for 55: mw=1051.5
+size needed for 50: mw=955.94
+size needed for 25: mw=477.97
+size needed for 20: mw=382.38
+joined to 20 GVA: nadir=49.912
+half inertia: nadir=48.832, full=49.044
+no load damping: nadir=48.595
+country: now=1050, needed=1911.9, largest=54.92
+-- distance
+line 110: amps=552.49, loading=0.90276, drop=0.20781, year=153.79, reach5=24.061
+line 110 7.06 km: amps=552.49, loading=0.90276, drop=1.4671, year=1085.8, money=76.003
+line 110 20 km: amps=552.49, loading=0.90276, drop=4.1561, year=3075.8, money=215.31
+line 110 26 km: amps=552.49, loading=0.90276, drop=5.403, year=3998.5, money=279.9
+line 110 40 km: amps=552.49, loading=0.90276, drop=8.3122, year=6151.6, money=430.61
+line 110 60 km: amps=552.49, loading=0.90276, drop=12.468, year=9227.4, money=645.92
+line 110 100 km: amps=552.49, loading=0.90276, drop=20.781, year=15379, money=1076.5
+line 220: amps=276.24, loading=0.45138, drop=0.051952, year=38.448, reach5=96.244
+line 220 7.06 km: amps=276.24, loading=0.45138, drop=0.36678, year=271.44, money=19.001
+line 220 20 km: amps=276.24, loading=0.45138, drop=1.039, year=768.95, money=53.827
+line 220 26 km: amps=276.24, loading=0.45138, drop=1.3507, year=999.64, money=69.975
+line 220 40 km: amps=276.24, loading=0.45138, drop=2.0781, year=1537.9, money=107.65
+line 220 60 km: amps=276.24, loading=0.45138, drop=3.1171, year=2306.9, money=161.48
+line 220 100 km: amps=276.24, loading=0.45138, drop=5.1952, year=3844.8, money=269.13
+reach 50 MW at 110: reach=48.122
+-- approvals
+network: total=10, crit=S1>S2>S3>S6>S7>S8, S0=4, S1=0, S2=0, S3=0, S4=4, S5=4, S6=0, S7=0, S8=0, S9=1
+change {'S8': -2}: total=10, s5=4
+change {'S6': -2}: total=10, s5=4
+change {'S8': -1, 'S6': -1}: total=9, s5=3
+change {'S2': -1}: total=9, s5=3
+change {'S1': -1}: total=9, s5=3
+change {'S5': 3}: total=10, s5=1
+change {'S5': 5}: total=11, s5=0
+change {'S8': 2}: total=12, s5=6
+change {'S4': 3}: total=10, s5=4
+study waits for the commission: total=10, s5=2, full=13
+month S0: start=0, end=2
+month S1: start=0, end=2
+month S2: start=2, end=4
+month S3: start=4, end=7
+month S4: start=4, end=6
+month S5: start=2, end=6
+month S6: start=4, end=8
+month S7: start=8, end=10
+month S8: start=7, end=10
+month S9: start=7, end=9
+-- permit
+permit plan: ready=10, issue=6, last=42, start=15, end=33, spare=9
+permit full: ready=11, issue=11, last=47, start=16, end=34, spare=13
+permit finance 12: ready=10, issue=6, last=42, start=23, end=41, spare=1
+permit finance 12, border 3: ready=10, issue=6, last=42, start=23, end=44, spare=-2
+-- derate
+low site: temp=48, k_t=0.84, k_z=1, k=0.84, ten=46.2, need=11, air=0.89545
+high site: temp=42.15, k_t=0.957, k_z=0.92, k=0.88044, ten=48.424, need=11, air=0.80183
+both worst: temp=48, k_t=0.84, k_z=0.92, k=0.7728, ten=42.504, need=12, air=0.80183
+plant P: temp=45, k_t=0.9, k_z=0.98, k=0.882, ten=48.51, need=11, air=0.86309
+air against 1200 m, low: ratio=1.0299
+air against 1200 m, high: ratio=0.94212
+transformer: height_k=4, low_k=8, high_k=2.15
+exercise 46.0 1500: k=0.836
+exercise 43.0 1700: k=0.8742
+-- spares
+control supply 6 weeks: mean=0.061154, stock=1, cost=0.6, loss_one=86.642
+control supply 12 weeks: mean=0.12231, stock=1, cost=0.6, loss_one=173.28
+control supply 26 weeks: mean=0.265, stock=2, cost=1.2, loss_one=375.45
+control supply 40 weeks: mean=0.40769, stock=2, cost=1.2, loss_one=577.61
+power module 6 weeks: mean=0.096923, stock=1, cost=0.9, loss_one=8.7612
+power module 12 weeks: mean=0.19385, stock=1, cost=0.9, loss_one=17.522
+power module 26 weeks: mean=0.42, stock=2, cost=1.8, loss_one=37.965
+power module 40 weeks: mean=0.64615, stock=3, cost=2.7, loss_one=58.408
+gate driver 6 weeks: mean=0.091154, stock=1, cost=0.25, loss_one=8.7722
+gate driver 12 weeks: mean=0.18231, stock=1, cost=0.25, loss_one=17.544
+gate driver 26 weeks: mean=0.395, stock=2, cost=0.5, loss_one=38.013
+gate driver 40 weeks: mean=0.60769, stock=3, cost=0.75, loss_one=58.481
+module, 40 weeks: p0=0.52406, p1=0.86268, p2=0.97208
+-- late_payment
+year 3: revenue=21204, opex=4318.1, tax=801.28, service=11070, cfads=16085, reserve=5357.1, dscr=1.2745, irr=12.756
+months: revenue=1767, opex=359.84, tax=66.774, service=922.49, need=1349.1, surplus=417.89, without_tax=4.1776, empty=3.9708, six=8094.6, extra=2737.6
+cash lasts: paid_0=3.9708, paid_3=4.9001, paid_6=5.8294, paid_9=6.7586
+cover crosses: default=2.5248, one=2.838
+late 0: dscr=1.2745, irr=12.756
+late 2: dscr=1.1338, irr=12.69
+late 3: dscr=0.97414, irr=12.657
+late 4: dscr=0.81452, irr=12.625
+late 6: dscr=0.49527, irr=12.56
+-- indexing
+weaker 0: dscr=1.2745, half=1.2745, share=0, share_110=0
+weaker 0.01: dscr=1.0938, half=1.2038, share=0, share_110=0.028126
+weaker 0.02: dscr=0.90092, half=1.1073, share=0.3611, share_110=0.48221
+weaker 0.03: dscr=0.73199, half=1.0229, share=0.54661, share_110=0.63256
+weaker 0.05: dscr=0.45522, half=0.88449, share=0.69277, share_110=0.75101
+weaker 0.08: dscr=0.15947, half=0.73662, share=0.77149, share_110=0.81481
+weaker 0.2: dscr=-0.28832, half=0.51272, share=0.83536, share_110=0.86657
+weaker 1.0: dscr=-0.36202, half=0.47587, share=0.8426, share_110=0.87244
+allowed at 1.05: w=1.2158
+allowed at 1.1: w=0.97001
+share 0 carries: w=1.2158
+share 0.2 carries: w=1.5527
+share 0.4 carries: w=2.1499
+share 0.6 carries: w=3.5087
+share 0.7 carries: w=5.1737
+share 0.8 carries: w=10.458
+one price: kept10=0.89497, half5=0.79937, ex11=0.89945
+-- water
+form: year4=3279, mean4=273.25, peak4=558, works=93346, year8=2031, mean8=169.25, peak8=249
+tank: washes=14.652, raw_per_wash=156, washes_at_274=14.058
+-- count
+register: rows=64, ok=13, dep=0, ask=50, void=1
+letters: n=11, open=50, largest=[11, 10, 9, 9, 4, 2, 1, 1, 1, 1, 1]
+days: dec=31, nov=33
+-- project
+example 20 MW: size=382.38, share_400=0.05, nadir=49.044, amps=110.5, loading=0.18055, drop=0.7481, year=110.73
+sheet: nadir=48.938, share=0.055556, largest=23.537, half=49.469, amps=138.12, loading=0.22569, drop=1.6624, year=307.58, k=0.8742, mva=4.8081, need=6
+sheet network: total=9, crit=S1>S2>S3>S8>S6>S7, S1=0, S2=0, S3=0, S8=0, S6=0, S7=0, S5=3, start=14, end=26, last=42
+reply 600 MW: largest=31.383, full=46.814, half=49.044, amps=165.75, loading=0.27083, drop=1.8703, year=415.23
+exercise island 500: nadir30=48.853, largest=26.152, night=18.307
+exercise line 110 30 km 80 MW: amps=441.99, loading=0.72221, drop=4.9873, year=2952.8
+exercise reserve: months=4, kept=7
+exercise spare: mean=0.6, p1=0.8781, p2=0.97688, n=2

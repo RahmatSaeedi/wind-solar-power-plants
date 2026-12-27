@@ -1,0 +1,14 @@
+% Chapter 8 (rewrite) - winding temperature in a 130 % overload of 1 and 15 minutes; data: lessons.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, xmin=0, xmax=90, ymin=50, ymax=115, xlabel={زمان، دقیقه}, ylabel={دما، $^\circ\text{C}$}]
+  \addplot[sLoss] table[x=t, y=w15, col sep=comma] {data/ch08-r-gust.csv};
+  \addplot[sWind] table[x=t, y=w1, col sep=comma] {data/ch08-r-gust.csv};
+  \addplot[sLoad] table[x=t, y=c15, col sep=comma] {data/ch08-r-gust.csv};
+  \legend{سیم‌پیچ، اضافه‌بار ۱۵ دقیقه‌ای, سیم‌پیچ، اضافه‌بار یک‌دقیقه‌ای, هسته در اضافه‌بار ۱۵ دقیقه‌ای}
+  \draw[sLimit] (axis cs:0,110.1) -- (axis cs:90,110.1);
+  \node[note, text=cInk, anchor=south east] at (axis cs:90,110.1) {دمای پایا در $130$ درصد جریان: $110$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

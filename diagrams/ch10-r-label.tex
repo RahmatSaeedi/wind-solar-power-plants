@@ -1,0 +1,17 @@
+% Chapter 10 (rewrite 2026-12). Numbers: companion/ch10/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % scale: 530..575 W -> 0.26 cm/W
+  \begin{scope}[x=2.6mm, y=1cm]
+    \draw[cInkB, line width=0.6pt] (-20,0) -- (24,0);
+    \foreach \x/\t in {-20/530,-10/540,0/550,10/560,20/570} {\draw[cInkB] (\x,0.08) -- (\x,-0.08); \node[note, anchor=north] at (\x,-0.1) {$\t$};}
+    \node[note, anchor=west] at (24.5,0) {$\text{W}$};
+    \fill[cPV!25, draw=cPV] (0,0.35) rectangle (5,0.85);
+    \node[note, text=cInk, anchor=west] at (5.6,0.6) {رده برچسب: $550$ تا $555$};
+    \draw[cInk, line width=1pt, |-|] (-14.6,1.45) -- (18.6,1.45);
+    \fill[cInk] (2,1.45) circle[radius=2pt];
+    \node[note, text=cInk, anchor=south] at (2,1.55) {خوانش کارخانه $552$؛ بازه مقدار واقعی با اطمینان ۹۵ درصد: $535$ تا $569$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

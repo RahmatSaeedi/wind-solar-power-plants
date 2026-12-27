@@ -1,0 +1,213 @@
+numbers of the lessons of chapter 32 (teaching inputs)
+A hours: 1,050,000 h / 4,534 worker-months = 232 h a month
+A rate construction lost_time: 3 -> 0.57 (0.16-1.48) per 200,000 h
+A rate construction recordable: 11 -> 2.10 (1.18-3.47) per 200,000 h
+A rate operation lost_time: 0 -> 0.00 (0.00-11.52) per 200,000 h
+A rate operation recordable: 1 -> 3.85 (0.20-18.25) per 200,000 h
+A zero events: -ln(0.05) = 3.00; hours for the bound to reach 0.57: 1,049,293
+    h = 20 years of operation
+A chance of zero in 52,000 h at the construction rate: 0.86
+A funnel civil works: 2 in 380,000 h, rate 1.05, expected 3.98, P(this many or
+    more) 0.9070, 97.5 % line 4.21
+A funnel electrical: 1 in 210,000 h, rate 0.95, expected 2.20, P(this many or
+    more) 0.8892, 97.5 % line 4.76
+A funnel turbine erection: 6 in 160,000 h, rate 7.50, expected 1.68, P(this
+    many or more) 0.0075, 97.5 % line 6.25
+A funnel PV mechanical: 1 in 240,000 h, rate 0.83, expected 2.51, P(this many
+    or more) 0.9191, 97.5 % line 5.00
+A funnel logistics: 1 in 60,000 h, rate 3.33, expected 0.63, P(this many or
+    more) 0.4666, 97.5 % line 10.00
+A funnel: chance that at least one of five looks this odd 0.037
+A funnel, exact split of the 11 known injuries: 0.29 %; worst of five about
+    1.4 %
+A barriers: 8 x 0.02 x 0.1^4 = 1.6e-05; one out 1.6e-04; start for 1e-5:
+    0.0125
+A audit 20 of 20: 86-100 %; one-sided bound for a clean sample 86 %
+A audit 18 of 20: 72-98 %; one-sided bound for a clean sample 86 %
+A audit 54 of 60: 81-96 %; one-sided bound for a clean sample 95 %
+B stored: container 5,016 kWh, half 2,508 kWh = 9,029 MJ; oil of one main
+    transformer 880 GJ
+B light: 4,031 h above 50 W/m2, 473 h faint
+B body: 50 V over 2000 ohm = 25.0 mA
+B body: 50 V over 800 ohm = 62.5 mA
+B body: 230 V over 2000 ohm = 115.0 mA
+B body: 230 V over 800 ohm = 287.5 mA
+B fall: 1.8 + 1.75 -> 6.35 m
+B fall: 1.0 + 1.2 -> 5.00 m
+B fall: 0.3 + 0.6 -> 3.70 m
+B fall: 2.0 + 1.75 -> 6.55 m
+B purge to 50% at 10 an hour: 4.2 min
+B purge to 10% at 10 an hour: 13.8 min
+B purge to 1% at 10 an hour: 27.6 min
+B dilution 0.5 m3/h: 150 m3/h, 2.5 an hour
+B dilution 2 m3/h: 600 m3/h, 10.0 an hour
+B dilution 8 m3/h: 2400 m3/h, 40.0 an hour
+B heat: 40.7 C; 213 h >= 35; 05-11 h 3, 11-18 h 199
+B heat, a shift of 8 h: 05-13 36 h, 11-19 208 h, less by 83 %; 05-13 after 11
+    h 33
+B cold: 0 C and 36 km/h (10 m/s) feels -7.1; -8.6 C and 36 km/h -18.4
+B cold on the nacelle: -8.6 C at the ground, 0.65 C lower at 100 m, 36 km/h:
+    -19.3
+B spanner 0.5 kg from 100 m without air drag: 44 m/s, 490 J
+B wind > 12: 307 of 4,380 day hours = 7.0 %; day and night 824 h
+B wind > 15: 80 of 4,380 day hours = 1.8 %; day and night 201 h
+B hot day hours 202 = 4.6 %; both 7
+B thunder: 20 s = 6.9 km, 30 s = 10.3 km
+B stop 20 km/h: 8.3 + 3.5 = 11.8 m; pedestrian 1 %
+B stop 30 km/h: 12.5 + 7.9 = 20.4 m; pedestrian 5 %
+B stop 40 km/h: 16.7 + 14.0 = 30.6 m; pedestrian 19 %
+B stop 50 km/h: 20.8 + 21.8 = 42.7 m; pedestrian 50 %
+B stop 60 km/h: 25.0 + 31.5 = 56.5 m; pedestrian 81 %
+B noise day 90.4; grinder alone 89.0; without grinder 84.8; grinder 95 dB
+    88.4; grinder half an hour 88.4
+B noise shares 72.4, 23.0, 4.6, 0.0
+B dust 1.51; grading in a closed cab at 0.3 0.49 mg/m3
+B vibration 7.0 m/s2; breaker alone 5.3; without breaker 4.5
+B lift one, low pallet: limit 6.2 kg, load 28 kg, index 4.55
+B lift two, low pallet: limit 6.2 kg, load 14 kg, index 2.27
+B lift two, 75 cm, close: limit 17.6 kg, load 14 kg, index 0.80
+B climb: 88 kJ, metabolic 441 kJ, 15 min 491 W, 25 min 294 W
+C pool 60 m2: 108 MW, diameter 8.7 m, 12.5 kW/m2 at 14.3 m, 5 at 22.7 m, burns
+    2.27 h
+C pool 90 m2: 161 MW, diameter 10.7 m, 12.5 kW/m2 at 17.6 m, 5 at 27.8 m,
+    burns 1.51 h
+C pool 140 m2: 251 MW, diameter 13.4 m, 12.5 kW/m2 at 21.9 m, 5 at 34.6 m,
+    burns 0.97 h
+C flux of 60 m2 at 10 m: 25.7 kW/m2
+C flux of 60 m2 at 15 m: 11.4 kW/m2
+C flux of 60 m2 at 20 m: 6.4 kW/m2
+C flux of 60 m2 at 30 m: 2.9 kW/m2
+C flux of 60 m2 at 40 m: 1.6 kW/m2
+C container 4 MW, 0.35, gap 1.5 m: 12.4 kW/m2
+C container 4 MW, 0.35, gap 3 m: 5.5 kW/m2
+C container 4 MW, 0.35, gap 6 m: 2.0 kW/m2
+C growth slow: 100 kW 186 s, 1 MW 587 s
+C growth medium: 100 kW 92 s, 1 MW 292 s
+C growth fast: 100 kW 46 s, 1 MW 146 s
+C smoke 100 kW: 197 s (3.3 min), closed form 197 s
+C smoke 300 kW: 137 s (2.3 min), closed form 137 s
+C smoke 1000 kW: 91 s (1.5 min), closed form 92 s
+E ASET 137 s; RSET as drawn 164 s, margin -27 s; parts detect 30, alarm 30,
+    pre 60, walk 21, queue 23
+E smoke of 100 kW: 197 s, margin 33 s; break-even fire 174 kW
+E people 30: RSET 164 s, margin -27 s
+E people 20: RSET 156 s, margin -19 s
+E people 8: RSET 147 s, margin -10 s
+E people 1: RSET 142 s, margin -5 s
+E RSET second exit: 152 s, margin -16 s
+E RSET drill: 134 s, margin 3 s
+E RSET both: 122 s, margin 14 s
+E RSET both, heat detector: 212 s, margin -76 s
+E RSET 30 people replaced by 8: 147 s, margin -10 s
+E ASET if the fire first grows (fast class, cap 300 kW): 169 s; RSET as drawn
+    with detection 46 s 180, margin -11; medium class 201 s
+C grass 0.2 kg/m2, 0.05 m/s: 180 kW/m, flame 0.8 m, three times 2.5 m
+C grass 0.3 kg/m2, 0.1 m/s: 540 kW/m, flame 1.4 m, three times 4.2 m
+C grass 0.5 kg/m2, 0.3 m/s: 2700 kW/m, flame 2.9 m, three times 8.8 m
+C watch 30 min: 58 %
+C watch 60 min: 83 %
+C watch 120 min: 96 %
+C watch 240 min: 99 %
+C voting: one of 40 gives 2.0 false a year; missed one 0.0050, two must agree
+    0.0100
+D arrival P10, P50, P90, P99: 49, 57, 67, 91
+D arrival later than 45 min: 98.4 %
+D arrival later than 60 min: 31.3 %
+D arrival later than 75 min: 4.2 %
+D arrival later than 120 min: 0.0 %
+D 180 m3 at 3000 L/min: 60 min
+D 180 m3 at 1500 L/min: 120 min
+D 900 m3 at 3000 L/min: 300 min
+D 900 m3 at 1500 L/min: 600 min
+D water for the whole burn of 22 m3 oil in 60 m2 at 3,000 L/min: 409 m3
+D wells 39 L/min; refill of 180 m3 77 h
+D tanker 2 km: 24 min, 417 L/min, for 1,500 L/min 4 tankers
+D tanker 10 km: 48 min, 208 L/min, for 1,500 L/min 8 tankers
+D tanker 35 km: 123 min, 81 L/min, for 1,500 L/min 19 tankers
+D runoff transformer, no battery: oil 22 + rain 1.3 + quarter of 180 = 45 ->
+    68 m3
+D runoff transformer with 900 m3: 22 + 1.3 + quarter of 900 = 225 -> 248 m3
+D runoff battery yard: 0.6 x 180 = 108 + 2400 x 22 mm = 52 -> 160 m3
+D impaired hours 248, share of the year 2.8 %
+D oil on site: base 2 x 22 + 10 x 2.6 = 70 m3; with battery + 4 x 2.6 = 80 m3;
+    first draft 122
+E detector, tested every 6 months: 0.0050; every 12 months 0.0100
+G camp: 270 people, 34.0 m3 on the worst day, 61 % of the wells; mean
+    workforce 252, outside 151, 10.6 m3 a mean day
+G travel: bus 131,040 km, cars 3,300,752 km, crashes 0.07 and 1.65; ratio 25
+G shade 68 people, 101 m2; first aid 18; water 2.25 and 3.60 m3
+G gate 10 x 20: 1.11 an hour
+G gate 40 x 60: 13.33 an hour
+G distances from the PV block: house C 806, house A 1304, village 2691 m
+G piling 115 dB at house C (806 m): 47.3 dB(A)
+G piling 115 dB at house A (1304 m): 42.1 dB(A)
+G piling 115 dB at village (2691 m): 33.0 dB(A)
+G piling 115 dB at old 1.2 km (1200 m): 43.0 dB(A)
+G night pour 100 dB at the camp (806 m): 32.3 dB(A)
+G dust toward village: 191 of 4,380 h, above 8 m/s 51
+G dust toward house C: 162 of 4,380 h, above 8 m/s 75
+G dust toward house A: 502 of 4,380 h, above 8 m/s 227
+G substation to house A 1581 m, nearest village house 2570 m; track junction
+    to entrance 1100 m
+H roads: medical point to the entrance 2.32 km; all turbines T01 7.68, T02
+    7.08, T03 6.48, T04 7.08, T05 7.68, T06 8.28, T07 5.28, T08 5.88, T09
+    6.48, T10 7.08, T11 7.68, T12 8.28
+H reach substation: 0.60 km, 7.4 min at 25 km/h
+H reach far corner of the PV block: 2.40 km, 11.8 min at 25 km/h
+H reach T07: 5.28 km, 18.7 min at 25 km/h
+H reach T02: 7.08 km, 23.0 min at 25 km/h
+H reach T01: 7.68 km, 24.4 min at 25 km/h
+H reach T12: 8.28 km, 25.9 min at 25 km/h
+H reach tower 18 along the line: 5.17 km, 18.4 min at 25 km/h
+H reach tower 18 by the public road: 10.05 km, 30.1 min at 25 km/h
+H reach within 30 min: 10.0 km; tower 18 by the public road needs 25.1 km/h;
+    last tower by the road 11.0 km, 32 min; line 7.6 km, 24 min
+H rescue by day from T07: 58.7 min; medical team at the tower 22
+H rescue by day from T02: 63.0 min; medical team at the tower 26
+H rescue by day from T01: 64.4 min; medical team at the tower 27
+H rescue by day from T12: 65.9 min; medical team at the tower 29
+H rescue at night, team at home 55 min: 95 min; team at the pad (2 min) 42
+H rescue, two trained people in the nacelle: 28 min; ambulance 55 min
+H T12 at 40 km/h: 18 min, down 58
+H descent of 1: 5.9 min
+H descent of 2: 8.7 min
+H descent of 3: 11.6 min
+H radio 1.5, 1.5: 8.7 km
+H radio 1.5, 30: 23.9 km
+H radio 1.5, 100: 40.1 km
+H lone, check every 30: mean 50, worst 65 min
+H lone, check every 60: mean 65, worst 95 min
+H lone, check every 120: mean 95, worst 155 min
+H AED 50 m: 3.2 min, loss 22 points
+H AED 150 m: 5.8 min, loss 48 points
+H AED 300 m: 9.5 min, loss 85 points
+H muster one point in the middle: 1125 m along the rows, 17 min
+H muster one in each part: 775 m along the rows, 12 min
+H muster four: 562 m along the rows, 8 min
+H plume 300 m: 4.60 mg/m3
+H plume 600 m: 2.44 mg/m3
+H plume 1581 m: 0.61 mg/m3
+H plume 2570 m: 0.30 mg/m3
+H plume 3000 m: 0.24 mg/m3
+H plume peak 4.68 at 270 m
+H cost 1,125: people 495, damage 600, near misses 30
+H inspections 5: 13.2 found
+H inspections 10: 22.0 found
+H inspections 20: 31.9 found
+H inspections 40: 38.4 found
+I loss 18.05
+I stores control: net +4.00, earth thefts 1.00, days without earth 15.0
+    monthly, 3.5 weekly
+I marking and records: net +1.42, earth thefts 0.70, days without earth 10.5
+    monthly, 2.4 weekly
+I community links: net +0.61, earth thefts 0.80, days without earth 12.0
+    monthly, 2.8 weekly
+I longer fence at PV stations: net -18.50, earth thefts 0.50, days without
+    earth 7.5 monthly, 1.8 weekly
+I marking and records + community links: net +0.94, earth thefts 0.56, days
+    without earth 8.4 monthly, 2.0 weekly
+I marking and records + stores control: net +2.42, earth thefts 0.70, days
+    without earth 10.5 monthly, 2.4 weekly
+I marking and records + stores control + community links: net +0.54, earth
+    thefts 0.56, days without earth 8.4 monthly, 2.0 weekly
+I gate 378 entries: expired 6, no_host 2, area 2, open_exit 4

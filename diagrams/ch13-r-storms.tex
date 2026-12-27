@@ -1,0 +1,16 @@
+% Chapter 13 (rewrite 2026-12) - storm peaks of 20 years, the largest of each year marked.
+% Numbers: companion/ch13/expected/lessons.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[plantp, width=116mm, height=62mm, xmin=0, xmax=21, ymin=25, ymax=35, xtick={1,5,10,15,20},
+      xlabel={سال}, ylabel={تندترین باد طوفان ($\text{m/s}$)}]
+    \addplot[only marks, mark=*, mark size=2pt, cWind] table[x=year, y=v, col sep=comma] {data/ch13r-stormtop.csv};
+    \addplot[only marks, mark=o, mark size=1.8pt, cInkB] table[x=year, y=v, col sep=comma] {data/ch13r-stormrest.csv};
+    \legend{بیشینه سال, طوفان‌های دیگر همان سال}
+    \draw[sLimit] (axis cs:0,25.3) -- (axis cs:21,25.3);
+    \draw[cLoss, line width=0.9pt] (axis cs:0,30.6) -- (axis cs:21,30.6);
+    \node[note, text=cInk, anchor=south west] at (axis cs:7,30.65) {باد پنجاه‌ساله واقعی این اقلیم ساختگی: $30.6$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

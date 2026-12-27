@@ -1,0 +1,15 @@
+% Chapter 46 (rewrite 2026-12) - wall thickness of drum D402 along its length
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}
+\begin{axis}[plantp, width=126mm, height=66mm, xmin=0, xmax=1400, ymin=6.8, ymax=9.4, xtick={0,200,...,1400}, ytick={7,7.5,...,9},
+    xlabel={جای روی قرقره (\babelsublr{m})}, ylabel={ضخامت عایق (\babelsublr{mm})}]
+  \addplot[sPV] table[x=x, y=thin, col sep=comma] {data/ch46-r-wall.csv};
+  \addplot[sWind] table[x=x, y=thick, col sep=comma] {data/ch46-r-wall.csv};
+  \node[note, text=cInk, anchor=south] at (axis cs:400,8.4) {طرف ضخیم}; \node[note, text=cInk, anchor=north] at (axis cs:400,7.85) {طرف نازک};
+  \draw[line width=3pt, cInk] (axis cs:0,6.95) -- (axis cs:10,6.95) (axis cs:1390,6.95) -- (axis cs:1400,6.95);
+  \node[note, anchor=west] at (axis cs:20,6.98) {نمونه سر}; \node[note, anchor=east] at (axis cs:1380,6.98) {نمونه ته};
+  \node[note, text=cInk, anchor=south] at (axis cs:930,9.05) {متر $905$ تا $955$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}
